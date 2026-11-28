@@ -1,5 +1,5 @@
 # Junxnone
-> `@2026.11.28 01:57:35`
+> `@2026.11.29 02:08:19`
 ## Linux
 - [Linux](linux/0001_Linux)
   - [VNC System](linux/0105_Linux_VNC)
@@ -204,6 +204,7 @@
       - [`@property` decorator](xwiki/0306_Programing_Python_Decorator_property)
     - [文件操作](xwiki/0297_Programing_Python_File)
     - [系统信息获取](xwiki/0310_Programing_Python_OSInfo)
+    - [Python RoadMap](xwiki/0333_Programing_Python_RoadMap)
     - [工具](xwiki/0090_Programing_Python_Tools)
       - [PySnooper](xwiki/0304_Programing_Python_Tools_PySnooper)
       - [Streamlit](xwiki/0294_Programing_Python_Tools_Streamlit)
@@ -236,6 +237,7 @@
     - [Boost](xwiki/0238_Programing_CPP_Boost)
       - [Boost Arch](xwiki/0239_Programing_CPP_Boost_Arch)
     - [Policy 策略设计模式](xwiki/0249_Programing_CPP_Policy)
+    - [C/C++ RoadMap](xwiki/0335_Programing_CPP_RoadMap)
     - [标准库](xwiki/0082_Programing_CPP_STD)
       - [GNU STD](xwiki/0251_Programing_CPP_STD_GNU)
       - [MSVC STL](xwiki/0250_Programing_CPP_STD_MSVC)
@@ -255,6 +257,7 @@
     - [读取文件](xwiki/0104_Programing_Shell_ReadFile)
     - [Shell Comment](xwiki/0105_Programing_Shell_comment)
     - [Shell UseCase](xwiki/0108_Programing_Shell_UseCase)
+    - [Shell RoadMap](xwiki/0334_Programing_Shell_RoadMap)
     - [Shell Tips](xwiki/0305_Programing_Shell_Tips)
   - [编译器](xwiki/0012_Programing_Compiler)
     - [GCC](xwiki/0159_Programing_Compiler_GCC)
@@ -263,6 +266,9 @@
     - [ICX Intel Compiler](xwiki/0013_Programing_Compiler_ICX)
     - [LLVM](xwiki/0227_Programing_Compiler_LLVM)
   - [数据结构](xwiki/0237_Programing_DS)
+    - [数据结构与算法 RoadMap](xwiki/0336_Programing_DS_RoadMap)
+  - DevTools
+    - [开发工具 RoadMap](xwiki/0337_Programing_DevTools_RoadMap)
   - [库 动态库 静态库](xwiki/0010_Programing_Library)
     - [Tools](xwiki/0011_Programing_Library_Tools)
   - [Socket](xwiki/0109_Programing_Socket)
@@ -311,6 +317,7 @@
   - [Pandas Issues](xwiki/0262_Pandas_Issues)
     - [SettingWithCopyWarning](xwiki/0185_Pandas_Issues_SettingWithCopyWarning)
     - [存储为 csv 再读入后, 单元格值 `list` 类型会变成 `str` 类型](xwiki/0213_Pandas_Issues_csvliststr)
+  - [数据处理 RoadMap](xwiki/0338_Pandas_RoadMap)
 - [Tools](xwiki/0257_Tools)
   - [Jupyter](xwiki/0163_Tools_Jupyter)
     - [Arch](xwiki/0069_Tools_Jupyter_Arch)
@@ -411,6 +418,7 @@
   - [PMUs](xwiki/0243_Hardware_PMUs)
   - [PTAT](xwiki/0328_Hardware_PTAT)
   - [Precision](xwiki/0281_Hardware_Precision)
+  - [硬件 RoadMap](xwiki/0339_Hardware_RoadMap)
   - [SIMD](xwiki/0007_Hardware_SIMD)
     - [AVX](xwiki/0009_Hardware_SIMD_AVX)
       - [CodeCompile](xwiki/0150_Hardware_SIMD_AVX_CodeCompile)
@@ -466,7 +474,7 @@
   - [Windows Batch 批处理](xwiki/0230_Windows_batch)
     - [batch for 循环](xwiki/0229_Windows_batch_for)
 
-<kbd><sub>@1526221127</sub></kbd>
+<kbd><sub>@2229071128</sub></kbd>
 ## AI
 - [Media](aiwiki/0417_Media)
   - [Image 图像](aiwiki/0325_Media_Image)
@@ -1282,6 +1290,7 @@
   - [世界模型（World Model）](aiwiki/0566_Hot_WorldModel)
 - [Knowledge Graph](aiwiki/0329_KnowledgeGraph)
 - [资源参考](aiwiki/0380_Reference)
+- [AI RoadMap](aiwiki/0855_RoadMap)
 - [x](aiwiki/0418_x)
   - [Diffusion Model](aiwiki/0512_x_DM)
     - [BLDM](aiwiki/0514_x_DM_BLDM)
@@ -1296,7 +1305,7 @@
   - [3D Pin Picking 完整解析](aiwiki/0550_应用_3DPinPicking)
 - [有趣的工具](aiwiki/0462_有趣的工具)
 
-<kbd><sub>@2345221126</sub></kbd>
+<kbd><sub>@2229211128</sub></kbd>
 ## 性能优化
 - [性能优化](opt/0003_OPT)
   - [TMA](opt/0047_OPT_TMA)
@@ -1370,10 +1379,11 @@
     - [Intel OneAPI oneDPL](opt/0043_LIB_OneAPI_oneDPL)
 - [Loop Optimization](opt/0049_Loop)
   - [循环合并](opt/0063_Loop_Fusion)
+- [程序性能优化 RoadMap](opt/0077_RoadMap)
 - papers
   - [KernelFoundry](opt/0076_papers_KernelFoundry)
 
-<kbd><sub>@0207091127</sub></kbd>
+<kbd><sub>@2228551128</sub></kbd>
 ## Jupyter Notebooks Samples
 
 
