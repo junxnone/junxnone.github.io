@@ -7,10 +7,10 @@
 - 2026-11-28 22:28&nbsp;&nbsp; [数据结构与算法 RoadMap](xwiki/0336_Programing_DS_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DS :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [数据处理 RoadMap](xwiki/0338_Pandas_RoadMap)&nbsp;&nbsp; :bookmark:Pandas :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [开发工具 RoadMap](xwiki/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
+- 2026-11-28 22:28&nbsp;&nbsp; [[AI RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0855_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0855_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [Shell RoadMap](xwiki/0334_Programing_Shell_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:Shell :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [Python RoadMap](xwiki/0333_Programing_Python_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [C/C++ RoadMap](xwiki/0335_Programing_CPP_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:RoadMap
-- 2026-11-28 22:28&nbsp;&nbsp; [AI RoadMap](aiwiki/0855_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-26 23:40&nbsp;&nbsp; [ToolCalling](aiwiki/0852_LM_Deploy_ToolCalling)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:ToolCalling
 - 2026-11-26 23:40&nbsp;&nbsp; [MultiModal](aiwiki/0853_LM_Deploy_MultiModal)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:MultiModal
 - 2026-11-26 23:40&nbsp;&nbsp; [Kubernetes](aiwiki/0850_LM_Deploy_Kubernetes)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Kubernetes
@@ -1363,6 +1363,7 @@
 
 #### **Updated**
 
+- 2026-11-29 14:36&nbsp;&nbsp; [[AI RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0855_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0855_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [程序性能优化 RoadMap](opt/0077_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [硬件 RoadMap](xwiki/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [数据结构与算法 RoadMap](xwiki/0336_Programing_DS_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DS :bookmark:RoadMap
@@ -1371,7 +1372,6 @@
 - 2026-11-28 22:28&nbsp;&nbsp; [Shell RoadMap](xwiki/0334_Programing_Shell_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:Shell :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [Python RoadMap](xwiki/0333_Programing_Python_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:RoadMap
 - 2026-11-28 22:28&nbsp;&nbsp; [C/C++ RoadMap](xwiki/0335_Programing_CPP_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:RoadMap
-- 2026-11-28 22:28&nbsp;&nbsp; [AI RoadMap](aiwiki/0855_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-27 16:02&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](linux/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-27 15:25&nbsp;&nbsp; [Decorator 装饰器](xwiki/0088_Programing_Python_Decorator)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Decorator
 - 2026-11-27 09:32&nbsp;&nbsp; [Linux](linux/0001_Linux)&nbsp;&nbsp; :bookmark:Linux
@@ -2723,4 +2723,4 @@
 - 2018-07-27 14:10&nbsp;&nbsp; [Open Source License](xwiki/0147_X_OpenSourceLicense)&nbsp;&nbsp; :bookmark:X :bookmark:OpenSourceLicense
 
 <!-- tabs:end -->
-> `@2026.11.29 02:08:20`
+> `@2026.11.29 16:26:56`
