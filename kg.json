@@ -2395,6 +2395,276 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Perf VTune",
+      "group": 3,
+      "title": "Intel VTune",
+      "url": "https://junxnone.github.io/linux/#/0342_Tools_Perf_VTune",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Trace strace",
+      "group": 3,
+      "title": "strace",
+      "url": "https://junxnone.github.io/linux/#/0343_Tools_Trace_strace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Trace ltrace",
+      "group": 3,
+      "title": "ltrace",
+      "url": "https://junxnone.github.io/linux/#/0344_Tools_Trace_ltrace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Trace ftrace",
+      "group": 3,
+      "title": "ftrace 与 trace-cmd",
+      "url": "https://junxnone.github.io/linux/#/0345_Tools_Trace_ftrace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Trace Probe",
+      "group": 3,
+      "title": "uprobe 与 kprobe",
+      "url": "https://junxnone.github.io/linux/#/0346_Tools_Trace_Probe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Trace bpftrace",
+      "group": 3,
+      "title": "eBPF 与 bpftrace",
+      "url": "https://junxnone.github.io/linux/#/0347_Tools_Trace_bpftrace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Trace BCC",
+      "group": 3,
+      "title": "BCC 工具集",
+      "url": "https://junxnone.github.io/linux/#/0348_Tools_Trace_BCC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug CoreDump",
+      "group": 3,
+      "title": "core dump",
+      "url": "https://junxnone.github.io/linux/#/0349_Linux_Debug_CoreDump",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug gdb",
+      "group": 3,
+      "title": "gdb 调试",
+      "url": "https://junxnone.github.io/linux/#/0350_Linux_Debug_gdb",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug kdump",
+      "group": 3,
+      "title": "kdump 与 crash",
+      "url": "https://junxnone.github.io/linux/#/0351_Linux_Debug_kdump",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug Deadlock",
+      "group": 3,
+      "title": "死锁与卡死排查",
+      "url": "https://junxnone.github.io/linux/#/0352_Linux_Debug_Deadlock",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Source",
+      "group": 3,
+      "title": "内核源码树与版本",
+      "url": "https://junxnone.github.io/linux/#/0353_Linux_Kernel_Source",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Config",
+      "group": 3,
+      "title": "内核配置 menuconfig",
+      "url": "https://junxnone.github.io/linux/#/0354_Linux_Kernel_Config",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Build",
+      "group": 3,
+      "title": "编译与安装内核",
+      "url": "https://junxnone.github.io/linux/#/0355_Linux_Kernel_Build",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Cmdline",
+      "group": 3,
+      "title": "内核启动参数",
+      "url": "https://junxnone.github.io/linux/#/0356_Linux_Kernel_Cmdline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel sysctl",
+      "group": 3,
+      "title": "sysctl 参数",
+      "url": "https://junxnone.github.io/linux/#/0357_Linux_Kernel_sysctl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel ProcSys",
+      "group": 3,
+      "title": "proc 与 sys 文件系统",
+      "url": "https://junxnone.github.io/linux/#/0358_Linux_Kernel_ProcSys",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Boot UEFI",
+      "group": 3,
+      "title": "UEFI 与 BIOS",
+      "url": "https://junxnone.github.io/linux/#/0359_Linux_Boot_UEFI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Boot GRUB",
+      "group": 3,
+      "title": "GRUB",
+      "url": "https://junxnone.github.io/linux/#/0360_Linux_Boot_GRUB",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Boot initramfs",
+      "group": 3,
+      "title": "initramfs",
+      "url": "https://junxnone.github.io/linux/#/0361_Linux_Boot_initramfs",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Boot Init",
+      "group": 3,
+      "title": "init 与 systemd",
+      "url": "https://junxnone.github.io/linux/#/0362_Linux_Boot_Init",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel UserKernelMode",
+      "group": 3,
+      "title": "用户态与内核态",
+      "url": "https://junxnone.github.io/linux/#/0363_Linux_Kernel_UserKernelMode",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Syscall",
+      "group": 3,
+      "title": "系统调用路径",
+      "url": "https://junxnone.github.io/linux/#/0364_Linux_Kernel_Syscall",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel vDSO",
+      "group": 3,
+      "title": "vDSO",
+      "url": "https://junxnone.github.io/linux/#/0365_Linux_Kernel_vDSO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel seccomp",
+      "group": 3,
+      "title": "seccomp",
+      "url": "https://junxnone.github.io/linux/#/0366_Linux_Kernel_seccomp",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel TaskStruct",
+      "group": 3,
+      "title": "task_struct",
+      "url": "https://junxnone.github.io/linux/#/0367_Linux_Kernel_TaskStruct",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel ForkExecClone",
+      "group": 3,
+      "title": "fork exec clone",
+      "url": "https://junxnone.github.io/linux/#/0368_Linux_Kernel_ForkExecClone",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Futex",
+      "group": 3,
+      "title": "线程与 futex",
+      "url": "https://junxnone.github.io/linux/#/0369_Linux_Kernel_Futex",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Signal",
+      "group": 3,
+      "title": "信号机制",
+      "url": "https://junxnone.github.io/linux/#/0370_Linux_Kernel_Signal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel AddressSpace",
+      "group": 3,
+      "title": "进程的虚拟地址空间",
+      "url": "https://junxnone.github.io/linux/#/0371_Linux_Kernel_AddressSpace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -2741,6 +3011,15 @@
       "group": 4,
       "title": "tcpdump 排错",
       "url": "https://junxnone.github.io/linux/#/0331_Tools_Networks_tcpdump_Troubleshooting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Sched CFS",
+      "group": 4,
+      "title": "CFS 与 EEVDF",
+      "url": "https://junxnone.github.io/linux/#/0372_Linux_Kernel_Sched_CFS",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -15267,6 +15546,111 @@
       "source": "linux Security",
       "target": "linux Security auditd",
       "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Source",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Config",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Build",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Cmdline",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel sysctl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel ProcSys",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel UserKernelMode",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Syscall",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel vDSO",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel seccomp",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel TaskStruct",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel ForkExecClone",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Futex",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Signal",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel AddressSpace",
+      "value": 3,
       "visible": true,
       "expand": true
     },

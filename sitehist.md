@@ -2,6 +2,37 @@
 
 #### **Created**
 
+- 2026-11-30 01:50&nbsp;&nbsp; [进程的虚拟地址空间](linux/0371_Linux_Kernel_AddressSpace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:AddressSpace
+- 2026-11-30 01:50&nbsp;&nbsp; [线程与 futex](linux/0369_Linux_Kernel_Futex)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Futex
+- 2026-11-30 01:50&nbsp;&nbsp; [信号机制](linux/0370_Linux_Kernel_Signal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Signal
+- 2026-11-30 01:50&nbsp;&nbsp; [task_struct](linux/0367_Linux_Kernel_TaskStruct)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TaskStruct
+- 2026-11-30 01:50&nbsp;&nbsp; [seccomp](linux/0366_Linux_Kernel_seccomp)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:seccomp
+- 2026-11-30 01:50&nbsp;&nbsp; [fork exec clone](linux/0368_Linux_Kernel_ForkExecClone)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ForkExecClone
+- 2026-11-30 01:50&nbsp;&nbsp; [CFS 与 EEVDF](linux/0372_Linux_Kernel_Sched_CFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sched :bookmark:CFS
+- 2026-11-30 01:49&nbsp;&nbsp; [系统调用路径](linux/0364_Linux_Kernel_Syscall)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Syscall
+- 2026-11-30 01:49&nbsp;&nbsp; [用户态与内核态](linux/0363_Linux_Kernel_UserKernelMode)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UserKernelMode
+- 2026-11-30 01:49&nbsp;&nbsp; [vDSO](linux/0365_Linux_Kernel_vDSO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:vDSO
+- 2026-11-30 01:42&nbsp;&nbsp; [编译与安装内核](linux/0355_Linux_Kernel_Build)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Build
+- 2026-11-30 01:42&nbsp;&nbsp; [内核配置 menuconfig](linux/0354_Linux_Kernel_Config)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Config
+- 2026-11-30 01:42&nbsp;&nbsp; [内核源码树与版本](linux/0353_Linux_Kernel_Source)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Source
+- 2026-11-30 01:42&nbsp;&nbsp; [内核启动参数](linux/0356_Linux_Kernel_Cmdline)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Cmdline
+- 2026-11-30 01:42&nbsp;&nbsp; [sysctl 参数](linux/0357_Linux_Kernel_sysctl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:sysctl
+- 2026-11-30 01:42&nbsp;&nbsp; [proc 与 sys 文件系统](linux/0358_Linux_Kernel_ProcSys)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ProcSys
+- 2026-11-30 01:42&nbsp;&nbsp; [initramfs](linux/0361_Linux_Boot_initramfs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:initramfs
+- 2026-11-30 01:42&nbsp;&nbsp; [init 与 systemd](linux/0362_Linux_Boot_Init)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Init
+- 2026-11-30 01:42&nbsp;&nbsp; [UEFI 与 BIOS](linux/0359_Linux_Boot_UEFI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:UEFI
+- 2026-11-30 01:42&nbsp;&nbsp; [GRUB](linux/0360_Linux_Boot_GRUB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:GRUB
+- 2026-11-30 01:35&nbsp;&nbsp; [死锁与卡死排查](linux/0352_Linux_Debug_Deadlock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Deadlock
+- 2026-11-30 01:35&nbsp;&nbsp; [uprobe 与 kprobe](linux/0346_Tools_Trace_Probe)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:Probe
+- 2026-11-30 01:35&nbsp;&nbsp; [ltrace](linux/0344_Tools_Trace_ltrace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:ltrace
+- 2026-11-30 01:35&nbsp;&nbsp; [kdump 与 crash](linux/0351_Linux_Debug_kdump)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:kdump
+- 2026-11-30 01:35&nbsp;&nbsp; [gdb 调试](linux/0350_Linux_Debug_gdb)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:gdb
+- 2026-11-30 01:35&nbsp;&nbsp; [ftrace 与 trace-cmd](linux/0345_Tools_Trace_ftrace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:ftrace
+- 2026-11-30 01:35&nbsp;&nbsp; [eBPF 与 bpftrace](linux/0347_Tools_Trace_bpftrace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:bpftrace
+- 2026-11-30 01:35&nbsp;&nbsp; [core dump](linux/0349_Linux_Debug_CoreDump)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:CoreDump
+- 2026-11-30 01:35&nbsp;&nbsp; [BCC 工具集](linux/0348_Tools_Trace_BCC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:BCC
+- 2026-11-30 01:34&nbsp;&nbsp; [strace](linux/0343_Tools_Trace_strace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:strace
+- 2026-11-30 01:34&nbsp;&nbsp; [Intel VTune](linux/0342_Tools_Perf_VTune)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:VTune
 - 2026-11-30 01:27&nbsp;&nbsp; [火焰图](linux/0340_Tools_Perf_FlameGraph)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:FlameGraph
 - 2026-11-30 01:27&nbsp;&nbsp; [基准测试的注意事项](linux/0336_Tools_Benchmark_Notes)&nbsp;&nbsp; :bookmark:Tools :bookmark:Benchmark :bookmark:Notes
 - 2026-11-30 01:27&nbsp;&nbsp; [perf top](linux/0339_Tools_Perf_perftop)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:perftop
@@ -1636,13 +1667,44 @@
 
 #### **Updated**
 
+- 2026-11-30 01:50&nbsp;&nbsp; [进程的虚拟地址空间](linux/0371_Linux_Kernel_AddressSpace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:AddressSpace
+- 2026-11-30 01:50&nbsp;&nbsp; [线程与 futex](linux/0369_Linux_Kernel_Futex)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Futex
+- 2026-11-30 01:50&nbsp;&nbsp; [信号机制](linux/0370_Linux_Kernel_Signal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Signal
+- 2026-11-30 01:50&nbsp;&nbsp; [task_struct](linux/0367_Linux_Kernel_TaskStruct)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TaskStruct
+- 2026-11-30 01:50&nbsp;&nbsp; [seccomp](linux/0366_Linux_Kernel_seccomp)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:seccomp
+- 2026-11-30 01:50&nbsp;&nbsp; [fork exec clone](linux/0368_Linux_Kernel_ForkExecClone)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ForkExecClone
+- 2026-11-30 01:50&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](linux/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
+- 2026-11-30 01:50&nbsp;&nbsp; [CFS 与 EEVDF](linux/0372_Linux_Kernel_Sched_CFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sched :bookmark:CFS
+- 2026-11-30 01:49&nbsp;&nbsp; [系统调用路径](linux/0364_Linux_Kernel_Syscall)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Syscall
+- 2026-11-30 01:49&nbsp;&nbsp; [用户态与内核态](linux/0363_Linux_Kernel_UserKernelMode)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UserKernelMode
+- 2026-11-30 01:49&nbsp;&nbsp; [vDSO](linux/0365_Linux_Kernel_vDSO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:vDSO
+- 2026-11-30 01:42&nbsp;&nbsp; [编译与安装内核](linux/0355_Linux_Kernel_Build)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Build
+- 2026-11-30 01:42&nbsp;&nbsp; [内核配置 menuconfig](linux/0354_Linux_Kernel_Config)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Config
+- 2026-11-30 01:42&nbsp;&nbsp; [内核源码树与版本](linux/0353_Linux_Kernel_Source)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Source
+- 2026-11-30 01:42&nbsp;&nbsp; [内核启动参数](linux/0356_Linux_Kernel_Cmdline)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Cmdline
+- 2026-11-30 01:42&nbsp;&nbsp; [sysctl 参数](linux/0357_Linux_Kernel_sysctl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:sysctl
+- 2026-11-30 01:42&nbsp;&nbsp; [proc 与 sys 文件系统](linux/0358_Linux_Kernel_ProcSys)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ProcSys
+- 2026-11-30 01:42&nbsp;&nbsp; [initramfs](linux/0361_Linux_Boot_initramfs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:initramfs
+- 2026-11-30 01:42&nbsp;&nbsp; [init 与 systemd](linux/0362_Linux_Boot_Init)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Init
+- 2026-11-30 01:42&nbsp;&nbsp; [UEFI 与 BIOS](linux/0359_Linux_Boot_UEFI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:UEFI
+- 2026-11-30 01:42&nbsp;&nbsp; [GRUB](linux/0360_Linux_Boot_GRUB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:GRUB
+- 2026-11-30 01:35&nbsp;&nbsp; [死锁与卡死排查](linux/0352_Linux_Debug_Deadlock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Deadlock
+- 2026-11-30 01:35&nbsp;&nbsp; [uprobe 与 kprobe](linux/0346_Tools_Trace_Probe)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:Probe
+- 2026-11-30 01:35&nbsp;&nbsp; [ltrace](linux/0344_Tools_Trace_ltrace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:ltrace
+- 2026-11-30 01:35&nbsp;&nbsp; [kdump 与 crash](linux/0351_Linux_Debug_kdump)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:kdump
+- 2026-11-30 01:35&nbsp;&nbsp; [gdb 调试](linux/0350_Linux_Debug_gdb)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:gdb
+- 2026-11-30 01:35&nbsp;&nbsp; [ftrace 与 trace-cmd](linux/0345_Tools_Trace_ftrace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:ftrace
+- 2026-11-30 01:35&nbsp;&nbsp; [eBPF 与 bpftrace](linux/0347_Tools_Trace_bpftrace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:bpftrace
+- 2026-11-30 01:35&nbsp;&nbsp; [core dump](linux/0349_Linux_Debug_CoreDump)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:CoreDump
+- 2026-11-30 01:35&nbsp;&nbsp; [BCC 工具集](linux/0348_Tools_Trace_BCC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:BCC
+- 2026-11-30 01:34&nbsp;&nbsp; [strace](linux/0343_Tools_Trace_strace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:strace
+- 2026-11-30 01:34&nbsp;&nbsp; [Intel VTune](linux/0342_Tools_Perf_VTune)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:VTune
 - 2026-11-30 01:27&nbsp;&nbsp; [火焰图](linux/0340_Tools_Perf_FlameGraph)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:FlameGraph
 - 2026-11-30 01:27&nbsp;&nbsp; [基准测试的注意事项](linux/0336_Tools_Benchmark_Notes)&nbsp;&nbsp; :bookmark:Tools :bookmark:Benchmark :bookmark:Notes
 - 2026-11-30 01:27&nbsp;&nbsp; [perf top](linux/0339_Tools_Perf_perftop)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:perftop
 - 2026-11-30 01:27&nbsp;&nbsp; [perf stat](linux/0337_Tools_Perf_perfstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:perfstat
 - 2026-11-30 01:27&nbsp;&nbsp; [perf record 与 report](linux/0338_Tools_Perf_perfrecord)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:perfrecord
 - 2026-11-30 01:27&nbsp;&nbsp; [off-CPU 分析](linux/0341_Tools_Perf_OffCPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:OffCPU
-- 2026-11-30 01:27&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](linux/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 01:27&nbsp;&nbsp; [Phoronix Test Suite](linux/0335_Tools_Benchmark_Phoronix)&nbsp;&nbsp; :bookmark:Tools :bookmark:Benchmark :bookmark:Phoronix
 - 2026-11-30 01:26&nbsp;&nbsp; [丢包与重传分析](linux/0332_Linux_Perf_PacketLoss)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:PacketLoss
 - 2026-11-30 01:26&nbsp;&nbsp; [sysbench](linux/0333_Tools_Benchmark_sysbench)&nbsp;&nbsp; :bookmark:Tools :bookmark:Benchmark :bookmark:sysbench
@@ -3269,4 +3331,4 @@
 - 2018-07-27 14:10&nbsp;&nbsp; [Open Source License](xwiki/0147_X_OpenSourceLicense)&nbsp;&nbsp; :bookmark:X :bookmark:OpenSourceLicense
 
 <!-- tabs:end -->
-> `@2026.11.30 01:31:06`
+> `@2026.11.30 07:50:41`

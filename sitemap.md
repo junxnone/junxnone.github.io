@@ -1,11 +1,28 @@
 # Junxnone
-> `@2026.11.30 01:31:06`
+> `@2026.11.30 07:50:41`
 ## Linux
 - [Linux RoadMap](linux/0130_Linux_RoadMap)
 - [Linux](linux/0001_Linux)
   - [Unix History](linux/0113_Linux_History)
   - [POSIX VS SystemV](linux/0082_Linux_POSIX与SystemV)
   - [Linux Kernel](linux/0013_Linux_Kernel)
+    - [进程的虚拟地址空间](linux/0371_Linux_Kernel_AddressSpace)
+    - [编译与安装内核](linux/0355_Linux_Kernel_Build)
+    - [内核启动参数](linux/0356_Linux_Kernel_Cmdline)
+    - [内核配置 menuconfig](linux/0354_Linux_Kernel_Config)
+    - [fork exec clone](linux/0368_Linux_Kernel_ForkExecClone)
+    - [线程与 futex](linux/0369_Linux_Kernel_Futex)
+    - [proc 与 sys 文件系统](linux/0358_Linux_Kernel_ProcSys)
+    - Sched
+      - [CFS 与 EEVDF](linux/0372_Linux_Kernel_Sched_CFS)
+    - [信号机制](linux/0370_Linux_Kernel_Signal)
+    - [内核源码树与版本](linux/0353_Linux_Kernel_Source)
+    - [系统调用路径](linux/0364_Linux_Kernel_Syscall)
+    - [task_struct](linux/0367_Linux_Kernel_TaskStruct)
+    - [用户态与内核态](linux/0363_Linux_Kernel_UserKernelMode)
+    - [seccomp](linux/0366_Linux_Kernel_seccomp)
+    - [sysctl 参数](linux/0357_Linux_Kernel_sysctl)
+    - [vDSO](linux/0365_Linux_Kernel_vDSO)
   - [IPC](linux/0086_Linux_IPC)
     - [Semaphore](linux/0088_Linux_IPC_Semaphore)
     - [Tools](linux/0087_Linux_IPC_SharedMemory)
@@ -18,12 +35,22 @@
     - [系统恢复与救援模式](linux/0294_Linux_Backup_Recovery)
     - [快照](linux/0293_Linux_Backup_Snapshot)
     - [tar 备份](linux/0292_Linux_Backup_tar)
+  - Boot
+    - [GRUB](linux/0360_Linux_Boot_GRUB)
+    - [init 与 systemd](linux/0362_Linux_Boot_Init)
+    - [UEFI 与 BIOS](linux/0359_Linux_Boot_UEFI)
+    - [initramfs](linux/0361_Linux_Boot_initramfs)
   - Build
     - [源码编译](linux/0208_Linux_Build_Source)
   - Container
     - [Docker 基础](linux/0295_Linux_Container_Docker)
       - [镜像与容器](linux/0296_Linux_Container_Docker_Image)
       - [Docker 网络与存储](linux/0297_Linux_Container_Docker_NetworkStorage)
+  - Debug
+    - [core dump](linux/0349_Linux_Debug_CoreDump)
+    - [死锁与卡死排查](linux/0352_Linux_Debug_Deadlock)
+    - [gdb 调试](linux/0350_Linux_Debug_gdb)
+    - [kdump 与 crash](linux/0351_Linux_Debug_kdump)
   - [发行版](linux/0191_Linux_Distro)
     - [Debian 与 RedHat](linux/0192_Linux_Distro_DebianVsRedHat)
   - [FHS](linux/0199_Linux_FHS)
@@ -313,10 +340,18 @@
   - Perf
     - [火焰图](linux/0340_Tools_Perf_FlameGraph)
     - [off-CPU 分析](linux/0341_Tools_Perf_OffCPU)
+    - [Intel VTune](linux/0342_Tools_Perf_VTune)
     - [blktrace](linux/0325_Tools_Perf_blktrace)
     - [perf record 与 report](linux/0338_Tools_Perf_perfrecord)
     - [perf stat](linux/0337_Tools_Perf_perfstat)
     - [perf top](linux/0339_Tools_Perf_perftop)
+  - Trace
+    - [BCC 工具集](linux/0348_Tools_Trace_BCC)
+    - [uprobe 与 kprobe](linux/0346_Tools_Trace_Probe)
+    - [eBPF 与 bpftrace](linux/0347_Tools_Trace_bpftrace)
+    - [ftrace 与 trace-cmd](linux/0345_Tools_Trace_ftrace)
+    - [ltrace](linux/0344_Tools_Trace_ltrace)
+    - [strace](linux/0343_Tools_Trace_strace)
   - [cmake](linux/0245_Tools_cmake)
   - [gcc 与 make](linux/0242_Tools_gcc)
   - [gdb](linux/0243_Tools_gdb)
@@ -357,7 +392,7 @@
   - [显示管理器](linux/0286_Desktop_DisplayManager)
   - [X11 与 Wayland](linux/0285_Desktop_DisplayServer)
 
-<kbd><sub>@0128071130</sub></kbd>
+<kbd><sub>@0151081130</sub></kbd>
 ## X
 - [编程](xwiki/0193_Programing)
   - [编译器](xwiki/0012_Programing_Compiler)
