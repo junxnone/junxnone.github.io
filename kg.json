@@ -523,6 +523,204 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Permission",
+      "group": 2,
+      "title": "权限",
+      "url": "https://junxnone.github.io/linux/#/0184_Linux_Permission",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux systemd",
+      "group": 2,
+      "title": "systemd",
+      "url": "https://junxnone.github.io/linux/#/0187_Linux_systemd",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Distro",
+      "group": 2,
+      "title": "发行版",
+      "url": "https://junxnone.github.io/linux/#/0191_Linux_Distro",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux FHS",
+      "group": 2,
+      "title": "FHS",
+      "url": "https://junxnone.github.io/linux/#/0199_Linux_FHS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Path",
+      "group": 2,
+      "title": "路径",
+      "url": "https://junxnone.github.io/linux/#/0200_Linux_Path",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Group",
+      "group": 2,
+      "title": "用户组",
+      "url": "https://junxnone.github.io/linux/#/0205_Linux_Group",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools gcc",
+      "group": 2,
+      "title": "gcc 与 make",
+      "url": "https://junxnone.github.io/linux/#/0242_Tools_gcc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools gdb",
+      "group": 2,
+      "title": "gdb",
+      "url": "https://junxnone.github.io/linux/#/0243_Tools_gdb",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools git",
+      "group": 2,
+      "title": "git",
+      "url": "https://junxnone.github.io/linux/#/0244_Tools_git",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools cmake",
+      "group": 2,
+      "title": "cmake",
+      "url": "https://junxnone.github.io/linux/#/0245_Tools_cmake",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux FileSystem Types",
+      "group": 2,
+      "title": "ext4 xfs btrfs",
+      "url": "https://junxnone.github.io/linux/#/0261_FileSystem_Types",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux FileSystem RAID",
+      "group": 2,
+      "title": "RAID",
+      "url": "https://junxnone.github.io/linux/#/0262_FileSystem_RAID",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux FileSystem LUKS",
+      "group": 2,
+      "title": "LUKS",
+      "url": "https://junxnone.github.io/linux/#/0264_FileSystem_LUKS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux FileSystem Quota",
+      "group": 2,
+      "title": "quota",
+      "url": "https://junxnone.github.io/linux/#/0265_FileSystem_Quota",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Desktop DisplayServer",
+      "group": 2,
+      "title": "X11 与 Wayland",
+      "url": "https://junxnone.github.io/linux/#/0285_Desktop_DisplayServer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Desktop DisplayManager",
+      "group": 2,
+      "title": "显示管理器",
+      "url": "https://junxnone.github.io/linux/#/0286_Desktop_DisplayManager",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security ACL",
+      "group": 2,
+      "title": "ACL",
+      "url": "https://junxnone.github.io/linux/#/0287_Security_ACL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security SELinux",
+      "group": 2,
+      "title": "SELinux 与 AppArmor",
+      "url": "https://junxnone.github.io/linux/#/0288_Security_SELinux",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security fail2ban",
+      "group": 2,
+      "title": "fail2ban",
+      "url": "https://junxnone.github.io/linux/#/0289_Security_fail2ban",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security Hardening",
+      "group": 2,
+      "title": "系统加固",
+      "url": "https://junxnone.github.io/linux/#/0290_Security_Hardening",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security auditd",
+      "group": 2,
+      "title": "auditd",
+      "url": "https://junxnone.github.io/linux/#/0291_Security_auditd",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools valgrind",
+      "group": 2,
+      "title": "valgrind",
+      "url": "https://junxnone.github.io/linux/#/0319_Tools_valgrind",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -1144,6 +1342,1059 @@
       "childLinks": []
     },
     {
+      "id": "linux Tools Shell Redirect",
+      "group": 3,
+      "title": "重定向",
+      "url": "https://junxnone.github.io/linux/#/0183_Tools_Shell_Redirect",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Pipe",
+      "group": 3,
+      "title": "管道",
+      "url": "https://junxnone.github.io/linux/#/0185_Tools_Shell_Pipe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS systemctl",
+      "group": 3,
+      "title": "systemctl",
+      "url": "https://junxnone.github.io/linux/#/0186_Tools_OS_systemctl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools File tar",
+      "group": 3,
+      "title": "tar",
+      "url": "https://junxnone.github.io/linux/#/0189_Tools_File_tar",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks ip",
+      "group": 3,
+      "title": "ip",
+      "url": "https://junxnone.github.io/linux/#/0190_Tools_Networks_ip",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Distro DebianVsRedHat",
+      "group": 3,
+      "title": "Debian 与 RedHat",
+      "url": "https://junxnone.github.io/linux/#/0192_Linux_Distro_DebianVsRedHat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux License GPL",
+      "group": 3,
+      "title": "GPL",
+      "url": "https://junxnone.github.io/linux/#/0193_Linux_License_GPL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Install VM",
+      "group": 3,
+      "title": "虚拟机安装",
+      "url": "https://junxnone.github.io/linux/#/0194_Linux_Install_VM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Install WSL",
+      "group": 3,
+      "title": "WSL",
+      "url": "https://junxnone.github.io/linux/#/0195_Linux_Install_WSL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Install DualBoot",
+      "group": 3,
+      "title": "双系统",
+      "url": "https://junxnone.github.io/linux/#/0196_Linux_Install_DualBoot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Install BootUSB",
+      "group": 3,
+      "title": "启动盘制作",
+      "url": "https://junxnone.github.io/linux/#/0197_Linux_Install_BootUSB",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Terminal",
+      "group": 3,
+      "title": "终端与 Shell",
+      "url": "https://junxnone.github.io/linux/#/0198_Tools_Shell_Terminal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Help",
+      "group": 3,
+      "title": "帮助系统",
+      "url": "https://junxnone.github.io/linux/#/0201_Tools_Shell_Help",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Env",
+      "group": 3,
+      "title": "环境变量",
+      "url": "https://junxnone.github.io/linux/#/0202_Tools_Shell_Env",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Permission Special",
+      "group": 3,
+      "title": "特殊权限",
+      "url": "https://junxnone.github.io/linux/#/0203_Linux_Permission_Special",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS sudo",
+      "group": 3,
+      "title": "sudo",
+      "url": "https://junxnone.github.io/linux/#/0204_Tools_OS_sudo",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS dpkg",
+      "group": 3,
+      "title": "dpkg",
+      "url": "https://junxnone.github.io/linux/#/0206_Tools_OS_dpkg",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Build Source",
+      "group": 3,
+      "title": "源码编译",
+      "url": "https://junxnone.github.io/linux/#/0208_Linux_Build_Source",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Glob",
+      "group": 3,
+      "title": "通配符与引号",
+      "url": "https://junxnone.github.io/linux/#/0210_Tools_Shell_Glob",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Variable",
+      "group": 3,
+      "title": "命令替换与变量",
+      "url": "https://junxnone.github.io/linux/#/0211_Tools_Shell_Variable",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Alias",
+      "group": 3,
+      "title": "别名与函数",
+      "url": "https://junxnone.github.io/linux/#/0212_Tools_Shell_Alias",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell JobControl",
+      "group": 3,
+      "title": "作业控制",
+      "url": "https://junxnone.github.io/linux/#/0213_Tools_Shell_JobControl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools File CopyMove",
+      "group": 3,
+      "title": "cp mv rm mkdir",
+      "url": "https://junxnone.github.io/linux/#/0222_Tools_File_CopyMove",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools File View",
+      "group": 3,
+      "title": "cat less head tail",
+      "url": "https://junxnone.github.io/linux/#/0223_Tools_File_View",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools File Stat",
+      "group": 3,
+      "title": "file stat touch",
+      "url": "https://junxnone.github.io/linux/#/0224_Tools_File_Stat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools File locate",
+      "group": 3,
+      "title": "locate",
+      "url": "https://junxnone.github.io/linux/#/0225_Tools_File_locate",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools File DiskUsage",
+      "group": 3,
+      "title": "du df",
+      "url": "https://junxnone.github.io/linux/#/0226_Tools_File_DiskUsage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text Regex",
+      "group": 3,
+      "title": "正则表达式",
+      "url": "https://junxnone.github.io/linux/#/0227_Tools_Text_Regex",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text Columns",
+      "group": 3,
+      "title": "cut paste join",
+      "url": "https://junxnone.github.io/linux/#/0228_Tools_Text_Columns",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text uniq",
+      "group": 3,
+      "title": "uniq wc",
+      "url": "https://junxnone.github.io/linux/#/0229_Tools_Text_uniq",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text tee",
+      "group": 3,
+      "title": "tee",
+      "url": "https://junxnone.github.io/linux/#/0230_Tools_Text_tee",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text diff",
+      "group": 3,
+      "title": "diff 与 patch",
+      "url": "https://junxnone.github.io/linux/#/0231_Tools_Text_diff",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text jq",
+      "group": 3,
+      "title": "jq",
+      "url": "https://junxnone.github.io/linux/#/0232_Tools_Text_jq",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text nano",
+      "group": 3,
+      "title": "nano",
+      "url": "https://junxnone.github.io/linux/#/0233_Tools_Text_nano",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote screen",
+      "group": 3,
+      "title": "screen",
+      "url": "https://junxnone.github.io/linux/#/0237_Tools_Remote_screen",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote NFS",
+      "group": 3,
+      "title": "NFS",
+      "url": "https://junxnone.github.io/linux/#/0238_Tools_Remote_NFS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote sftp",
+      "group": 3,
+      "title": "sftp",
+      "url": "https://junxnone.github.io/linux/#/0239_Tools_Remote_sftp",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Ubuntu Download curl",
+      "group": 3,
+      "title": "curl",
+      "url": "https://junxnone.github.io/linux/#/0240_Ubuntu_Download_curl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Ubuntu Download wget",
+      "group": 3,
+      "title": "wget",
+      "url": "https://junxnone.github.io/linux/#/0241_Ubuntu_Download_wget",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Process ps",
+      "group": 3,
+      "title": "ps 与 pstree",
+      "url": "https://junxnone.github.io/linux/#/0246_Tools_Process_ps",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Process htop",
+      "group": 3,
+      "title": "htop",
+      "url": "https://junxnone.github.io/linux/#/0247_Tools_Process_htop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Process nice",
+      "group": 3,
+      "title": "nice renice",
+      "url": "https://junxnone.github.io/linux/#/0248_Tools_Process_nice",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Process Signal",
+      "group": 3,
+      "title": "信号详解",
+      "url": "https://junxnone.github.io/linux/#/0249_Tools_Process_Signal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Process Zombie",
+      "group": 3,
+      "title": "僵尸进程与孤儿进程",
+      "url": "https://junxnone.github.io/linux/#/0250_Tools_Process_Zombie",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Process nohup",
+      "group": 3,
+      "title": "nohup 与 disown",
+      "url": "https://junxnone.github.io/linux/#/0251_Tools_Process_nohup",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Process lsof",
+      "group": 3,
+      "title": "lsof",
+      "url": "https://junxnone.github.io/linux/#/0252_Tools_Process_lsof",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools TaskSchedule SystemdTimer",
+      "group": 3,
+      "title": "systemd timer",
+      "url": "https://junxnone.github.io/linux/#/0253_Tools_TaskSchedule_SystemdTimer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux systemd Unit",
+      "group": 3,
+      "title": "unit 文件编写",
+      "url": "https://junxnone.github.io/linux/#/0254_Linux_systemd_Unit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux systemd Target",
+      "group": 3,
+      "title": "target 与启动级别",
+      "url": "https://junxnone.github.io/linux/#/0255_Linux_systemd_Target",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux systemd Autostart",
+      "group": 3,
+      "title": "开机自启",
+      "url": "https://junxnone.github.io/linux/#/0256_Linux_systemd_Autostart",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS journalctl",
+      "group": 3,
+      "title": "journalctl",
+      "url": "https://junxnone.github.io/linux/#/0257_Tools_OS_journalctl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux systemd Troubleshooting",
+      "group": 3,
+      "title": "服务依赖与排错",
+      "url": "https://junxnone.github.io/linux/#/0258_Linux_systemd_Troubleshooting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS fdisk",
+      "group": 3,
+      "title": "fdisk parted",
+      "url": "https://junxnone.github.io/linux/#/0259_Tools_OS_fdisk",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS mount",
+      "group": 3,
+      "title": "mount 与 fstab",
+      "url": "https://junxnone.github.io/linux/#/0260_Tools_OS_mount",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS smartctl",
+      "group": 3,
+      "title": "SMART",
+      "url": "https://junxnone.github.io/linux/#/0263_Tools_OS_smartctl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks ss",
+      "group": 3,
+      "title": "ss",
+      "url": "https://junxnone.github.io/linux/#/0266_Tools_Networks_ss",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks ping",
+      "group": 3,
+      "title": "ping traceroute mtr",
+      "url": "https://junxnone.github.io/linux/#/0267_Tools_Networks_ping",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks NetworkManager",
+      "group": 3,
+      "title": "NetworkManager 与 netplan",
+      "url": "https://junxnone.github.io/linux/#/0268_Tools_Networks_NetworkManager",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks DNS",
+      "group": 3,
+      "title": "DNS 配置与 dig",
+      "url": "https://junxnone.github.io/linux/#/0269_Tools_Networks_DNS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks hosts",
+      "group": 3,
+      "title": "hosts 与 resolv.conf",
+      "url": "https://junxnone.github.io/linux/#/0270_Tools_Networks_hosts",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks Firewall",
+      "group": 3,
+      "title": "防火墙 ufw iptables nftables",
+      "url": "https://junxnone.github.io/linux/#/0271_Tools_Networks_Firewall",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks NAT",
+      "group": 3,
+      "title": "路由与 NAT",
+      "url": "https://junxnone.github.io/linux/#/0272_Tools_Networks_NAT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks tcpdump",
+      "group": 3,
+      "title": "tcpdump",
+      "url": "https://junxnone.github.io/linux/#/0273_Tools_Networks_tcpdump",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks Wireshark",
+      "group": 3,
+      "title": "Wireshark",
+      "url": "https://junxnone.github.io/linux/#/0274_Tools_Networks_Wireshark",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS rsyslog",
+      "group": 3,
+      "title": "rsyslog",
+      "url": "https://junxnone.github.io/linux/#/0275_Tools_OS_rsyslog",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS logrotate",
+      "group": 3,
+      "title": "logrotate",
+      "url": "https://junxnone.github.io/linux/#/0276_Tools_OS_logrotate",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS dmesg",
+      "group": 3,
+      "title": "dmesg",
+      "url": "https://junxnone.github.io/linux/#/0277_Tools_OS_dmesg",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS last",
+      "group": 3,
+      "title": "last 与 lastb",
+      "url": "https://junxnone.github.io/linux/#/0278_Tools_OS_last",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS timedatectl",
+      "group": 3,
+      "title": "时区与 timedatectl",
+      "url": "https://junxnone.github.io/linux/#/0279_Tools_OS_timedatectl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS chrony",
+      "group": 3,
+      "title": "NTP 与 chrony",
+      "url": "https://junxnone.github.io/linux/#/0280_Tools_OS_chrony",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS lscpu",
+      "group": 3,
+      "title": "lscpu lsmem lsblk",
+      "url": "https://junxnone.github.io/linux/#/0281_Tools_OS_lscpu",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS lspci",
+      "group": 3,
+      "title": "lspci lsusb",
+      "url": "https://junxnone.github.io/linux/#/0282_Tools_OS_lspci",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS dmidecode",
+      "group": 3,
+      "title": "dmidecode",
+      "url": "https://junxnone.github.io/linux/#/0283_Tools_OS_dmidecode",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS sensors",
+      "group": 3,
+      "title": "sensors",
+      "url": "https://junxnone.github.io/linux/#/0284_Tools_OS_sensors",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Backup tar",
+      "group": 3,
+      "title": "tar 备份",
+      "url": "https://junxnone.github.io/linux/#/0292_Linux_Backup_tar",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Backup Snapshot",
+      "group": 3,
+      "title": "快照",
+      "url": "https://junxnone.github.io/linux/#/0293_Linux_Backup_Snapshot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Backup Recovery",
+      "group": 3,
+      "title": "系统恢复与救援模式",
+      "url": "https://junxnone.github.io/linux/#/0294_Linux_Backup_Recovery",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Container Docker",
+      "group": 3,
+      "title": "Docker 基础",
+      "url": "https://junxnone.github.io/linux/#/0295_Linux_Container_Docker",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Virtualization KVM",
+      "group": 3,
+      "title": "KVM 与 QEMU",
+      "url": "https://junxnone.github.io/linux/#/0298_Linux_Virtualization_KVM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Virtualization libvirt",
+      "group": 3,
+      "title": "libvirt",
+      "url": "https://junxnone.github.io/linux/#/0299_Linux_Virtualization_libvirt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf USE",
+      "group": 3,
+      "title": "USE 方法",
+      "url": "https://junxnone.github.io/linux/#/0300_Linux_Perf_USE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf LatencyThroughput",
+      "group": 3,
+      "title": "延迟与吞吐",
+      "url": "https://junxnone.github.io/linux/#/0301_Linux_Perf_LatencyThroughput",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf Troubleshooting",
+      "group": 3,
+      "title": "排错流程",
+      "url": "https://junxnone.github.io/linux/#/0302_Linux_Perf_Troubleshooting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf Baseline",
+      "group": 3,
+      "title": "基线与对比",
+      "url": "https://junxnone.github.io/linux/#/0303_Linux_Perf_Baseline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf LoadAverage",
+      "group": 3,
+      "title": "负载",
+      "url": "https://junxnone.github.io/linux/#/0304_Linux_Perf_LoadAverage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf SamplingTracing",
+      "group": 3,
+      "title": "采样与追踪的区别",
+      "url": "https://junxnone.github.io/linux/#/0305_Linux_Perf_SamplingTracing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS uptime",
+      "group": 3,
+      "title": "uptime",
+      "url": "https://junxnone.github.io/linux/#/0306_Tools_OS_uptime",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS vmstat",
+      "group": 3,
+      "title": "vmstat",
+      "url": "https://junxnone.github.io/linux/#/0307_Tools_OS_vmstat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS mpstat",
+      "group": 3,
+      "title": "mpstat",
+      "url": "https://junxnone.github.io/linux/#/0308_Tools_OS_mpstat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS pidstat",
+      "group": 3,
+      "title": "pidstat",
+      "url": "https://junxnone.github.io/linux/#/0309_Tools_OS_pidstat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Process btop",
+      "group": 3,
+      "title": "htop 与 btop",
+      "url": "https://junxnone.github.io/linux/#/0310_Tools_Process_btop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf CPUUsage",
+      "group": 3,
+      "title": "CPU 使用率分解",
+      "url": "https://junxnone.github.io/linux/#/0311_Linux_Perf_CPUUsage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf ContextSwitch",
+      "group": 3,
+      "title": "上下文切换",
+      "url": "https://junxnone.github.io/linux/#/0312_Linux_Perf_ContextSwitch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf RunQueue",
+      "group": 3,
+      "title": "运行队列与调度延迟",
+      "url": "https://junxnone.github.io/linux/#/0313_Linux_Perf_RunQueue",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS turbostat",
+      "group": 3,
+      "title": "CPU 频率与功耗 turbostat",
+      "url": "https://junxnone.github.io/linux/#/0314_Tools_OS_turbostat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf CPUCache",
+      "group": 3,
+      "title": "CPU 缓存与 perf 计数器",
+      "url": "https://junxnone.github.io/linux/#/0315_Linux_Perf_CPUCache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS free",
+      "group": 3,
+      "title": "free 与 available",
+      "url": "https://junxnone.github.io/linux/#/0316_Tools_OS_free",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS slabtop",
+      "group": 3,
+      "title": "slabtop 与 smem",
+      "url": "https://junxnone.github.io/linux/#/0317_Tools_OS_slabtop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf MemoryLeak",
+      "group": 3,
+      "title": "内存泄漏排查",
+      "url": "https://junxnone.github.io/linux/#/0318_Linux_Perf_MemoryLeak",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf OOM",
+      "group": 3,
+      "title": "OOM 分析",
+      "url": "https://junxnone.github.io/linux/#/0320_Linux_Perf_OOM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf CgroupMemory",
+      "group": 3,
+      "title": "cgroup 内存限制",
+      "url": "https://junxnone.github.io/linux/#/0321_Linux_Perf_CgroupMemory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf MemoryBandwidth",
+      "group": 3,
+      "title": "内存带宽测试",
+      "url": "https://junxnone.github.io/linux/#/0322_Linux_Perf_MemoryBandwidth",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS iotop",
+      "group": 3,
+      "title": "iotop",
+      "url": "https://junxnone.github.io/linux/#/0324_Tools_OS_iotop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Perf blktrace",
+      "group": 3,
+      "title": "blktrace",
+      "url": "https://junxnone.github.io/linux/#/0325_Tools_Perf_blktrace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf PageCache",
+      "group": 3,
+      "title": "文件系统缓存与 drop_caches",
+      "url": "https://junxnone.github.io/linux/#/0326_Linux_Perf_PageCache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Benchmark fio",
+      "group": 3,
+      "title": "fio",
+      "url": "https://junxnone.github.io/linux/#/0327_Tools_Benchmark_fio",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks iperf",
+      "group": 3,
+      "title": "iperf",
+      "url": "https://junxnone.github.io/linux/#/0330_Tools_Networks_iperf",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Perf PacketLoss",
+      "group": 3,
+      "title": "丢包与重传分析",
+      "url": "https://junxnone.github.io/linux/#/0332_Linux_Perf_PacketLoss",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Benchmark sysbench",
+      "group": 3,
+      "title": "sysbench",
+      "url": "https://junxnone.github.io/linux/#/0333_Tools_Benchmark_sysbench",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Benchmark stressng",
+      "group": 3,
+      "title": "stress-ng",
+      "url": "https://junxnone.github.io/linux/#/0334_Tools_Benchmark_stressng",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Benchmark Phoronix",
+      "group": 3,
+      "title": "Phoronix Test Suite",
+      "url": "https://junxnone.github.io/linux/#/0335_Tools_Benchmark_Phoronix",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Benchmark Notes",
+      "group": 3,
+      "title": "基准测试的注意事项",
+      "url": "https://junxnone.github.io/linux/#/0336_Tools_Benchmark_Notes",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Perf perfstat",
+      "group": 3,
+      "title": "perf stat",
+      "url": "https://junxnone.github.io/linux/#/0337_Tools_Perf_perfstat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Perf perfrecord",
+      "group": 3,
+      "title": "perf record 与 report",
+      "url": "https://junxnone.github.io/linux/#/0338_Tools_Perf_perfrecord",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Perf perftop",
+      "group": 3,
+      "title": "perf top",
+      "url": "https://junxnone.github.io/linux/#/0339_Tools_Perf_perftop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Perf FlameGraph",
+      "group": 3,
+      "title": "火焰图",
+      "url": "https://junxnone.github.io/linux/#/0340_Tools_Perf_FlameGraph",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Perf OffCPU",
+      "group": 3,
+      "title": "off-CPU 分析",
+      "url": "https://junxnone.github.io/linux/#/0341_Tools_Perf_OffCPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -1310,6 +2561,186 @@
       "group": 4,
       "title": "Protocol",
       "url": "https://junxnone.github.io/linux/#/0182_Tools_Networks_Proxy_Protocol",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote ssh Key",
+      "group": 4,
+      "title": "ssh 密钥",
+      "url": "https://junxnone.github.io/linux/#/0188_Tools_Remote_ssh_Key",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS yum dnf",
+      "group": 4,
+      "title": "yum 与 dnf",
+      "url": "https://junxnone.github.io/linux/#/0207_Tools_OS_yum_dnf",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS pip venv",
+      "group": 4,
+      "title": "pip 与虚拟环境",
+      "url": "https://junxnone.github.io/linux/#/0209_Tools_OS_pip_venv",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script Basic",
+      "group": 4,
+      "title": "脚本基础",
+      "url": "https://junxnone.github.io/linux/#/0214_Tools_Shell_Script_Basic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script Condition",
+      "group": 4,
+      "title": "条件判断",
+      "url": "https://junxnone.github.io/linux/#/0215_Tools_Shell_Script_Condition",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script Loop",
+      "group": 4,
+      "title": "循环",
+      "url": "https://junxnone.github.io/linux/#/0216_Tools_Shell_Script_Loop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script Function",
+      "group": 4,
+      "title": "函数",
+      "url": "https://junxnone.github.io/linux/#/0217_Tools_Shell_Script_Function",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script Getopts",
+      "group": 4,
+      "title": "参数与 getopts",
+      "url": "https://junxnone.github.io/linux/#/0218_Tools_Shell_Script_Getopts",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script ErrorHandling",
+      "group": 4,
+      "title": "错误处理",
+      "url": "https://junxnone.github.io/linux/#/0219_Tools_Shell_Script_ErrorHandling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script Debug",
+      "group": 4,
+      "title": "脚本调试",
+      "url": "https://junxnone.github.io/linux/#/0220_Tools_Shell_Script_Debug",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Shell Script ShellCheck",
+      "group": 4,
+      "title": "ShellCheck",
+      "url": "https://junxnone.github.io/linux/#/0221_Tools_Shell_Script_ShellCheck",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Text Vi Config",
+      "group": 4,
+      "title": "Vim 配置",
+      "url": "https://junxnone.github.io/linux/#/0234_Tools_Text_Vi_Config",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote ssh Config",
+      "group": 4,
+      "title": "ssh config 与跳板机",
+      "url": "https://junxnone.github.io/linux/#/0235_Tools_Remote_ssh_Config",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Remote ssh Forward",
+      "group": 4,
+      "title": "ssh 端口转发",
+      "url": "https://junxnone.github.io/linux/#/0236_Tools_Remote_ssh_Forward",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Container Docker Image",
+      "group": 4,
+      "title": "镜像与容器",
+      "url": "https://junxnone.github.io/linux/#/0296_Linux_Container_Docker_Image",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Container Docker NetworkStorage",
+      "group": 4,
+      "title": "Docker 网络与存储",
+      "url": "https://junxnone.github.io/linux/#/0297_Linux_Container_Docker_NetworkStorage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS iostat Detail",
+      "group": 4,
+      "title": "iostat 详解",
+      "url": "https://junxnone.github.io/linux/#/0323_Tools_OS_iostat_Detail",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks ss Detail",
+      "group": 4,
+      "title": "ss 详解",
+      "url": "https://junxnone.github.io/linux/#/0328_Tools_Networks_ss_Detail",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks sar Network",
+      "group": 4,
+      "title": "sar 网络指标",
+      "url": "https://junxnone.github.io/linux/#/0329_Tools_Networks_sar_Network",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools Networks tcpdump Troubleshooting",
+      "group": 4,
+      "title": "tcpdump 排错",
+      "url": "https://junxnone.github.io/linux/#/0331_Tools_Networks_tcpdump_Troubleshooting",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -2388,8 +3819,8 @@
     {
       "id": "xwiki Pandas RoadMap",
       "group": 2,
-      "title": "数据处理 RoadMap",
-      "url": "https://junxnone.github.io/xwiki/#/0338_Pandas_RoadMap",
+      "title": "[数据处理 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0338_Pandas_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)",
+      "url": "https://junxnone.github.io/xwiki/#/",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -2397,8 +3828,89 @@
     {
       "id": "xwiki Hardware RoadMap",
       "group": 2,
-      "title": "硬件 RoadMap",
-      "url": "https://junxnone.github.io/xwiki/#/0339_Hardware_RoadMap",
+      "title": "[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)",
+      "url": "https://junxnone.github.io/xwiki/#/",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware VonNeumann",
+      "group": 2,
+      "title": "冯诺依曼结构",
+      "url": "https://junxnone.github.io/xwiki/#/0340_Hardware_VonNeumann",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware PCIe",
+      "group": 2,
+      "title": "PCIe 基础",
+      "url": "https://junxnone.github.io/xwiki/#/0342_Hardware_PCIe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Data",
+      "group": 2,
+      "title": "数据表示",
+      "url": "https://junxnone.github.io/xwiki/#/0345_Hardware_Data",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Info",
+      "group": 2,
+      "title": "硬件信息",
+      "url": "https://junxnone.github.io/xwiki/#/0400_Hardware_Info",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Perf",
+      "group": 2,
+      "title": "性能分析与基准",
+      "url": "https://junxnone.github.io/xwiki/#/0405_Hardware_Perf",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Practice",
+      "group": 2,
+      "title": "实战与选型",
+      "url": "https://junxnone.github.io/xwiki/#/0411_Hardware_Practice",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Boot",
+      "group": 2,
+      "title": "启动流程",
+      "url": "https://junxnone.github.io/xwiki/#/0424_Hardware_Boot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Accelerator",
+      "group": 2,
+      "title": "专用加速器概览",
+      "url": "https://junxnone.github.io/xwiki/#/0441_Hardware_Accelerator",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Paths",
+      "group": 2,
+      "title": "硬件阅读路径",
+      "url": "https://junxnone.github.io/xwiki/#/0453_Hardware_Paths",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -3648,8 +5160,8 @@
     {
       "id": "xwiki Programing Python RoadMap",
       "group": 3,
-      "title": "Python RoadMap",
-      "url": "https://junxnone.github.io/xwiki/#/0333_Programing_Python_RoadMap",
+      "title": "[Python RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0333_Programing_Python_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)",
+      "url": "https://junxnone.github.io/xwiki/#/",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -3657,8 +5169,8 @@
     {
       "id": "xwiki Programing Shell RoadMap",
       "group": 3,
-      "title": "Shell RoadMap",
-      "url": "https://junxnone.github.io/xwiki/#/0334_Programing_Shell_RoadMap",
+      "title": "[Shell RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0334_Programing_Shell_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)",
+      "url": "https://junxnone.github.io/xwiki/#/",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -3666,8 +5178,8 @@
     {
       "id": "xwiki Programing CPP RoadMap",
       "group": 3,
-      "title": "C/C++ RoadMap",
-      "url": "https://junxnone.github.io/xwiki/#/C++ RoadMap](",
+      "title": "[C/C++ RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0335_Programing_CPP_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)",
+      "url": "https://junxnone.github.io/xwiki/#/C++ RoadMap](https:",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -3675,8 +5187,8 @@
     {
       "id": "xwiki Programing DS RoadMap",
       "group": 3,
-      "title": "数据结构与算法 RoadMap",
-      "url": "https://junxnone.github.io/xwiki/#/0336_Programing_DS_RoadMap",
+      "title": "[数据结构与算法 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0336_Programing_DS_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)",
+      "url": "https://junxnone.github.io/xwiki/#/",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -3684,8 +5196,791 @@
     {
       "id": "xwiki Programing DevTools RoadMap",
       "group": 3,
-      "title": "开发工具 RoadMap",
-      "url": "https://junxnone.github.io/xwiki/#/0337_Programing_DevTools_RoadMap",
+      "title": "[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)",
+      "url": "https://junxnone.github.io/xwiki/#/",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Board Chipset",
+      "group": 3,
+      "title": "主板 芯片组与总线",
+      "url": "https://junxnone.github.io/xwiki/#/0341_Hardware_Board_Chipset",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki X BIOS UEFI",
+      "group": 3,
+      "title": "UEFI",
+      "url": "https://junxnone.github.io/xwiki/#/0343_X_BIOS_UEFI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki X BIOS Settings",
+      "group": 3,
+      "title": "BIOS 常用设置",
+      "url": "https://junxnone.github.io/xwiki/#/0344_X_BIOS_Settings",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Data Binary",
+      "group": 3,
+      "title": "二进制与十六进制",
+      "url": "https://junxnone.github.io/xwiki/#/0346_Hardware_Data_Binary",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Data Integer",
+      "group": 3,
+      "title": "整数与补码",
+      "url": "https://junxnone.github.io/xwiki/#/0347_Hardware_Data_Integer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Data Endian",
+      "group": 3,
+      "title": "字节序",
+      "url": "https://junxnone.github.io/xwiki/#/0348_Hardware_Data_Endian",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Data Charset",
+      "group": 3,
+      "title": "字符编码",
+      "url": "https://junxnone.github.io/xwiki/#/0349_Hardware_Data_Charset",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Precision IEEE754",
+      "group": 3,
+      "title": "IEEE 754 FP32 FP64",
+      "url": "https://junxnone.github.io/xwiki/#/0350_Hardware_Precision_IEEE754",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Precision FP16BF16",
+      "group": 3,
+      "title": "FP16 与 BF16",
+      "url": "https://junxnone.github.io/xwiki/#/0351_Hardware_Precision_FP16BF16",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Precision FP8",
+      "group": 3,
+      "title": "FP8",
+      "url": "https://junxnone.github.io/xwiki/#/0352_Hardware_Precision_FP8",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Precision INT8",
+      "group": 3,
+      "title": "INT8 与量化",
+      "url": "https://junxnone.github.io/xwiki/#/0353_Hardware_Precision_INT8",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Precision Rounding",
+      "group": 3,
+      "title": "舍入误差与非规格化数",
+      "url": "https://junxnone.github.io/xwiki/#/0354_Hardware_Precision_Rounding",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU ISA",
+      "group": 3,
+      "title": "指令集 x86 与 ARM",
+      "url": "https://junxnone.github.io/xwiki/#/0355_Hardware_CPU_ISA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Registers",
+      "group": 3,
+      "title": "寄存器",
+      "url": "https://junxnone.github.io/xwiki/#/0356_Hardware_CPU_Registers",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Assembly",
+      "group": 3,
+      "title": "汇编入门",
+      "url": "https://junxnone.github.io/xwiki/#/0357_Hardware_CPU_Assembly",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Frequency",
+      "group": 3,
+      "title": "主频 睿频与功耗",
+      "url": "https://junxnone.github.io/xwiki/#/0358_Hardware_CPU_Frequency",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Pipeline",
+      "group": 3,
+      "title": "流水线",
+      "url": "https://junxnone.github.io/xwiki/#/0359_Hardware_CPU_Pipeline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Superscalar",
+      "group": 3,
+      "title": "超标量与乱序执行",
+      "url": "https://junxnone.github.io/xwiki/#/0360_Hardware_CPU_Superscalar",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU FrontBack",
+      "group": 3,
+      "title": "前端与后端",
+      "url": "https://junxnone.github.io/xwiki/#/0361_Hardware_CPU_FrontBack",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Ports",
+      "group": 3,
+      "title": "执行端口",
+      "url": "https://junxnone.github.io/xwiki/#/0362_Hardware_CPU_Ports",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU MultiCore",
+      "group": 3,
+      "title": "多核与多路",
+      "url": "https://junxnone.github.io/xwiki/#/0363_Hardware_CPU_MultiCore",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Memory DDR",
+      "group": 3,
+      "title": "DDR 与通道",
+      "url": "https://junxnone.github.io/xwiki/#/0372_Hardware_Memory_DDR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Memory Bandwidth",
+      "group": 3,
+      "title": "内存带宽与延迟",
+      "url": "https://junxnone.github.io/xwiki/#/0373_Hardware_Memory_Bandwidth",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Memory VirtualMemory",
+      "group": 3,
+      "title": "虚拟内存与 TLB",
+      "url": "https://junxnone.github.io/xwiki/#/0374_Hardware_Memory_VirtualMemory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Memory HugePage",
+      "group": 3,
+      "title": "大页",
+      "url": "https://junxnone.github.io/xwiki/#/0375_Hardware_Memory_HugePage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Memory HBM",
+      "group": 3,
+      "title": "HBM",
+      "url": "https://junxnone.github.io/xwiki/#/0376_Hardware_Memory_HBM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Storage HDDSSD",
+      "group": 3,
+      "title": "HDD 与 SSD",
+      "url": "https://junxnone.github.io/xwiki/#/0377_Hardware_Storage_HDDSSD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Storage NVMe",
+      "group": 3,
+      "title": "NVMe",
+      "url": "https://junxnone.github.io/xwiki/#/0378_Hardware_Storage_NVMe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Storage RAID",
+      "group": 3,
+      "title": "RAID",
+      "url": "https://junxnone.github.io/xwiki/#/0379_Hardware_Storage_RAID",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD SSE",
+      "group": 3,
+      "title": "SSE",
+      "url": "https://junxnone.github.io/xwiki/#/0380_Hardware_SIMD_SSE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD AMX",
+      "group": 3,
+      "title": "AMX",
+      "url": "https://junxnone.github.io/xwiki/#/0384_Hardware_SIMD_AMX",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD VNNI",
+      "group": 3,
+      "title": "VNNI",
+      "url": "https://junxnone.github.io/xwiki/#/0385_Hardware_SIMD_VNNI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD Intrinsics",
+      "group": 3,
+      "title": "intrinsics",
+      "url": "https://junxnone.github.io/xwiki/#/0386_Hardware_SIMD_Intrinsics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD AutoVec",
+      "group": 3,
+      "title": "自动向量化",
+      "url": "https://junxnone.github.io/xwiki/#/0387_Hardware_SIMD_AutoVec",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD CPUID",
+      "group": 3,
+      "title": "CPU 特性检测 cpuid",
+      "url": "https://junxnone.github.io/xwiki/#/0388_Hardware_SIMD_CPUID",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU VsCPU",
+      "group": 3,
+      "title": "GPU 与 CPU 的区别",
+      "url": "https://junxnone.github.io/xwiki/#/0389_Hardware_GPU_VsCPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU SIMT",
+      "group": 3,
+      "title": "SIMT 执行模型",
+      "url": "https://junxnone.github.io/xwiki/#/0390_Hardware_GPU_SIMT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU Memory",
+      "group": 3,
+      "title": "显存与带宽",
+      "url": "https://junxnone.github.io/xwiki/#/0391_Hardware_GPU_Memory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU Vulkan",
+      "group": 3,
+      "title": "Vulkan Compute",
+      "url": "https://junxnone.github.io/xwiki/#/0396_Hardware_GPU_Vulkan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware PMUs RAPL",
+      "group": 3,
+      "title": "RAPL 功耗",
+      "url": "https://junxnone.github.io/xwiki/#/0398_Hardware_PMUs_RAPL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware PMUs Turbostat",
+      "group": 3,
+      "title": "turbostat",
+      "url": "https://junxnone.github.io/xwiki/#/0399_Hardware_PMUs_Turbostat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Info Lscpu",
+      "group": 3,
+      "title": "lscpu 与 lspci",
+      "url": "https://junxnone.github.io/xwiki/#/0401_Hardware_Info_Lscpu",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Info CPUZ",
+      "group": 3,
+      "title": "CPU-Z 与 HWiNFO",
+      "url": "https://junxnone.github.io/xwiki/#/0402_Hardware_Info_CPUZ",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki X BLAS oneMKL",
+      "group": 3,
+      "title": "oneMKL",
+      "url": "https://junxnone.github.io/xwiki/#/0403_X_BLAS_oneMKL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Library oneDNN",
+      "group": 3,
+      "title": "oneDNN",
+      "url": "https://junxnone.github.io/xwiki/#/0404_Programing_Library_oneDNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Perf Roofline",
+      "group": 3,
+      "title": "Roofline 模型",
+      "url": "https://junxnone.github.io/xwiki/#/0406_Hardware_Perf_Roofline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Perf STREAM",
+      "group": 3,
+      "title": "STREAM 带宽测试",
+      "url": "https://junxnone.github.io/xwiki/#/0407_Hardware_Perf_STREAM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU MemoryModel",
+      "group": 3,
+      "title": "内存模型与内存序",
+      "url": "https://junxnone.github.io/xwiki/#/0408_Hardware_CPU_MemoryModel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Atomics",
+      "group": 3,
+      "title": "原子操作与锁",
+      "url": "https://junxnone.github.io/xwiki/#/0409_Hardware_CPU_Atomics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware PMUs Perf",
+      "group": 3,
+      "title": "perf 使用实战",
+      "url": "https://junxnone.github.io/xwiki/#/0410_Hardware_PMUs_Perf",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Practice GEMM",
+      "group": 3,
+      "title": "GEMM 优化演进",
+      "url": "https://junxnone.github.io/xwiki/#/0412_Hardware_Practice_GEMM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU Optimize",
+      "group": 3,
+      "title": "GPU 优化实战",
+      "url": "https://junxnone.github.io/xwiki/#/0413_Hardware_GPU_Optimize",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Memory ECC",
+      "group": 3,
+      "title": "ECC 与 RAS",
+      "url": "https://junxnone.github.io/xwiki/#/0414_Hardware_Memory_ECC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU PowerMgmt",
+      "group": 3,
+      "title": "电源管理",
+      "url": "https://junxnone.github.io/xwiki/#/0415_Hardware_CPU_PowerMgmt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD ARM",
+      "group": 3,
+      "title": "Arm NEON SVE 与 RISC-V 向量",
+      "url": "https://junxnone.github.io/xwiki/#/0416_Hardware_SIMD_ARM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Virtualization",
+      "group": 3,
+      "title": "虚拟化硬件支持",
+      "url": "https://junxnone.github.io/xwiki/#/0417_Hardware_CPU_Virtualization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Security",
+      "group": 3,
+      "title": "CPU 安全与侧信道",
+      "url": "https://junxnone.github.io/xwiki/#/0418_Hardware_CPU_Security",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Storage IOStack",
+      "group": 3,
+      "title": "I/O 栈",
+      "url": "https://junxnone.github.io/xwiki/#/O 栈](",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU Interconnect",
+      "group": 3,
+      "title": "多 GPU 互联与通信",
+      "url": "https://junxnone.github.io/xwiki/#/0421_Hardware_GPU_Interconnect",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Memory CXL",
+      "group": 3,
+      "title": "CXL 与内存扩展",
+      "url": "https://junxnone.github.io/xwiki/#/0422_Hardware_Memory_CXL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Practice Troubleshooting",
+      "group": 3,
+      "title": "性能问题排查清单",
+      "url": "https://junxnone.github.io/xwiki/#/0423_Hardware_Practice_Troubleshooting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Board Power",
+      "group": 3,
+      "title": "电源与供电",
+      "url": "https://junxnone.github.io/xwiki/#/0425_Hardware_Board_Power",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Board Thermal",
+      "group": 3,
+      "title": "散热与热设计",
+      "url": "https://junxnone.github.io/xwiki/#/0426_Hardware_Board_Thermal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Timer",
+      "group": 3,
+      "title": "时钟与计时",
+      "url": "https://junxnone.github.io/xwiki/#/0427_Hardware_CPU_Timer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Precision MX",
+      "group": 3,
+      "title": "MX 微缩放格式与 FP4",
+      "url": "https://junxnone.github.io/xwiki/#/0428_Hardware_Precision_MX",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Data Alignment",
+      "group": 3,
+      "title": "内存对齐与结构体布局",
+      "url": "https://junxnone.github.io/xwiki/#/0429_Hardware_Data_Alignment",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Data FixedPoint",
+      "group": 3,
+      "title": "定点数",
+      "url": "https://junxnone.github.io/xwiki/#/0430_Hardware_Data_FixedPoint",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU AMD",
+      "group": 3,
+      "title": "AMD Zen 架构",
+      "url": "https://junxnone.github.io/xwiki/#/0431_Hardware_CPU_AMD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU ARM",
+      "group": 3,
+      "title": "Arm 服务器与 Apple Silicon",
+      "url": "https://junxnone.github.io/xwiki/#/0432_Hardware_CPU_ARM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Microcode",
+      "group": 3,
+      "title": "微码与固件更新",
+      "url": "https://junxnone.github.io/xwiki/#/0434_Hardware_CPU_Microcode",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Storage Filesystem",
+      "group": 3,
+      "title": "文件系统与持久化",
+      "url": "https://junxnone.github.io/xwiki/#/0435_Hardware_Storage_Filesystem",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Storage FTL",
+      "group": 3,
+      "title": "SSD 内部：FTL 与垃圾回收",
+      "url": "https://junxnone.github.io/xwiki/#/0436_Hardware_Storage_FTL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU AMD",
+      "group": 3,
+      "title": "AMD GPU",
+      "url": "https://junxnone.github.io/xwiki/#/0437_Hardware_GPU_AMD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU Apple",
+      "group": 3,
+      "title": "Apple GPU",
+      "url": "https://junxnone.github.io/xwiki/#/0438_Hardware_GPU_Apple",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU Virtualization",
+      "group": 3,
+      "title": "GPU 虚拟化",
+      "url": "https://junxnone.github.io/xwiki/#/0439_Hardware_GPU_Virtualization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU MediaEngine",
+      "group": 3,
+      "title": "GPU 媒体引擎",
+      "url": "https://junxnone.github.io/xwiki/#/0440_Hardware_GPU_MediaEngine",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Network NIC",
+      "group": 3,
+      "title": "网卡 NIC",
+      "url": "https://junxnone.github.io/xwiki/#/0442_Hardware_Network_NIC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Network RDMA",
+      "group": 3,
+      "title": "RDMA 与 InfiniBand",
+      "url": "https://junxnone.github.io/xwiki/#/0443_Hardware_Network_RDMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Board Interconnect",
+      "group": 3,
+      "title": "板级互连",
+      "url": "https://junxnone.github.io/xwiki/#/0444_Hardware_Board_Interconnect",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Management BMC",
+      "group": 3,
+      "title": "BMC 与带外管理",
+      "url": "https://junxnone.github.io/xwiki/#/0445_Hardware_Management_BMC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Lib GPU",
+      "group": 3,
+      "title": "GPU 计算库与编程模型",
+      "url": "https://junxnone.github.io/xwiki/#/0446_Hardware_Lib_GPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Lib FFT",
+      "group": 3,
+      "title": "FFT 库",
+      "url": "https://junxnone.github.io/xwiki/#/0447_Hardware_Lib_FFT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Perf Suites",
+      "group": 3,
+      "title": "标准基准测试套件",
+      "url": "https://junxnone.github.io/xwiki/#/0448_Hardware_Perf_Suites",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Perf LLMBench",
+      "group": 3,
+      "title": "LLM 推理基准",
+      "url": "https://junxnone.github.io/xwiki/#/0449_Hardware_Perf_LLMBench",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Practice Selection",
+      "group": 3,
+      "title": "硬件选型指南",
+      "url": "https://junxnone.github.io/xwiki/#/0450_Hardware_Practice_Selection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Practice Config",
+      "group": 3,
+      "title": "系统配置清单",
+      "url": "https://junxnone.github.io/xwiki/#/0451_Hardware_Practice_Config",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware Practice PowerThermal",
+      "group": 3,
+      "title": "功耗与散热实战",
+      "url": "https://junxnone.github.io/xwiki/#/0452_Hardware_Practice_PowerThermal",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -3819,7 +6114,7 @@
     {
       "id": "xwiki Hardware SIMD AVX CodeCompile",
       "group": 4,
-      "title": "CodeCompile",
+      "title": "AVX 编译",
       "url": "https://junxnone.github.io/xwiki/#/0150_Hardware_SIMD_AVX_CodeCompile",
       "visible": true,
       "expand": true,
@@ -3837,7 +6132,7 @@
     {
       "id": "xwiki Hardware GPU iGPU Issues",
       "group": 4,
-      "title": "Issues",
+      "title": "Intel GPU 常见问题",
       "url": "https://junxnone.github.io/xwiki/#/0154_Hardware_GPU_iGPU_Issues",
       "visible": true,
       "expand": true,
@@ -4150,6 +6445,159 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Hardware CPU Hybrid ThreadDirector",
+      "group": 4,
+      "title": "Thread Director",
+      "url": "https://junxnone.github.io/xwiki/#/0364_Hardware_CPU_Hybrid_ThreadDirector",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Intel Codename",
+      "group": 4,
+      "title": "Intel CPU 代号与产品线",
+      "url": "https://junxnone.github.io/xwiki/#/0365_Hardware_CPU_Intel_Codename",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Intel XeonCore",
+      "group": 4,
+      "title": "Xeon 与 Core 的区别",
+      "url": "https://junxnone.github.io/xwiki/#/0366_Hardware_CPU_Intel_XeonCore",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Intel NPU",
+      "group": 4,
+      "title": "NPU",
+      "url": "https://junxnone.github.io/xwiki/#/0367_Hardware_CPU_Intel_NPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Cache Hierarchy",
+      "group": 4,
+      "title": "L1 L2 L3 缓存层次",
+      "url": "https://junxnone.github.io/xwiki/#/0368_Hardware_CPU_Cache_Hierarchy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Cache Line",
+      "group": 4,
+      "title": "Cache Line",
+      "url": "https://junxnone.github.io/xwiki/#/0369_Hardware_CPU_Cache_Line",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Cache Coherence",
+      "group": 4,
+      "title": "缓存一致性 MESI",
+      "url": "https://junxnone.github.io/xwiki/#/0370_Hardware_CPU_Cache_Coherence",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Cache Replacement",
+      "group": 4,
+      "title": "缓存替换策略",
+      "url": "https://junxnone.github.io/xwiki/#/0371_Hardware_CPU_Cache_Replacement",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD AVX AVX2FMA",
+      "group": 4,
+      "title": "AVX2 与 FMA",
+      "url": "https://junxnone.github.io/xwiki/#/0381_Hardware_SIMD_AVX_AVX2FMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD AVX AVX512",
+      "group": 4,
+      "title": "AVX-512",
+      "url": "https://junxnone.github.io/xwiki/#/0382_Hardware_SIMD_AVX_AVX512",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware SIMD AVX AVX10",
+      "group": 4,
+      "title": "AVX10",
+      "url": "https://junxnone.github.io/xwiki/#/0383_Hardware_SIMD_AVX_AVX10",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU NVIDIA CUDA",
+      "group": 4,
+      "title": "CUDA 编程模型",
+      "url": "https://junxnone.github.io/xwiki/#/0392_Hardware_GPU_NVIDIA_CUDA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU NVIDIA SMI",
+      "group": 4,
+      "title": "nvidia-smi",
+      "url": "https://junxnone.github.io/xwiki/#/0393_Hardware_GPU_NVIDIA_SMI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU iGPU Xe",
+      "group": 4,
+      "title": "Xe 核与 XMX",
+      "url": "https://junxnone.github.io/xwiki/#/0394_Hardware_GPU_iGPU_Xe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU iGPU LevelZero",
+      "group": 4,
+      "title": "Level Zero",
+      "url": "https://junxnone.github.io/xwiki/#/0395_Hardware_GPU_iGPU_LevelZero",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU NVIDIA TensorCore",
+      "group": 4,
+      "title": "Tensor Core 与矩阵单元",
+      "url": "https://junxnone.github.io/xwiki/#/0420_Hardware_GPU_NVIDIA_TensorCore",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware CPU Cache Prefetch",
+      "group": 4,
+      "title": "预取器",
+      "url": "https://junxnone.github.io/xwiki/#/0433_Hardware_CPU_Cache_Prefetch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware GPU iGPU Tools intelgputools",
       "group": 5,
       "title": "intel-gpu-tools",
@@ -4190,6 +6638,15 @@
       "group": 5,
       "title": "uv Internals",
       "url": "https://junxnone.github.io/xwiki/#/0320_Programing_Python_Tools_uv_Internals",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Hardware GPU iGPU Tools XPUManager",
+      "group": 5,
+      "title": "XPU Manager",
+      "url": "https://junxnone.github.io/xwiki/#/0397_Hardware_GPU_iGPU_Tools_XPUManager",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -11658,8 +14115,8 @@
     {
       "id": "opt RoadMap",
       "group": 1,
-      "title": "程序性能优化 RoadMap",
-      "url": "https://junxnone.github.io/opt/#/0077_RoadMap",
+      "title": "[程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)",
+      "url": "https://junxnone.github.io/opt/#/",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -12380,6 +14837,48 @@
       "expand": true
     },
     {
+      "source": "linux Linux",
+      "target": "linux Linux Permission",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux",
+      "target": "linux Linux systemd",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux",
+      "target": "linux Linux Distro",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux",
+      "target": "linux Linux FHS",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux",
+      "target": "linux Linux Path",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux",
+      "target": "linux Linux Group",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Desktop",
       "target": "linux Desktop CentOS",
       "value": 2,
@@ -12396,6 +14895,20 @@
     {
       "source": "linux Desktop",
       "target": "linux Desktop GNOME",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Desktop",
+      "target": "linux Desktop DisplayServer",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Desktop",
+      "target": "linux Desktop DisplayManager",
       "value": 2,
       "visible": true,
       "expand": true
@@ -12555,8 +15068,71 @@
       "expand": true
     },
     {
+      "source": "linux Tools",
+      "target": "linux Tools gcc",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools",
+      "target": "linux Tools gdb",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools",
+      "target": "linux Tools git",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools",
+      "target": "linux Tools cmake",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools",
+      "target": "linux Tools valgrind",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux FileSystem",
       "target": "linux FileSystem Format",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux FileSystem",
+      "target": "linux FileSystem Types",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux FileSystem",
+      "target": "linux FileSystem RAID",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux FileSystem",
+      "target": "linux FileSystem LUKS",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux FileSystem",
+      "target": "linux FileSystem Quota",
       "value": 2,
       "visible": true,
       "expand": true
@@ -12660,6 +15236,41 @@
       "expand": true
     },
     {
+      "source": "linux Security",
+      "target": "linux Security ACL",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security SELinux",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security fail2ban",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security Hardening",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security auditd",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Ubuntu Download",
       "target": "linux Ubuntu Download magnetW",
       "value": 3,
@@ -12676,6 +15287,20 @@
     {
       "source": "linux Ubuntu Download",
       "target": "linux Ubuntu Download GoogleDriveFilesCMD",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Ubuntu Download",
+      "target": "linux Ubuntu Download curl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Ubuntu Download",
+      "target": "linux Ubuntu Download wget",
       "value": 3,
       "visible": true,
       "expand": true
@@ -12709,6 +15334,62 @@
       "expand": true
     },
     {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process ps",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process htop",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process nice",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process Signal",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process Zombie",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process nohup",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process lsof",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Process",
+      "target": "linux Tools Process btop",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools TaskSchedule",
       "target": "linux Tools TaskSchedule at",
       "value": 3,
@@ -12732,6 +15413,13 @@
     {
       "source": "linux Tools TaskSchedule",
       "target": "linux Tools TaskSchedule crontab",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools TaskSchedule",
+      "target": "linux Tools TaskSchedule SystemdTimer",
       "value": 3,
       "visible": true,
       "expand": true
@@ -12767,6 +15455,83 @@
     {
       "source": "linux Tools Networks",
       "target": "linux Tools Networks PerformanceTools",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks ip",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks ss",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks ping",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks NetworkManager",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks DNS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks hosts",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks Firewall",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks NAT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks tcpdump",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks Wireshark",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks",
+      "target": "linux Tools Networks iperf",
       "value": 3,
       "visible": true,
       "expand": true
@@ -12816,6 +15581,27 @@
     {
       "source": "linux Tools Remote",
       "target": "linux Tools Remote vncserver",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Remote",
+      "target": "linux Tools Remote screen",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Remote",
+      "target": "linux Tools Remote NFS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Remote",
+      "target": "linux Tools Remote sftp",
       "value": 3,
       "visible": true,
       "expand": true
@@ -12891,6 +15677,48 @@
       "expand": true
     },
     {
+      "source": "linux Tools File",
+      "target": "linux Tools File tar",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File CopyMove",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File View",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File Stat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File locate",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools File",
+      "target": "linux Tools File DiskUsage",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools Text",
       "target": "linux Tools TextCompare meld",
       "value": 3,
@@ -12942,6 +15770,55 @@
     {
       "source": "linux Tools Text",
       "target": "linux Tools Text awk",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text Regex",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text Columns",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text uniq",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text tee",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text diff",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text jq",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text",
+      "target": "linux Tools Text nano",
       "value": 3,
       "visible": true,
       "expand": true
@@ -13143,6 +16020,216 @@
       "expand": true
     },
     {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS systemctl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS sudo",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS dpkg",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS journalctl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS fdisk",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS mount",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS smartctl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS rsyslog",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS logrotate",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS dmesg",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS last",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS timedatectl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS chrony",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS lscpu",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS lspci",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS dmidecode",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS sensors",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS uptime",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS vmstat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS mpstat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS pidstat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS turbostat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS free",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS slabtop",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS iotop",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Benchmark",
+      "target": "linux Tools Benchmark fio",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Benchmark",
+      "target": "linux Tools Benchmark sysbench",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Benchmark",
+      "target": "linux Tools Benchmark stressng",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Benchmark",
+      "target": "linux Tools Benchmark Phoronix",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Benchmark",
+      "target": "linux Tools Benchmark Notes",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools Shell",
       "target": "linux Tools Shell hotkey",
       "value": 3,
@@ -13150,8 +16237,134 @@
       "expand": true
     },
     {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Redirect",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Pipe",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Terminal",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Help",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Env",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Glob",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Variable",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell Alias",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Shell",
+      "target": "linux Tools Shell JobControl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Permission",
+      "target": "linux Linux Permission Special",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux systemd",
+      "target": "linux Linux systemd Unit",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux systemd",
+      "target": "linux Linux systemd Target",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux systemd",
+      "target": "linux Linux systemd Autostart",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux systemd",
+      "target": "linux Linux systemd Troubleshooting",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Distro",
+      "target": "linux Linux Distro DebianVsRedHat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Tools Remote ssh",
       "target": "linux Tools Remote ssh WorkUnStable",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Remote ssh",
+      "target": "linux Tools Remote ssh Key",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Remote ssh",
+      "target": "linux Tools Remote ssh Config",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Remote ssh",
+      "target": "linux Tools Remote ssh Forward",
       "value": 4,
       "visible": true,
       "expand": true
@@ -13173,6 +16386,27 @@
     {
       "source": "linux Tools Text Vi",
       "target": "linux Tools Text Vi UseCase",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Text Vi",
+      "target": "linux Tools Text Vi Config",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS iostat",
+      "target": "linux Tools OS iostat Detail",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks sar",
+      "target": "linux Tools Networks sar Network",
       "value": 4,
       "visible": true,
       "expand": true
@@ -13271,6 +16505,34 @@
     {
       "source": "linux Tools Networks Proxy",
       "target": "linux Tools Networks Proxy Protocol",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks ss",
+      "target": "linux Tools Networks ss Detail",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools Networks tcpdump",
+      "target": "linux Tools Networks tcpdump Troubleshooting",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Container Docker",
+      "target": "linux Linux Container Docker Image",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Container Docker",
+      "target": "linux Linux Container Docker NetworkStorage",
       "value": 4,
       "visible": true,
       "expand": true
@@ -13628,6 +16890,69 @@
     {
       "source": "xwiki Hardware",
       "target": "xwiki Hardware RoadMap",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware",
+      "target": "xwiki Hardware VonNeumann",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware",
+      "target": "xwiki Hardware PCIe",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware",
+      "target": "xwiki Hardware Data",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware",
+      "target": "xwiki Hardware Info",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware",
+      "target": "xwiki Hardware Perf",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware",
+      "target": "xwiki Hardware Practice",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware",
+      "target": "xwiki Hardware Boot",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware",
+      "target": "xwiki Hardware Accelerator",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware",
+      "target": "xwiki Hardware Paths",
       "value": 2,
       "visible": true,
       "expand": true
@@ -14123,6 +17448,181 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU ISA",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Registers",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Assembly",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Frequency",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Pipeline",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Superscalar",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU FrontBack",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Ports",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU MultiCore",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU MemoryModel",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Atomics",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU PowerMgmt",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Virtualization",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Security",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Timer",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU AMD",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU ARM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU",
+      "target": "xwiki Hardware CPU Microcode",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Memory",
+      "target": "xwiki Hardware Memory DDR",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Memory",
+      "target": "xwiki Hardware Memory Bandwidth",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Memory",
+      "target": "xwiki Hardware Memory VirtualMemory",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Memory",
+      "target": "xwiki Hardware Memory HugePage",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Memory",
+      "target": "xwiki Hardware Memory HBM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Memory",
+      "target": "xwiki Hardware Memory ECC",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Memory",
+      "target": "xwiki Hardware Memory CXL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hardware SIMD",
       "target": "xwiki Hardware SIMD 原理",
       "value": 3,
@@ -14137,8 +17637,64 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware SIMD",
+      "target": "xwiki Hardware SIMD SSE",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD",
+      "target": "xwiki Hardware SIMD AMX",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD",
+      "target": "xwiki Hardware SIMD VNNI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD",
+      "target": "xwiki Hardware SIMD Intrinsics",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD",
+      "target": "xwiki Hardware SIMD AutoVec",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD",
+      "target": "xwiki Hardware SIMD CPUID",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD",
+      "target": "xwiki Hardware SIMD ARM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Programing Library",
       "target": "xwiki Programing Library Tools",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Library",
+      "target": "xwiki Programing Library oneDNN",
       "value": 3,
       "visible": true,
       "expand": true
@@ -14886,6 +18442,13 @@
       "expand": true
     },
     {
+      "source": "xwiki X BLAS",
+      "target": "xwiki X BLAS oneMKL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hardware GPU",
       "target": "xwiki Hardware GPU iGPU",
       "value": 3,
@@ -14907,6 +18470,76 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU VsCPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU SIMT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU Memory",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU Vulkan",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU Optimize",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU Interconnect",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU AMD",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU Apple",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU Virtualization",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU",
+      "target": "xwiki Hardware GPU MediaEngine",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Windows batch",
       "target": "xwiki Windows batch for",
       "value": 3,
@@ -14923,6 +18556,27 @@
     {
       "source": "xwiki Programing DS",
       "target": "xwiki Programing DS RoadMap",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware PMUs",
+      "target": "xwiki Hardware PMUs RAPL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware PMUs",
+      "target": "xwiki Hardware PMUs Turbostat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware PMUs",
+      "target": "xwiki Hardware PMUs Perf",
       "value": 3,
       "visible": true,
       "expand": true
@@ -15145,6 +18799,90 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware Precision",
+      "target": "xwiki Hardware Precision IEEE754",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Precision",
+      "target": "xwiki Hardware Precision FP16BF16",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Precision",
+      "target": "xwiki Hardware Precision FP8",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Precision",
+      "target": "xwiki Hardware Precision INT8",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Precision",
+      "target": "xwiki Hardware Precision Rounding",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Precision",
+      "target": "xwiki Hardware Precision MX",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Storage",
+      "target": "xwiki Hardware Storage HDDSSD",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Storage",
+      "target": "xwiki Hardware Storage NVMe",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Storage",
+      "target": "xwiki Hardware Storage RAID",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Storage",
+      "target": "xwiki Hardware Storage IOStack",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Storage",
+      "target": "xwiki Hardware Storage Filesystem",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Storage",
+      "target": "xwiki Hardware Storage FTL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki X BIOS",
       "target": "xwiki X BIOS VMD",
       "value": 3,
@@ -15152,8 +18890,190 @@
       "expand": true
     },
     {
+      "source": "xwiki X BIOS",
+      "target": "xwiki X BIOS UEFI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki X BIOS",
+      "target": "xwiki X BIOS Settings",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Board",
+      "target": "xwiki Hardware Board Chipset",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Board",
+      "target": "xwiki Hardware Board Power",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Board",
+      "target": "xwiki Hardware Board Thermal",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Board",
+      "target": "xwiki Hardware Board Interconnect",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Data",
+      "target": "xwiki Hardware Data Binary",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Data",
+      "target": "xwiki Hardware Data Integer",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Data",
+      "target": "xwiki Hardware Data Endian",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Data",
+      "target": "xwiki Hardware Data Charset",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Data",
+      "target": "xwiki Hardware Data Alignment",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Data",
+      "target": "xwiki Hardware Data FixedPoint",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Info",
+      "target": "xwiki Hardware Info Lscpu",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Info",
+      "target": "xwiki Hardware Info CPUZ",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Perf",
+      "target": "xwiki Hardware Perf Roofline",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Perf",
+      "target": "xwiki Hardware Perf STREAM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Perf",
+      "target": "xwiki Hardware Perf Suites",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Perf",
+      "target": "xwiki Hardware Perf LLMBench",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Practice",
+      "target": "xwiki Hardware Practice GEMM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Practice",
+      "target": "xwiki Hardware Practice Troubleshooting",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Practice",
+      "target": "xwiki Hardware Practice Selection",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Practice",
+      "target": "xwiki Hardware Practice Config",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware Practice",
+      "target": "xwiki Hardware Practice PowerThermal",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hardware CPU Intel",
       "target": "xwiki Hardware CPU Intel PECore",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU Intel",
+      "target": "xwiki Hardware CPU Intel Codename",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU Intel",
+      "target": "xwiki Hardware CPU Intel XeonCore",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU Intel",
+      "target": "xwiki Hardware CPU Intel NPU",
       "value": 4,
       "visible": true,
       "expand": true
@@ -15215,8 +19135,99 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware GPU iGPU",
+      "target": "xwiki Hardware GPU iGPU Xe",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU iGPU",
+      "target": "xwiki Hardware GPU iGPU LevelZero",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU NVIDIA",
+      "target": "xwiki Hardware GPU NVIDIA CUDA",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU NVIDIA",
+      "target": "xwiki Hardware GPU NVIDIA SMI",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU NVIDIA",
+      "target": "xwiki Hardware GPU NVIDIA TensorCore",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hardware SIMD AVX",
       "target": "xwiki Hardware SIMD AVX CodeCompile",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD AVX",
+      "target": "xwiki Hardware SIMD AVX AVX2FMA",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD AVX",
+      "target": "xwiki Hardware SIMD AVX AVX512",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware SIMD AVX",
+      "target": "xwiki Hardware SIMD AVX AVX10",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU Cache",
+      "target": "xwiki Hardware CPU Cache Hierarchy",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU Cache",
+      "target": "xwiki Hardware CPU Cache Line",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU Cache",
+      "target": "xwiki Hardware CPU Cache Coherence",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU Cache",
+      "target": "xwiki Hardware CPU Cache Replacement",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware CPU Cache",
+      "target": "xwiki Hardware CPU Cache Prefetch",
       "value": 4,
       "visible": true,
       "expand": true
@@ -15509,6 +19520,13 @@
       "expand": true
     },
     {
+      "source": "xwiki Hardware CPU Hybrid",
+      "target": "xwiki Hardware CPU Hybrid ThreadDirector",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Programing CPP STD STL",
       "target": "xwiki Programing CPP STD STL Container",
       "value": 5,
@@ -15532,6 +19550,13 @@
     {
       "source": "xwiki Hardware GPU iGPU Tools",
       "target": "xwiki Hardware GPU iGPU Tools telemetry",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Hardware GPU iGPU Tools",
+      "target": "xwiki Hardware GPU iGPU Tools XPUManager",
       "value": 5,
       "visible": true,
       "expand": true
