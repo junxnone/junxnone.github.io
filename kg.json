@@ -5104,6 +5104,60 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools clangd",
+      "group": 2,
+      "title": "clangd 与 LSP",
+      "url": "https://junxnone.github.io/xwiki/#/0494_Tools_clangd",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Ninja",
+      "group": 2,
+      "title": "Ninja",
+      "url": "https://junxnone.github.io/xwiki/#/0508_Build_Ninja",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Meson",
+      "group": 2,
+      "title": "Meson",
+      "url": "https://junxnone.github.io/xwiki/#/0514_Build_Meson",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Bazel",
+      "group": 2,
+      "title": "Bazel",
+      "url": "https://junxnone.github.io/xwiki/#/0515_Build_Bazel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build MSBuild",
+      "group": 2,
+      "title": "MSBuild",
+      "url": "https://junxnone.github.io/xwiki/#/0516_Build_MSBuild",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build ccache",
+      "group": 2,
+      "title": "ccache 加速",
+      "url": "https://junxnone.github.io/xwiki/#/0517_Build_ccache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -7174,6 +7228,555 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Git RoadMap",
+      "group": 3,
+      "title": "Git RoadMap",
+      "url": "https://junxnone.github.io/xwiki/#/0454_Tools_Git_RoadMap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Distributed",
+      "group": 3,
+      "title": "集中式与分布式",
+      "url": "https://junxnone.github.io/xwiki/#/0455_Tools_Git_Distributed",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Areas",
+      "group": 3,
+      "title": "工作区 暂存区 仓库",
+      "url": "https://junxnone.github.io/xwiki/#/0456_Tools_Git_Areas",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Basic",
+      "group": 3,
+      "title": "init clone add commit",
+      "url": "https://junxnone.github.io/xwiki/#/0457_Tools_Git_Basic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git ignore",
+      "group": 3,
+      "title": ".gitignore",
+      "url": "https://junxnone.github.io/xwiki/#/0458_Tools_Git_ignore",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git log",
+      "group": 3,
+      "title": "git log",
+      "url": "https://junxnone.github.io/xwiki/#/0459_Tools_Git_log",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git reset",
+      "group": 3,
+      "title": "git reset",
+      "url": "https://junxnone.github.io/xwiki/#/0460_Tools_Git_reset",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git revert",
+      "group": 3,
+      "title": "git revert",
+      "url": "https://junxnone.github.io/xwiki/#/0461_Tools_Git_revert",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git restore",
+      "group": 3,
+      "title": "restore 与 switch",
+      "url": "https://junxnone.github.io/xwiki/#/0462_Tools_Git_restore",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git reflog",
+      "group": 3,
+      "title": "reflog 找回提交",
+      "url": "https://junxnone.github.io/xwiki/#/0463_Tools_Git_reflog",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git merge",
+      "group": 3,
+      "title": "merge 与冲突解决",
+      "url": "https://junxnone.github.io/xwiki/#/0464_Tools_Git_merge",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git CherryPick",
+      "group": 3,
+      "title": "cherry-pick",
+      "url": "https://junxnone.github.io/xwiki/#/0465_Tools_Git_CherryPick",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git InteractiveRebase",
+      "group": 3,
+      "title": "交互式 rebase 整理提交",
+      "url": "https://junxnone.github.io/xwiki/#/0466_Tools_Git_InteractiveRebase",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Flow",
+      "group": 3,
+      "title": "Git Flow",
+      "url": "https://junxnone.github.io/xwiki/#/0467_Tools_Git_Flow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git TrunkBased",
+      "group": 3,
+      "title": "Trunk Based",
+      "url": "https://junxnone.github.io/xwiki/#/0468_Tools_Git_TrunkBased",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git ConventionalCommits",
+      "group": 3,
+      "title": "提交信息规范 Conventional Commits",
+      "url": "https://junxnone.github.io/xwiki/#/0469_Tools_Git_ConventionalCommits",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git hooks",
+      "group": 3,
+      "title": "hooks",
+      "url": "https://junxnone.github.io/xwiki/#/0470_Tools_Git_hooks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git bisect",
+      "group": 3,
+      "title": "bisect",
+      "url": "https://junxnone.github.io/xwiki/#/0471_Tools_Git_bisect",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git worktree",
+      "group": 3,
+      "title": "worktree",
+      "url": "https://junxnone.github.io/xwiki/#/0472_Tools_Git_worktree",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git LFS",
+      "group": 3,
+      "title": "Git LFS",
+      "url": "https://junxnone.github.io/xwiki/#/0473_Tools_Git_LFS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git SparseCheckout",
+      "group": 3,
+      "title": "sparse-checkout",
+      "url": "https://junxnone.github.io/xwiki/#/0474_Tools_Git_SparseCheckout",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Objects",
+      "group": 3,
+      "title": "对象模型 blob tree commit",
+      "url": "https://junxnone.github.io/xwiki/#/0475_Tools_Git_Objects",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git Refs",
+      "group": 3,
+      "title": "refs 与 HEAD",
+      "url": "https://junxnone.github.io/xwiki/#/0476_Tools_Git_Refs",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Git packfile",
+      "group": 3,
+      "title": "packfile",
+      "url": "https://junxnone.github.io/xwiki/#/0477_Tools_Git_packfile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github CLI",
+      "group": 3,
+      "title": "gh CLI",
+      "url": "https://junxnone.github.io/xwiki/#/0478_Tools_Github_CLI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github Issues",
+      "group": 3,
+      "title": "Issues 与 Projects",
+      "url": "https://junxnone.github.io/xwiki/#/0479_Tools_Github_Issues",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github CodeReview",
+      "group": 3,
+      "title": "Code Review",
+      "url": "https://junxnone.github.io/xwiki/#/0480_Tools_Github_CodeReview",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github Releases",
+      "group": 3,
+      "title": "Releases",
+      "url": "https://junxnone.github.io/xwiki/#/0481_Tools_Github_Releases",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Gitlab Runner",
+      "group": 3,
+      "title": "GitLab Runner",
+      "url": "https://junxnone.github.io/xwiki/#/0482_Tools_Gitlab_Runner",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools VSCode Extensions",
+      "group": 3,
+      "title": "VS Code 扩展与设置同步",
+      "url": "https://junxnone.github.io/xwiki/#/0488_Tools_VSCode_Extensions",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools VSCode Remote",
+      "group": 3,
+      "title": "Remote SSH 与 Dev Containers",
+      "url": "https://junxnone.github.io/xwiki/#/0489_Tools_VSCode_Remote",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Vim Basic",
+      "group": 3,
+      "title": "Vim 基础",
+      "url": "https://junxnone.github.io/xwiki/#/0490_Tools_Vim_Basic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Vim Config",
+      "group": 3,
+      "title": "Vim 配置与插件",
+      "url": "https://junxnone.github.io/xwiki/#/0491_Tools_Vim_Config",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools IDE CLion",
+      "group": 3,
+      "title": "CLion",
+      "url": "https://junxnone.github.io/xwiki/#/0492_Tools_IDE_CLion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools IDE PyCharm",
+      "group": 3,
+      "title": "PyCharm",
+      "url": "https://junxnone.github.io/xwiki/#/0493_Tools_IDE_PyCharm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Compiler Stages",
+      "group": 3,
+      "title": "预处理 编译 汇编 链接",
+      "url": "https://junxnone.github.io/xwiki/#/0495_Programing_Compiler_Stages",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Compiler Architecture",
+      "group": 3,
+      "title": "前端 优化器 后端",
+      "url": "https://junxnone.github.io/xwiki/#/0496_Programing_Compiler_Architecture",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Compiler CrossCompile",
+      "group": 3,
+      "title": "交叉编译",
+      "url": "https://junxnone.github.io/xwiki/#/0497_Programing_Compiler_CrossCompile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Compiler Clang",
+      "group": 3,
+      "title": "Clang",
+      "url": "https://junxnone.github.io/xwiki/#/0500_Programing_Compiler_Clang",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Compiler MSVC",
+      "group": 3,
+      "title": "MSVC cl",
+      "url": "https://junxnone.github.io/xwiki/#/0501_Programing_Compiler_MSVC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Compiler MinGW",
+      "group": 3,
+      "title": "MinGW",
+      "url": "https://junxnone.github.io/xwiki/#/0502_Programing_Compiler_MinGW",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Compiler Linker",
+      "group": 3,
+      "title": "链接器 ld lld",
+      "url": "https://junxnone.github.io/xwiki/#/0503_Programing_Compiler_Linker",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Compiler LinkerScript",
+      "group": 3,
+      "title": "链接脚本",
+      "url": "https://junxnone.github.io/xwiki/#/0504_Programing_Compiler_LinkerScript",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Make Rules",
+      "group": 3,
+      "title": "Makefile 规则 目标 依赖",
+      "url": "https://junxnone.github.io/xwiki/#/0505_Build_Make_Rules",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Make AutoVar",
+      "group": 3,
+      "title": "自动变量 $@ $<",
+      "url": "https://junxnone.github.io/xwiki/#/0506_Build_Make_AutoVar",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Make Pattern",
+      "group": 3,
+      "title": "模式规则",
+      "url": "https://junxnone.github.io/xwiki/#/0507_Build_Make_Pattern",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Cmake Target",
+      "group": 3,
+      "title": "target 与现代 CMake",
+      "url": "https://junxnone.github.io/xwiki/#/0509_Build_Cmake_Target",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Cmake FindPackage",
+      "group": 3,
+      "title": "find_package 与 Config 文件",
+      "url": "https://junxnone.github.io/xwiki/#/0510_Build_Cmake_FindPackage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Cmake FetchContent",
+      "group": 3,
+      "title": "FetchContent",
+      "url": "https://junxnone.github.io/xwiki/#/0511_Build_Cmake_FetchContent",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Cmake Presets",
+      "group": 3,
+      "title": "CMakePresets",
+      "url": "https://junxnone.github.io/xwiki/#/0512_Build_Cmake_Presets",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Build Cmake Toolchain",
+      "group": 3,
+      "title": "工具链文件",
+      "url": "https://junxnone.github.io/xwiki/#/0513_Build_Cmake_Toolchain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Package vcpkg",
+      "group": 3,
+      "title": "vcpkg",
+      "url": "https://junxnone.github.io/xwiki/#/0518_Programing_Package_vcpkg",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Package Conan",
+      "group": 3,
+      "title": "Conan",
+      "url": "https://junxnone.github.io/xwiki/#/0519_Programing_Package_Conan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Package apt",
+      "group": 3,
+      "title": "系统包管理 apt",
+      "url": "https://junxnone.github.io/xwiki/#/0520_Programing_Package_apt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Package npm",
+      "group": 3,
+      "title": "npm",
+      "url": "https://junxnone.github.io/xwiki/#/0521_Programing_Package_npm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Package pnpm",
+      "group": 3,
+      "title": "pnpm",
+      "url": "https://junxnone.github.io/xwiki/#/0522_Programing_Package_pnpm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Package winget",
+      "group": 3,
+      "title": "winget",
+      "url": "https://junxnone.github.io/xwiki/#/0523_Programing_Package_winget",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Package Scoop",
+      "group": 3,
+      "title": "Scoop 与 Chocolatey",
+      "url": "https://junxnone.github.io/xwiki/#/0524_Programing_Package_Scoop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug Breakpoint",
+      "group": 3,
+      "title": "断点与单步",
+      "url": "https://junxnone.github.io/xwiki/#/0525_Programing_Debug_Breakpoint",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug Symbols",
+      "group": 3,
+      "title": "调试符号 -g 与 PDB",
+      "url": "https://junxnone.github.io/xwiki/#/0526_Programing_Debug_Symbols",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug Logging",
+      "group": 3,
+      "title": "日志调试",
+      "url": "https://junxnone.github.io/xwiki/#/0527_Programing_Debug_Logging",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -7781,6 +8384,123 @@
       "group": 4,
       "title": "预取器",
       "url": "https://junxnone.github.io/xwiki/#/0433_Hardware_CPU_Cache_Prefetch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github actions Syntax",
+      "group": 4,
+      "title": "workflow 语法",
+      "url": "https://junxnone.github.io/xwiki/#/0483_Tools_Github_actions_Syntax",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github actions Matrix",
+      "group": 4,
+      "title": "矩阵构建",
+      "url": "https://junxnone.github.io/xwiki/#/0484_Tools_Github_actions_Matrix",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github actions Cache",
+      "group": 4,
+      "title": "缓存依赖",
+      "url": "https://junxnone.github.io/xwiki/#/0485_Tools_Github_actions_Cache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github actions Artifacts",
+      "group": 4,
+      "title": "构建产物与发布",
+      "url": "https://junxnone.github.io/xwiki/#/0486_Tools_Github_actions_Artifacts",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github actions SelfHosted",
+      "group": 4,
+      "title": "自托管 Runner",
+      "url": "https://junxnone.github.io/xwiki/#/0487_Tools_Github_actions_SelfHosted",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Compiler GCC Warnings",
+      "group": 4,
+      "title": "警告选项 -Wall -Wextra",
+      "url": "https://junxnone.github.io/xwiki/#/0498_Programing_Compiler_GCC_Warnings",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Compiler GCC Optimize",
+      "group": 4,
+      "title": "优化选项 -O2 -march",
+      "url": "https://junxnone.github.io/xwiki/#/0499_Programing_Compiler_GCC_Optimize",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug GDB Breakpoint",
+      "group": 4,
+      "title": "GDB 断点",
+      "url": "https://junxnone.github.io/xwiki/#/0528_Programing_Debug_GDB_Breakpoint",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug GDB Backtrace",
+      "group": 4,
+      "title": "GDB backtrace",
+      "url": "https://junxnone.github.io/xwiki/#/0529_Programing_Debug_GDB_Backtrace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug GDB Inspect",
+      "group": 4,
+      "title": "查看变量与内存",
+      "url": "https://junxnone.github.io/xwiki/#/0530_Programing_Debug_GDB_Inspect",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug GDB Thread",
+      "group": 4,
+      "title": "多线程调试",
+      "url": "https://junxnone.github.io/xwiki/#/0531_Programing_Debug_GDB_Thread",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug GDB Core",
+      "group": 4,
+      "title": "core dump 分析",
+      "url": "https://junxnone.github.io/xwiki/#/0532_Programing_Debug_GDB_Core",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug GDB Server",
+      "group": 4,
+      "title": "gdbserver 远程调试",
+      "url": "https://junxnone.github.io/xwiki/#/0533_Programing_Debug_GDB_Server",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -15526,6 +16246,195 @@
       "childLinks": []
     },
     {
+      "id": "opt Tools Gprof",
+      "group": 2,
+      "title": "gprof",
+      "url": "https://junxnone.github.io/opt/#/0101_Tools_Gprof",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Valgrind",
+      "group": 2,
+      "title": "valgrind cachegrind",
+      "url": "https://junxnone.github.io/opt/#/0102_Tools_Valgrind",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Mem Locality",
+      "group": 2,
+      "title": "Mem Locality",
+      "url": "https://junxnone.github.io/opt/#/0110_Mem_Locality",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Mem NonTemporal",
+      "group": 2,
+      "title": "Non-temporal Store",
+      "url": "https://junxnone.github.io/opt/#/0114_Mem_NonTemporal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop Unrolling",
+      "group": 2,
+      "title": "Loop Unrolling",
+      "url": "https://junxnone.github.io/opt/#/0123_Loop_Unrolling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop Interchange",
+      "group": 2,
+      "title": "Loop Interchange",
+      "url": "https://junxnone.github.io/opt/#/0124_Loop_Interchange",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop Tiling",
+      "group": 2,
+      "title": "Loop Tiling",
+      "url": "https://junxnone.github.io/opt/#/0125_Loop_Tiling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop Fission",
+      "group": 2,
+      "title": "Loop Fission",
+      "url": "https://junxnone.github.io/opt/#/0126_Loop_Fission",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop InvariantMotion",
+      "group": 2,
+      "title": "Loop Invariant Code Motion",
+      "url": "https://junxnone.github.io/opt/#/0127_Loop_InvariantMotion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop Peeling",
+      "group": 2,
+      "title": "Loop Peeling",
+      "url": "https://junxnone.github.io/opt/#/0128_Loop_Peeling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop SoftwarePipelining",
+      "group": 2,
+      "title": "Software Pipelining",
+      "url": "https://junxnone.github.io/opt/#/0129_Loop_SoftwarePipelining",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop StrengthReduction",
+      "group": 2,
+      "title": "Strength Reduction",
+      "url": "https://junxnone.github.io/opt/#/0130_Loop_StrengthReduction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt LIB OpenBLAS",
+      "group": 2,
+      "title": "OpenBLAS",
+      "url": "https://junxnone.github.io/opt/#/0163_LIB_OpenBLAS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt LIB Eigen",
+      "group": 2,
+      "title": "Eigen",
+      "url": "https://junxnone.github.io/opt/#/0164_LIB_Eigen",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt LIB OpenCV",
+      "group": 2,
+      "title": "OpenCV 优化",
+      "url": "https://junxnone.github.io/opt/#/0165_LIB_OpenCV",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt LIB ParallelSTL",
+      "group": 2,
+      "title": "C++17 并行 STL",
+      "url": "https://junxnone.github.io/opt/#/0167_LIB_ParallelSTL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt LIB stdsimd",
+      "group": 2,
+      "title": "std::simd",
+      "url": "https://junxnone.github.io/opt/#/0168_LIB_stdsimd",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt LIB xsimd",
+      "group": 2,
+      "title": "xsimd",
+      "url": "https://junxnone.github.io/opt/#/0169_LIB_xsimd",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt AI TorchCompile",
+      "group": 2,
+      "title": "torch.compile",
+      "url": "https://junxnone.github.io/opt/#/0182_AI_TorchCompile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt AI OperatorFusion",
+      "group": 2,
+      "title": "算子融合",
+      "url": "https://junxnone.github.io/opt/#/0183_AI_OperatorFusion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt AI MemoryReuse",
+      "group": 2,
+      "title": "内存复用",
+      "url": "https://junxnone.github.io/opt/#/0184_AI_MemoryReuse",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "opt Tools Vtune CommandLine",
       "group": 3,
       "title": "Vtune CommandLine Mode",
@@ -15791,6 +16700,789 @@
       "group": 3,
       "title": "Tools Vtune Pipeline",
       "url": "https://junxnone.github.io/opt/#/0071_Tools_Vtune_Pipeline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Method LatencyThroughput",
+      "group": 3,
+      "title": "Latency 与 Throughput",
+      "url": "https://junxnone.github.io/opt/#/0078_OPT_Method_LatencyThroughput",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Method Scalability",
+      "group": 3,
+      "title": "Scalability",
+      "url": "https://junxnone.github.io/opt/#/0079_OPT_Method_Scalability",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Compiler Flags",
+      "group": 3,
+      "title": "编译优化选项 -O 与 -march",
+      "url": "https://junxnone.github.io/opt/#/0080_OPT_Compiler_Flags",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Compiler Inline",
+      "group": 3,
+      "title": "内联 inline",
+      "url": "https://junxnone.github.io/opt/#/0081_OPT_Compiler_Inline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Compiler PGO",
+      "group": 3,
+      "title": "PGO 配置文件引导优化",
+      "url": "https://junxnone.github.io/opt/#/0082_OPT_Compiler_PGO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Compiler LTO",
+      "group": 3,
+      "title": "LTO 链接时优化",
+      "url": "https://junxnone.github.io/opt/#/0083_OPT_Compiler_LTO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Method Baseline",
+      "group": 3,
+      "title": "基线 Baseline 与先正确再优化",
+      "url": "https://junxnone.github.io/opt/#/0084_OPT_Method_Baseline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Method TopDown",
+      "group": 3,
+      "title": "自顶向下排查",
+      "url": "https://junxnone.github.io/opt/#/0085_OPT_Method_TopDown",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Method USE",
+      "group": 3,
+      "title": "USE 方法",
+      "url": "https://junxnone.github.io/opt/#/0086_OPT_Method_USE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Method SamplingTracing",
+      "group": 3,
+      "title": "采样与追踪的区别",
+      "url": "https://junxnone.github.io/opt/#/0087_OPT_Method_SamplingTracing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Model LittleLaw",
+      "group": 3,
+      "title": "Little's Law",
+      "url": "https://junxnone.github.io/opt/#/0088_OPT_Model_LittleLaw",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Model WorkSpan",
+      "group": 3,
+      "title": "Work 与 Span",
+      "url": "https://junxnone.github.io/opt/#/0089_OPT_Model_WorkSpan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT TMA FrontEnd",
+      "group": 3,
+      "title": "Front-End Bound",
+      "url": "https://junxnone.github.io/opt/#/0090_OPT_TMA_FrontEnd",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT TMA BadSpeculation",
+      "group": 3,
+      "title": "Bad Speculation",
+      "url": "https://junxnone.github.io/opt/#/0091_OPT_TMA_BadSpeculation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT TMA IOWait",
+      "group": 3,
+      "title": "I/O 与同步等待",
+      "url": "https://junxnone.github.io/opt/#/O 与同步等待](",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Bench Statistics",
+      "group": 3,
+      "title": "方差与统计显著性",
+      "url": "https://junxnone.github.io/opt/#/0093_OPT_Bench_Statistics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Bench GoogleBenchmark",
+      "group": 3,
+      "title": "Google Benchmark",
+      "url": "https://junxnone.github.io/opt/#/0094_OPT_Bench_GoogleBenchmark",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Bench Pitfalls",
+      "group": 3,
+      "title": "Microbenchmark 陷阱",
+      "url": "https://junxnone.github.io/opt/#/0095_OPT_Bench_Pitfalls",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Linux Top",
+      "group": 3,
+      "title": "top 与 htop",
+      "url": "https://junxnone.github.io/opt/#/0096_Tools_Linux_Top",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Linux Vmstat",
+      "group": 3,
+      "title": "vmstat mpstat pidstat",
+      "url": "https://junxnone.github.io/opt/#/0097_Tools_Linux_Vmstat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Linux Strace",
+      "group": 3,
+      "title": "strace",
+      "url": "https://junxnone.github.io/opt/#/0098_Tools_Linux_Strace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Linux FlameGraph",
+      "group": 3,
+      "title": "火焰图",
+      "url": "https://junxnone.github.io/opt/#/0099_Tools_Linux_FlameGraph",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Linux OffCPU",
+      "group": 3,
+      "title": "off-CPU 分析",
+      "url": "https://junxnone.github.io/opt/#/0100_Tools_Linux_OffCPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Linux eBPF",
+      "group": 3,
+      "title": "eBPF 与 bpftrace",
+      "url": "https://junxnone.github.io/opt/#/0103_Tools_Linux_eBPF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT TMA Toplev",
+      "group": 3,
+      "title": "toplev 与 perf stat --topdown",
+      "url": "https://junxnone.github.io/opt/#/0104_OPT_TMA_Toplev",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Vtune Source",
+      "group": 3,
+      "title": "符号与源码关联",
+      "url": "https://junxnone.github.io/opt/#/0105_Tools_Vtune_Source",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Vtune Compare",
+      "group": 3,
+      "title": "VTune 结果对比 Compare",
+      "url": "https://junxnone.github.io/opt/#/0106_Tools_Vtune_Compare",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Advisor Roofline",
+      "group": 3,
+      "title": "Advisor Roofline 分析",
+      "url": "https://junxnone.github.io/opt/#/0107_Tools_Advisor_Roofline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Advisor Vectorization",
+      "group": 3,
+      "title": "Advisor Vectorization 分析",
+      "url": "https://junxnone.github.io/opt/#/0108_Tools_Advisor_Vectorization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Tools Advisor Offload",
+      "group": 3,
+      "title": "Advisor Offload Modeling",
+      "url": "https://junxnone.github.io/opt/#/0109_Tools_Advisor_Offload",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Mem Layout AoSSoA",
+      "group": 3,
+      "title": "AoS 与 SoA",
+      "url": "https://junxnone.github.io/opt/#/0111_Mem_Layout_AoSSoA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Mem Layout HotCold",
+      "group": 3,
+      "title": "冷热数据分离",
+      "url": "https://junxnone.github.io/opt/#/0112_Mem_Layout_HotCold",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Mem Layout CompactTypes",
+      "group": 3,
+      "title": "紧凑数据类型",
+      "url": "https://junxnone.github.io/opt/#/0113_Mem_Layout_CompactTypes",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Mem Allocator JemallocTcmalloc",
+      "group": 3,
+      "title": "jemalloc 与 tcmalloc",
+      "url": "https://junxnone.github.io/opt/#/0115_Mem_Allocator_JemallocTcmalloc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Mem Allocator Pool",
+      "group": 3,
+      "title": "内存池",
+      "url": "https://junxnone.github.io/opt/#/0116_Mem_Allocator_Pool",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Mem Allocator PMR",
+      "group": 3,
+      "title": "std::pmr",
+      "url": "https://junxnone.github.io/opt/#/0117_Mem_Allocator_PMR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Mem Allocator HotLoop",
+      "group": 3,
+      "title": "避免热循环内分配",
+      "url": "https://junxnone.github.io/opt/#/0118_Mem_Allocator_HotLoop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Branch Misprediction",
+      "group": 3,
+      "title": "分支预测失败代价",
+      "url": "https://junxnone.github.io/opt/#/0119_OPT_Branch_Misprediction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Branch Branchless",
+      "group": 3,
+      "title": "Branchless 写法",
+      "url": "https://junxnone.github.io/opt/#/0120_OPT_Branch_Branchless",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Branch LikelyUnlikely",
+      "group": 3,
+      "title": "likely 与 unlikely",
+      "url": "https://junxnone.github.io/opt/#/0121_OPT_Branch_LikelyUnlikely",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Branch LookupTable",
+      "group": 3,
+      "title": "查表替代分支",
+      "url": "https://junxnone.github.io/opt/#/0122_OPT_Branch_LookupTable",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop Vectorization Report",
+      "group": 3,
+      "title": "向量化报告 -fopt-info-vec",
+      "url": "https://junxnone.github.io/opt/#/0131_Loop_Vectorization_Report",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt Loop Vectorization Restrict",
+      "group": 3,
+      "title": "指针别名与 restrict",
+      "url": "https://junxnone.github.io/opt/#/0132_Loop_Vectorization_Restrict",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA SIMD AVX512",
+      "group": 3,
+      "title": "AVX-512 实战",
+      "url": "https://junxnone.github.io/opt/#/0133_PARA_SIMD_AVX512",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA SIMD GatherScatter",
+      "group": 3,
+      "title": "Gather 与 Scatter",
+      "url": "https://junxnone.github.io/opt/#/0134_PARA_SIMD_GatherScatter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA SIMD Mask",
+      "group": 3,
+      "title": "掩码与尾部处理",
+      "url": "https://junxnone.github.io/opt/#/0135_PARA_SIMD_Mask",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Math FastMath",
+      "group": 3,
+      "title": "快速数学 -ffast-math",
+      "url": "https://junxnone.github.io/opt/#/0136_OPT_Math_FastMath",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Math DivisionTranscendental",
+      "group": 3,
+      "title": "减少除法与超越函数",
+      "url": "https://junxnone.github.io/opt/#/0137_OPT_Math_DivisionTranscendental",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Case Convolution",
+      "group": 3,
+      "title": "卷积优化",
+      "url": "https://junxnone.github.io/opt/#/0138_OPT_Case_Convolution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt OPT Case Stencil",
+      "group": 3,
+      "title": "Stencil 优化",
+      "url": "https://junxnone.github.io/opt/#/0139_OPT_Case_Stencil",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Theory TaskDataParallel",
+      "group": 3,
+      "title": "任务并行与数据并行",
+      "url": "https://junxnone.github.io/opt/#/0140_PARA_Theory_TaskDataParallel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Theory SPMD",
+      "group": 3,
+      "title": "SPMD 与 SIMD",
+      "url": "https://junxnone.github.io/opt/#/0141_PARA_Theory_SPMD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Theory Scaling",
+      "group": 3,
+      "title": "强扩展与弱扩展",
+      "url": "https://junxnone.github.io/opt/#/0142_PARA_Theory_Scaling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Patterns Map",
+      "group": 3,
+      "title": "Map",
+      "url": "https://junxnone.github.io/opt/#/0143_PARA_Patterns_Map",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Patterns Reduction",
+      "group": 3,
+      "title": "Reduction",
+      "url": "https://junxnone.github.io/opt/#/0144_PARA_Patterns_Reduction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Patterns Scan",
+      "group": 3,
+      "title": "Scan",
+      "url": "https://junxnone.github.io/opt/#/0145_PARA_Patterns_Scan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Patterns Pipeline",
+      "group": 3,
+      "title": "Pipeline",
+      "url": "https://junxnone.github.io/opt/#/0146_PARA_Patterns_Pipeline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Patterns ForkJoin",
+      "group": 3,
+      "title": "Fork-Join",
+      "url": "https://junxnone.github.io/opt/#/0147_PARA_Patterns_ForkJoin",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Thread StdThread",
+      "group": 3,
+      "title": "std::thread",
+      "url": "https://junxnone.github.io/opt/#/0148_PARA_Thread_StdThread",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Thread Pthread",
+      "group": 3,
+      "title": "pthread",
+      "url": "https://junxnone.github.io/opt/#/0149_PARA_Thread_Pthread",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Thread ThreadPool",
+      "group": 3,
+      "title": "线程池",
+      "url": "https://junxnone.github.io/opt/#/0150_PARA_Thread_ThreadPool",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Thread Oversubscription",
+      "group": 3,
+      "title": "超额订阅 Oversubscription",
+      "url": "https://junxnone.github.io/opt/#/0151_PARA_Thread_Oversubscription",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA OpenMP Schedule",
+      "group": 3,
+      "title": "schedule 调度策略",
+      "url": "https://junxnone.github.io/opt/#/0152_PARA_OpenMP_Schedule",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA OpenMP Nested",
+      "group": 3,
+      "title": "嵌套并行",
+      "url": "https://junxnone.github.io/opt/#/0153_PARA_OpenMP_Nested",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA TBB ParallelFor",
+      "group": 3,
+      "title": "parallel_for 与 parallel_reduce",
+      "url": "https://junxnone.github.io/opt/#/0154_PARA_TBB_ParallelFor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA TBB FlowGraph",
+      "group": 3,
+      "title": "Flow Graph",
+      "url": "https://junxnone.github.io/opt/#/0155_PARA_TBB_FlowGraph",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA TBB Containers",
+      "group": 3,
+      "title": "并发容器",
+      "url": "https://junxnone.github.io/opt/#/0156_PARA_TBB_Containers",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA TBB WorkStealing",
+      "group": 3,
+      "title": "Work Stealing",
+      "url": "https://junxnone.github.io/opt/#/0157_PARA_TBB_WorkStealing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Sync LockContention",
+      "group": 3,
+      "title": "锁竞争",
+      "url": "https://junxnone.github.io/opt/#/0158_PARA_Sync_LockContention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Sync LockFree",
+      "group": 3,
+      "title": "无锁数据结构",
+      "url": "https://junxnone.github.io/opt/#/0159_PARA_Sync_LockFree",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA Sync LoadBalance",
+      "group": 3,
+      "title": "负载均衡",
+      "url": "https://junxnone.github.io/opt/#/0160_PARA_Sync_LoadBalance",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA OpenMPI PointToPoint",
+      "group": 3,
+      "title": "点对点通信",
+      "url": "https://junxnone.github.io/opt/#/0161_PARA_OpenMPI_PointToPoint",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA OpenMPI Hybrid",
+      "group": 3,
+      "title": "MPI + OpenMP 混合",
+      "url": "https://junxnone.github.io/opt/#/0162_PARA_OpenMPI_Hybrid",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt LIB OneAPI oneTBB",
+      "group": 3,
+      "title": "oneTBB",
+      "url": "https://junxnone.github.io/opt/#/0166_LIB_OneAPI_oneTBB",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt LIB OneAPI oneCCL",
+      "group": 3,
+      "title": "oneCCL",
+      "url": "https://junxnone.github.io/opt/#/0170_LIB_OneAPI_oneCCL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA SYCL WorkGroup",
+      "group": 3,
+      "title": "Work-Group 与 Sub-Group",
+      "url": "https://junxnone.github.io/opt/#/0171_PARA_SYCL_WorkGroup",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA SYCL Barrier",
+      "group": 3,
+      "title": "Barrier",
+      "url": "https://junxnone.github.io/opt/#/0172_PARA_SYCL_Barrier",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA SYCL Memory",
+      "group": 3,
+      "title": "USM 与 Buffer",
+      "url": "https://junxnone.github.io/opt/#/0173_PARA_SYCL_Memory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA SYCL Queue",
+      "group": 3,
+      "title": "Queue 与 Event",
+      "url": "https://junxnone.github.io/opt/#/0174_PARA_SYCL_Queue",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA SYCL SubGroup",
+      "group": 3,
+      "title": "Sub-Group 函数",
+      "url": "https://junxnone.github.io/opt/#/0175_PARA_SYCL_SubGroup",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt PARA OpenMP OffloadData",
+      "group": 3,
+      "title": "OpenMP target data 映射",
+      "url": "https://junxnone.github.io/opt/#/0176_PARA_OpenMP_OffloadData",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt GPU CUDA SharedMemory",
+      "group": 3,
+      "title": "CUDA Shared Memory",
+      "url": "https://junxnone.github.io/opt/#/0177_GPU_CUDA_SharedMemory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt GPU CUDA Stream",
+      "group": 3,
+      "title": "CUDA Stream 与异步",
+      "url": "https://junxnone.github.io/opt/#/0178_GPU_CUDA_Stream",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt GPU Nsight Systems",
+      "group": 3,
+      "title": "Nsight Systems",
+      "url": "https://junxnone.github.io/opt/#/0179_GPU_Nsight_Systems",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt GPU Nsight Compute",
+      "group": 3,
+      "title": "Nsight Compute",
+      "url": "https://junxnone.github.io/opt/#/0180_GPU_Nsight_Compute",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt AI PyTorch Profiler",
+      "group": 3,
+      "title": "PyTorch Profiler",
+      "url": "https://junxnone.github.io/opt/#/0181_AI_PyTorch_Profiler",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "opt AI OpenVINO Optimize",
+      "group": 3,
+      "title": "OpenVINO 优化",
+      "url": "https://junxnone.github.io/opt/#/0185_AI_OpenVINO_Optimize",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -18435,6 +20127,41 @@
       "expand": true
     },
     {
+      "source": "xwiki Build",
+      "target": "xwiki Build Ninja",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build",
+      "target": "xwiki Build Meson",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build",
+      "target": "xwiki Build Bazel",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build",
+      "target": "xwiki Build MSBuild",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build",
+      "target": "xwiki Build ccache",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Doc",
       "target": "xwiki Doc Markdown",
       "value": 2,
@@ -18654,6 +20381,13 @@
     {
       "source": "xwiki Tools",
       "target": "xwiki Tools Github",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools",
+      "target": "xwiki Tools clangd",
       "value": 2,
       "visible": true,
       "expand": true
@@ -19135,6 +20869,62 @@
       "expand": true
     },
     {
+      "source": "xwiki Programing Compiler",
+      "target": "xwiki Programing Compiler Stages",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler",
+      "target": "xwiki Programing Compiler Architecture",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler",
+      "target": "xwiki Programing Compiler CrossCompile",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler",
+      "target": "xwiki Programing Compiler Clang",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler",
+      "target": "xwiki Programing Compiler MSVC",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler",
+      "target": "xwiki Programing Compiler MinGW",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler",
+      "target": "xwiki Programing Compiler Linker",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler",
+      "target": "xwiki Programing Compiler LinkerScript",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hypervisor Docker",
       "target": "xwiki Hypervisor Docker Network",
       "value": 3,
@@ -19277,6 +21067,62 @@
     {
       "source": "xwiki Build Cmake",
       "target": "xwiki Build Cmake if",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build Cmake",
+      "target": "xwiki Build Cmake Target",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build Cmake",
+      "target": "xwiki Build Cmake FindPackage",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build Cmake",
+      "target": "xwiki Build Cmake FetchContent",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build Cmake",
+      "target": "xwiki Build Cmake Presets",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build Cmake",
+      "target": "xwiki Build Cmake Toolchain",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build Make",
+      "target": "xwiki Build Make Rules",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build Make",
+      "target": "xwiki Build Make AutoVar",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Build Make",
+      "target": "xwiki Build Make Pattern",
       "value": 3,
       "visible": true,
       "expand": true
@@ -19751,8 +21597,218 @@
       "expand": true
     },
     {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git RoadMap",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Distributed",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Areas",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Basic",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git ignore",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git log",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git reset",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git revert",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git restore",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git reflog",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git merge",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git CherryPick",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git InteractiveRebase",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Flow",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git TrunkBased",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git ConventionalCommits",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git hooks",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git bisect",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git worktree",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git LFS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git SparseCheckout",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Objects",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git Refs",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Git packfile",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Github CLI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Github Issues",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Github CodeReview",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Github Releases",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Git",
+      "target": "xwiki Tools Gitlab Runner",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Tools Gitlab",
       "target": "xwiki Tools Gitlab CICD",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Gitlab",
+      "target": "xwiki Tools Gitlab Runner",
       "value": 3,
       "visible": true,
       "expand": true
@@ -20068,6 +22124,34 @@
     {
       "source": "xwiki Tools Github",
       "target": "xwiki Tools Github 多账号切换",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github",
+      "target": "xwiki Tools Github CLI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github",
+      "target": "xwiki Tools Github Issues",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github",
+      "target": "xwiki Tools Github CodeReview",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github",
+      "target": "xwiki Tools Github Releases",
       "value": 3,
       "visible": true,
       "expand": true
@@ -20815,6 +22899,41 @@
       "expand": true
     },
     {
+      "source": "xwiki Tools Github actions",
+      "target": "xwiki Tools Github actions Syntax",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github actions",
+      "target": "xwiki Tools Github actions Matrix",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github actions",
+      "target": "xwiki Tools Github actions Cache",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github actions",
+      "target": "xwiki Tools Github actions Artifacts",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github actions",
+      "target": "xwiki Tools Github actions SelfHosted",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Tools Github ChromeExtensions",
       "target": "xwiki Tools Github ChromeExtensions Sourcegraph",
       "value": 4,
@@ -20894,6 +23013,20 @@
     {
       "source": "xwiki Programing Compiler GCC",
       "target": "xwiki Programing Compiler GCC UbuntuInstall",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler GCC",
+      "target": "xwiki Programing Compiler GCC Warnings",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing Compiler GCC",
+      "target": "xwiki Programing Compiler GCC Optimize",
       "value": 4,
       "visible": true,
       "expand": true
@@ -26737,6 +28870,20 @@
       "expand": true
     },
     {
+      "source": "opt Tools",
+      "target": "opt Tools Gprof",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools",
+      "target": "opt Tools Valgrind",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "opt PARA",
       "target": "opt PARA Theory",
       "value": 2,
@@ -26835,6 +28982,20 @@
       "expand": true
     },
     {
+      "source": "opt Mem",
+      "target": "opt Mem Locality",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Mem",
+      "target": "opt Mem NonTemporal",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "opt LIB",
       "target": "opt LIB IPP",
       "value": 2,
@@ -26856,9 +29017,149 @@
       "expand": true
     },
     {
+      "source": "opt LIB",
+      "target": "opt LIB OpenBLAS",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt LIB",
+      "target": "opt LIB Eigen",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt LIB",
+      "target": "opt LIB OpenCV",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt LIB",
+      "target": "opt LIB ParallelSTL",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt LIB",
+      "target": "opt LIB stdsimd",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt LIB",
+      "target": "opt LIB xsimd",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "opt Loop",
       "target": "opt Loop Fusion",
       "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Loop",
+      "target": "opt Loop Unrolling",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Loop",
+      "target": "opt Loop Interchange",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Loop",
+      "target": "opt Loop Tiling",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Loop",
+      "target": "opt Loop Fission",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Loop",
+      "target": "opt Loop InvariantMotion",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Loop",
+      "target": "opt Loop Peeling",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Loop",
+      "target": "opt Loop SoftwarePipelining",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Loop",
+      "target": "opt Loop StrengthReduction",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Linux",
+      "target": "opt Tools Linux Top",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Linux",
+      "target": "opt Tools Linux Vmstat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Linux",
+      "target": "opt Tools Linux Strace",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Linux",
+      "target": "opt Tools Linux FlameGraph",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Linux",
+      "target": "opt Tools Linux OffCPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Linux",
+      "target": "opt Tools Linux eBPF",
+      "value": 3,
       "visible": true,
       "expand": true
     },
@@ -26940,6 +29241,118 @@
       "expand": true
     },
     {
+      "source": "opt Tools Vtune",
+      "target": "opt Tools Vtune Source",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Vtune",
+      "target": "opt Tools Vtune Compare",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Advisor",
+      "target": "opt Tools Advisor Roofline",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Advisor",
+      "target": "opt Tools Advisor Vectorization",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Tools Advisor",
+      "target": "opt Tools Advisor Offload",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA Theory",
+      "target": "opt PARA Theory TaskDataParallel",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA Theory",
+      "target": "opt PARA Theory SPMD",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA Theory",
+      "target": "opt PARA Theory Scaling",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA SIMD",
+      "target": "opt PARA SIMD AVX512",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA SIMD",
+      "target": "opt PARA SIMD GatherScatter",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA SIMD",
+      "target": "opt PARA SIMD Mask",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA Patterns",
+      "target": "opt PARA Patterns Map",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA Patterns",
+      "target": "opt PARA Patterns Reduction",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA Patterns",
+      "target": "opt PARA Patterns Scan",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA Patterns",
+      "target": "opt PARA Patterns Pipeline",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA Patterns",
+      "target": "opt PARA Patterns ForkJoin",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "opt PARA DPCPP",
       "target": "opt PARA DPCPP Arch",
       "value": 3,
@@ -26977,6 +29390,41 @@
     {
       "source": "opt PARA SYCL",
       "target": "opt PARA SYCL SPIR",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA SYCL",
+      "target": "opt PARA SYCL WorkGroup",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA SYCL",
+      "target": "opt PARA SYCL Barrier",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA SYCL",
+      "target": "opt PARA SYCL Memory",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA SYCL",
+      "target": "opt PARA SYCL Queue",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA SYCL",
+      "target": "opt PARA SYCL SubGroup",
       "value": 3,
       "visible": true,
       "expand": true
@@ -27038,8 +29486,57 @@
       "expand": true
     },
     {
+      "source": "opt PARA OpenMP",
+      "target": "opt PARA OpenMP Schedule",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA OpenMP",
+      "target": "opt PARA OpenMP Nested",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA OpenMP",
+      "target": "opt PARA OpenMPI PointToPoint",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA OpenMP",
+      "target": "opt PARA OpenMPI Hybrid",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA OpenMP",
+      "target": "opt PARA OpenMP OffloadData",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "opt PARA OpenCL",
       "target": "opt PARA OpenCL Install",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA OpenMPI",
+      "target": "opt PARA OpenMPI PointToPoint",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt PARA OpenMPI",
+      "target": "opt PARA OpenMPI Hybrid",
       "value": 3,
       "visible": true,
       "expand": true
@@ -27068,6 +29565,76 @@
     {
       "source": "opt LIB OneAPI",
       "target": "opt LIB OneAPI oneDPL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt LIB OneAPI",
+      "target": "opt LIB OneAPI oneTBB",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt LIB OneAPI",
+      "target": "opt LIB OneAPI oneCCL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt OPT TMA",
+      "target": "opt OPT TMA FrontEnd",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt OPT TMA",
+      "target": "opt OPT TMA BadSpeculation",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt OPT TMA",
+      "target": "opt OPT TMA IOWait",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt OPT TMA",
+      "target": "opt OPT TMA Toplev",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Mem Allocator",
+      "target": "opt Mem Allocator JemallocTcmalloc",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Mem Allocator",
+      "target": "opt Mem Allocator Pool",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Mem Allocator",
+      "target": "opt Mem Allocator PMR",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "opt Mem Allocator",
+      "target": "opt Mem Allocator HotLoop",
       "value": 3,
       "visible": true,
       "expand": true

@@ -2,6 +2,194 @@
 
 #### **Created**
 
+- 2026-12-01 04:13&nbsp;&nbsp; [查看变量与内存](xwiki/0530_Programing_Debug_GDB_Inspect)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Inspect
+- 2026-12-01 04:13&nbsp;&nbsp; [多线程调试](xwiki/0531_Programing_Debug_GDB_Thread)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Thread
+- 2026-12-01 04:13&nbsp;&nbsp; [gdbserver 远程调试](xwiki/0533_Programing_Debug_GDB_Server)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Server
+- 2026-12-01 04:13&nbsp;&nbsp; [core dump 分析](xwiki/0532_Programing_Debug_GDB_Core)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Core
+- 2026-12-01 04:12&nbsp;&nbsp; [调试符号 -g 与 PDB](xwiki/0526_Programing_Debug_Symbols)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Symbols
+- 2026-12-01 04:12&nbsp;&nbsp; [日志调试](xwiki/0527_Programing_Debug_Logging)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Logging
+- 2026-12-01 04:12&nbsp;&nbsp; [断点与单步](xwiki/0525_Programing_Debug_Breakpoint)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Breakpoint
+- 2026-12-01 04:12&nbsp;&nbsp; [Scoop 与 Chocolatey](xwiki/0524_Programing_Package_Scoop)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:Scoop
+- 2026-12-01 04:12&nbsp;&nbsp; [GDB 断点](xwiki/0528_Programing_Debug_GDB_Breakpoint)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Breakpoint
+- 2026-12-01 04:12&nbsp;&nbsp; [GDB backtrace](xwiki/0529_Programing_Debug_GDB_Backtrace)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Backtrace
+- 2026-12-01 04:05&nbsp;&nbsp; [系统包管理 apt](xwiki/0520_Programing_Package_apt)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:apt
+- 2026-12-01 04:05&nbsp;&nbsp; [winget](xwiki/0523_Programing_Package_winget)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:winget
+- 2026-12-01 04:05&nbsp;&nbsp; [pnpm](xwiki/0522_Programing_Package_pnpm)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:pnpm
+- 2026-12-01 04:05&nbsp;&nbsp; [npm](xwiki/0521_Programing_Package_npm)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:npm
+- 2026-12-01 04:05&nbsp;&nbsp; [Conan](xwiki/0519_Programing_Package_Conan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:Conan
+- 2026-12-01 04:04&nbsp;&nbsp; [vcpkg](xwiki/0518_Programing_Package_vcpkg)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:vcpkg
+- 2026-12-01 04:04&nbsp;&nbsp; [ccache 加速](xwiki/0517_Build_ccache)&nbsp;&nbsp; :bookmark:Build :bookmark:ccache
+- 2026-12-01 04:04&nbsp;&nbsp; [Meson](xwiki/0514_Build_Meson)&nbsp;&nbsp; :bookmark:Build :bookmark:Meson
+- 2026-12-01 04:04&nbsp;&nbsp; [MSBuild](xwiki/0516_Build_MSBuild)&nbsp;&nbsp; :bookmark:Build :bookmark:MSBuild
+- 2026-12-01 04:04&nbsp;&nbsp; [Bazel](xwiki/0515_Build_Bazel)&nbsp;&nbsp; :bookmark:Build :bookmark:Bazel
+- 2026-12-01 03:58&nbsp;&nbsp; [工具链文件](xwiki/0513_Build_Cmake_Toolchain)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Toolchain
+- 2026-12-01 03:58&nbsp;&nbsp; [target 与现代 CMake](xwiki/0509_Build_Cmake_Target)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Target
+- 2026-12-01 03:58&nbsp;&nbsp; [find_package 与 Config 文件](xwiki/0510_Build_Cmake_FindPackage)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:FindPackage
+- 2026-12-01 03:58&nbsp;&nbsp; [FetchContent](xwiki/0511_Build_Cmake_FetchContent)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:FetchContent
+- 2026-12-01 03:58&nbsp;&nbsp; [CMakePresets](xwiki/0512_Build_Cmake_Presets)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Presets
+- 2026-12-01 03:57&nbsp;&nbsp; [链接脚本](xwiki/0504_Programing_Compiler_LinkerScript)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:LinkerScript
+- 2026-12-01 03:57&nbsp;&nbsp; [自动变量 $@ $<](xwiki/0506_Build_Make_AutoVar)&nbsp;&nbsp; :bookmark:Build :bookmark:Make :bookmark:AutoVar
+- 2026-12-01 03:57&nbsp;&nbsp; [模式规则](xwiki/0507_Build_Make_Pattern)&nbsp;&nbsp; :bookmark:Build :bookmark:Make :bookmark:Pattern
+- 2026-12-01 03:57&nbsp;&nbsp; [Ninja](xwiki/0508_Build_Ninja)&nbsp;&nbsp; :bookmark:Build :bookmark:Ninja
+- 2026-12-01 03:57&nbsp;&nbsp; [Makefile 规则 目标 依赖](xwiki/0505_Build_Make_Rules)&nbsp;&nbsp; :bookmark:Build :bookmark:Make :bookmark:Rules
+- 2026-12-01 03:51&nbsp;&nbsp; [链接器 ld lld](xwiki/0503_Programing_Compiler_Linker)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:Linker
+- 2026-12-01 03:51&nbsp;&nbsp; [MinGW](xwiki/0502_Programing_Compiler_MinGW)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:MinGW
+- 2026-12-01 03:51&nbsp;&nbsp; [MSVC cl](xwiki/0501_Programing_Compiler_MSVC)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:MSVC
+- 2026-12-01 03:50&nbsp;&nbsp; [预处理 编译 汇编 链接](xwiki/0495_Programing_Compiler_Stages)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:Stages
+- 2026-12-01 03:50&nbsp;&nbsp; [警告选项 -Wall -Wextra](xwiki/0498_Programing_Compiler_GCC_Warnings)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:GCC :bookmark:Warnings
+- 2026-12-01 03:50&nbsp;&nbsp; [前端 优化器 后端](xwiki/0496_Programing_Compiler_Architecture)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:Architecture
+- 2026-12-01 03:50&nbsp;&nbsp; [优化选项 -O2 -march](xwiki/0499_Programing_Compiler_GCC_Optimize)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:GCC :bookmark:Optimize
+- 2026-12-01 03:50&nbsp;&nbsp; [交叉编译](xwiki/0497_Programing_Compiler_CrossCompile)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:CrossCompile
+- 2026-12-01 03:50&nbsp;&nbsp; [clangd 与 LSP](xwiki/0494_Tools_clangd)&nbsp;&nbsp; :bookmark:Tools :bookmark:clangd
+- 2026-12-01 03:50&nbsp;&nbsp; [Clang](xwiki/0500_Programing_Compiler_Clang)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:Clang
+- 2026-12-01 03:38&nbsp;&nbsp; [自托管 Runner](xwiki/0487_Tools_Github_actions_SelfHosted)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:SelfHosted
+- 2026-12-01 03:38&nbsp;&nbsp; [缓存依赖](xwiki/0485_Tools_Github_actions_Cache)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Cache
+- 2026-12-01 03:38&nbsp;&nbsp; [矩阵构建](xwiki/0484_Tools_Github_actions_Matrix)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Matrix
+- 2026-12-01 03:38&nbsp;&nbsp; [构建产物与发布](xwiki/0486_Tools_Github_actions_Artifacts)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Artifacts
+- 2026-12-01 03:38&nbsp;&nbsp; [Vim 配置与插件](xwiki/0491_Tools_Vim_Config)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vim :bookmark:Config
+- 2026-12-01 03:38&nbsp;&nbsp; [Vim 基础](xwiki/0490_Tools_Vim_Basic)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vim :bookmark:Basic
+- 2026-12-01 03:38&nbsp;&nbsp; [VS Code 扩展与设置同步](xwiki/0488_Tools_VSCode_Extensions)&nbsp;&nbsp; :bookmark:Tools :bookmark:VSCode :bookmark:Extensions
+- 2026-12-01 03:38&nbsp;&nbsp; [Remote SSH 与 Dev Containers](xwiki/0489_Tools_VSCode_Remote)&nbsp;&nbsp; :bookmark:Tools :bookmark:VSCode :bookmark:Remote
+- 2026-12-01 03:38&nbsp;&nbsp; [PyCharm](xwiki/0493_Tools_IDE_PyCharm)&nbsp;&nbsp; :bookmark:Tools :bookmark:IDE :bookmark:PyCharm
+- 2026-12-01 03:38&nbsp;&nbsp; [CLion](xwiki/0492_Tools_IDE_CLion)&nbsp;&nbsp; :bookmark:Tools :bookmark:IDE :bookmark:CLion
+- 2026-12-01 03:31&nbsp;&nbsp; [对象模型 blob tree commit](xwiki/0475_Tools_Git_Objects)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Objects
+- 2026-12-01 03:31&nbsp;&nbsp; [workflow 语法](xwiki/0483_Tools_Github_actions_Syntax)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Syntax
+- 2026-12-01 03:31&nbsp;&nbsp; [sparse-checkout](xwiki/0474_Tools_Git_SparseCheckout)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SparseCheckout
+- 2026-12-01 03:31&nbsp;&nbsp; [refs 与 HEAD](xwiki/0476_Tools_Git_Refs)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Refs
+- 2026-12-01 03:31&nbsp;&nbsp; [packfile](xwiki/0477_Tools_Git_packfile)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:packfile
+- 2026-12-01 03:31&nbsp;&nbsp; [gh CLI](xwiki/0478_Tools_Github_CLI)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:CLI
+- 2026-12-01 03:31&nbsp;&nbsp; [Releases](xwiki/0481_Tools_Github_Releases)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Releases
+- 2026-12-01 03:31&nbsp;&nbsp; [Issues 与 Projects](xwiki/0479_Tools_Github_Issues)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Issues
+- 2026-12-01 03:31&nbsp;&nbsp; [GitLab Runner](xwiki/0482_Tools_Gitlab_Runner)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gitlab :bookmark:Runner
+- 2026-12-01 03:31&nbsp;&nbsp; [Code Review](xwiki/0480_Tools_Github_CodeReview)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:CodeReview
+- 2026-12-01 03:25&nbsp;&nbsp; [提交信息规范 Conventional Commits](xwiki/0469_Tools_Git_ConventionalCommits)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ConventionalCommits
+- 2026-12-01 03:25&nbsp;&nbsp; [交互式 rebase 整理提交](xwiki/0466_Tools_Git_InteractiveRebase)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:InteractiveRebase
+- 2026-12-01 03:25&nbsp;&nbsp; [worktree](xwiki/0472_Tools_Git_worktree)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:worktree
+- 2026-12-01 03:25&nbsp;&nbsp; [hooks](xwiki/0470_Tools_Git_hooks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:hooks
+- 2026-12-01 03:25&nbsp;&nbsp; [bisect](xwiki/0471_Tools_Git_bisect)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:bisect
+- 2026-12-01 03:25&nbsp;&nbsp; [Trunk Based](xwiki/0468_Tools_Git_TrunkBased)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:TrunkBased
+- 2026-12-01 03:25&nbsp;&nbsp; [Git LFS](xwiki/0473_Tools_Git_LFS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:LFS
+- 2026-12-01 03:25&nbsp;&nbsp; [Git Flow](xwiki/0467_Tools_Git_Flow)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Flow
+- 2026-12-01 03:24&nbsp;&nbsp; [merge 与冲突解决](xwiki/0464_Tools_Git_merge)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:merge
+- 2026-12-01 03:24&nbsp;&nbsp; [cherry-pick](xwiki/0465_Tools_Git_CherryPick)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CherryPick
+- 2026-12-01 03:20&nbsp;&nbsp; [restore 与 switch](xwiki/0462_Tools_Git_restore)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:restore
+- 2026-12-01 03:20&nbsp;&nbsp; [reflog 找回提交](xwiki/0463_Tools_Git_reflog)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:reflog
+- 2026-12-01 03:20&nbsp;&nbsp; [git revert](xwiki/0461_Tools_Git_revert)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:revert
+- 2026-12-01 03:20&nbsp;&nbsp; [git reset](xwiki/0460_Tools_Git_reset)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:reset
+- 2026-12-01 03:19&nbsp;&nbsp; [集中式与分布式](xwiki/0455_Tools_Git_Distributed)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Distributed
+- 2026-12-01 03:19&nbsp;&nbsp; [工作区 暂存区 仓库](xwiki/0456_Tools_Git_Areas)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Areas
+- 2026-12-01 03:19&nbsp;&nbsp; [init clone add commit](xwiki/0457_Tools_Git_Basic)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Basic
+- 2026-12-01 03:19&nbsp;&nbsp; [git log](xwiki/0459_Tools_Git_log)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:log
+- 2026-12-01 03:19&nbsp;&nbsp; [.gitignore](xwiki/0458_Tools_Git_ignore)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ignore
+- 2026-11-30 23:49&nbsp;&nbsp; [Git RoadMap](xwiki/0454_Tools_Git_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RoadMap
+- 2026-11-30 18:51&nbsp;&nbsp; [算子融合](opt/0183_AI_OperatorFusion)&nbsp;&nbsp; :bookmark:AI :bookmark:OperatorFusion
+- 2026-11-30 18:51&nbsp;&nbsp; [内存复用](opt/0184_AI_MemoryReuse)&nbsp;&nbsp; :bookmark:AI :bookmark:MemoryReuse
+- 2026-11-30 18:51&nbsp;&nbsp; [torch.compile](opt/0182_AI_TorchCompile)&nbsp;&nbsp; :bookmark:AI :bookmark:TorchCompile
+- 2026-11-30 18:51&nbsp;&nbsp; [PyTorch Profiler](opt/0181_AI_PyTorch_Profiler)&nbsp;&nbsp; :bookmark:AI :bookmark:PyTorch :bookmark:Profiler
+- 2026-11-30 18:51&nbsp;&nbsp; [OpenVINO 优化](opt/0185_AI_OpenVINO_Optimize)&nbsp;&nbsp; :bookmark:AI :bookmark:OpenVINO :bookmark:Optimize
+- 2026-11-30 18:49&nbsp;&nbsp; [Nsight Compute](opt/0180_GPU_Nsight_Compute)&nbsp;&nbsp; :bookmark:GPU :bookmark:Nsight :bookmark:Compute
+- 2026-11-30 18:48&nbsp;&nbsp; [Work-Group 与 Sub-Group](opt/0171_PARA_SYCL_WorkGroup)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:WorkGroup
+- 2026-11-30 18:48&nbsp;&nbsp; [USM 与 Buffer](opt/0173_PARA_SYCL_Memory)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:Memory
+- 2026-11-30 18:48&nbsp;&nbsp; [Sub-Group 函数](opt/0175_PARA_SYCL_SubGroup)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:SubGroup
+- 2026-11-30 18:48&nbsp;&nbsp; [Queue 与 Event](opt/0174_PARA_SYCL_Queue)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:Queue
+- 2026-11-30 18:48&nbsp;&nbsp; [OpenMP target data 映射](opt/0176_PARA_OpenMP_OffloadData)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMP :bookmark:OffloadData
+- 2026-11-30 18:48&nbsp;&nbsp; [Nsight Systems](opt/0179_GPU_Nsight_Systems)&nbsp;&nbsp; :bookmark:GPU :bookmark:Nsight :bookmark:Systems
+- 2026-11-30 18:48&nbsp;&nbsp; [CUDA Stream 与异步](opt/0178_GPU_CUDA_Stream)&nbsp;&nbsp; :bookmark:GPU :bookmark:CUDA :bookmark:Stream
+- 2026-11-30 18:48&nbsp;&nbsp; [CUDA Shared Memory](opt/0177_GPU_CUDA_SharedMemory)&nbsp;&nbsp; :bookmark:GPU :bookmark:CUDA :bookmark:SharedMemory
+- 2026-11-30 18:48&nbsp;&nbsp; [Barrier](opt/0172_PARA_SYCL_Barrier)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:Barrier
+- 2026-11-30 18:44&nbsp;&nbsp; [oneCCL](opt/0170_LIB_OneAPI_oneCCL)&nbsp;&nbsp; :bookmark:LIB :bookmark:OneAPI :bookmark:oneCCL
+- 2026-11-30 18:43&nbsp;&nbsp; [xsimd](opt/0169_LIB_xsimd)&nbsp;&nbsp; :bookmark:LIB :bookmark:xsimd
+- 2026-11-30 18:43&nbsp;&nbsp; [std::simd](opt/0168_LIB_stdsimd)&nbsp;&nbsp; :bookmark:LIB :bookmark:stdsimd
+- 2026-11-30 18:43&nbsp;&nbsp; [oneTBB](opt/0166_LIB_OneAPI_oneTBB)&nbsp;&nbsp; :bookmark:LIB :bookmark:OneAPI :bookmark:oneTBB
+- 2026-11-30 18:43&nbsp;&nbsp; [OpenCV 优化](opt/0165_LIB_OpenCV)&nbsp;&nbsp; :bookmark:LIB :bookmark:OpenCV
+- 2026-11-30 18:43&nbsp;&nbsp; [OpenBLAS](opt/0163_LIB_OpenBLAS)&nbsp;&nbsp; :bookmark:LIB :bookmark:OpenBLAS
+- 2026-11-30 18:43&nbsp;&nbsp; [Eigen](opt/0164_LIB_Eigen)&nbsp;&nbsp; :bookmark:LIB :bookmark:Eigen
+- 2026-11-30 18:43&nbsp;&nbsp; [C++17 并行 STL](opt/0167_LIB_ParallelSTL)&nbsp;&nbsp; :bookmark:LIB :bookmark:ParallelSTL
+- 2026-11-30 18:40&nbsp;&nbsp; [负载均衡](opt/0160_PARA_Sync_LoadBalance)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LoadBalance
+- 2026-11-30 18:40&nbsp;&nbsp; [点对点通信](opt/0161_PARA_OpenMPI_PointToPoint)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMPI :bookmark:PointToPoint
+- 2026-11-30 18:40&nbsp;&nbsp; [无锁数据结构](opt/0159_PARA_Sync_LockFree)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LockFree
+- 2026-11-30 18:40&nbsp;&nbsp; [MPI + OpenMP 混合](opt/0162_PARA_OpenMPI_Hybrid)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMPI :bookmark:Hybrid
+- 2026-11-30 18:39&nbsp;&nbsp; [锁竞争](opt/0158_PARA_Sync_LockContention)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LockContention
+- 2026-11-30 18:39&nbsp;&nbsp; [并发容器](opt/0156_PARA_TBB_Containers)&nbsp;&nbsp; :bookmark:PARA :bookmark:TBB :bookmark:Containers
+- 2026-11-30 18:39&nbsp;&nbsp; [嵌套并行](opt/0153_PARA_OpenMP_Nested)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMP :bookmark:Nested
+- 2026-11-30 18:39&nbsp;&nbsp; [parallel_for 与 parallel_reduce](opt/0154_PARA_TBB_ParallelFor)&nbsp;&nbsp; :bookmark:PARA :bookmark:TBB :bookmark:ParallelFor
+- 2026-11-30 18:39&nbsp;&nbsp; [Work Stealing](opt/0157_PARA_TBB_WorkStealing)&nbsp;&nbsp; :bookmark:PARA :bookmark:TBB :bookmark:WorkStealing
+- 2026-11-30 18:39&nbsp;&nbsp; [Flow Graph](opt/0155_PARA_TBB_FlowGraph)&nbsp;&nbsp; :bookmark:PARA :bookmark:TBB :bookmark:FlowGraph
+- 2026-11-30 18:34&nbsp;&nbsp; [超额订阅 Oversubscription](opt/0151_PARA_Thread_Oversubscription)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:Oversubscription
+- 2026-11-30 18:34&nbsp;&nbsp; [线程池](opt/0150_PARA_Thread_ThreadPool)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:ThreadPool
+- 2026-11-30 18:34&nbsp;&nbsp; [强扩展与弱扩展](opt/0142_PARA_Theory_Scaling)&nbsp;&nbsp; :bookmark:PARA :bookmark:Theory :bookmark:Scaling
+- 2026-11-30 18:34&nbsp;&nbsp; [std::thread](opt/0148_PARA_Thread_StdThread)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:StdThread
+- 2026-11-30 18:34&nbsp;&nbsp; [schedule 调度策略](opt/0152_PARA_OpenMP_Schedule)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMP :bookmark:Schedule
+- 2026-11-30 18:34&nbsp;&nbsp; [pthread](opt/0149_PARA_Thread_Pthread)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:Pthread
+- 2026-11-30 18:34&nbsp;&nbsp; [Scan](opt/0145_PARA_Patterns_Scan)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:Scan
+- 2026-11-30 18:34&nbsp;&nbsp; [SPMD 与 SIMD](opt/0141_PARA_Theory_SPMD)&nbsp;&nbsp; :bookmark:PARA :bookmark:Theory :bookmark:SPMD
+- 2026-11-30 18:34&nbsp;&nbsp; [Reduction](opt/0144_PARA_Patterns_Reduction)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:Reduction
+- 2026-11-30 18:34&nbsp;&nbsp; [Pipeline](opt/0146_PARA_Patterns_Pipeline)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:Pipeline
+- 2026-11-30 18:34&nbsp;&nbsp; [Map](opt/0143_PARA_Patterns_Map)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:Map
+- 2026-11-30 18:34&nbsp;&nbsp; [Fork-Join](opt/0147_PARA_Patterns_ForkJoin)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:ForkJoin
+- 2026-11-30 18:33&nbsp;&nbsp; [任务并行与数据并行](opt/0140_PARA_Theory_TaskDataParallel)&nbsp;&nbsp; :bookmark:PARA :bookmark:Theory :bookmark:TaskDataParallel
+- 2026-11-30 18:29&nbsp;&nbsp; [Stencil 优化](opt/0139_OPT_Case_Stencil)&nbsp;&nbsp; :bookmark:OPT :bookmark:Case :bookmark:Stencil
+- 2026-11-30 18:28&nbsp;&nbsp; [掩码与尾部处理](opt/0135_PARA_SIMD_Mask)&nbsp;&nbsp; :bookmark:PARA :bookmark:SIMD :bookmark:Mask
+- 2026-11-30 18:28&nbsp;&nbsp; [指针别名与 restrict](opt/0132_Loop_Vectorization_Restrict)&nbsp;&nbsp; :bookmark:Loop :bookmark:Vectorization :bookmark:Restrict
+- 2026-11-30 18:28&nbsp;&nbsp; [快速数学 -ffast-math](opt/0136_OPT_Math_FastMath)&nbsp;&nbsp; :bookmark:OPT :bookmark:Math :bookmark:FastMath
+- 2026-11-30 18:28&nbsp;&nbsp; [向量化报告 -fopt-info-vec](opt/0131_Loop_Vectorization_Report)&nbsp;&nbsp; :bookmark:Loop :bookmark:Vectorization :bookmark:Report
+- 2026-11-30 18:28&nbsp;&nbsp; [卷积优化](opt/0138_OPT_Case_Convolution)&nbsp;&nbsp; :bookmark:OPT :bookmark:Case :bookmark:Convolution
+- 2026-11-30 18:28&nbsp;&nbsp; [减少除法与超越函数](opt/0137_OPT_Math_DivisionTranscendental)&nbsp;&nbsp; :bookmark:OPT :bookmark:Math :bookmark:DivisionTranscendental
+- 2026-11-30 18:28&nbsp;&nbsp; [Gather 与 Scatter](opt/0134_PARA_SIMD_GatherScatter)&nbsp;&nbsp; :bookmark:PARA :bookmark:SIMD :bookmark:GatherScatter
+- 2026-11-30 18:28&nbsp;&nbsp; [AVX-512 实战](opt/0133_PARA_SIMD_AVX512)&nbsp;&nbsp; :bookmark:PARA :bookmark:SIMD :bookmark:AVX512
+- 2026-11-30 18:24&nbsp;&nbsp; [Strength Reduction](opt/0130_Loop_StrengthReduction)&nbsp;&nbsp; :bookmark:Loop :bookmark:StrengthReduction
+- 2026-11-30 18:24&nbsp;&nbsp; [Software Pipelining](opt/0129_Loop_SoftwarePipelining)&nbsp;&nbsp; :bookmark:Loop :bookmark:SoftwarePipelining
+- 2026-11-30 18:24&nbsp;&nbsp; [Loop Tiling](opt/0125_Loop_Tiling)&nbsp;&nbsp; :bookmark:Loop :bookmark:Tiling
+- 2026-11-30 18:24&nbsp;&nbsp; [Loop Peeling](opt/0128_Loop_Peeling)&nbsp;&nbsp; :bookmark:Loop :bookmark:Peeling
+- 2026-11-30 18:24&nbsp;&nbsp; [Loop Invariant Code Motion](opt/0127_Loop_InvariantMotion)&nbsp;&nbsp; :bookmark:Loop :bookmark:InvariantMotion
+- 2026-11-30 18:24&nbsp;&nbsp; [Loop Fission](opt/0126_Loop_Fission)&nbsp;&nbsp; :bookmark:Loop :bookmark:Fission
+- 2026-11-30 18:23&nbsp;&nbsp; [Loop Unrolling](opt/0123_Loop_Unrolling)&nbsp;&nbsp; :bookmark:Loop :bookmark:Unrolling
+- 2026-11-30 18:23&nbsp;&nbsp; [Loop Interchange](opt/0124_Loop_Interchange)&nbsp;&nbsp; :bookmark:Loop :bookmark:Interchange
+- 2026-11-30 18:21&nbsp;&nbsp; [查表替代分支](opt/0122_OPT_Branch_LookupTable)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:LookupTable
+- 2026-11-30 18:21&nbsp;&nbsp; [likely 与 unlikely](opt/0121_OPT_Branch_LikelyUnlikely)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:LikelyUnlikely
+- 2026-11-30 18:21&nbsp;&nbsp; [Branchless 写法](opt/0120_OPT_Branch_Branchless)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:Branchless
+- 2026-11-30 18:20&nbsp;&nbsp; [避免热循环内分配](opt/0118_Mem_Allocator_HotLoop)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator :bookmark:HotLoop
+- 2026-11-30 18:20&nbsp;&nbsp; [紧凑数据类型](opt/0113_Mem_Layout_CompactTypes)&nbsp;&nbsp; :bookmark:Mem :bookmark:Layout :bookmark:CompactTypes
+- 2026-11-30 18:20&nbsp;&nbsp; [分支预测失败代价](opt/0119_OPT_Branch_Misprediction)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:Misprediction
+- 2026-11-30 18:20&nbsp;&nbsp; [冷热数据分离](opt/0112_Mem_Layout_HotCold)&nbsp;&nbsp; :bookmark:Mem :bookmark:Layout :bookmark:HotCold
+- 2026-11-30 18:20&nbsp;&nbsp; [内存池](opt/0116_Mem_Allocator_Pool)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator :bookmark:Pool
+- 2026-11-30 18:20&nbsp;&nbsp; [std::pmr](opt/0117_Mem_Allocator_PMR)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator :bookmark:PMR
+- 2026-11-30 18:20&nbsp;&nbsp; [jemalloc 与 tcmalloc](opt/0115_Mem_Allocator_JemallocTcmalloc)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator :bookmark:JemallocTcmalloc
+- 2026-11-30 18:20&nbsp;&nbsp; [Non-temporal Store](opt/0114_Mem_NonTemporal)&nbsp;&nbsp; :bookmark:Mem :bookmark:NonTemporal
+- 2026-11-30 18:20&nbsp;&nbsp; [AoS 与 SoA](opt/0111_Mem_Layout_AoSSoA)&nbsp;&nbsp; :bookmark:Mem :bookmark:Layout :bookmark:AoSSoA
+- 2026-11-30 18:16&nbsp;&nbsp; [Mem Locality](opt/0110_Mem_Locality)&nbsp;&nbsp; :bookmark:Mem :bookmark:Locality
+- 2026-11-30 18:16&nbsp;&nbsp; [Advisor Vectorization 分析](opt/0108_Tools_Advisor_Vectorization)&nbsp;&nbsp; :bookmark:Tools :bookmark:Advisor :bookmark:Vectorization
+- 2026-11-30 18:16&nbsp;&nbsp; [Advisor Roofline 分析](opt/0107_Tools_Advisor_Roofline)&nbsp;&nbsp; :bookmark:Tools :bookmark:Advisor :bookmark:Roofline
+- 2026-11-30 18:16&nbsp;&nbsp; [Advisor Offload Modeling](opt/0109_Tools_Advisor_Offload)&nbsp;&nbsp; :bookmark:Tools :bookmark:Advisor :bookmark:Offload
+- 2026-11-30 18:15&nbsp;&nbsp; [符号与源码关联](opt/0105_Tools_Vtune_Source)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vtune :bookmark:Source
+- 2026-11-30 18:15&nbsp;&nbsp; [火焰图](opt/0099_Tools_Linux_FlameGraph)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:FlameGraph
+- 2026-11-30 18:15&nbsp;&nbsp; [vmstat mpstat pidstat](opt/0097_Tools_Linux_Vmstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:Vmstat
+- 2026-11-30 18:15&nbsp;&nbsp; [valgrind cachegrind](opt/0102_Tools_Valgrind)&nbsp;&nbsp; :bookmark:Tools :bookmark:Valgrind
+- 2026-11-30 18:15&nbsp;&nbsp; [toplev 与 perf stat --topdown](opt/0104_OPT_TMA_Toplev)&nbsp;&nbsp; :bookmark:OPT :bookmark:TMA :bookmark:Toplev
+- 2026-11-30 18:15&nbsp;&nbsp; [top 与 htop](opt/0096_Tools_Linux_Top)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:Top
+- 2026-11-30 18:15&nbsp;&nbsp; [strace](opt/0098_Tools_Linux_Strace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:Strace
+- 2026-11-30 18:15&nbsp;&nbsp; [off-CPU 分析](opt/0100_Tools_Linux_OffCPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:OffCPU
+- 2026-11-30 18:15&nbsp;&nbsp; [gprof](opt/0101_Tools_Gprof)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gprof
+- 2026-11-30 18:15&nbsp;&nbsp; [eBPF 与 bpftrace](opt/0103_Tools_Linux_eBPF)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:eBPF
+- 2026-11-30 18:15&nbsp;&nbsp; [VTune 结果对比 Compare](opt/0106_Tools_Vtune_Compare)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vtune :bookmark:Compare
+- 2026-11-30 18:09&nbsp;&nbsp; [采样与追踪的区别](opt/0087_OPT_Method_SamplingTracing)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:SamplingTracing
+- 2026-11-30 18:09&nbsp;&nbsp; [自顶向下排查](opt/0085_OPT_Method_TopDown)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:TopDown
+- 2026-11-30 18:09&nbsp;&nbsp; [方差与统计显著性](opt/0093_OPT_Bench_Statistics)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:Statistics
+- 2026-11-30 18:09&nbsp;&nbsp; [基线 Baseline 与先正确再优化](opt/0084_OPT_Method_Baseline)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:Baseline
+- 2026-11-30 18:09&nbsp;&nbsp; [Work 与 Span](opt/0089_OPT_Model_WorkSpan)&nbsp;&nbsp; :bookmark:OPT :bookmark:Model :bookmark:WorkSpan
+- 2026-11-30 18:09&nbsp;&nbsp; [USE 方法](opt/0086_OPT_Method_USE)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:USE
+- 2026-11-30 18:09&nbsp;&nbsp; [Microbenchmark 陷阱](opt/0095_OPT_Bench_Pitfalls)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:Pitfalls
+- 2026-11-30 18:09&nbsp;&nbsp; [Little's Law](opt/0088_OPT_Model_LittleLaw)&nbsp;&nbsp; :bookmark:OPT :bookmark:Model :bookmark:LittleLaw
+- 2026-11-30 18:09&nbsp;&nbsp; [LTO 链接时优化](opt/0083_OPT_Compiler_LTO)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:LTO
+- 2026-11-30 18:09&nbsp;&nbsp; [I/O 与同步等待](opt/0092_OPT_TMA_IOWait)&nbsp;&nbsp; :bookmark:OPT :bookmark:TMA :bookmark:IOWait
+- 2026-11-30 18:09&nbsp;&nbsp; [Google Benchmark](opt/0094_OPT_Bench_GoogleBenchmark)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:GoogleBenchmark
+- 2026-11-30 18:09&nbsp;&nbsp; [Front-End Bound](opt/0090_OPT_TMA_FrontEnd)&nbsp;&nbsp; :bookmark:OPT :bookmark:TMA :bookmark:FrontEnd
+- 2026-11-30 18:09&nbsp;&nbsp; [Bad Speculation](opt/0091_OPT_TMA_BadSpeculation)&nbsp;&nbsp; :bookmark:OPT :bookmark:TMA :bookmark:BadSpeculation
+- 2026-11-30 18:08&nbsp;&nbsp; [编译优化选项 -O 与 -march](opt/0080_OPT_Compiler_Flags)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:Flags
+- 2026-11-30 18:08&nbsp;&nbsp; [内联 inline](opt/0081_OPT_Compiler_Inline)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:Inline
+- 2026-11-30 18:08&nbsp;&nbsp; [Scalability](opt/0079_OPT_Method_Scalability)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:Scalability
+- 2026-11-30 18:08&nbsp;&nbsp; [PGO 配置文件引导优化](opt/0082_OPT_Compiler_PGO)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:PGO
+- 2026-11-30 18:08&nbsp;&nbsp; [Latency 与 Throughput](opt/0078_OPT_Method_LatencyThroughput)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:LatencyThroughput
 - 2026-11-30 14:37&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
 - 2026-11-30 11:39&nbsp;&nbsp; [U-Boot](linux/0472_Linux_Embedded_UBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:UBoot
 - 2026-11-30 11:39&nbsp;&nbsp; [Buildroot](linux/0471_Linux_Embedded_Buildroot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:Buildroot
@@ -1769,7 +1957,202 @@
 
 #### **Updated**
 
-- 2026-11-30 14:37&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
+- 2026-12-01 04:13&nbsp;&nbsp; [查看变量与内存](xwiki/0530_Programing_Debug_GDB_Inspect)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Inspect
+- 2026-12-01 04:13&nbsp;&nbsp; [多线程调试](xwiki/0531_Programing_Debug_GDB_Thread)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Thread
+- 2026-12-01 04:13&nbsp;&nbsp; [gdbserver 远程调试](xwiki/0533_Programing_Debug_GDB_Server)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Server
+- 2026-12-01 04:13&nbsp;&nbsp; [core dump 分析](xwiki/0532_Programing_Debug_GDB_Core)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Core
+- 2026-12-01 04:13&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
+- 2026-12-01 04:12&nbsp;&nbsp; [调试符号 -g 与 PDB](xwiki/0526_Programing_Debug_Symbols)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Symbols
+- 2026-12-01 04:12&nbsp;&nbsp; [日志调试](xwiki/0527_Programing_Debug_Logging)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Logging
+- 2026-12-01 04:12&nbsp;&nbsp; [断点与单步](xwiki/0525_Programing_Debug_Breakpoint)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Breakpoint
+- 2026-12-01 04:12&nbsp;&nbsp; [Scoop 与 Chocolatey](xwiki/0524_Programing_Package_Scoop)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:Scoop
+- 2026-12-01 04:12&nbsp;&nbsp; [GDB 断点](xwiki/0528_Programing_Debug_GDB_Breakpoint)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Breakpoint
+- 2026-12-01 04:12&nbsp;&nbsp; [GDB backtrace](xwiki/0529_Programing_Debug_GDB_Backtrace)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Backtrace
+- 2026-12-01 04:05&nbsp;&nbsp; [系统包管理 apt](xwiki/0520_Programing_Package_apt)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:apt
+- 2026-12-01 04:05&nbsp;&nbsp; [winget](xwiki/0523_Programing_Package_winget)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:winget
+- 2026-12-01 04:05&nbsp;&nbsp; [pnpm](xwiki/0522_Programing_Package_pnpm)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:pnpm
+- 2026-12-01 04:05&nbsp;&nbsp; [npm](xwiki/0521_Programing_Package_npm)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:npm
+- 2026-12-01 04:05&nbsp;&nbsp; [Conan](xwiki/0519_Programing_Package_Conan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:Conan
+- 2026-12-01 04:04&nbsp;&nbsp; [vcpkg](xwiki/0518_Programing_Package_vcpkg)&nbsp;&nbsp; :bookmark:Programing :bookmark:Package :bookmark:vcpkg
+- 2026-12-01 04:04&nbsp;&nbsp; [ccache 加速](xwiki/0517_Build_ccache)&nbsp;&nbsp; :bookmark:Build :bookmark:ccache
+- 2026-12-01 04:04&nbsp;&nbsp; [Meson](xwiki/0514_Build_Meson)&nbsp;&nbsp; :bookmark:Build :bookmark:Meson
+- 2026-12-01 04:04&nbsp;&nbsp; [MSBuild](xwiki/0516_Build_MSBuild)&nbsp;&nbsp; :bookmark:Build :bookmark:MSBuild
+- 2026-12-01 04:04&nbsp;&nbsp; [Bazel](xwiki/0515_Build_Bazel)&nbsp;&nbsp; :bookmark:Build :bookmark:Bazel
+- 2026-12-01 03:58&nbsp;&nbsp; [工具链文件](xwiki/0513_Build_Cmake_Toolchain)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Toolchain
+- 2026-12-01 03:58&nbsp;&nbsp; [target 与现代 CMake](xwiki/0509_Build_Cmake_Target)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Target
+- 2026-12-01 03:58&nbsp;&nbsp; [find_package 与 Config 文件](xwiki/0510_Build_Cmake_FindPackage)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:FindPackage
+- 2026-12-01 03:58&nbsp;&nbsp; [FetchContent](xwiki/0511_Build_Cmake_FetchContent)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:FetchContent
+- 2026-12-01 03:58&nbsp;&nbsp; [CMakePresets](xwiki/0512_Build_Cmake_Presets)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Presets
+- 2026-12-01 03:57&nbsp;&nbsp; [链接脚本](xwiki/0504_Programing_Compiler_LinkerScript)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:LinkerScript
+- 2026-12-01 03:57&nbsp;&nbsp; [自动变量 $@ $<](xwiki/0506_Build_Make_AutoVar)&nbsp;&nbsp; :bookmark:Build :bookmark:Make :bookmark:AutoVar
+- 2026-12-01 03:57&nbsp;&nbsp; [模式规则](xwiki/0507_Build_Make_Pattern)&nbsp;&nbsp; :bookmark:Build :bookmark:Make :bookmark:Pattern
+- 2026-12-01 03:57&nbsp;&nbsp; [Ninja](xwiki/0508_Build_Ninja)&nbsp;&nbsp; :bookmark:Build :bookmark:Ninja
+- 2026-12-01 03:57&nbsp;&nbsp; [Makefile 规则 目标 依赖](xwiki/0505_Build_Make_Rules)&nbsp;&nbsp; :bookmark:Build :bookmark:Make :bookmark:Rules
+- 2026-12-01 03:51&nbsp;&nbsp; [链接器 ld lld](xwiki/0503_Programing_Compiler_Linker)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:Linker
+- 2026-12-01 03:51&nbsp;&nbsp; [MinGW](xwiki/0502_Programing_Compiler_MinGW)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:MinGW
+- 2026-12-01 03:51&nbsp;&nbsp; [MSVC cl](xwiki/0501_Programing_Compiler_MSVC)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:MSVC
+- 2026-12-01 03:50&nbsp;&nbsp; [预处理 编译 汇编 链接](xwiki/0495_Programing_Compiler_Stages)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:Stages
+- 2026-12-01 03:50&nbsp;&nbsp; [警告选项 -Wall -Wextra](xwiki/0498_Programing_Compiler_GCC_Warnings)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:GCC :bookmark:Warnings
+- 2026-12-01 03:50&nbsp;&nbsp; [前端 优化器 后端](xwiki/0496_Programing_Compiler_Architecture)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:Architecture
+- 2026-12-01 03:50&nbsp;&nbsp; [优化选项 -O2 -march](xwiki/0499_Programing_Compiler_GCC_Optimize)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:GCC :bookmark:Optimize
+- 2026-12-01 03:50&nbsp;&nbsp; [交叉编译](xwiki/0497_Programing_Compiler_CrossCompile)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:CrossCompile
+- 2026-12-01 03:50&nbsp;&nbsp; [clangd 与 LSP](xwiki/0494_Tools_clangd)&nbsp;&nbsp; :bookmark:Tools :bookmark:clangd
+- 2026-12-01 03:50&nbsp;&nbsp; [Clang](xwiki/0500_Programing_Compiler_Clang)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:Clang
+- 2026-12-01 03:38&nbsp;&nbsp; [自托管 Runner](xwiki/0487_Tools_Github_actions_SelfHosted)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:SelfHosted
+- 2026-12-01 03:38&nbsp;&nbsp; [缓存依赖](xwiki/0485_Tools_Github_actions_Cache)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Cache
+- 2026-12-01 03:38&nbsp;&nbsp; [矩阵构建](xwiki/0484_Tools_Github_actions_Matrix)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Matrix
+- 2026-12-01 03:38&nbsp;&nbsp; [构建产物与发布](xwiki/0486_Tools_Github_actions_Artifacts)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Artifacts
+- 2026-12-01 03:38&nbsp;&nbsp; [Vim 配置与插件](xwiki/0491_Tools_Vim_Config)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vim :bookmark:Config
+- 2026-12-01 03:38&nbsp;&nbsp; [Vim 基础](xwiki/0490_Tools_Vim_Basic)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vim :bookmark:Basic
+- 2026-12-01 03:38&nbsp;&nbsp; [VS Code 扩展与设置同步](xwiki/0488_Tools_VSCode_Extensions)&nbsp;&nbsp; :bookmark:Tools :bookmark:VSCode :bookmark:Extensions
+- 2026-12-01 03:38&nbsp;&nbsp; [Remote SSH 与 Dev Containers](xwiki/0489_Tools_VSCode_Remote)&nbsp;&nbsp; :bookmark:Tools :bookmark:VSCode :bookmark:Remote
+- 2026-12-01 03:38&nbsp;&nbsp; [PyCharm](xwiki/0493_Tools_IDE_PyCharm)&nbsp;&nbsp; :bookmark:Tools :bookmark:IDE :bookmark:PyCharm
+- 2026-12-01 03:38&nbsp;&nbsp; [CLion](xwiki/0492_Tools_IDE_CLion)&nbsp;&nbsp; :bookmark:Tools :bookmark:IDE :bookmark:CLion
+- 2026-12-01 03:31&nbsp;&nbsp; [对象模型 blob tree commit](xwiki/0475_Tools_Git_Objects)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Objects
+- 2026-12-01 03:31&nbsp;&nbsp; [workflow 语法](xwiki/0483_Tools_Github_actions_Syntax)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:actions :bookmark:Syntax
+- 2026-12-01 03:31&nbsp;&nbsp; [sparse-checkout](xwiki/0474_Tools_Git_SparseCheckout)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:SparseCheckout
+- 2026-12-01 03:31&nbsp;&nbsp; [refs 与 HEAD](xwiki/0476_Tools_Git_Refs)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Refs
+- 2026-12-01 03:31&nbsp;&nbsp; [packfile](xwiki/0477_Tools_Git_packfile)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:packfile
+- 2026-12-01 03:31&nbsp;&nbsp; [gh CLI](xwiki/0478_Tools_Github_CLI)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:CLI
+- 2026-12-01 03:31&nbsp;&nbsp; [Releases](xwiki/0481_Tools_Github_Releases)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Releases
+- 2026-12-01 03:31&nbsp;&nbsp; [Issues 与 Projects](xwiki/0479_Tools_Github_Issues)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Issues
+- 2026-12-01 03:31&nbsp;&nbsp; [GitLab Runner](xwiki/0482_Tools_Gitlab_Runner)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gitlab :bookmark:Runner
+- 2026-12-01 03:31&nbsp;&nbsp; [Code Review](xwiki/0480_Tools_Github_CodeReview)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:CodeReview
+- 2026-12-01 03:25&nbsp;&nbsp; [提交信息规范 Conventional Commits](xwiki/0469_Tools_Git_ConventionalCommits)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ConventionalCommits
+- 2026-12-01 03:25&nbsp;&nbsp; [交互式 rebase 整理提交](xwiki/0466_Tools_Git_InteractiveRebase)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:InteractiveRebase
+- 2026-12-01 03:25&nbsp;&nbsp; [worktree](xwiki/0472_Tools_Git_worktree)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:worktree
+- 2026-12-01 03:25&nbsp;&nbsp; [hooks](xwiki/0470_Tools_Git_hooks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:hooks
+- 2026-12-01 03:25&nbsp;&nbsp; [bisect](xwiki/0471_Tools_Git_bisect)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:bisect
+- 2026-12-01 03:25&nbsp;&nbsp; [Trunk Based](xwiki/0468_Tools_Git_TrunkBased)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:TrunkBased
+- 2026-12-01 03:25&nbsp;&nbsp; [Git LFS](xwiki/0473_Tools_Git_LFS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:LFS
+- 2026-12-01 03:25&nbsp;&nbsp; [Git Flow](xwiki/0467_Tools_Git_Flow)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Flow
+- 2026-12-01 03:24&nbsp;&nbsp; [merge 与冲突解决](xwiki/0464_Tools_Git_merge)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:merge
+- 2026-12-01 03:24&nbsp;&nbsp; [cherry-pick](xwiki/0465_Tools_Git_CherryPick)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:CherryPick
+- 2026-12-01 03:20&nbsp;&nbsp; [restore 与 switch](xwiki/0462_Tools_Git_restore)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:restore
+- 2026-12-01 03:20&nbsp;&nbsp; [reflog 找回提交](xwiki/0463_Tools_Git_reflog)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:reflog
+- 2026-12-01 03:20&nbsp;&nbsp; [git revert](xwiki/0461_Tools_Git_revert)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:revert
+- 2026-12-01 03:20&nbsp;&nbsp; [git reset](xwiki/0460_Tools_Git_reset)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:reset
+- 2026-12-01 03:19&nbsp;&nbsp; [集中式与分布式](xwiki/0455_Tools_Git_Distributed)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Distributed
+- 2026-12-01 03:19&nbsp;&nbsp; [工作区 暂存区 仓库](xwiki/0456_Tools_Git_Areas)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Areas
+- 2026-12-01 03:19&nbsp;&nbsp; [init clone add commit](xwiki/0457_Tools_Git_Basic)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:Basic
+- 2026-12-01 03:19&nbsp;&nbsp; [git log](xwiki/0459_Tools_Git_log)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:log
+- 2026-12-01 03:19&nbsp;&nbsp; [.gitignore](xwiki/0458_Tools_Git_ignore)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ignore
+- 2026-12-01 00:12&nbsp;&nbsp; [[程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)](opt/0077_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
+- 2026-12-01 00:12&nbsp;&nbsp; [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
+- 2026-12-01 00:12&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
+- 2026-12-01 00:12&nbsp;&nbsp; [[C/C++ RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0335_Programing_CPP_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0335_Programing_CPP_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:RoadMap
+- 2026-12-01 00:12&nbsp;&nbsp; [Git RoadMap](xwiki/0454_Tools_Git_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RoadMap
+- 2026-11-30 23:14&nbsp;&nbsp; [[AI RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0855_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0855_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
+- 2026-11-30 18:52&nbsp;&nbsp; [负载均衡](opt/0160_PARA_Sync_LoadBalance)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LoadBalance
+- 2026-11-30 18:51&nbsp;&nbsp; [算子融合](opt/0183_AI_OperatorFusion)&nbsp;&nbsp; :bookmark:AI :bookmark:OperatorFusion
+- 2026-11-30 18:51&nbsp;&nbsp; [内存复用](opt/0184_AI_MemoryReuse)&nbsp;&nbsp; :bookmark:AI :bookmark:MemoryReuse
+- 2026-11-30 18:51&nbsp;&nbsp; [torch.compile](opt/0182_AI_TorchCompile)&nbsp;&nbsp; :bookmark:AI :bookmark:TorchCompile
+- 2026-11-30 18:51&nbsp;&nbsp; [PyTorch Profiler](opt/0181_AI_PyTorch_Profiler)&nbsp;&nbsp; :bookmark:AI :bookmark:PyTorch :bookmark:Profiler
+- 2026-11-30 18:51&nbsp;&nbsp; [OpenVINO 优化](opt/0185_AI_OpenVINO_Optimize)&nbsp;&nbsp; :bookmark:AI :bookmark:OpenVINO :bookmark:Optimize
+- 2026-11-30 18:49&nbsp;&nbsp; [ResNet](aiwiki/0051_ML_Tasks_Image_Classification_ResNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:ResNet
+- 2026-11-30 18:49&nbsp;&nbsp; [Nsight Compute](opt/0180_GPU_Nsight_Compute)&nbsp;&nbsp; :bookmark:GPU :bookmark:Nsight :bookmark:Compute
+- 2026-11-30 18:48&nbsp;&nbsp; [Work-Group 与 Sub-Group](opt/0171_PARA_SYCL_WorkGroup)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:WorkGroup
+- 2026-11-30 18:48&nbsp;&nbsp; [USM 与 Buffer](opt/0173_PARA_SYCL_Memory)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:Memory
+- 2026-11-30 18:48&nbsp;&nbsp; [Sub-Group 函数](opt/0175_PARA_SYCL_SubGroup)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:SubGroup
+- 2026-11-30 18:48&nbsp;&nbsp; [Queue 与 Event](opt/0174_PARA_SYCL_Queue)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:Queue
+- 2026-11-30 18:48&nbsp;&nbsp; [OpenMP target data 映射](opt/0176_PARA_OpenMP_OffloadData)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMP :bookmark:OffloadData
+- 2026-11-30 18:48&nbsp;&nbsp; [Nsight Systems](opt/0179_GPU_Nsight_Systems)&nbsp;&nbsp; :bookmark:GPU :bookmark:Nsight :bookmark:Systems
+- 2026-11-30 18:48&nbsp;&nbsp; [CUDA Stream 与异步](opt/0178_GPU_CUDA_Stream)&nbsp;&nbsp; :bookmark:GPU :bookmark:CUDA :bookmark:Stream
+- 2026-11-30 18:48&nbsp;&nbsp; [CUDA Shared Memory](opt/0177_GPU_CUDA_SharedMemory)&nbsp;&nbsp; :bookmark:GPU :bookmark:CUDA :bookmark:SharedMemory
+- 2026-11-30 18:48&nbsp;&nbsp; [Barrier](opt/0172_PARA_SYCL_Barrier)&nbsp;&nbsp; :bookmark:PARA :bookmark:SYCL :bookmark:Barrier
+- 2026-11-30 18:44&nbsp;&nbsp; [oneCCL](opt/0170_LIB_OneAPI_oneCCL)&nbsp;&nbsp; :bookmark:LIB :bookmark:OneAPI :bookmark:oneCCL
+- 2026-11-30 18:43&nbsp;&nbsp; [xsimd](opt/0169_LIB_xsimd)&nbsp;&nbsp; :bookmark:LIB :bookmark:xsimd
+- 2026-11-30 18:43&nbsp;&nbsp; [std::simd](opt/0168_LIB_stdsimd)&nbsp;&nbsp; :bookmark:LIB :bookmark:stdsimd
+- 2026-11-30 18:43&nbsp;&nbsp; [oneTBB](opt/0166_LIB_OneAPI_oneTBB)&nbsp;&nbsp; :bookmark:LIB :bookmark:OneAPI :bookmark:oneTBB
+- 2026-11-30 18:43&nbsp;&nbsp; [OpenCV 优化](opt/0165_LIB_OpenCV)&nbsp;&nbsp; :bookmark:LIB :bookmark:OpenCV
+- 2026-11-30 18:43&nbsp;&nbsp; [OpenBLAS](opt/0163_LIB_OpenBLAS)&nbsp;&nbsp; :bookmark:LIB :bookmark:OpenBLAS
+- 2026-11-30 18:43&nbsp;&nbsp; [Eigen](opt/0164_LIB_Eigen)&nbsp;&nbsp; :bookmark:LIB :bookmark:Eigen
+- 2026-11-30 18:43&nbsp;&nbsp; [C++17 并行 STL](opt/0167_LIB_ParallelSTL)&nbsp;&nbsp; :bookmark:LIB :bookmark:ParallelSTL
+- 2026-11-30 18:40&nbsp;&nbsp; [点对点通信](opt/0161_PARA_OpenMPI_PointToPoint)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMPI :bookmark:PointToPoint
+- 2026-11-30 18:40&nbsp;&nbsp; [无锁数据结构](opt/0159_PARA_Sync_LockFree)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LockFree
+- 2026-11-30 18:40&nbsp;&nbsp; [MPI + OpenMP 混合](opt/0162_PARA_OpenMPI_Hybrid)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMPI :bookmark:Hybrid
+- 2026-11-30 18:39&nbsp;&nbsp; [锁竞争](opt/0158_PARA_Sync_LockContention)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LockContention
+- 2026-11-30 18:39&nbsp;&nbsp; [并发容器](opt/0156_PARA_TBB_Containers)&nbsp;&nbsp; :bookmark:PARA :bookmark:TBB :bookmark:Containers
+- 2026-11-30 18:39&nbsp;&nbsp; [嵌套并行](opt/0153_PARA_OpenMP_Nested)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMP :bookmark:Nested
+- 2026-11-30 18:39&nbsp;&nbsp; [parallel_for 与 parallel_reduce](opt/0154_PARA_TBB_ParallelFor)&nbsp;&nbsp; :bookmark:PARA :bookmark:TBB :bookmark:ParallelFor
+- 2026-11-30 18:39&nbsp;&nbsp; [Work Stealing](opt/0157_PARA_TBB_WorkStealing)&nbsp;&nbsp; :bookmark:PARA :bookmark:TBB :bookmark:WorkStealing
+- 2026-11-30 18:39&nbsp;&nbsp; [Flow Graph](opt/0155_PARA_TBB_FlowGraph)&nbsp;&nbsp; :bookmark:PARA :bookmark:TBB :bookmark:FlowGraph
+- 2026-11-30 18:34&nbsp;&nbsp; [超额订阅 Oversubscription](opt/0151_PARA_Thread_Oversubscription)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:Oversubscription
+- 2026-11-30 18:34&nbsp;&nbsp; [线程池](opt/0150_PARA_Thread_ThreadPool)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:ThreadPool
+- 2026-11-30 18:34&nbsp;&nbsp; [强扩展与弱扩展](opt/0142_PARA_Theory_Scaling)&nbsp;&nbsp; :bookmark:PARA :bookmark:Theory :bookmark:Scaling
+- 2026-11-30 18:34&nbsp;&nbsp; [std::thread](opt/0148_PARA_Thread_StdThread)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:StdThread
+- 2026-11-30 18:34&nbsp;&nbsp; [schedule 调度策略](opt/0152_PARA_OpenMP_Schedule)&nbsp;&nbsp; :bookmark:PARA :bookmark:OpenMP :bookmark:Schedule
+- 2026-11-30 18:34&nbsp;&nbsp; [pthread](opt/0149_PARA_Thread_Pthread)&nbsp;&nbsp; :bookmark:PARA :bookmark:Thread :bookmark:Pthread
+- 2026-11-30 18:34&nbsp;&nbsp; [Scan](opt/0145_PARA_Patterns_Scan)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:Scan
+- 2026-11-30 18:34&nbsp;&nbsp; [SPMD 与 SIMD](opt/0141_PARA_Theory_SPMD)&nbsp;&nbsp; :bookmark:PARA :bookmark:Theory :bookmark:SPMD
+- 2026-11-30 18:34&nbsp;&nbsp; [Reduction](opt/0144_PARA_Patterns_Reduction)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:Reduction
+- 2026-11-30 18:34&nbsp;&nbsp; [Pipeline](opt/0146_PARA_Patterns_Pipeline)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:Pipeline
+- 2026-11-30 18:34&nbsp;&nbsp; [Map](opt/0143_PARA_Patterns_Map)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:Map
+- 2026-11-30 18:34&nbsp;&nbsp; [Fork-Join](opt/0147_PARA_Patterns_ForkJoin)&nbsp;&nbsp; :bookmark:PARA :bookmark:Patterns :bookmark:ForkJoin
+- 2026-11-30 18:33&nbsp;&nbsp; [任务并行与数据并行](opt/0140_PARA_Theory_TaskDataParallel)&nbsp;&nbsp; :bookmark:PARA :bookmark:Theory :bookmark:TaskDataParallel
+- 2026-11-30 18:29&nbsp;&nbsp; [Stencil 优化](opt/0139_OPT_Case_Stencil)&nbsp;&nbsp; :bookmark:OPT :bookmark:Case :bookmark:Stencil
+- 2026-11-30 18:28&nbsp;&nbsp; [掩码与尾部处理](opt/0135_PARA_SIMD_Mask)&nbsp;&nbsp; :bookmark:PARA :bookmark:SIMD :bookmark:Mask
+- 2026-11-30 18:28&nbsp;&nbsp; [指针别名与 restrict](opt/0132_Loop_Vectorization_Restrict)&nbsp;&nbsp; :bookmark:Loop :bookmark:Vectorization :bookmark:Restrict
+- 2026-11-30 18:28&nbsp;&nbsp; [快速数学 -ffast-math](opt/0136_OPT_Math_FastMath)&nbsp;&nbsp; :bookmark:OPT :bookmark:Math :bookmark:FastMath
+- 2026-11-30 18:28&nbsp;&nbsp; [向量化报告 -fopt-info-vec](opt/0131_Loop_Vectorization_Report)&nbsp;&nbsp; :bookmark:Loop :bookmark:Vectorization :bookmark:Report
+- 2026-11-30 18:28&nbsp;&nbsp; [卷积优化](opt/0138_OPT_Case_Convolution)&nbsp;&nbsp; :bookmark:OPT :bookmark:Case :bookmark:Convolution
+- 2026-11-30 18:28&nbsp;&nbsp; [减少除法与超越函数](opt/0137_OPT_Math_DivisionTranscendental)&nbsp;&nbsp; :bookmark:OPT :bookmark:Math :bookmark:DivisionTranscendental
+- 2026-11-30 18:28&nbsp;&nbsp; [Gather 与 Scatter](opt/0134_PARA_SIMD_GatherScatter)&nbsp;&nbsp; :bookmark:PARA :bookmark:SIMD :bookmark:GatherScatter
+- 2026-11-30 18:28&nbsp;&nbsp; [AVX-512 实战](opt/0133_PARA_SIMD_AVX512)&nbsp;&nbsp; :bookmark:PARA :bookmark:SIMD :bookmark:AVX512
+- 2026-11-30 18:24&nbsp;&nbsp; [Strength Reduction](opt/0130_Loop_StrengthReduction)&nbsp;&nbsp; :bookmark:Loop :bookmark:StrengthReduction
+- 2026-11-30 18:24&nbsp;&nbsp; [Software Pipelining](opt/0129_Loop_SoftwarePipelining)&nbsp;&nbsp; :bookmark:Loop :bookmark:SoftwarePipelining
+- 2026-11-30 18:24&nbsp;&nbsp; [Loop Tiling](opt/0125_Loop_Tiling)&nbsp;&nbsp; :bookmark:Loop :bookmark:Tiling
+- 2026-11-30 18:24&nbsp;&nbsp; [Loop Peeling](opt/0128_Loop_Peeling)&nbsp;&nbsp; :bookmark:Loop :bookmark:Peeling
+- 2026-11-30 18:24&nbsp;&nbsp; [Loop Invariant Code Motion](opt/0127_Loop_InvariantMotion)&nbsp;&nbsp; :bookmark:Loop :bookmark:InvariantMotion
+- 2026-11-30 18:24&nbsp;&nbsp; [Loop Fission](opt/0126_Loop_Fission)&nbsp;&nbsp; :bookmark:Loop :bookmark:Fission
+- 2026-11-30 18:23&nbsp;&nbsp; [Loop Unrolling](opt/0123_Loop_Unrolling)&nbsp;&nbsp; :bookmark:Loop :bookmark:Unrolling
+- 2026-11-30 18:23&nbsp;&nbsp; [Loop Interchange](opt/0124_Loop_Interchange)&nbsp;&nbsp; :bookmark:Loop :bookmark:Interchange
+- 2026-11-30 18:21&nbsp;&nbsp; [查表替代分支](opt/0122_OPT_Branch_LookupTable)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:LookupTable
+- 2026-11-30 18:21&nbsp;&nbsp; [likely 与 unlikely](opt/0121_OPT_Branch_LikelyUnlikely)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:LikelyUnlikely
+- 2026-11-30 18:21&nbsp;&nbsp; [Branchless 写法](opt/0120_OPT_Branch_Branchless)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:Branchless
+- 2026-11-30 18:20&nbsp;&nbsp; [避免热循环内分配](opt/0118_Mem_Allocator_HotLoop)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator :bookmark:HotLoop
+- 2026-11-30 18:20&nbsp;&nbsp; [紧凑数据类型](opt/0113_Mem_Layout_CompactTypes)&nbsp;&nbsp; :bookmark:Mem :bookmark:Layout :bookmark:CompactTypes
+- 2026-11-30 18:20&nbsp;&nbsp; [分支预测失败代价](opt/0119_OPT_Branch_Misprediction)&nbsp;&nbsp; :bookmark:OPT :bookmark:Branch :bookmark:Misprediction
+- 2026-11-30 18:20&nbsp;&nbsp; [冷热数据分离](opt/0112_Mem_Layout_HotCold)&nbsp;&nbsp; :bookmark:Mem :bookmark:Layout :bookmark:HotCold
+- 2026-11-30 18:20&nbsp;&nbsp; [内存池](opt/0116_Mem_Allocator_Pool)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator :bookmark:Pool
+- 2026-11-30 18:20&nbsp;&nbsp; [std::pmr](opt/0117_Mem_Allocator_PMR)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator :bookmark:PMR
+- 2026-11-30 18:20&nbsp;&nbsp; [jemalloc 与 tcmalloc](opt/0115_Mem_Allocator_JemallocTcmalloc)&nbsp;&nbsp; :bookmark:Mem :bookmark:Allocator :bookmark:JemallocTcmalloc
+- 2026-11-30 18:20&nbsp;&nbsp; [Non-temporal Store](opt/0114_Mem_NonTemporal)&nbsp;&nbsp; :bookmark:Mem :bookmark:NonTemporal
+- 2026-11-30 18:20&nbsp;&nbsp; [AoS 与 SoA](opt/0111_Mem_Layout_AoSSoA)&nbsp;&nbsp; :bookmark:Mem :bookmark:Layout :bookmark:AoSSoA
+- 2026-11-30 18:16&nbsp;&nbsp; [Mem Locality](opt/0110_Mem_Locality)&nbsp;&nbsp; :bookmark:Mem :bookmark:Locality
+- 2026-11-30 18:16&nbsp;&nbsp; [Advisor Vectorization 分析](opt/0108_Tools_Advisor_Vectorization)&nbsp;&nbsp; :bookmark:Tools :bookmark:Advisor :bookmark:Vectorization
+- 2026-11-30 18:16&nbsp;&nbsp; [Advisor Roofline 分析](opt/0107_Tools_Advisor_Roofline)&nbsp;&nbsp; :bookmark:Tools :bookmark:Advisor :bookmark:Roofline
+- 2026-11-30 18:16&nbsp;&nbsp; [Advisor Offload Modeling](opt/0109_Tools_Advisor_Offload)&nbsp;&nbsp; :bookmark:Tools :bookmark:Advisor :bookmark:Offload
+- 2026-11-30 18:15&nbsp;&nbsp; [符号与源码关联](opt/0105_Tools_Vtune_Source)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vtune :bookmark:Source
+- 2026-11-30 18:15&nbsp;&nbsp; [火焰图](opt/0099_Tools_Linux_FlameGraph)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:FlameGraph
+- 2026-11-30 18:15&nbsp;&nbsp; [vmstat mpstat pidstat](opt/0097_Tools_Linux_Vmstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:Vmstat
+- 2026-11-30 18:15&nbsp;&nbsp; [valgrind cachegrind](opt/0102_Tools_Valgrind)&nbsp;&nbsp; :bookmark:Tools :bookmark:Valgrind
+- 2026-11-30 18:15&nbsp;&nbsp; [toplev 与 perf stat --topdown](opt/0104_OPT_TMA_Toplev)&nbsp;&nbsp; :bookmark:OPT :bookmark:TMA :bookmark:Toplev
+- 2026-11-30 18:15&nbsp;&nbsp; [top 与 htop](opt/0096_Tools_Linux_Top)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:Top
+- 2026-11-30 18:15&nbsp;&nbsp; [strace](opt/0098_Tools_Linux_Strace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:Strace
+- 2026-11-30 18:15&nbsp;&nbsp; [off-CPU 分析](opt/0100_Tools_Linux_OffCPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:OffCPU
+- 2026-11-30 18:15&nbsp;&nbsp; [gprof](opt/0101_Tools_Gprof)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gprof
+- 2026-11-30 18:15&nbsp;&nbsp; [eBPF 与 bpftrace](opt/0103_Tools_Linux_eBPF)&nbsp;&nbsp; :bookmark:Tools :bookmark:Linux :bookmark:eBPF
+- 2026-11-30 18:15&nbsp;&nbsp; [VTune 结果对比 Compare](opt/0106_Tools_Vtune_Compare)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vtune :bookmark:Compare
+- 2026-11-30 18:09&nbsp;&nbsp; [采样与追踪的区别](opt/0087_OPT_Method_SamplingTracing)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:SamplingTracing
+- 2026-11-30 18:09&nbsp;&nbsp; [自顶向下排查](opt/0085_OPT_Method_TopDown)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:TopDown
+- 2026-11-30 18:09&nbsp;&nbsp; [方差与统计显著性](opt/0093_OPT_Bench_Statistics)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:Statistics
+- 2026-11-30 18:09&nbsp;&nbsp; [基线 Baseline 与先正确再优化](opt/0084_OPT_Method_Baseline)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:Baseline
+- 2026-11-30 18:09&nbsp;&nbsp; [Work 与 Span](opt/0089_OPT_Model_WorkSpan)&nbsp;&nbsp; :bookmark:OPT :bookmark:Model :bookmark:WorkSpan
+- 2026-11-30 18:09&nbsp;&nbsp; [USE 方法](opt/0086_OPT_Method_USE)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:USE
+- 2026-11-30 18:09&nbsp;&nbsp; [Microbenchmark 陷阱](opt/0095_OPT_Bench_Pitfalls)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:Pitfalls
+- 2026-11-30 18:09&nbsp;&nbsp; [Little's Law](opt/0088_OPT_Model_LittleLaw)&nbsp;&nbsp; :bookmark:OPT :bookmark:Model :bookmark:LittleLaw
+- 2026-11-30 18:09&nbsp;&nbsp; [LTO 链接时优化](opt/0083_OPT_Compiler_LTO)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:LTO
+- 2026-11-30 18:09&nbsp;&nbsp; [I/O 与同步等待](opt/0092_OPT_TMA_IOWait)&nbsp;&nbsp; :bookmark:OPT :bookmark:TMA :bookmark:IOWait
+- 2026-11-30 18:09&nbsp;&nbsp; [Google Benchmark](opt/0094_OPT_Bench_GoogleBenchmark)&nbsp;&nbsp; :bookmark:OPT :bookmark:Bench :bookmark:GoogleBenchmark
+- 2026-11-30 18:09&nbsp;&nbsp; [Front-End Bound](opt/0090_OPT_TMA_FrontEnd)&nbsp;&nbsp; :bookmark:OPT :bookmark:TMA :bookmark:FrontEnd
+- 2026-11-30 18:09&nbsp;&nbsp; [Bad Speculation](opt/0091_OPT_TMA_BadSpeculation)&nbsp;&nbsp; :bookmark:OPT :bookmark:TMA :bookmark:BadSpeculation
+- 2026-11-30 18:08&nbsp;&nbsp; [编译优化选项 -O 与 -march](opt/0080_OPT_Compiler_Flags)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:Flags
+- 2026-11-30 18:08&nbsp;&nbsp; [内联 inline](opt/0081_OPT_Compiler_Inline)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:Inline
+- 2026-11-30 18:08&nbsp;&nbsp; [Scalability](opt/0079_OPT_Method_Scalability)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:Scalability
+- 2026-11-30 18:08&nbsp;&nbsp; [PGO 配置文件引导优化](opt/0082_OPT_Compiler_PGO)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:PGO
+- 2026-11-30 18:08&nbsp;&nbsp; [Latency 与 Throughput](opt/0078_OPT_Method_LatencyThroughput)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:LatencyThroughput
+- 2026-11-30 17:57&nbsp;&nbsp; [GCC](xwiki/0159_Programing_Compiler_GCC)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:GCC
 - 2026-11-30 12:48&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](linux/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 11:39&nbsp;&nbsp; [U-Boot](linux/0472_Linux_Embedded_UBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:UBoot
 - 2026-11-30 11:39&nbsp;&nbsp; [Buildroot](linux/0471_Linux_Embedded_Buildroot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:Buildroot
@@ -2021,7 +2404,6 @@
 - 2026-11-30 00:18&nbsp;&nbsp; [du df](linux/0226_Tools_File_DiskUsage)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:DiskUsage
 - 2026-11-30 00:18&nbsp;&nbsp; [diff 与 patch](linux/0231_Tools_Text_diff)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:diff
 - 2026-11-30 00:18&nbsp;&nbsp; [cut paste join](linux/0228_Tools_Text_Columns)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Columns
-- 2026-11-30 00:18&nbsp;&nbsp; [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-11-30 00:17&nbsp;&nbsp; [cp mv rm mkdir](linux/0222_Tools_File_CopyMove)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:CopyMove
 - 2026-11-30 00:17&nbsp;&nbsp; [cat less head tail](linux/0223_Tools_File_View)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:View
 - 2026-11-30 00:13&nbsp;&nbsp; [错误处理](linux/0219_Tools_Shell_Script_ErrorHandling)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:ErrorHandling
@@ -2045,11 +2427,8 @@
 - 2026-11-30 00:08&nbsp;&nbsp; [特殊权限](linux/0203_Linux_Permission_Special)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:Special
 - 2026-11-30 00:08&nbsp;&nbsp; [帮助系统](linux/0201_Tools_Shell_Help)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Help
 - 2026-11-30 00:08&nbsp;&nbsp; [sudo](linux/0204_Tools_OS_sudo)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:sudo
-- 2026-11-30 00:06&nbsp;&nbsp; [[程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)](opt/0077_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-30 00:06&nbsp;&nbsp; [[数据结构与算法 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0336_Programing_DS_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0336_Programing_DS_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DS :bookmark:RoadMap
 - 2026-11-30 00:06&nbsp;&nbsp; [[数据处理 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0338_Pandas_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0338_Pandas_RoadMap)&nbsp;&nbsp; :bookmark:Pandas :bookmark:RoadMap
-- 2026-11-30 00:06&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
-- 2026-11-30 00:06&nbsp;&nbsp; [[C/C++ RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0335_Programing_CPP_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0335_Programing_CPP_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:RoadMap
 - 2026-11-30 00:05&nbsp;&nbsp; [[Shell RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0334_Programing_Shell_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0334_Programing_Shell_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:Shell :bookmark:RoadMap
 - 2026-11-30 00:05&nbsp;&nbsp; [[Python RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0333_Programing_Python_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0333_Programing_Python_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:RoadMap
 - 2026-11-30 00:04&nbsp;&nbsp; [路径](linux/0200_Linux_Path)&nbsp;&nbsp; :bookmark:Linux :bookmark:Path
@@ -2070,7 +2449,6 @@
 - 2026-11-29 23:50&nbsp;&nbsp; [systemctl](linux/0186_Tools_OS_systemctl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:systemctl
 - 2026-11-29 23:50&nbsp;&nbsp; [ssh 密钥](linux/0188_Tools_Remote_ssh_Key)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Key
 - 2026-11-29 23:50&nbsp;&nbsp; [ip](linux/0190_Tools_Networks_ip)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ip
-- 2026-11-29 23:45&nbsp;&nbsp; [[AI RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0855_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0855_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-29 23:43&nbsp;&nbsp; [硬件](xwiki/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
 - 2026-11-29 23:41&nbsp;&nbsp; [板级互连](xwiki/0444_Hardware_Board_Interconnect)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:Interconnect
 - 2026-11-29 23:41&nbsp;&nbsp; [intel-telemetry-tool](xwiki/0171_Hardware_GPU_iGPU_Tools_telemetry)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools :bookmark:telemetry
@@ -2558,7 +2936,6 @@
 - 2026-11-26 09:26&nbsp;&nbsp; [Xception](aiwiki/0050_ML_Tasks_Image_Classification_Xception)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:Xception
 - 2026-11-26 09:26&nbsp;&nbsp; [VGGNet](aiwiki/0146_ML_Tasks_Image_Classification_VGGNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:VGGNet
 - 2026-11-26 09:26&nbsp;&nbsp; [Resize](aiwiki/0347_Media_Image_Resize)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Resize
-- 2026-11-26 09:26&nbsp;&nbsp; [ResNet](aiwiki/0051_ML_Tasks_Image_Classification_ResNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:ResNet
 - 2026-11-26 09:26&nbsp;&nbsp; [RCNN](aiwiki/0057_ML_Tasks_Image_Detection_RCNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:RCNN
 - 2026-11-26 09:26&nbsp;&nbsp; [Perspective Transformation - 透视变换](aiwiki/0345_Media_Image_PT)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:PT
 - 2026-11-26 09:26&nbsp;&nbsp; [MobileNet](aiwiki/0045_ML_Tasks_Image_Classification_MobileNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:MobileNet
@@ -3420,7 +3797,6 @@
 - 2021-08-05 14:17&nbsp;&nbsp; [Vector](xwiki/0080_Programing_CPP_Vector)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:Vector
 - 2021-07-30 14:51&nbsp;&nbsp; [3D 图像](aiwiki/0039_Media_Image_3DImage)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:3DImage
 - 2021-07-29 13:33&nbsp;&nbsp; [ICX Intel Compiler](xwiki/0013_Programing_Compiler_ICX)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:ICX
-- 2021-07-21 13:45&nbsp;&nbsp; [GCC](xwiki/0159_Programing_Compiler_GCC)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:GCC
 - 2021-05-19 10:16&nbsp;&nbsp; [Build PCL with Windows](aiwiki/0078_3D_Tools_PCL_Install_Windows)&nbsp;&nbsp; :bookmark:3D :bookmark:Tools :bookmark:PCL :bookmark:Install :bookmark:Windows
 - 2021-05-11 15:29&nbsp;&nbsp; [PPF](aiwiki/0083_3D_Tools_PCL_PPF)&nbsp;&nbsp; :bookmark:3D :bookmark:Tools :bookmark:PCL :bookmark:PPF
 - 2021-05-10 14:55&nbsp;&nbsp; [3D](aiwiki/0076_3D)&nbsp;&nbsp; :bookmark:3D
@@ -3535,4 +3911,4 @@
 - 2018-07-27 14:10&nbsp;&nbsp; [Open Source License](xwiki/0147_X_OpenSourceLicense)&nbsp;&nbsp; :bookmark:X :bookmark:OpenSourceLicense
 
 <!-- tabs:end -->
-> `@2026.11.30 15:18:46`
+> `@2026.12.01 04:59:13`
