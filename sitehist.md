@@ -2,6 +2,108 @@
 
 #### **Created**
 
+- 2026-11-30 14:37&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
+- 2026-11-30 11:39&nbsp;&nbsp; [U-Boot](linux/0472_Linux_Embedded_UBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:UBoot
+- 2026-11-30 11:39&nbsp;&nbsp; [Buildroot](linux/0471_Linux_Embedded_Buildroot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:Buildroot
+- 2026-11-30 11:39&nbsp;&nbsp; [BSP](linux/0473_Linux_Embedded_BSP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:BSP
+- 2026-11-30 11:38&nbsp;&nbsp; [邮件列表与 send-email](linux/0468_Driver_Dev_Mailing)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Mailing
+- 2026-11-30 11:38&nbsp;&nbsp; [代码风格 checkpatch](linux/0466_Driver_Dev_CodeStyle)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:CodeStyle
+- 2026-11-30 11:38&nbsp;&nbsp; [kselftest](linux/0469_Driver_Dev_kselftest)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:kselftest
+- 2026-11-30 11:38&nbsp;&nbsp; [kgdb](linux/0463_Driver_Debug_kgdb)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:kgdb
+- 2026-11-30 11:38&nbsp;&nbsp; [git 与补丁](linux/0467_Driver_Dev_Patch)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Patch
+- 2026-11-30 11:38&nbsp;&nbsp; [Rust for Linux](linux/0470_Driver_Dev_Rust)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Rust
+- 2026-11-30 11:38&nbsp;&nbsp; [QEMU 调试内核](linux/0464_Driver_Debug_QEMU)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:QEMU
+- 2026-11-30 11:38&nbsp;&nbsp; [KASAN 与 lockdep](linux/0465_Driver_Debug_KASAN)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:KASAN
+- 2026-11-30 11:31&nbsp;&nbsp; [printk 与 dmesg](linux/0459_Driver_Debug_printk)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:printk
+- 2026-11-30 11:31&nbsp;&nbsp; [oops 与 panic 分析](linux/0462_Driver_Debug_Oops)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:Oops
+- 2026-11-30 11:31&nbsp;&nbsp; [kprobe 与 ftrace](linux/0461_Driver_Debug_kprobe)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:kprobe
+- 2026-11-30 11:31&nbsp;&nbsp; [dynamic debug](linux/0460_Driver_Debug_DynamicDebug)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:DynamicDebug
+- 2026-11-30 11:27&nbsp;&nbsp; [计算加速器框架](linux/0458_Driver_GPU_Accel)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:Accel
+- 2026-11-30 11:27&nbsp;&nbsp; [framebuffer](linux/0455_Driver_Media_Framebuffer)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:Framebuffer
+- 2026-11-30 11:27&nbsp;&nbsp; [V4L2 相机驱动](linux/0451_Driver_Media_Camera)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:Camera
+- 2026-11-30 11:27&nbsp;&nbsp; [Intel Media Driver 与 VA-API](linux/0457_Driver_GPU_VAAPI)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:VAAPI
+- 2026-11-30 11:27&nbsp;&nbsp; [Intel GPU i915 与 xe](linux/0456_Driver_GPU_Intel)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:Intel
+- 2026-11-30 11:27&nbsp;&nbsp; [ISP 驱动](linux/0452_Driver_Media_ISP)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:ISP
+- 2026-11-30 11:27&nbsp;&nbsp; [DRM 与 KMS](linux/0453_Driver_Media_DRM)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:DRM
+- 2026-11-30 11:27&nbsp;&nbsp; [ALSA 音频](linux/0454_Driver_Media_ALSA)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:ALSA
+- 2026-11-30 11:22&nbsp;&nbsp; [电源管理](linux/0448_Driver_Hardware_PowerManagement)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:PowerManagement
+- 2026-11-30 11:22&nbsp;&nbsp; [固件加载](linux/0449_Driver_Hardware_Firmware)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:Firmware
+- 2026-11-30 11:22&nbsp;&nbsp; [V4L2 框架](linux/0450_Driver_Media_V4L2)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:V4L2
+- 2026-11-30 11:21&nbsp;&nbsp; [USB 驱动](linux/0447_Driver_Hardware_USB)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:USB
+- 2026-11-30 11:21&nbsp;&nbsp; [SPI](linux/0444_Driver_Hardware_SPI)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:SPI
+- 2026-11-30 11:21&nbsp;&nbsp; [PCIe](linux/0446_Driver_Hardware_PCIe)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:PCIe
+- 2026-11-30 11:21&nbsp;&nbsp; [I2C](linux/0443_Driver_Hardware_I2C)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:I2C
+- 2026-11-30 11:21&nbsp;&nbsp; [GPIO](linux/0445_Driver_Hardware_GPIO)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:GPIO
+- 2026-11-30 11:16&nbsp;&nbsp; [设备树](linux/0439_Driver_Model_DeviceTree)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:DeviceTree
+- 2026-11-30 11:16&nbsp;&nbsp; [总线 设备 驱动](linux/0436_Driver_Model_Bus)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:Bus
+- 2026-11-30 11:16&nbsp;&nbsp; [中断处理](linux/0441_Driver_Hardware_IRQ)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:IRQ
+- 2026-11-30 11:16&nbsp;&nbsp; [udev 规则](linux/0438_Driver_Model_udev)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:udev
+- 2026-11-30 11:16&nbsp;&nbsp; [poll 与 select](linux/0433_Driver_Char_poll)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:poll
+- 2026-11-30 11:16&nbsp;&nbsp; [platform 驱动](linux/0437_Driver_Model_Platform)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:Platform
+- 2026-11-30 11:16&nbsp;&nbsp; [mmap 驱动](linux/0434_Driver_Char_mmap)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:mmap
+- 2026-11-30 11:16&nbsp;&nbsp; [kobject 与 sysfs](linux/0435_Driver_Model_kobject)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:kobject
+- 2026-11-30 11:16&nbsp;&nbsp; [DMA](linux/0442_Driver_Hardware_DMA)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:DMA
+- 2026-11-30 11:16&nbsp;&nbsp; [ACPI](linux/0440_Driver_Model_ACPI)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:ACPI
+- 2026-11-30 11:10&nbsp;&nbsp; [用户态驱动](linux/0423_Driver_Userspace)&nbsp;&nbsp; :bookmark:Driver :bookmark:Userspace
+- 2026-11-30 11:10&nbsp;&nbsp; [模块参数](linux/0426_Driver_Module_Param)&nbsp;&nbsp; :bookmark:Driver :bookmark:Module :bookmark:Param
+- 2026-11-30 11:10&nbsp;&nbsp; [模块依赖与导出符号](linux/0427_Driver_Module_Symbol)&nbsp;&nbsp; :bookmark:Driver :bookmark:Module :bookmark:Symbol
+- 2026-11-30 11:10&nbsp;&nbsp; [最小内核模块](linux/0424_Driver_Module_Hello)&nbsp;&nbsp; :bookmark:Driver :bookmark:Module :bookmark:Hello
+- 2026-11-30 11:10&nbsp;&nbsp; [ioctl](linux/0431_Driver_Char_ioctl)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:ioctl
+- 2026-11-30 11:10&nbsp;&nbsp; [insmod rmmod modprobe](linux/0425_Driver_Module_Tools)&nbsp;&nbsp; :bookmark:Driver :bookmark:Module :bookmark:Tools
+- 2026-11-30 11:10&nbsp;&nbsp; [file_operations](linux/0429_Driver_Char_FileOperations)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:FileOperations
+- 2026-11-30 11:10&nbsp;&nbsp; [copy_to_user 与 copy_from_user](linux/0432_Driver_Char_CopyUser)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:CopyUser
+- 2026-11-30 11:10&nbsp;&nbsp; [cdev 与设备号](linux/0430_Driver_Char_cdev)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:cdev
+- 2026-11-30 11:10&nbsp;&nbsp; [DKMS](linux/0428_Driver_Module_DKMS)&nbsp;&nbsp; :bookmark:Driver :bookmark:Module :bookmark:DKMS
+- 2026-11-30 10:49&nbsp;&nbsp; [字符设备 块设备 网络设备](linux/0422_Driver_Types)&nbsp;&nbsp; :bookmark:Driver :bookmark:Types
+- 2026-11-30 10:49&nbsp;&nbsp; [内核加固](linux/0417_Linux_Kernel_Security_Hardening)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Security :bookmark:Hardening
+- 2026-11-30 10:49&nbsp;&nbsp; [tracepoint](linux/0418_Linux_Kernel_Trace_Tracepoint)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:Tracepoint
+- 2026-11-30 10:49&nbsp;&nbsp; [perf events](linux/0420_Linux_Kernel_Trace_PerfEvents)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:PerfEvents
+- 2026-11-30 10:49&nbsp;&nbsp; [ftrace 原理](linux/0419_Linux_Kernel_Trace_ftrace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:ftrace
+- 2026-11-30 10:49&nbsp;&nbsp; [eBPF 原理](linux/0421_Linux_Kernel_Trace_eBPF)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:eBPF
+- 2026-11-30 10:49&nbsp;&nbsp; [SELinux 与 AppArmor 原理](linux/0416_Linux_Kernel_Security_MAC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Security :bookmark:MAC
+- 2026-11-30 10:49&nbsp;&nbsp; [LSM](linux/0415_Linux_Kernel_Security_LSM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Security :bookmark:LSM
+- 2026-11-30 10:48&nbsp;&nbsp; [chroot 与 pivot_root](linux/0414_Linux_Kernel_Container_chroot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:chroot
+- 2026-11-30 10:48&nbsp;&nbsp; [capabilities](linux/0413_Linux_Kernel_Container_Capabilities)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:Capabilities
+- 2026-11-30 10:41&nbsp;&nbsp; [自旋锁与互斥锁](linux/0407_Linux_Kernel_Sync_Lock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:Lock
+- 2026-11-30 10:41&nbsp;&nbsp; [死锁与 lockdep](linux/0410_Linux_Kernel_Sync_Lockdep)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:Lockdep
+- 2026-11-30 10:41&nbsp;&nbsp; [原子操作与内存屏障](linux/0409_Linux_Kernel_Sync_Atomic)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:Atomic
+- 2026-11-30 10:41&nbsp;&nbsp; [namespace](linux/0411_Linux_Kernel_Container_Namespace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:Namespace
+- 2026-11-30 10:41&nbsp;&nbsp; [cgroup v2](linux/0412_Linux_Kernel_Container_cgroupv2)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:cgroupv2
+- 2026-11-30 10:41&nbsp;&nbsp; [RCU](linux/0408_Linux_Kernel_Sync_RCU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:RCU
+- 2026-11-30 10:40&nbsp;&nbsp; [网络设备与 NAPI](linux/0403_Linux_Kernel_Network_NAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:NAPI
+- 2026-11-30 10:40&nbsp;&nbsp; [管道与 FIFO](linux/0404_Linux_IPC_Pipe)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:Pipe
+- 2026-11-30 10:40&nbsp;&nbsp; [消息队列](linux/0405_Linux_IPC_MessageQueue)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:MessageQueue
+- 2026-11-30 10:40&nbsp;&nbsp; [Unix domain socket](linux/0406_Linux_IPC_UnixSocket)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:UnixSocket
+- 2026-11-30 10:32&nbsp;&nbsp; [io_uring](linux/0402_Linux_Kernel_Network_iouring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:iouring
+- 2026-11-30 10:31&nbsp;&nbsp; [页缓存与写回](linux/0393_Linux_Kernel_Writeback)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Writeback
+- 2026-11-30 10:31&nbsp;&nbsp; [块层与 I/O 调度](linux/0395_Linux_Kernel_BlockLayer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BlockLayer
+- 2026-11-30 10:31&nbsp;&nbsp; [socket 与 TCP](linux/0399_Linux_Kernel_Network_Socket)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:Socket
+- 2026-11-30 10:31&nbsp;&nbsp; [sk_buff](linux/0398_Linux_Kernel_Network_SKB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:SKB
+- 2026-11-30 10:31&nbsp;&nbsp; [netfilter 与 iptables](linux/0400_Linux_Kernel_Network_netfilter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:netfilter
+- 2026-11-30 10:31&nbsp;&nbsp; [ext4 实现](linux/0394_Linux_Kernel_ext4)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ext4
+- 2026-11-30 10:31&nbsp;&nbsp; [epoll](linux/0401_Linux_Kernel_Network_epoll)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:epoll
+- 2026-11-30 10:31&nbsp;&nbsp; [device mapper](linux/0397_Linux_Kernel_DeviceMapper)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:DeviceMapper
+- 2026-11-30 10:31&nbsp;&nbsp; [NVMe](linux/0396_Linux_Kernel_NVMe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:NVMe
+- 2026-11-30 10:22&nbsp;&nbsp; [mmap 与 brk](linux/0389_Linux_Kernel_Memory_mmap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:mmap
+- 2026-11-30 10:22&nbsp;&nbsp; [inode 与 dentry](linux/0392_Linux_Kernel_InodeDentry)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:InodeDentry
+- 2026-11-30 10:22&nbsp;&nbsp; [VFS](linux/0391_Linux_Kernel_VFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VFS
+- 2026-11-30 10:22&nbsp;&nbsp; [OOM killer](linux/0390_Linux_Kernel_Memory_OOMKiller)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:OOMKiller
+- 2026-11-30 10:22&nbsp;&nbsp; [NUMA](linux/0388_Linux_Kernel_Memory_NUMA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:NUMA
+- 2026-11-30 10:21&nbsp;&nbsp; [页缓存](linux/0384_Linux_Kernel_Memory_PageCache)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:PageCache
+- 2026-11-30 10:21&nbsp;&nbsp; [大页与透明大页](linux/0387_Linux_Kernel_Memory_HugePage)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:HugePage
+- 2026-11-30 10:21&nbsp;&nbsp; [内存回收与 kswapd](linux/0385_Linux_Kernel_Memory_Reclaim)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:Reclaim
+- 2026-11-30 10:21&nbsp;&nbsp; [伙伴系统与 slab](linux/0383_Linux_Kernel_Memory_BuddySlab)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:BuddySlab
+- 2026-11-30 10:21&nbsp;&nbsp; [交换与 zswap](linux/0386_Linux_Kernel_Memory_zswap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:zswap
+- 2026-11-30 10:15&nbsp;&nbsp; [虚拟内存与页表](linux/0381_Linux_Kernel_Memory_VirtualMemory)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:VirtualMemory
+- 2026-11-30 10:15&nbsp;&nbsp; [缺页异常](linux/0382_Linux_Kernel_Memory_PageFault)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:PageFault
+- 2026-11-30 10:15&nbsp;&nbsp; [硬中断与软中断](linux/0377_Linux_Kernel_IRQ)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IRQ
+- 2026-11-30 10:15&nbsp;&nbsp; [时钟与定时器](linux/0379_Linux_Kernel_Clock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Clock
+- 2026-11-30 10:15&nbsp;&nbsp; [tasklet 与 workqueue](linux/0378_Linux_Kernel_Workqueue)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Workqueue
+- 2026-11-30 10:15&nbsp;&nbsp; [hrtimer](linux/0380_Linux_Kernel_hrtimer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:hrtimer
+- 2026-11-30 10:14&nbsp;&nbsp; [抢占模型](linux/0374_Linux_Kernel_Sched_Preempt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sched :bookmark:Preempt
+- 2026-11-30 10:14&nbsp;&nbsp; [实时调度 FIFO RR DEADLINE](linux/0373_Linux_Kernel_Sched_RealTime)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sched :bookmark:RealTime
+- 2026-11-30 10:14&nbsp;&nbsp; [cgroup CPU 控制](linux/0376_Linux_Kernel_Sched_cgroupCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sched :bookmark:cgroupCPU
+- 2026-11-30 10:14&nbsp;&nbsp; [CPU 亲和与 NUMA 调度](linux/0375_Linux_Kernel_Sched_Affinity)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sched :bookmark:Affinity
 - 2026-11-30 01:50&nbsp;&nbsp; [进程的虚拟地址空间](linux/0371_Linux_Kernel_AddressSpace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:AddressSpace
 - 2026-11-30 01:50&nbsp;&nbsp; [线程与 futex](linux/0369_Linux_Kernel_Futex)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Futex
 - 2026-11-30 01:50&nbsp;&nbsp; [信号机制](linux/0370_Linux_Kernel_Signal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Signal
@@ -1667,13 +1769,115 @@
 
 #### **Updated**
 
+- 2026-11-30 14:37&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
+- 2026-11-30 12:48&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](linux/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
+- 2026-11-30 11:39&nbsp;&nbsp; [U-Boot](linux/0472_Linux_Embedded_UBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:UBoot
+- 2026-11-30 11:39&nbsp;&nbsp; [Buildroot](linux/0471_Linux_Embedded_Buildroot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:Buildroot
+- 2026-11-30 11:39&nbsp;&nbsp; [BSP](linux/0473_Linux_Embedded_BSP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:BSP
+- 2026-11-30 11:38&nbsp;&nbsp; [邮件列表与 send-email](linux/0468_Driver_Dev_Mailing)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Mailing
+- 2026-11-30 11:38&nbsp;&nbsp; [代码风格 checkpatch](linux/0466_Driver_Dev_CodeStyle)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:CodeStyle
+- 2026-11-30 11:38&nbsp;&nbsp; [kselftest](linux/0469_Driver_Dev_kselftest)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:kselftest
+- 2026-11-30 11:38&nbsp;&nbsp; [kgdb](linux/0463_Driver_Debug_kgdb)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:kgdb
+- 2026-11-30 11:38&nbsp;&nbsp; [git 与补丁](linux/0467_Driver_Dev_Patch)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Patch
+- 2026-11-30 11:38&nbsp;&nbsp; [Rust for Linux](linux/0470_Driver_Dev_Rust)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Rust
+- 2026-11-30 11:38&nbsp;&nbsp; [QEMU 调试内核](linux/0464_Driver_Debug_QEMU)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:QEMU
+- 2026-11-30 11:38&nbsp;&nbsp; [KASAN 与 lockdep](linux/0465_Driver_Debug_KASAN)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:KASAN
+- 2026-11-30 11:31&nbsp;&nbsp; [printk 与 dmesg](linux/0459_Driver_Debug_printk)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:printk
+- 2026-11-30 11:31&nbsp;&nbsp; [oops 与 panic 分析](linux/0462_Driver_Debug_Oops)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:Oops
+- 2026-11-30 11:31&nbsp;&nbsp; [kprobe 与 ftrace](linux/0461_Driver_Debug_kprobe)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:kprobe
+- 2026-11-30 11:31&nbsp;&nbsp; [dynamic debug](linux/0460_Driver_Debug_DynamicDebug)&nbsp;&nbsp; :bookmark:Driver :bookmark:Debug :bookmark:DynamicDebug
+- 2026-11-30 11:27&nbsp;&nbsp; [计算加速器框架](linux/0458_Driver_GPU_Accel)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:Accel
+- 2026-11-30 11:27&nbsp;&nbsp; [framebuffer](linux/0455_Driver_Media_Framebuffer)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:Framebuffer
+- 2026-11-30 11:27&nbsp;&nbsp; [V4L2 相机驱动](linux/0451_Driver_Media_Camera)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:Camera
+- 2026-11-30 11:27&nbsp;&nbsp; [Intel Media Driver 与 VA-API](linux/0457_Driver_GPU_VAAPI)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:VAAPI
+- 2026-11-30 11:27&nbsp;&nbsp; [Intel GPU i915 与 xe](linux/0456_Driver_GPU_Intel)&nbsp;&nbsp; :bookmark:Driver :bookmark:GPU :bookmark:Intel
+- 2026-11-30 11:27&nbsp;&nbsp; [ISP 驱动](linux/0452_Driver_Media_ISP)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:ISP
+- 2026-11-30 11:27&nbsp;&nbsp; [DRM 与 KMS](linux/0453_Driver_Media_DRM)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:DRM
+- 2026-11-30 11:27&nbsp;&nbsp; [ALSA 音频](linux/0454_Driver_Media_ALSA)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:ALSA
+- 2026-11-30 11:22&nbsp;&nbsp; [电源管理](linux/0448_Driver_Hardware_PowerManagement)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:PowerManagement
+- 2026-11-30 11:22&nbsp;&nbsp; [固件加载](linux/0449_Driver_Hardware_Firmware)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:Firmware
+- 2026-11-30 11:22&nbsp;&nbsp; [V4L2 框架](linux/0450_Driver_Media_V4L2)&nbsp;&nbsp; :bookmark:Driver :bookmark:Media :bookmark:V4L2
+- 2026-11-30 11:21&nbsp;&nbsp; [USB 驱动](linux/0447_Driver_Hardware_USB)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:USB
+- 2026-11-30 11:21&nbsp;&nbsp; [SPI](linux/0444_Driver_Hardware_SPI)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:SPI
+- 2026-11-30 11:21&nbsp;&nbsp; [PCIe](linux/0446_Driver_Hardware_PCIe)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:PCIe
+- 2026-11-30 11:21&nbsp;&nbsp; [I2C](linux/0443_Driver_Hardware_I2C)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:I2C
+- 2026-11-30 11:21&nbsp;&nbsp; [GPIO](linux/0445_Driver_Hardware_GPIO)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:GPIO
+- 2026-11-30 11:16&nbsp;&nbsp; [设备树](linux/0439_Driver_Model_DeviceTree)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:DeviceTree
+- 2026-11-30 11:16&nbsp;&nbsp; [总线 设备 驱动](linux/0436_Driver_Model_Bus)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:Bus
+- 2026-11-30 11:16&nbsp;&nbsp; [中断处理](linux/0441_Driver_Hardware_IRQ)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:IRQ
+- 2026-11-30 11:16&nbsp;&nbsp; [udev 规则](linux/0438_Driver_Model_udev)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:udev
+- 2026-11-30 11:16&nbsp;&nbsp; [poll 与 select](linux/0433_Driver_Char_poll)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:poll
+- 2026-11-30 11:16&nbsp;&nbsp; [platform 驱动](linux/0437_Driver_Model_Platform)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:Platform
+- 2026-11-30 11:16&nbsp;&nbsp; [mmap 驱动](linux/0434_Driver_Char_mmap)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:mmap
+- 2026-11-30 11:16&nbsp;&nbsp; [kobject 与 sysfs](linux/0435_Driver_Model_kobject)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:kobject
+- 2026-11-30 11:16&nbsp;&nbsp; [DMA](linux/0442_Driver_Hardware_DMA)&nbsp;&nbsp; :bookmark:Driver :bookmark:Hardware :bookmark:DMA
+- 2026-11-30 11:16&nbsp;&nbsp; [ACPI](linux/0440_Driver_Model_ACPI)&nbsp;&nbsp; :bookmark:Driver :bookmark:Model :bookmark:ACPI
+- 2026-11-30 11:10&nbsp;&nbsp; [用户态驱动](linux/0423_Driver_Userspace)&nbsp;&nbsp; :bookmark:Driver :bookmark:Userspace
+- 2026-11-30 11:10&nbsp;&nbsp; [模块参数](linux/0426_Driver_Module_Param)&nbsp;&nbsp; :bookmark:Driver :bookmark:Module :bookmark:Param
+- 2026-11-30 11:10&nbsp;&nbsp; [模块依赖与导出符号](linux/0427_Driver_Module_Symbol)&nbsp;&nbsp; :bookmark:Driver :bookmark:Module :bookmark:Symbol
+- 2026-11-30 11:10&nbsp;&nbsp; [最小内核模块](linux/0424_Driver_Module_Hello)&nbsp;&nbsp; :bookmark:Driver :bookmark:Module :bookmark:Hello
+- 2026-11-30 11:10&nbsp;&nbsp; [ioctl](linux/0431_Driver_Char_ioctl)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:ioctl
+- 2026-11-30 11:10&nbsp;&nbsp; [insmod rmmod modprobe](linux/0425_Driver_Module_Tools)&nbsp;&nbsp; :bookmark:Driver :bookmark:Module :bookmark:Tools
+- 2026-11-30 11:10&nbsp;&nbsp; [file_operations](linux/0429_Driver_Char_FileOperations)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:FileOperations
+- 2026-11-30 11:10&nbsp;&nbsp; [copy_to_user 与 copy_from_user](linux/0432_Driver_Char_CopyUser)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:CopyUser
+- 2026-11-30 11:10&nbsp;&nbsp; [cdev 与设备号](linux/0430_Driver_Char_cdev)&nbsp;&nbsp; :bookmark:Driver :bookmark:Char :bookmark:cdev
+- 2026-11-30 11:10&nbsp;&nbsp; [DKMS](linux/0428_Driver_Module_DKMS)&nbsp;&nbsp; :bookmark:Driver :bookmark:Module :bookmark:DKMS
+- 2026-11-30 10:49&nbsp;&nbsp; [字符设备 块设备 网络设备](linux/0422_Driver_Types)&nbsp;&nbsp; :bookmark:Driver :bookmark:Types
+- 2026-11-30 10:49&nbsp;&nbsp; [内核加固](linux/0417_Linux_Kernel_Security_Hardening)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Security :bookmark:Hardening
+- 2026-11-30 10:49&nbsp;&nbsp; [tracepoint](linux/0418_Linux_Kernel_Trace_Tracepoint)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:Tracepoint
+- 2026-11-30 10:49&nbsp;&nbsp; [perf events](linux/0420_Linux_Kernel_Trace_PerfEvents)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:PerfEvents
+- 2026-11-30 10:49&nbsp;&nbsp; [ftrace 原理](linux/0419_Linux_Kernel_Trace_ftrace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:ftrace
+- 2026-11-30 10:49&nbsp;&nbsp; [eBPF 原理](linux/0421_Linux_Kernel_Trace_eBPF)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Trace :bookmark:eBPF
+- 2026-11-30 10:49&nbsp;&nbsp; [SELinux 与 AppArmor 原理](linux/0416_Linux_Kernel_Security_MAC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Security :bookmark:MAC
+- 2026-11-30 10:49&nbsp;&nbsp; [LSM](linux/0415_Linux_Kernel_Security_LSM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Security :bookmark:LSM
+- 2026-11-30 10:48&nbsp;&nbsp; [chroot 与 pivot_root](linux/0414_Linux_Kernel_Container_chroot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:chroot
+- 2026-11-30 10:48&nbsp;&nbsp; [capabilities](linux/0413_Linux_Kernel_Container_Capabilities)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:Capabilities
+- 2026-11-30 10:41&nbsp;&nbsp; [自旋锁与互斥锁](linux/0407_Linux_Kernel_Sync_Lock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:Lock
+- 2026-11-30 10:41&nbsp;&nbsp; [死锁与 lockdep](linux/0410_Linux_Kernel_Sync_Lockdep)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:Lockdep
+- 2026-11-30 10:41&nbsp;&nbsp; [原子操作与内存屏障](linux/0409_Linux_Kernel_Sync_Atomic)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:Atomic
+- 2026-11-30 10:41&nbsp;&nbsp; [namespace](linux/0411_Linux_Kernel_Container_Namespace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:Namespace
+- 2026-11-30 10:41&nbsp;&nbsp; [cgroup v2](linux/0412_Linux_Kernel_Container_cgroupv2)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:cgroupv2
+- 2026-11-30 10:41&nbsp;&nbsp; [RCU](linux/0408_Linux_Kernel_Sync_RCU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:RCU
+- 2026-11-30 10:40&nbsp;&nbsp; [网络设备与 NAPI](linux/0403_Linux_Kernel_Network_NAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:NAPI
+- 2026-11-30 10:40&nbsp;&nbsp; [管道与 FIFO](linux/0404_Linux_IPC_Pipe)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:Pipe
+- 2026-11-30 10:40&nbsp;&nbsp; [消息队列](linux/0405_Linux_IPC_MessageQueue)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:MessageQueue
+- 2026-11-30 10:40&nbsp;&nbsp; [Unix domain socket](linux/0406_Linux_IPC_UnixSocket)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:UnixSocket
+- 2026-11-30 10:32&nbsp;&nbsp; [io_uring](linux/0402_Linux_Kernel_Network_iouring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:iouring
+- 2026-11-30 10:31&nbsp;&nbsp; [页缓存与写回](linux/0393_Linux_Kernel_Writeback)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Writeback
+- 2026-11-30 10:31&nbsp;&nbsp; [块层与 I/O 调度](linux/0395_Linux_Kernel_BlockLayer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BlockLayer
+- 2026-11-30 10:31&nbsp;&nbsp; [socket 与 TCP](linux/0399_Linux_Kernel_Network_Socket)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:Socket
+- 2026-11-30 10:31&nbsp;&nbsp; [sk_buff](linux/0398_Linux_Kernel_Network_SKB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:SKB
+- 2026-11-30 10:31&nbsp;&nbsp; [netfilter 与 iptables](linux/0400_Linux_Kernel_Network_netfilter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:netfilter
+- 2026-11-30 10:31&nbsp;&nbsp; [ext4 实现](linux/0394_Linux_Kernel_ext4)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ext4
+- 2026-11-30 10:31&nbsp;&nbsp; [epoll](linux/0401_Linux_Kernel_Network_epoll)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:epoll
+- 2026-11-30 10:31&nbsp;&nbsp; [device mapper](linux/0397_Linux_Kernel_DeviceMapper)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:DeviceMapper
+- 2026-11-30 10:31&nbsp;&nbsp; [NVMe](linux/0396_Linux_Kernel_NVMe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:NVMe
+- 2026-11-30 10:22&nbsp;&nbsp; [mmap 与 brk](linux/0389_Linux_Kernel_Memory_mmap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:mmap
+- 2026-11-30 10:22&nbsp;&nbsp; [inode 与 dentry](linux/0392_Linux_Kernel_InodeDentry)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:InodeDentry
+- 2026-11-30 10:22&nbsp;&nbsp; [VFS](linux/0391_Linux_Kernel_VFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VFS
+- 2026-11-30 10:22&nbsp;&nbsp; [OOM killer](linux/0390_Linux_Kernel_Memory_OOMKiller)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:OOMKiller
+- 2026-11-30 10:22&nbsp;&nbsp; [NUMA](linux/0388_Linux_Kernel_Memory_NUMA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:NUMA
+- 2026-11-30 10:21&nbsp;&nbsp; [页缓存](linux/0384_Linux_Kernel_Memory_PageCache)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:PageCache
+- 2026-11-30 10:21&nbsp;&nbsp; [大页与透明大页](linux/0387_Linux_Kernel_Memory_HugePage)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:HugePage
+- 2026-11-30 10:21&nbsp;&nbsp; [内存回收与 kswapd](linux/0385_Linux_Kernel_Memory_Reclaim)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:Reclaim
+- 2026-11-30 10:21&nbsp;&nbsp; [伙伴系统与 slab](linux/0383_Linux_Kernel_Memory_BuddySlab)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:BuddySlab
+- 2026-11-30 10:21&nbsp;&nbsp; [交换与 zswap](linux/0386_Linux_Kernel_Memory_zswap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:zswap
+- 2026-11-30 10:15&nbsp;&nbsp; [虚拟内存与页表](linux/0381_Linux_Kernel_Memory_VirtualMemory)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:VirtualMemory
+- 2026-11-30 10:15&nbsp;&nbsp; [缺页异常](linux/0382_Linux_Kernel_Memory_PageFault)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:PageFault
+- 2026-11-30 10:15&nbsp;&nbsp; [硬中断与软中断](linux/0377_Linux_Kernel_IRQ)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IRQ
+- 2026-11-30 10:15&nbsp;&nbsp; [时钟与定时器](linux/0379_Linux_Kernel_Clock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Clock
+- 2026-11-30 10:15&nbsp;&nbsp; [tasklet 与 workqueue](linux/0378_Linux_Kernel_Workqueue)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Workqueue
+- 2026-11-30 10:15&nbsp;&nbsp; [hrtimer](linux/0380_Linux_Kernel_hrtimer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:hrtimer
+- 2026-11-30 10:14&nbsp;&nbsp; [抢占模型](linux/0374_Linux_Kernel_Sched_Preempt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sched :bookmark:Preempt
+- 2026-11-30 10:14&nbsp;&nbsp; [实时调度 FIFO RR DEADLINE](linux/0373_Linux_Kernel_Sched_RealTime)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sched :bookmark:RealTime
+- 2026-11-30 10:14&nbsp;&nbsp; [cgroup CPU 控制](linux/0376_Linux_Kernel_Sched_cgroupCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sched :bookmark:cgroupCPU
+- 2026-11-30 10:14&nbsp;&nbsp; [CPU 亲和与 NUMA 调度](linux/0375_Linux_Kernel_Sched_Affinity)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sched :bookmark:Affinity
 - 2026-11-30 01:50&nbsp;&nbsp; [进程的虚拟地址空间](linux/0371_Linux_Kernel_AddressSpace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:AddressSpace
 - 2026-11-30 01:50&nbsp;&nbsp; [线程与 futex](linux/0369_Linux_Kernel_Futex)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Futex
 - 2026-11-30 01:50&nbsp;&nbsp; [信号机制](linux/0370_Linux_Kernel_Signal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Signal
 - 2026-11-30 01:50&nbsp;&nbsp; [task_struct](linux/0367_Linux_Kernel_TaskStruct)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TaskStruct
 - 2026-11-30 01:50&nbsp;&nbsp; [seccomp](linux/0366_Linux_Kernel_seccomp)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:seccomp
 - 2026-11-30 01:50&nbsp;&nbsp; [fork exec clone](linux/0368_Linux_Kernel_ForkExecClone)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ForkExecClone
-- 2026-11-30 01:50&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](linux/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 01:50&nbsp;&nbsp; [CFS 与 EEVDF](linux/0372_Linux_Kernel_Sched_CFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sched :bookmark:CFS
 - 2026-11-30 01:49&nbsp;&nbsp; [系统调用路径](linux/0364_Linux_Kernel_Syscall)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Syscall
 - 2026-11-30 01:49&nbsp;&nbsp; [用户态与内核态](linux/0363_Linux_Kernel_UserKernelMode)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UserKernelMode
@@ -3331,4 +3535,4 @@
 - 2018-07-27 14:10&nbsp;&nbsp; [Open Source License](xwiki/0147_X_OpenSourceLicense)&nbsp;&nbsp; :bookmark:X :bookmark:OpenSourceLicense
 
 <!-- tabs:end -->
-> `@2026.11.30 07:50:41`
+> `@2026.11.30 15:18:46`
