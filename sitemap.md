@@ -1,5 +1,5 @@
 # Junxnone
-> `@2026.12.01 04:59:13`
+> `@2026.12.01 17:51:00`
 ## Linux
 - [Linux RoadMap](linux/0130_Linux_RoadMap)
 - [Linux](linux/0001_Linux)
@@ -307,7 +307,7 @@
       - [ncdu](linux/0137_Tools_OS_Disk_ncdu)
     - [iostat IO性能监控](linux/0045_Tools_OS_iostat)
       - [iostat 详解](linux/0323_Tools_OS_iostat_Detail)
-    - [sar](linux/0048_Tools_Networks_sar)
+    - [sar 查看网络状况](linux/0048_Tools_Networks_sar)
       - [sar 网络指标](linux/0329_Tools_Networks_sar_Network)
     - [netdata web资源监控工具](linux/0108_Tools_OS_netdata)
     - [log 相关工具](linux/0127_Tools_OS_log)
@@ -508,7 +508,7 @@
   - [显示管理器](linux/0286_Desktop_DisplayManager)
   - [X11 与 Wayland](linux/0285_Desktop_DisplayServer)
 
-<kbd><sub>@1249331130</sub></kbd>
+<kbd><sub>@1618371201</sub></kbd>
 ## X
 - [编程](xwiki/0193_Programing)
   - [编译器](xwiki/0012_Programing_Compiler)
@@ -539,13 +539,20 @@
   - [数据结构](xwiki/0237_Programing_DS)
     - [[数据结构与算法 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0336_Programing_DS_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0336_Programing_DS_RoadMap)
   - [Socket](xwiki/0109_Programing_Socket)
-    - [Function](xwiki/0110_Programing_Socket_Function)
+    - [Socket 辅助函数](xwiki/0110_Programing_Socket_Function)
   - [数据库 Database](xwiki/0254_Programing_database)
     - [InfluxDB](xwiki/0255_Programing_database_InfluxDB)
   - [Regex 正则表达式](xwiki/0206_Programing_regex)
   - [Test](xwiki/0231_Programing_test)
     - [googletest](xwiki/0232_Programing_test_googletest)
+    - [CTest](xwiki/0547_Programing_test_CTest)
+    - [Catch2](xwiki/0542_Programing_test_Catch2)
+    - [测试覆盖率 gcov lcov](xwiki/0545_Programing_test_Coverage)
+    - [集成测试与回归测试](xwiki/0546_Programing_test_Integration)
+    - [mock](xwiki/0544_Programing_test_mock)
+    - [pytest](xwiki/0543_Programing_test_pytest)
   - Debug
+    - [AddressSanitizer](xwiki/0538_Programing_Debug_ASan)
     - [断点与单步](xwiki/0525_Programing_Debug_Breakpoint)
     - GDB
       - [GDB backtrace](xwiki/0529_Programing_Debug_GDB_Backtrace)
@@ -554,8 +561,22 @@
       - [查看变量与内存](xwiki/0530_Programing_Debug_GDB_Inspect)
       - [gdbserver 远程调试](xwiki/0533_Programing_Debug_GDB_Server)
       - [多线程调试](xwiki/0531_Programing_Debug_GDB_Thread)
+    - [LLDB](xwiki/0534_Programing_Debug_LLDB)
     - [日志调试](xwiki/0527_Programing_Debug_Logging)
     - [调试符号 -g 与 PDB](xwiki/0526_Programing_Debug_Symbols)
+    - [ThreadSanitizer](xwiki/0540_Programing_Debug_TSan)
+    - [UndefinedBehaviorSanitizer](xwiki/0539_Programing_Debug_UBSan)
+    - [VS Code 调试配置](xwiki/0537_Programing_Debug_VSCode)
+    - [Valgrind](xwiki/0541_Programing_Debug_Valgrind)
+    - [Visual Studio 调试器](xwiki/0535_Programing_Debug_VisualStudio)
+    - [WinDbg](xwiki/0536_Programing_Debug_WinDbg)
+  - Format
+    - [EditorConfig](xwiki/0552_Programing_Format_EditorConfig)
+    - [clang-format](xwiki/0551_Programing_Format_clangformat)
+  - Lint
+    - [clang-tidy](xwiki/0548_Programing_Lint_clangtidy)
+    - [cppcheck](xwiki/0549_Programing_Lint_cppcheck)
+    - [ruff](xwiki/0550_Programing_Lint_ruff)
   - Package
     - [Conan](xwiki/0519_Programing_Package_Conan)
     - [Scoop 与 Chocolatey](xwiki/0524_Programing_Package_Scoop)
@@ -564,6 +585,8 @@
     - [pnpm](xwiki/0522_Programing_Package_pnpm)
     - [vcpkg](xwiki/0518_Programing_Package_vcpkg)
     - [winget](xwiki/0523_Programing_Package_winget)
+  - Review
+    - [代码评审清单](xwiki/0553_Programing_Review_Checklist)
 - [Python](xwiki/0078_Programing_Python)
   - [[Python RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0333_Programing_Python_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0333_Programing_Python_RoadMap)
   - [格式化字符串](xwiki/0087_Programing_Python_FormatString)
@@ -735,6 +758,9 @@
         - [部署到 Gitee](xwiki/0172_Tools_Github_Pages_BaiduMap_Issues)
       - [Geojson Map](xwiki/0177_Tools_Github_Pages_GeojsonMap)
       - [Markline Timeline](xwiki/0131_Tools_Github_Pages_Markline)
+      - [自定义域名](xwiki/0566_Tools_Github_Pages_CustomDomain)
+      - [Hugo](xwiki/0567_Tools_Github_Pages_Hugo)
+      - [VitePress](xwiki/0568_Tools_Github_Pages_VitePress)
     - [backup](xwiki/0121_Tools_Github_backup)
     - [ChromeExtensions](xwiki/0124_Tools_Github_ChromeExtensions)
       - [Sourcegraph](xwiki/0125_Tools_Github_ChromeExtensions_Sourcegraph)
@@ -809,6 +835,7 @@
   - [Pandas Issues](xwiki/0262_Pandas_Issues)
     - [SettingWithCopyWarning](xwiki/0185_Pandas_Issues_SettingWithCopyWarning)
     - [存储为 csv 再读入后, 单元格值 `list` 类型会变成 `str` 类型](xwiki/0213_Pandas_Issues_csvliststr)
+- [网络 RoadMap](xwiki/0569_Network_RoadMap)
 - [硬件](xwiki/0001_Hardware)
   - [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0339_Hardware_RoadMap)
   - [硬件阅读路径](xwiki/0453_Hardware_Paths)
@@ -967,6 +994,10 @@
     - [表格](xwiki/0138_Doc_Markdown_Table)
     - [图像](xwiki/0139_Doc_Markdown_Image)
     - [GithubEmoji](xwiki/0160_Doc_Markdown_GithubEmoji)
+    - [代码块与语法高亮](xwiki/0554_Doc_Markdown_Code)
+    - [GFM 扩展语法](xwiki/0556_Doc_Markdown_GFM)
+    - [数学公式 LaTeX](xwiki/0555_Doc_Markdown_Math)
+    - [markdownlint](xwiki/0557_Doc_Markdown_markdownlint)
   - [YAML](xwiki/0140_Doc_YAML)
   - [reStructuredText](xwiki/0246_Doc_reStructuredText)
   - [Mermaid](xwiki/0242_Doc_Mermaid)
@@ -976,7 +1007,15 @@
       - [Pandoc:  `Markdown => Pdf`](xwiki/0269_Doc_Tools_pandoc_md2pdf)
       - [Pandoc: 生成目录TOC](xwiki/0273_Doc_Tools_pandoc_mdtoc)
       - [Pandoc: `合并 markdown`](xwiki/0272_Doc_Tools_pandoc_mergemd)
+    - [Doxygen](xwiki/0563_Doc_Tools_Doxygen)
+    - [MkDocs](xwiki/0565_Doc_Tools_MkDocs)
+    - [Sphinx](xwiki/0564_Doc_Tools_Sphinx)
   - [FlameGraph](xwiki/0285_Doc_FlameGraph)
+  - [AsciiDoc](xwiki/0559_Doc_AsciiDoc)
+  - [Graphviz](xwiki/0561_Doc_Graphviz)
+  - [PlantUML](xwiki/0560_Doc_PlantUML)
+  - [TOML](xwiki/0558_Doc_TOML)
+  - [draw.io](xwiki/0562_Doc_drawio)
 - [Windows](xwiki/0264_Windows)
   - [Windows Tips](xwiki/0325_Windows_Tips)
   - [Windows  RDP](xwiki/0327_Windows_RDP)
@@ -1002,13 +1041,13 @@
   - [iso3dfd](xwiki/0209_X_iso3dfd)
 - [参考资源](xwiki/0247_Reference)
 
-<kbd><sub>@0413551201</sub></kbd>
+<kbd><sub>@1556071201</sub></kbd>
 ## AI
 - [AI RoadMap](aiwiki/0855_RoadMap)
 - [机器学习基础](aiwiki/0416_ML)
   - [ML/DL 常见任务](aiwiki/0003_ML_Tasks)
   - [ML 架构](aiwiki/0376_ML_Arch)
-    - [Loss/Cost/ Object Function - 损失代价目标函数](aiwiki/0378_ML_Arch_Func)
+    - [损失代价目标函数](aiwiki/0378_ML_Arch_Func)
       - [Cost Function 代价函数](aiwiki/0282_ML_Arch_Func_CostFunction)
       - [Loss Function 损失函数](aiwiki/0281_ML_Arch_Func_LossFunction)
         - [Dice Loss](aiwiki/0283_ML_Arch_Func_LossFunction_DiceLoss)
@@ -1024,7 +1063,7 @@
       - [Cyclical Learning Rate 周期学习率](aiwiki/0266_ML_Arch_LR_CLR)
       - [One Cycle Policy](aiwiki/0264_ML_Arch_LR_OCP)
     - [Hyperparameter 超参数](aiwiki/0368_ML_Arch_HP)
-  - [Traditional Machine Learning 传统机器学习](aiwiki/0367_ML_OML)
+  - [传统机器学习](aiwiki/0367_ML_OML)
     - [Linear Regression 线性回归](aiwiki/0722_ML_OML_LinearRegression)
     - [Logistic Regression 逻辑回归](aiwiki/0723_ML_OML_LogisticRegression)
     - [KNN K 近邻](aiwiki/0724_ML_OML_KNN)
@@ -1065,7 +1104,7 @@
     - [Efficiency Metrics 模型效率指标](aiwiki/0721_ML_Metrics_Efficiency)
     - [Cross Validation 交叉验证](aiwiki/0249_ML_Metrics_CrossValidation)
     - [Statistical Significance 统计显著性](aiwiki/0720_ML_Metrics_Statistics)
-  - [Nearest Neighbor Search 最近邻搜索](aiwiki/0102_ML_NNS)
+  - [NNS 最近邻搜索](aiwiki/0102_ML_NNS)
     - [BSTree 二叉排序树](aiwiki/0332_ML_NNS_BSTree)
     - [KDTree](aiwiki/0104_ML_NNS_KDTree)
       - [FLANN](aiwiki/0122_ML_NNS_KDTree_FLANN)
@@ -1073,7 +1112,7 @@
         - [Source Code Structure](aiwiki/0129_ML_NNS_KDTree_FLANN_SourceCode)
         - [UseCase](aiwiki/0130_ML_NNS_KDTree_FLANN_UseCase)
       - [nanoflann](aiwiki/0123_ML_NNS_KDTree_nanoflann)
-    - [Approximate Nearest Neighbor 近似最近邻](aiwiki/0103_ML_NNS_ANN)
+    - [ANN 近似最近邻](aiwiki/0103_ML_NNS_ANN)
       - [Annoy](aiwiki/0333_ML_NNS_ANN_Annoy)
       - [Hierarchical Navigable Small World](aiwiki/0334_ML_NNS_ANN_HNSW)
 - 深度学习组件
@@ -1424,7 +1463,7 @@
     - [Rotation Matrix 旋转矩阵](aiwiki/0234_3D_Cloud_RM)
     - [降采样 (Point Cloud Downsampling)](aiwiki/0285_3D_Cloud_Sampling)
     - [离群点移除](aiwiki/0287_3D_Cloud_SOR)
-    - [3D Cloud Features 点云特征描述子](aiwiki/0424_3D_Cloud_Features)
+    - [点云特征描述子](aiwiki/0424_3D_Cloud_Features)
       - [3D Cloud Curvature 点云曲率](aiwiki/0304_3D_Cloud_Features_Curvature)
       - [ISS KeyPoint](aiwiki/0302_3D_Cloud_Features_ISS)
       - [Harris 3D 关键点](aiwiki/0588_3D_Cloud_Features_Harris)
@@ -1733,7 +1772,7 @@
       - [OpenVINO 算子融合](aiwiki/0563_Tools_OV_MO_Fusion)
       - [OpenVINO 布局重排（Layout Transformation）](aiwiki/0565_Tools_OV_MO_Layout)
     - [OpenVINO INT8 Model](aiwiki/0182_Tools_OV_INT8Model)
-    - [NNCF - Neural Network Compression Framework](aiwiki/0451_Tools_OV_NNCF)
+    - [NNCF](aiwiki/0451_Tools_OV_NNCF)
       - [NNCF Post-training Quantization](aiwiki/0561_Tools_OV_NNCF_PTQ)
       - [NNCF Weight Compression](aiwiki/0560_Tools_OV_NNCF_WC)
       - [NNCF Training-time Optimization](aiwiki/0562_Tools_OV_NNCF_TTOP)
@@ -1850,7 +1889,7 @@
 - [Knowledge Graph](aiwiki/0329_KnowledgeGraph)
 - [资源参考](aiwiki/0380_Reference)
 
-<kbd><sub>@0013421201</sub></kbd>
+<kbd><sub>@0926251201</sub></kbd>
 ## 性能优化
 - [[程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)](opt/0077_RoadMap)
 - [性能优化](opt/0003_OPT)

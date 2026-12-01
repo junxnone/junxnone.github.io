@@ -1011,7 +1011,7 @@
     {
       "id": "linux Tools Networks sar",
       "group": 3,
-      "title": "sar",
+      "title": "sar 查看网络状况",
       "url": "https://junxnone.github.io/linux/#/0048_Tools_Networks_sar",
       "visible": true,
       "expand": true,
@@ -5158,6 +5158,60 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Doc TOML",
+      "group": 2,
+      "title": "TOML",
+      "url": "https://junxnone.github.io/xwiki/#/0558_Doc_TOML",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc AsciiDoc",
+      "group": 2,
+      "title": "AsciiDoc",
+      "url": "https://junxnone.github.io/xwiki/#/0559_Doc_AsciiDoc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc PlantUML",
+      "group": 2,
+      "title": "PlantUML",
+      "url": "https://junxnone.github.io/xwiki/#/0560_Doc_PlantUML",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc Graphviz",
+      "group": 2,
+      "title": "Graphviz",
+      "url": "https://junxnone.github.io/xwiki/#/0561_Doc_Graphviz",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc drawio",
+      "group": 2,
+      "title": "draw.io",
+      "url": "https://junxnone.github.io/xwiki/#/0562_Doc_drawio",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Network RoadMap",
+      "group": 2,
+      "title": "网络 RoadMap",
+      "url": "https://junxnone.github.io/xwiki/#/0569_Network_RoadMap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware CPU Intel",
       "group": 3,
       "title": "Intel CPU",
@@ -5664,7 +5718,7 @@
     {
       "id": "xwiki Programing Socket Function",
       "group": 3,
-      "title": "Function",
+      "title": "Socket 辅助函数",
       "url": "https://junxnone.github.io/xwiki/#/0110_Programing_Socket_Function",
       "visible": true,
       "expand": true,
@@ -7777,6 +7831,249 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Programing Debug LLDB",
+      "group": 3,
+      "title": "LLDB",
+      "url": "https://junxnone.github.io/xwiki/#/0534_Programing_Debug_LLDB",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug VisualStudio",
+      "group": 3,
+      "title": "Visual Studio 调试器",
+      "url": "https://junxnone.github.io/xwiki/#/0535_Programing_Debug_VisualStudio",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug WinDbg",
+      "group": 3,
+      "title": "WinDbg",
+      "url": "https://junxnone.github.io/xwiki/#/0536_Programing_Debug_WinDbg",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug VSCode",
+      "group": 3,
+      "title": "VS Code 调试配置",
+      "url": "https://junxnone.github.io/xwiki/#/0537_Programing_Debug_VSCode",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug ASan",
+      "group": 3,
+      "title": "AddressSanitizer",
+      "url": "https://junxnone.github.io/xwiki/#/0538_Programing_Debug_ASan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug UBSan",
+      "group": 3,
+      "title": "UndefinedBehaviorSanitizer",
+      "url": "https://junxnone.github.io/xwiki/#/0539_Programing_Debug_UBSan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug TSan",
+      "group": 3,
+      "title": "ThreadSanitizer",
+      "url": "https://junxnone.github.io/xwiki/#/0540_Programing_Debug_TSan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Debug Valgrind",
+      "group": 3,
+      "title": "Valgrind",
+      "url": "https://junxnone.github.io/xwiki/#/0541_Programing_Debug_Valgrind",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing test Catch2",
+      "group": 3,
+      "title": "Catch2",
+      "url": "https://junxnone.github.io/xwiki/#/0542_Programing_test_Catch2",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing test pytest",
+      "group": 3,
+      "title": "pytest",
+      "url": "https://junxnone.github.io/xwiki/#/0543_Programing_test_pytest",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing test mock",
+      "group": 3,
+      "title": "mock",
+      "url": "https://junxnone.github.io/xwiki/#/0544_Programing_test_mock",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing test Coverage",
+      "group": 3,
+      "title": "测试覆盖率 gcov lcov",
+      "url": "https://junxnone.github.io/xwiki/#/0545_Programing_test_Coverage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing test Integration",
+      "group": 3,
+      "title": "集成测试与回归测试",
+      "url": "https://junxnone.github.io/xwiki/#/0546_Programing_test_Integration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing test CTest",
+      "group": 3,
+      "title": "CTest",
+      "url": "https://junxnone.github.io/xwiki/#/0547_Programing_test_CTest",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Lint clangtidy",
+      "group": 3,
+      "title": "clang-tidy",
+      "url": "https://junxnone.github.io/xwiki/#/0548_Programing_Lint_clangtidy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Lint cppcheck",
+      "group": 3,
+      "title": "cppcheck",
+      "url": "https://junxnone.github.io/xwiki/#/0549_Programing_Lint_cppcheck",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Lint ruff",
+      "group": 3,
+      "title": "ruff",
+      "url": "https://junxnone.github.io/xwiki/#/0550_Programing_Lint_ruff",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Format clangformat",
+      "group": 3,
+      "title": "clang-format",
+      "url": "https://junxnone.github.io/xwiki/#/0551_Programing_Format_clangformat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Format EditorConfig",
+      "group": 3,
+      "title": "EditorConfig",
+      "url": "https://junxnone.github.io/xwiki/#/0552_Programing_Format_EditorConfig",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Programing Review Checklist",
+      "group": 3,
+      "title": "代码评审清单",
+      "url": "https://junxnone.github.io/xwiki/#/0553_Programing_Review_Checklist",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc Markdown Code",
+      "group": 3,
+      "title": "代码块与语法高亮",
+      "url": "https://junxnone.github.io/xwiki/#/0554_Doc_Markdown_Code",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc Markdown Math",
+      "group": 3,
+      "title": "数学公式 LaTeX",
+      "url": "https://junxnone.github.io/xwiki/#/0555_Doc_Markdown_Math",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc Markdown GFM",
+      "group": 3,
+      "title": "GFM 扩展语法",
+      "url": "https://junxnone.github.io/xwiki/#/0556_Doc_Markdown_GFM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc Markdown markdownlint",
+      "group": 3,
+      "title": "markdownlint",
+      "url": "https://junxnone.github.io/xwiki/#/0557_Doc_Markdown_markdownlint",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc Tools Doxygen",
+      "group": 3,
+      "title": "Doxygen",
+      "url": "https://junxnone.github.io/xwiki/#/0563_Doc_Tools_Doxygen",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc Tools Sphinx",
+      "group": 3,
+      "title": "Sphinx",
+      "url": "https://junxnone.github.io/xwiki/#/0564_Doc_Tools_Sphinx",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Doc Tools MkDocs",
+      "group": 3,
+      "title": "MkDocs",
+      "url": "https://junxnone.github.io/xwiki/#/0565_Doc_Tools_MkDocs",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Programing CPP STD STL",
       "group": 4,
       "title": "标准模板库",
@@ -8506,6 +8803,33 @@
       "childLinks": []
     },
     {
+      "id": "xwiki Tools Github Pages CustomDomain",
+      "group": 4,
+      "title": "自定义域名",
+      "url": "https://junxnone.github.io/xwiki/#/0566_Tools_Github_Pages_CustomDomain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github Pages Hugo",
+      "group": 4,
+      "title": "Hugo",
+      "url": "https://junxnone.github.io/xwiki/#/0567_Tools_Github_Pages_Hugo",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "xwiki Tools Github Pages VitePress",
+      "group": 4,
+      "title": "VitePress",
+      "url": "https://junxnone.github.io/xwiki/#/0568_Tools_Github_Pages_VitePress",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "xwiki Hardware GPU iGPU Tools intelgputools",
       "group": 5,
       "title": "intel-gpu-tools",
@@ -8922,7 +9246,7 @@
     {
       "id": "aiwiki ML NNS",
       "group": 2,
-      "title": "Nearest Neighbor Search 最近邻搜索",
+      "title": "NNS 最近邻搜索",
       "url": "https://junxnone.github.io/aiwiki/#/0102_ML_NNS",
       "visible": true,
       "expand": true,
@@ -9201,7 +9525,7 @@
     {
       "id": "aiwiki ML OML",
       "group": 2,
-      "title": "Traditional Machine Learning 传统机器学习",
+      "title": "传统机器学习",
       "url": "https://junxnone.github.io/aiwiki/#/0367_ML_OML",
       "visible": true,
       "expand": true,
@@ -10461,7 +10785,7 @@
     {
       "id": "aiwiki ML NNS ANN",
       "group": 3,
-      "title": "Approximate Nearest Neighbor 近似最近邻",
+      "title": "ANN 近似最近邻",
       "url": "https://junxnone.github.io/aiwiki/#/0103_ML_NNS_ANN",
       "visible": true,
       "expand": true,
@@ -11325,8 +11649,8 @@
     {
       "id": "aiwiki ML Arch Func",
       "group": 3,
-      "title": "Loss/Cost/ Object Function - 损失代价目标函数",
-      "url": "https://junxnone.github.io/aiwiki/#/Cost",
+      "title": "损失代价目标函数",
+      "url": "https://junxnone.github.io/aiwiki/#/0378_ML_Arch_Func",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -11424,7 +11748,7 @@
     {
       "id": "aiwiki 3D Cloud Features",
       "group": 3,
-      "title": "3D Cloud Features 点云特征描述子",
+      "title": "点云特征描述子",
       "url": "https://junxnone.github.io/aiwiki/#/0424_3D_Cloud_Features",
       "visible": true,
       "expand": true,
@@ -11478,7 +11802,7 @@
     {
       "id": "aiwiki Tools OV NNCF",
       "group": 3,
-      "title": "NNCF - Neural Network Compression Framework",
+      "title": "NNCF",
       "url": "https://junxnone.github.io/aiwiki/#/0451_Tools_OV_NNCF",
       "visible": true,
       "expand": true,
@@ -20204,6 +20528,41 @@
       "expand": true
     },
     {
+      "source": "xwiki Doc",
+      "target": "xwiki Doc TOML",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc",
+      "target": "xwiki Doc AsciiDoc",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc",
+      "target": "xwiki Doc PlantUML",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc",
+      "target": "xwiki Doc Graphviz",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc",
+      "target": "xwiki Doc drawio",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Hypervisor",
       "target": "xwiki Hypervisor Docker",
       "value": 2,
@@ -21849,6 +22208,34 @@
       "expand": true
     },
     {
+      "source": "xwiki Doc Markdown",
+      "target": "xwiki Doc Markdown Code",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc Markdown",
+      "target": "xwiki Doc Markdown Math",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc Markdown",
+      "target": "xwiki Doc Markdown GFM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc Markdown",
+      "target": "xwiki Doc Markdown markdownlint",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "xwiki Tools Jupyter",
       "target": "xwiki Tools Jupyter JupyterLab",
       "value": 3,
@@ -22019,6 +22406,48 @@
     {
       "source": "xwiki Programing test",
       "target": "xwiki Programing test googletest",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing test",
+      "target": "xwiki Programing test Catch2",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing test",
+      "target": "xwiki Programing test pytest",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing test",
+      "target": "xwiki Programing test mock",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing test",
+      "target": "xwiki Programing test Coverage",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing test",
+      "target": "xwiki Programing test Integration",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Programing test",
+      "target": "xwiki Programing test CTest",
       "value": 3,
       "visible": true,
       "expand": true
@@ -22292,6 +22721,27 @@
     {
       "source": "xwiki Doc Tools",
       "target": "xwiki Doc Tools pandoc",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc Tools",
+      "target": "xwiki Doc Tools Doxygen",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc Tools",
+      "target": "xwiki Doc Tools Sphinx",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Doc Tools",
+      "target": "xwiki Doc Tools MkDocs",
       "value": 3,
       "visible": true,
       "expand": true
@@ -22992,6 +23442,27 @@
     {
       "source": "xwiki Tools Github Pages",
       "target": "xwiki Tools Github Pages Debug",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github Pages",
+      "target": "xwiki Tools Github Pages CustomDomain",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github Pages",
+      "target": "xwiki Tools Github Pages Hugo",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "xwiki Tools Github Pages",
+      "target": "xwiki Tools Github Pages VitePress",
       "value": 4,
       "visible": true,
       "expand": true

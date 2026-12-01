@@ -2,6 +2,42 @@
 
 #### **Created**
 
+- 2026-12-01 13:58&nbsp;&nbsp; [网络 RoadMap](xwiki/0569_Network_RoadMap)&nbsp;&nbsp; :bookmark:Network :bookmark:RoadMap
+- 2026-12-01 09:33&nbsp;&nbsp; [自定义域名](xwiki/0566_Tools_Github_Pages_CustomDomain)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:CustomDomain
+- 2026-12-01 09:33&nbsp;&nbsp; [VitePress](xwiki/0568_Tools_Github_Pages_VitePress)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:VitePress
+- 2026-12-01 09:33&nbsp;&nbsp; [Sphinx](xwiki/0564_Doc_Tools_Sphinx)&nbsp;&nbsp; :bookmark:Doc :bookmark:Tools :bookmark:Sphinx
+- 2026-12-01 09:33&nbsp;&nbsp; [MkDocs](xwiki/0565_Doc_Tools_MkDocs)&nbsp;&nbsp; :bookmark:Doc :bookmark:Tools :bookmark:MkDocs
+- 2026-12-01 09:33&nbsp;&nbsp; [Hugo](xwiki/0567_Tools_Github_Pages_Hugo)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:Hugo
+- 2026-12-01 09:29&nbsp;&nbsp; [draw.io](xwiki/0562_Doc_drawio)&nbsp;&nbsp; :bookmark:Doc :bookmark:drawio
+- 2026-12-01 09:29&nbsp;&nbsp; [TOML](xwiki/0558_Doc_TOML)&nbsp;&nbsp; :bookmark:Doc :bookmark:TOML
+- 2026-12-01 09:29&nbsp;&nbsp; [PlantUML](xwiki/0560_Doc_PlantUML)&nbsp;&nbsp; :bookmark:Doc :bookmark:PlantUML
+- 2026-12-01 09:29&nbsp;&nbsp; [Graphviz](xwiki/0561_Doc_Graphviz)&nbsp;&nbsp; :bookmark:Doc :bookmark:Graphviz
+- 2026-12-01 09:29&nbsp;&nbsp; [Doxygen](xwiki/0563_Doc_Tools_Doxygen)&nbsp;&nbsp; :bookmark:Doc :bookmark:Tools :bookmark:Doxygen
+- 2026-12-01 09:29&nbsp;&nbsp; [AsciiDoc](xwiki/0559_Doc_AsciiDoc)&nbsp;&nbsp; :bookmark:Doc :bookmark:AsciiDoc
+- 2026-12-01 09:28&nbsp;&nbsp; [数学公式 LaTeX](xwiki/0555_Doc_Markdown_Math)&nbsp;&nbsp; :bookmark:Doc :bookmark:Markdown :bookmark:Math
+- 2026-12-01 09:28&nbsp;&nbsp; [代码块与语法高亮](xwiki/0554_Doc_Markdown_Code)&nbsp;&nbsp; :bookmark:Doc :bookmark:Markdown :bookmark:Code
+- 2026-12-01 09:28&nbsp;&nbsp; [markdownlint](xwiki/0557_Doc_Markdown_markdownlint)&nbsp;&nbsp; :bookmark:Doc :bookmark:Markdown :bookmark:markdownlint
+- 2026-12-01 09:28&nbsp;&nbsp; [GFM 扩展语法](xwiki/0556_Doc_Markdown_GFM)&nbsp;&nbsp; :bookmark:Doc :bookmark:Markdown :bookmark:GFM
+- 2026-12-01 09:22&nbsp;&nbsp; [集成测试与回归测试](xwiki/0546_Programing_test_Integration)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:Integration
+- 2026-12-01 09:22&nbsp;&nbsp; [测试覆盖率 gcov lcov](xwiki/0545_Programing_test_Coverage)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:Coverage
+- 2026-12-01 09:22&nbsp;&nbsp; [代码评审清单](xwiki/0553_Programing_Review_Checklist)&nbsp;&nbsp; :bookmark:Programing :bookmark:Review :bookmark:Checklist
+- 2026-12-01 09:22&nbsp;&nbsp; [ruff](xwiki/0550_Programing_Lint_ruff)&nbsp;&nbsp; :bookmark:Programing :bookmark:Lint :bookmark:ruff
+- 2026-12-01 09:22&nbsp;&nbsp; [cppcheck](xwiki/0549_Programing_Lint_cppcheck)&nbsp;&nbsp; :bookmark:Programing :bookmark:Lint :bookmark:cppcheck
+- 2026-12-01 09:22&nbsp;&nbsp; [clang-tidy](xwiki/0548_Programing_Lint_clangtidy)&nbsp;&nbsp; :bookmark:Programing :bookmark:Lint :bookmark:clangtidy
+- 2026-12-01 09:22&nbsp;&nbsp; [clang-format](xwiki/0551_Programing_Format_clangformat)&nbsp;&nbsp; :bookmark:Programing :bookmark:Format :bookmark:clangformat
+- 2026-12-01 09:22&nbsp;&nbsp; [EditorConfig](xwiki/0552_Programing_Format_EditorConfig)&nbsp;&nbsp; :bookmark:Programing :bookmark:Format :bookmark:EditorConfig
+- 2026-12-01 09:22&nbsp;&nbsp; [CTest](xwiki/0547_Programing_test_CTest)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:CTest
+- 2026-12-01 09:21&nbsp;&nbsp; [mock](xwiki/0544_Programing_test_mock)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:mock
+- 2026-12-01 09:16&nbsp;&nbsp; [pytest](xwiki/0543_Programing_test_pytest)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:pytest
+- 2026-12-01 09:16&nbsp;&nbsp; [Catch2](xwiki/0542_Programing_test_Catch2)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:Catch2
+- 2026-12-01 09:15&nbsp;&nbsp; [WinDbg](xwiki/0536_Programing_Debug_WinDbg)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:WinDbg
+- 2026-12-01 09:15&nbsp;&nbsp; [Visual Studio 调试器](xwiki/0535_Programing_Debug_VisualStudio)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:VisualStudio
+- 2026-12-01 09:15&nbsp;&nbsp; [Valgrind](xwiki/0541_Programing_Debug_Valgrind)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Valgrind
+- 2026-12-01 09:15&nbsp;&nbsp; [VS Code 调试配置](xwiki/0537_Programing_Debug_VSCode)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:VSCode
+- 2026-12-01 09:15&nbsp;&nbsp; [UndefinedBehaviorSanitizer](xwiki/0539_Programing_Debug_UBSan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:UBSan
+- 2026-12-01 09:15&nbsp;&nbsp; [ThreadSanitizer](xwiki/0540_Programing_Debug_TSan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:TSan
+- 2026-12-01 09:15&nbsp;&nbsp; [LLDB](xwiki/0534_Programing_Debug_LLDB)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:LLDB
+- 2026-12-01 09:15&nbsp;&nbsp; [AddressSanitizer](xwiki/0538_Programing_Debug_ASan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:ASan
 - 2026-12-01 04:13&nbsp;&nbsp; [查看变量与内存](xwiki/0530_Programing_Debug_GDB_Inspect)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Inspect
 - 2026-12-01 04:13&nbsp;&nbsp; [多线程调试](xwiki/0531_Programing_Debug_GDB_Thread)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Thread
 - 2026-12-01 04:13&nbsp;&nbsp; [gdbserver 远程调试](xwiki/0533_Programing_Debug_GDB_Server)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Server
@@ -1128,7 +1164,7 @@
 - 2023-10-30 18:03&nbsp;&nbsp; [Gym -> Gymnasium](aiwiki/0453_Tools_Gym)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gym
 - 2023-10-30 17:59&nbsp;&nbsp; [Isaac Gym - Nvidia](aiwiki/0452_Tools_IsaacGym)&nbsp;&nbsp; :bookmark:Tools :bookmark:IsaacGym
 - 2023-10-30 16:24&nbsp;&nbsp; [Hyper-Threading 超线程](xwiki/0295_Hardware_CPU_HT)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:HT
-- 2023-10-30 15:57&nbsp;&nbsp; [NNCF - Neural Network Compression Framework](aiwiki/0451_Tools_OV_NNCF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NNCF
+- 2023-10-30 15:57&nbsp;&nbsp; [NNCF](aiwiki/0451_Tools_OV_NNCF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NNCF
 - 2023-10-30 15:33&nbsp;&nbsp; [Model Precision](aiwiki/0450_x_Model_Precision)&nbsp;&nbsp; :bookmark:x :bookmark:Model :bookmark:Precision
 - 2023-10-26 10:45&nbsp;&nbsp; [Memory 监测工具](linux/0125_Tools_OS_Memory)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:Memory
 - 2023-10-17 14:40&nbsp;&nbsp; [CLIP](aiwiki/0448_paper_CLIP)&nbsp;&nbsp; :bookmark:paper :bookmark:CLIP
@@ -1186,7 +1222,7 @@
 - 2023-06-18 00:22&nbsp;&nbsp; [OS Tools](linux/0122_Tools_OS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS
 - 2023-06-18 00:21&nbsp;&nbsp; [Ubuntu Issues](linux/0121_Ubuntu_Issues)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Issues
 - 2023-06-18 00:03&nbsp;&nbsp; [Core functionality 核心功能函数](aiwiki/0425_OpenCV_Core)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core
-- 2023-06-17 23:37&nbsp;&nbsp; [3D Cloud Features 点云特征描述子](aiwiki/0424_3D_Cloud_Features)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Features
+- 2023-06-17 23:37&nbsp;&nbsp; [点云特征描述子](aiwiki/0424_3D_Cloud_Features)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Features
 - 2023-06-17 23:36&nbsp;&nbsp; [3D Cloud 点云](aiwiki/0423_3D_Cloud)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud
 - 2023-06-17 23:33&nbsp;&nbsp; [3D 算法](aiwiki/0422_3D_Algos)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos
 - 2023-06-17 23:29&nbsp;&nbsp; [多媒体处理工具](aiwiki/0421_Media_Tools)&nbsp;&nbsp; :bookmark:Media :bookmark:Tools
@@ -1276,7 +1312,7 @@
 - 2023-02-16 23:17&nbsp;&nbsp; [TPR & FPR 真正率与假正率](aiwiki/0381_ML_Metrics_Detection_TPRFPR)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Detection :bookmark:TPRFPR
 - 2023-02-15 11:28&nbsp;&nbsp; [资源参考](aiwiki/0380_Reference)&nbsp;&nbsp; :bookmark:Reference
 - 2023-02-14 21:27&nbsp;&nbsp; [YOLO V5](aiwiki/0379_ML_Tasks_Image_Detection_YOLO_V5)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V5
-- 2023-02-06 09:58&nbsp;&nbsp; [Loss/Cost/ Object Function - 损失代价目标函数](aiwiki/0378_ML_Arch_Func)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:Func
+- 2023-02-06 09:58&nbsp;&nbsp; [损失代价目标函数](aiwiki/0378_ML_Arch_Func)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:Func
 - 2023-02-03 16:24&nbsp;&nbsp; [ML 架构](aiwiki/0376_ML_Arch)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch
 - 2023-02-03 15:47&nbsp;&nbsp; [AI 热点](aiwiki/0375_Hot)&nbsp;&nbsp; :bookmark:Hot
 - 2023-02-03 15:46&nbsp;&nbsp; [AIGC](aiwiki/0374_Hot_AIGC)&nbsp;&nbsp; :bookmark:Hot :bookmark:AIGC
@@ -1286,7 +1322,7 @@
 - 2023-02-02 17:27&nbsp;&nbsp; [PostProcessing](aiwiki/0370_ML_PostP)&nbsp;&nbsp; :bookmark:ML :bookmark:PostP
 - 2023-02-02 17:16&nbsp;&nbsp; [PreProcessing](aiwiki/0369_ML_PreP)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP
 - 2023-02-02 17:12&nbsp;&nbsp; [Hyperparameter 超参数](aiwiki/0368_ML_Arch_HP)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:HP
-- 2023-02-02 16:57&nbsp;&nbsp; [Traditional Machine Learning 传统机器学习](aiwiki/0367_ML_OML)&nbsp;&nbsp; :bookmark:ML :bookmark:OML
+- 2023-02-02 16:57&nbsp;&nbsp; [传统机器学习](aiwiki/0367_ML_OML)&nbsp;&nbsp; :bookmark:ML :bookmark:OML
 - 2023-01-31 15:03&nbsp;&nbsp; [Op](aiwiki/0366_ML_Op)&nbsp;&nbsp; :bookmark:ML :bookmark:Op
 - 2022-12-28 15:18&nbsp;&nbsp; [OpenCV 数据结构](aiwiki/0364_OpenCV_data)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:data
 - 2022-12-28 10:47&nbsp;&nbsp; [calendar 日历](xwiki/0211_Programing_Python_Tools_calendar)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:calendar
@@ -1465,8 +1501,8 @@
 - 2021-08-30 13:52&nbsp;&nbsp; [3D 深度学习技术综述](aiwiki/0233_3D_DL)&nbsp;&nbsp; :bookmark:3D :bookmark:DL
 - 2021-08-24 10:38&nbsp;&nbsp; [batch for 循环](xwiki/0229_Windows_batch_for)&nbsp;&nbsp; :bookmark:Windows :bookmark:batch :bookmark:for
 - 2021-08-24 10:20&nbsp;&nbsp; [Windows 命令行执行命令时卡住](xwiki/0234_Windows_Issues_CommandLineHang)&nbsp;&nbsp; :bookmark:Windows :bookmark:Issues :bookmark:CommandLineHang
-- 2021-08-20 10:38&nbsp;&nbsp; [Nearest Neighbor Search 最近邻搜索](aiwiki/0102_ML_NNS)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS
-- 2021-08-18 11:39&nbsp;&nbsp; [Approximate Nearest Neighbor 近似最近邻](aiwiki/0103_ML_NNS_ANN)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:ANN
+- 2021-08-20 10:38&nbsp;&nbsp; [NNS 最近邻搜索](aiwiki/0102_ML_NNS)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS
+- 2021-08-18 11:39&nbsp;&nbsp; [ANN 近似最近邻](aiwiki/0103_ML_NNS_ANN)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:ANN
 - 2021-08-18 11:23&nbsp;&nbsp; [Annoy](aiwiki/0333_ML_NNS_ANN_Annoy)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:ANN :bookmark:Annoy
 - 2021-08-18 11:22&nbsp;&nbsp; [Hierarchical Navigable Small World](aiwiki/0334_ML_NNS_ANN_HNSW)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:ANN :bookmark:HNSW
 - 2021-08-10 23:08&nbsp;&nbsp; [Security](aiwiki/0176_Tools_OV_Security)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Security
@@ -1571,7 +1607,7 @@
 - 2021-01-13 16:15&nbsp;&nbsp; [JupyterLab](xwiki/0065_Tools_Jupyter_JupyterLab)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:JupyterLab
 - 2021-01-12 14:59&nbsp;&nbsp; [Tools](linux/0087_Linux_IPC_SharedMemory)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:SharedMemory
 - 2021-01-12 14:17&nbsp;&nbsp; [IPC](linux/0086_Linux_IPC)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC
-- 2021-01-12 11:57&nbsp;&nbsp; [Function](xwiki/0110_Programing_Socket_Function)&nbsp;&nbsp; :bookmark:Programing :bookmark:Socket :bookmark:Function
+- 2021-01-12 11:57&nbsp;&nbsp; [Socket 辅助函数](xwiki/0110_Programing_Socket_Function)&nbsp;&nbsp; :bookmark:Programing :bookmark:Socket :bookmark:Function
 - 2021-01-12 10:13&nbsp;&nbsp; [Socket](xwiki/0109_Programing_Socket)&nbsp;&nbsp; :bookmark:Programing :bookmark:Socket
 - 2021-01-06 11:05&nbsp;&nbsp; [Ubuntu Remote Desktop](linux/0058_Ubuntu_RemoteDesktop)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:RemoteDesktop
 - 2020-12-18 20:02&nbsp;&nbsp; [网络性能测试工具](linux/0106_Tools_Networks_PerformanceTools)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:PerformanceTools
@@ -1812,7 +1848,7 @@
 - 2019-05-12 22:38&nbsp;&nbsp; [Classification](aiwiki/0061_ML_Tasks_Image_Classification)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification
 - 2019-05-11 21:48&nbsp;&nbsp; [SVM 支持向量机](aiwiki/0115_ML_OML_SVM)&nbsp;&nbsp; :bookmark:ML :bookmark:OML :bookmark:SVM
 - 2019-05-11 15:10&nbsp;&nbsp; [JupyterHub](xwiki/0066_Tools_Jupyter_JupyterHub)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:JupyterHub
-- 2019-05-09 10:19&nbsp;&nbsp; [sar](linux/0048_Tools_Networks_sar)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:sar
+- 2019-05-09 10:19&nbsp;&nbsp; [sar 查看网络状况](linux/0048_Tools_Networks_sar)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:sar
 - 2019-05-07 13:19&nbsp;&nbsp; [jobs](linux/0047_Tools_TaskSchedule_jobs)&nbsp;&nbsp; :bookmark:Tools :bookmark:TaskSchedule :bookmark:jobs
 - 2019-04-30 16:32&nbsp;&nbsp; [硬盘大于 2TB](linux/0099_Ubuntu_Issues_DiskLargerThan2TB)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Issues :bookmark:DiskLargerThan2TB
 - 2019-04-21 12:40&nbsp;&nbsp; [前置耳机不工作](linux/0101_Ubuntu_Issues_FrontHeadPhoneNotWorking)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Issues :bookmark:FrontHeadPhoneNotWorking
@@ -1957,11 +1993,126 @@
 
 #### **Updated**
 
+- 2026-12-01 16:17&nbsp;&nbsp; [网络设备与 NAPI](linux/0403_Linux_Kernel_Network_NAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:NAPI
+- 2026-12-01 16:17&nbsp;&nbsp; [tcpdump 排错](linux/0331_Tools_Networks_tcpdump_Troubleshooting)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:tcpdump :bookmark:Troubleshooting
+- 2026-12-01 16:17&nbsp;&nbsp; [socket 与 TCP](linux/0399_Linux_Kernel_Network_Socket)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:Socket
+- 2026-12-01 16:17&nbsp;&nbsp; [sk_buff](linux/0398_Linux_Kernel_Network_SKB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:SKB
+- 2026-12-01 16:17&nbsp;&nbsp; [netfilter 与 iptables](linux/0400_Linux_Kernel_Network_netfilter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:netfilter
+- 2026-12-01 16:17&nbsp;&nbsp; [io_uring](linux/0402_Linux_Kernel_Network_iouring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:iouring
+- 2026-12-01 16:17&nbsp;&nbsp; [epoll](linux/0401_Linux_Kernel_Network_epoll)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:epoll
+- 2026-12-01 16:16&nbsp;&nbsp; [防火墙 ufw iptables nftables](linux/0271_Tools_Networks_Firewall)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Firewall
+- 2026-12-01 16:16&nbsp;&nbsp; [路由与 NAT](linux/0272_Tools_Networks_NAT)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:NAT
+- 2026-12-01 16:16&nbsp;&nbsp; [tcpdump](linux/0273_Tools_Networks_tcpdump)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:tcpdump
+- 2026-12-01 16:16&nbsp;&nbsp; [ssh 端口转发](linux/0236_Tools_Remote_ssh_Forward)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Forward
+- 2026-12-01 16:16&nbsp;&nbsp; [ssh config 与跳板机](linux/0235_Tools_Remote_ssh_Config)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Config
+- 2026-12-01 16:16&nbsp;&nbsp; [ss](linux/0266_Tools_Networks_ss)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ss
+- 2026-12-01 16:16&nbsp;&nbsp; [ss 详解](linux/0328_Tools_Networks_ss_Detail)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ss :bookmark:Detail
+- 2026-12-01 16:16&nbsp;&nbsp; [sftp](linux/0239_Tools_Remote_sftp)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:sftp
+- 2026-12-01 16:16&nbsp;&nbsp; [sar 网络指标](linux/0329_Tools_Networks_sar_Network)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:sar :bookmark:Network
+- 2026-12-01 16:16&nbsp;&nbsp; [ping traceroute mtr](linux/0267_Tools_Networks_ping)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ping
+- 2026-12-01 16:16&nbsp;&nbsp; [iperf](linux/0330_Tools_Networks_iperf)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:iperf
+- 2026-12-01 16:16&nbsp;&nbsp; [hosts 与 resolv.conf](linux/0270_Tools_Networks_hosts)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:hosts
+- 2026-12-01 16:16&nbsp;&nbsp; [Wireshark](linux/0274_Tools_Networks_Wireshark)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Wireshark
+- 2026-12-01 16:16&nbsp;&nbsp; [Protocol](linux/0182_Tools_Networks_Proxy_Protocol)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol
+- 2026-12-01 16:16&nbsp;&nbsp; [NetworkManager 与 netplan](linux/0268_Tools_Networks_NetworkManager)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:NetworkManager
+- 2026-12-01 16:16&nbsp;&nbsp; [DNS 配置与 dig](linux/0269_Tools_Networks_DNS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:DNS
+- 2026-12-01 16:15&nbsp;&nbsp; [sing-box](linux/0176_Tools_Networks_Proxy_sing_box)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:sing :bookmark:box
+- 2026-12-01 16:15&nbsp;&nbsp; [mKCP](linux/0158_Tools_Networks_Proxy_Transport_mKCP)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Transport :bookmark:mKCP
+- 2026-12-01 16:15&nbsp;&nbsp; [Xray](linux/0175_Tools_Networks_Proxy_Xray)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Xray
+- 2026-12-01 16:15&nbsp;&nbsp; [WireGuard](linux/0152_Tools_Networks_Proxy_Protocol_WireGuard)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:WireGuard
+- 2026-12-01 16:15&nbsp;&nbsp; [WebSocket](linux/0155_Tools_Networks_Proxy_Transport_WebSocket)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Transport :bookmark:WebSocket
+- 2026-12-01 16:15&nbsp;&nbsp; [Troubleshooting](linux/0174_Tools_Networks_Proxy_V2Ray_Troubleshooting)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray :bookmark:Troubleshooting
+- 2026-12-01 16:15&nbsp;&nbsp; [Transport](linux/0181_Tools_Networks_Proxy_Transport)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Transport
+- 2026-12-01 16:15&nbsp;&nbsp; [Transparent](linux/0170_Tools_Networks_Proxy_V2Ray_Transparent)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray :bookmark:Transparent
+- 2026-12-01 16:15&nbsp;&nbsp; [TUIC](linux/0179_Tools_Networks_Proxy_TUIC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:TUIC
+- 2026-12-01 16:15&nbsp;&nbsp; [TLS](linux/0161_Tools_Networks_Proxy_Security_TLS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Security :bookmark:TLS
+- 2026-12-01 16:15&nbsp;&nbsp; [Routing](linux/0164_Tools_Networks_Proxy_V2Ray_Routing)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray :bookmark:Routing
+- 2026-12-01 16:15&nbsp;&nbsp; [Reality](linux/0163_Tools_Networks_Proxy_Security_Reality)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Security :bookmark:Reality
+- 2026-12-01 16:15&nbsp;&nbsp; [Hysteria](linux/0178_Tools_Networks_Proxy_Hysteria)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Hysteria
+- 2026-12-01 16:15&nbsp;&nbsp; [HTTP](linux/0147_Tools_Networks_Proxy_Protocol_HTTP)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:HTTP
+- 2026-12-01 16:15&nbsp;&nbsp; [DNS](linux/0165_Tools_Networks_Proxy_V2Ray_DNS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray :bookmark:DNS
+- 2026-12-01 16:15&nbsp;&nbsp; [Comparison](linux/0180_Tools_Networks_Proxy_Comparison)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Comparison
+- 2026-12-01 16:15&nbsp;&nbsp; [Clash](linux/0177_Tools_Networks_Proxy_Clash)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Clash
+- 2026-12-01 16:14&nbsp;&nbsp; [proxychains](linux/0140_Tools_Networks_Proxy_proxychains)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:proxychains
+- 2026-12-01 16:14&nbsp;&nbsp; [ip](linux/0190_Tools_Networks_ip)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ip
+- 2026-12-01 16:14&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](linux/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
+- 2026-12-01 16:14&nbsp;&nbsp; [VMess](linux/0142_Tools_Networks_Proxy_Protocol_VMess)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:VMess
+- 2026-12-01 16:14&nbsp;&nbsp; [VLESS](linux/0143_Tools_Networks_Proxy_Protocol_VLESS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:VLESS
+- 2026-12-01 16:14&nbsp;&nbsp; [V2Ray](linux/0066_Tools_Networks_Proxy_V2Ray)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray
+- 2026-12-01 16:14&nbsp;&nbsp; [Trojan](linux/0145_Tools_Networks_Proxy_Protocol_Trojan)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:Trojan
+- 2026-12-01 16:14&nbsp;&nbsp; [Squid](linux/0141_Tools_Networks_Proxy_Squid)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Squid
+- 2026-12-01 16:14&nbsp;&nbsp; [Socks](linux/0146_Tools_Networks_Proxy_Protocol_Socks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:Socks
+- 2026-12-01 16:14&nbsp;&nbsp; [Shadowsocks](linux/0144_Tools_Networks_Proxy_Protocol_Shadowsocks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:Shadowsocks
+- 2026-12-01 16:14&nbsp;&nbsp; [Proxy](linux/0080_Tools_Networks_Proxy)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy
+- 2026-12-01 16:14&nbsp;&nbsp; [Privoxy](linux/0139_Tools_Networks_Proxy_Privoxy)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Privoxy
+- 2026-12-01 16:04&nbsp;&nbsp; [ssh 密钥](linux/0188_Tools_Remote_ssh_Key)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Key
+- 2026-12-01 16:04&nbsp;&nbsp; [XTLS](linux/0162_Tools_Networks_Proxy_Security_XTLS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Security :bookmark:XTLS
+- 2026-12-01 16:04&nbsp;&nbsp; [SSH 连接不稳定](linux/0100_Tools_Remote_ssh_WorkUnStable)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:WorkUnStable
+- 2026-12-01 16:03&nbsp;&nbsp; [gRPC](linux/0157_Tools_Networks_Proxy_Transport_gRPC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Transport :bookmark:gRPC
+- 2026-12-01 16:03&nbsp;&nbsp; [TCP](linux/0154_Tools_Networks_Proxy_Transport_TCP)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Transport :bookmark:TCP
+- 2026-12-01 16:03&nbsp;&nbsp; [QUIC](linux/0159_Tools_Networks_Proxy_Transport_QUIC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Transport :bookmark:QUIC
+- 2026-12-01 16:03&nbsp;&nbsp; [MTProto](linux/0148_Tools_Networks_Proxy_Protocol_MTProto)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:MTProto
+- 2026-12-01 16:03&nbsp;&nbsp; [Loopback](linux/0153_Tools_Networks_Proxy_Protocol_Loopback)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:Loopback
+- 2026-12-01 16:03&nbsp;&nbsp; [HTTP2](linux/0156_Tools_Networks_Proxy_Transport_HTTP2)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Transport :bookmark:HTTP2
+- 2026-12-01 16:03&nbsp;&nbsp; [Freedom](linux/0149_Tools_Networks_Proxy_Protocol_Freedom)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:Freedom
+- 2026-12-01 16:03&nbsp;&nbsp; [DomainSocket](linux/0160_Tools_Networks_Proxy_Transport_DomainSocket)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Transport :bookmark:DomainSocket
+- 2026-12-01 16:03&nbsp;&nbsp; [Blackhole](linux/0150_Tools_Networks_Proxy_Protocol_Blackhole)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:Blackhole
+- 2026-12-01 15:55&nbsp;&nbsp; [网络性能测试工具](linux/0106_Tools_Networks_PerformanceTools)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:PerformanceTools
+- 2026-12-01 15:55&nbsp;&nbsp; [查看端口](linux/0056_Tools_Networks_Port)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Port
+- 2026-12-01 15:55&nbsp;&nbsp; [Socket](xwiki/0109_Programing_Socket)&nbsp;&nbsp; :bookmark:Programing :bookmark:Socket
+- 2026-12-01 15:55&nbsp;&nbsp; [Socket 辅助函数](xwiki/0110_Programing_Socket_Function)&nbsp;&nbsp; :bookmark:Programing :bookmark:Socket :bookmark:Function
+- 2026-12-01 15:54&nbsp;&nbsp; [ssh 远程管理工具](linux/0011_Tools_Remote_ssh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh
+- 2026-12-01 15:54&nbsp;&nbsp; [sar 查看网络状况](linux/0048_Tools_Networks_sar)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:sar
+- 2026-12-01 15:54&nbsp;&nbsp; [Networks](linux/0060_Tools_Networks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks
+- 2026-12-01 15:54&nbsp;&nbsp; [Linux 系统过载 无法通过 ssh 连接](linux/0132_Ubuntu_Issues_sshd)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Issues :bookmark:sshd
+- 2026-12-01 13:58&nbsp;&nbsp; [网络 RoadMap](xwiki/0569_Network_RoadMap)&nbsp;&nbsp; :bookmark:Network :bookmark:RoadMap
+- 2026-12-01 09:36&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
+- 2026-12-01 09:35&nbsp;&nbsp; [Git RoadMap](xwiki/0454_Tools_Git_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RoadMap
+- 2026-12-01 09:33&nbsp;&nbsp; [自定义域名](xwiki/0566_Tools_Github_Pages_CustomDomain)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:CustomDomain
+- 2026-12-01 09:33&nbsp;&nbsp; [VitePress](xwiki/0568_Tools_Github_Pages_VitePress)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:VitePress
+- 2026-12-01 09:33&nbsp;&nbsp; [Sphinx](xwiki/0564_Doc_Tools_Sphinx)&nbsp;&nbsp; :bookmark:Doc :bookmark:Tools :bookmark:Sphinx
+- 2026-12-01 09:33&nbsp;&nbsp; [MkDocs](xwiki/0565_Doc_Tools_MkDocs)&nbsp;&nbsp; :bookmark:Doc :bookmark:Tools :bookmark:MkDocs
+- 2026-12-01 09:33&nbsp;&nbsp; [Hugo](xwiki/0567_Tools_Github_Pages_Hugo)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:Hugo
+- 2026-12-01 09:29&nbsp;&nbsp; [draw.io](xwiki/0562_Doc_drawio)&nbsp;&nbsp; :bookmark:Doc :bookmark:drawio
+- 2026-12-01 09:29&nbsp;&nbsp; [TOML](xwiki/0558_Doc_TOML)&nbsp;&nbsp; :bookmark:Doc :bookmark:TOML
+- 2026-12-01 09:29&nbsp;&nbsp; [PlantUML](xwiki/0560_Doc_PlantUML)&nbsp;&nbsp; :bookmark:Doc :bookmark:PlantUML
+- 2026-12-01 09:29&nbsp;&nbsp; [Graphviz](xwiki/0561_Doc_Graphviz)&nbsp;&nbsp; :bookmark:Doc :bookmark:Graphviz
+- 2026-12-01 09:29&nbsp;&nbsp; [Doxygen](xwiki/0563_Doc_Tools_Doxygen)&nbsp;&nbsp; :bookmark:Doc :bookmark:Tools :bookmark:Doxygen
+- 2026-12-01 09:29&nbsp;&nbsp; [AsciiDoc](xwiki/0559_Doc_AsciiDoc)&nbsp;&nbsp; :bookmark:Doc :bookmark:AsciiDoc
+- 2026-12-01 09:28&nbsp;&nbsp; [数学公式 LaTeX](xwiki/0555_Doc_Markdown_Math)&nbsp;&nbsp; :bookmark:Doc :bookmark:Markdown :bookmark:Math
+- 2026-12-01 09:28&nbsp;&nbsp; [代码块与语法高亮](xwiki/0554_Doc_Markdown_Code)&nbsp;&nbsp; :bookmark:Doc :bookmark:Markdown :bookmark:Code
+- 2026-12-01 09:28&nbsp;&nbsp; [markdownlint](xwiki/0557_Doc_Markdown_markdownlint)&nbsp;&nbsp; :bookmark:Doc :bookmark:Markdown :bookmark:markdownlint
+- 2026-12-01 09:28&nbsp;&nbsp; [GFM 扩展语法](xwiki/0556_Doc_Markdown_GFM)&nbsp;&nbsp; :bookmark:Doc :bookmark:Markdown :bookmark:GFM
+- 2026-12-01 09:25&nbsp;&nbsp; [NNS 最近邻搜索](aiwiki/0102_ML_NNS)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS
+- 2026-12-01 09:23&nbsp;&nbsp; [点云特征描述子](aiwiki/0424_3D_Cloud_Features)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Features
+- 2026-12-01 09:22&nbsp;&nbsp; [集成测试与回归测试](xwiki/0546_Programing_test_Integration)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:Integration
+- 2026-12-01 09:22&nbsp;&nbsp; [测试覆盖率 gcov lcov](xwiki/0545_Programing_test_Coverage)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:Coverage
+- 2026-12-01 09:22&nbsp;&nbsp; [代码评审清单](xwiki/0553_Programing_Review_Checklist)&nbsp;&nbsp; :bookmark:Programing :bookmark:Review :bookmark:Checklist
+- 2026-12-01 09:22&nbsp;&nbsp; [ruff](xwiki/0550_Programing_Lint_ruff)&nbsp;&nbsp; :bookmark:Programing :bookmark:Lint :bookmark:ruff
+- 2026-12-01 09:22&nbsp;&nbsp; [cppcheck](xwiki/0549_Programing_Lint_cppcheck)&nbsp;&nbsp; :bookmark:Programing :bookmark:Lint :bookmark:cppcheck
+- 2026-12-01 09:22&nbsp;&nbsp; [clang-tidy](xwiki/0548_Programing_Lint_clangtidy)&nbsp;&nbsp; :bookmark:Programing :bookmark:Lint :bookmark:clangtidy
+- 2026-12-01 09:22&nbsp;&nbsp; [clang-format](xwiki/0551_Programing_Format_clangformat)&nbsp;&nbsp; :bookmark:Programing :bookmark:Format :bookmark:clangformat
+- 2026-12-01 09:22&nbsp;&nbsp; [EditorConfig](xwiki/0552_Programing_Format_EditorConfig)&nbsp;&nbsp; :bookmark:Programing :bookmark:Format :bookmark:EditorConfig
+- 2026-12-01 09:22&nbsp;&nbsp; [CTest](xwiki/0547_Programing_test_CTest)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:CTest
+- 2026-12-01 09:21&nbsp;&nbsp; [mock](xwiki/0544_Programing_test_mock)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:mock
+- 2026-12-01 09:21&nbsp;&nbsp; [NNCF](aiwiki/0451_Tools_OV_NNCF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NNCF
+- 2026-12-01 09:21&nbsp;&nbsp; [ANN 近似最近邻](aiwiki/0103_ML_NNS_ANN)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:ANN
+- 2026-12-01 09:20&nbsp;&nbsp; [损失代价目标函数](aiwiki/0378_ML_Arch_Func)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:Func
+- 2026-12-01 09:19&nbsp;&nbsp; [传统机器学习](aiwiki/0367_ML_OML)&nbsp;&nbsp; :bookmark:ML :bookmark:OML
+- 2026-12-01 09:16&nbsp;&nbsp; [pytest](xwiki/0543_Programing_test_pytest)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:pytest
+- 2026-12-01 09:16&nbsp;&nbsp; [Catch2](xwiki/0542_Programing_test_Catch2)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:Catch2
+- 2026-12-01 09:15&nbsp;&nbsp; [WinDbg](xwiki/0536_Programing_Debug_WinDbg)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:WinDbg
+- 2026-12-01 09:15&nbsp;&nbsp; [Visual Studio 调试器](xwiki/0535_Programing_Debug_VisualStudio)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:VisualStudio
+- 2026-12-01 09:15&nbsp;&nbsp; [Valgrind](xwiki/0541_Programing_Debug_Valgrind)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Valgrind
+- 2026-12-01 09:15&nbsp;&nbsp; [VS Code 调试配置](xwiki/0537_Programing_Debug_VSCode)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:VSCode
+- 2026-12-01 09:15&nbsp;&nbsp; [UndefinedBehaviorSanitizer](xwiki/0539_Programing_Debug_UBSan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:UBSan
+- 2026-12-01 09:15&nbsp;&nbsp; [ThreadSanitizer](xwiki/0540_Programing_Debug_TSan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:TSan
+- 2026-12-01 09:15&nbsp;&nbsp; [LLDB](xwiki/0534_Programing_Debug_LLDB)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:LLDB
+- 2026-12-01 09:15&nbsp;&nbsp; [AddressSanitizer](xwiki/0538_Programing_Debug_ASan)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:ASan
 - 2026-12-01 04:13&nbsp;&nbsp; [查看变量与内存](xwiki/0530_Programing_Debug_GDB_Inspect)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Inspect
 - 2026-12-01 04:13&nbsp;&nbsp; [多线程调试](xwiki/0531_Programing_Debug_GDB_Thread)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Thread
 - 2026-12-01 04:13&nbsp;&nbsp; [gdbserver 远程调试](xwiki/0533_Programing_Debug_GDB_Server)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Server
 - 2026-12-01 04:13&nbsp;&nbsp; [core dump 分析](xwiki/0532_Programing_Debug_GDB_Core)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:GDB :bookmark:Core
-- 2026-12-01 04:13&nbsp;&nbsp; [[开发工具 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0337_Programing_DevTools_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0337_Programing_DevTools_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:DevTools :bookmark:RoadMap
 - 2026-12-01 04:12&nbsp;&nbsp; [调试符号 -g 与 PDB](xwiki/0526_Programing_Debug_Symbols)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Symbols
 - 2026-12-01 04:12&nbsp;&nbsp; [日志调试](xwiki/0527_Programing_Debug_Logging)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Logging
 - 2026-12-01 04:12&nbsp;&nbsp; [断点与单步](xwiki/0525_Programing_Debug_Breakpoint)&nbsp;&nbsp; :bookmark:Programing :bookmark:Debug :bookmark:Breakpoint
@@ -2041,7 +2192,6 @@
 - 2026-12-01 00:12&nbsp;&nbsp; [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-12-01 00:12&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
 - 2026-12-01 00:12&nbsp;&nbsp; [[C/C++ RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0335_Programing_CPP_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0335_Programing_CPP_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:RoadMap
-- 2026-12-01 00:12&nbsp;&nbsp; [Git RoadMap](xwiki/0454_Tools_Git_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:RoadMap
 - 2026-11-30 23:14&nbsp;&nbsp; [[AI RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0855_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0855_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-30 18:52&nbsp;&nbsp; [负载均衡](opt/0160_PARA_Sync_LoadBalance)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LoadBalance
 - 2026-11-30 18:51&nbsp;&nbsp; [算子融合](opt/0183_AI_OperatorFusion)&nbsp;&nbsp; :bookmark:AI :bookmark:OperatorFusion
@@ -2153,7 +2303,6 @@
 - 2026-11-30 18:08&nbsp;&nbsp; [PGO 配置文件引导优化](opt/0082_OPT_Compiler_PGO)&nbsp;&nbsp; :bookmark:OPT :bookmark:Compiler :bookmark:PGO
 - 2026-11-30 18:08&nbsp;&nbsp; [Latency 与 Throughput](opt/0078_OPT_Method_LatencyThroughput)&nbsp;&nbsp; :bookmark:OPT :bookmark:Method :bookmark:LatencyThroughput
 - 2026-11-30 17:57&nbsp;&nbsp; [GCC](xwiki/0159_Programing_Compiler_GCC)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:GCC
-- 2026-11-30 12:48&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](linux/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-11-30 11:39&nbsp;&nbsp; [U-Boot](linux/0472_Linux_Embedded_UBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:UBoot
 - 2026-11-30 11:39&nbsp;&nbsp; [Buildroot](linux/0471_Linux_Embedded_Buildroot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:Buildroot
 - 2026-11-30 11:39&nbsp;&nbsp; [BSP](linux/0473_Linux_Embedded_BSP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:BSP
@@ -2221,18 +2370,12 @@
 - 2026-11-30 10:41&nbsp;&nbsp; [namespace](linux/0411_Linux_Kernel_Container_Namespace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:Namespace
 - 2026-11-30 10:41&nbsp;&nbsp; [cgroup v2](linux/0412_Linux_Kernel_Container_cgroupv2)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Container :bookmark:cgroupv2
 - 2026-11-30 10:41&nbsp;&nbsp; [RCU](linux/0408_Linux_Kernel_Sync_RCU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Sync :bookmark:RCU
-- 2026-11-30 10:40&nbsp;&nbsp; [网络设备与 NAPI](linux/0403_Linux_Kernel_Network_NAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:NAPI
 - 2026-11-30 10:40&nbsp;&nbsp; [管道与 FIFO](linux/0404_Linux_IPC_Pipe)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:Pipe
 - 2026-11-30 10:40&nbsp;&nbsp; [消息队列](linux/0405_Linux_IPC_MessageQueue)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:MessageQueue
 - 2026-11-30 10:40&nbsp;&nbsp; [Unix domain socket](linux/0406_Linux_IPC_UnixSocket)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:UnixSocket
-- 2026-11-30 10:32&nbsp;&nbsp; [io_uring](linux/0402_Linux_Kernel_Network_iouring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:iouring
 - 2026-11-30 10:31&nbsp;&nbsp; [页缓存与写回](linux/0393_Linux_Kernel_Writeback)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Writeback
 - 2026-11-30 10:31&nbsp;&nbsp; [块层与 I/O 调度](linux/0395_Linux_Kernel_BlockLayer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BlockLayer
-- 2026-11-30 10:31&nbsp;&nbsp; [socket 与 TCP](linux/0399_Linux_Kernel_Network_Socket)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:Socket
-- 2026-11-30 10:31&nbsp;&nbsp; [sk_buff](linux/0398_Linux_Kernel_Network_SKB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:SKB
-- 2026-11-30 10:31&nbsp;&nbsp; [netfilter 与 iptables](linux/0400_Linux_Kernel_Network_netfilter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:netfilter
 - 2026-11-30 10:31&nbsp;&nbsp; [ext4 实现](linux/0394_Linux_Kernel_ext4)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ext4
-- 2026-11-30 10:31&nbsp;&nbsp; [epoll](linux/0401_Linux_Kernel_Network_epoll)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Network :bookmark:epoll
 - 2026-11-30 10:31&nbsp;&nbsp; [device mapper](linux/0397_Linux_Kernel_DeviceMapper)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:DeviceMapper
 - 2026-11-30 10:31&nbsp;&nbsp; [NVMe](linux/0396_Linux_Kernel_NVMe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:NVMe
 - 2026-11-30 10:22&nbsp;&nbsp; [mmap 与 brk](linux/0389_Linux_Kernel_Memory_mmap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memory :bookmark:mmap
@@ -2297,10 +2440,6 @@
 - 2026-11-30 01:26&nbsp;&nbsp; [sysbench](linux/0333_Tools_Benchmark_sysbench)&nbsp;&nbsp; :bookmark:Tools :bookmark:Benchmark :bookmark:sysbench
 - 2026-11-30 01:26&nbsp;&nbsp; [stress-ng](linux/0334_Tools_Benchmark_stressng)&nbsp;&nbsp; :bookmark:Tools :bookmark:Benchmark :bookmark:stressng
 - 2026-11-30 01:20&nbsp;&nbsp; [文件系统缓存与 drop_caches](linux/0326_Linux_Perf_PageCache)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:PageCache
-- 2026-11-30 01:20&nbsp;&nbsp; [tcpdump 排错](linux/0331_Tools_Networks_tcpdump_Troubleshooting)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:tcpdump :bookmark:Troubleshooting
-- 2026-11-30 01:20&nbsp;&nbsp; [ss 详解](linux/0328_Tools_Networks_ss_Detail)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ss :bookmark:Detail
-- 2026-11-30 01:20&nbsp;&nbsp; [sar 网络指标](linux/0329_Tools_Networks_sar_Network)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:sar :bookmark:Network
-- 2026-11-30 01:20&nbsp;&nbsp; [iperf](linux/0330_Tools_Networks_iperf)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:iperf
 - 2026-11-30 01:20&nbsp;&nbsp; [iotop](linux/0324_Tools_OS_iotop)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:iotop
 - 2026-11-30 01:20&nbsp;&nbsp; [iostat 详解](linux/0323_Tools_OS_iostat_Detail)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:iostat :bookmark:Detail
 - 2026-11-30 01:20&nbsp;&nbsp; [fio](linux/0327_Tools_Benchmark_fio)&nbsp;&nbsp; :bookmark:Tools :bookmark:Benchmark :bookmark:fio
@@ -2352,19 +2491,10 @@
 - 2026-11-30 00:47&nbsp;&nbsp; [last 与 lastb](linux/0278_Tools_OS_last)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:last
 - 2026-11-30 00:47&nbsp;&nbsp; [dmesg](linux/0277_Tools_OS_dmesg)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:dmesg
 - 2026-11-30 00:47&nbsp;&nbsp; [NTP 与 chrony](linux/0280_Tools_OS_chrony)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:chrony
-- 2026-11-30 00:46&nbsp;&nbsp; [路由与 NAT](linux/0272_Tools_Networks_NAT)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:NAT
-- 2026-11-30 00:46&nbsp;&nbsp; [tcpdump](linux/0273_Tools_Networks_tcpdump)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:tcpdump
 - 2026-11-30 00:46&nbsp;&nbsp; [rsyslog](linux/0275_Tools_OS_rsyslog)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:rsyslog
-- 2026-11-30 00:46&nbsp;&nbsp; [Wireshark](linux/0274_Tools_Networks_Wireshark)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Wireshark
-- 2026-11-30 00:41&nbsp;&nbsp; [防火墙 ufw iptables nftables](linux/0271_Tools_Networks_Firewall)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Firewall
-- 2026-11-30 00:41&nbsp;&nbsp; [hosts 与 resolv.conf](linux/0270_Tools_Networks_hosts)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:hosts
-- 2026-11-30 00:41&nbsp;&nbsp; [DNS 配置与 dig](linux/0269_Tools_Networks_DNS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:DNS
-- 2026-11-30 00:40&nbsp;&nbsp; [ss](linux/0266_Tools_Networks_ss)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ss
 - 2026-11-30 00:40&nbsp;&nbsp; [quota](linux/0265_FileSystem_Quota)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Quota
-- 2026-11-30 00:40&nbsp;&nbsp; [ping traceroute mtr](linux/0267_Tools_Networks_ping)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ping
 - 2026-11-30 00:40&nbsp;&nbsp; [SMART](linux/0263_Tools_OS_smartctl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:smartctl
 - 2026-11-30 00:40&nbsp;&nbsp; [RAID](linux/0262_FileSystem_RAID)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:RAID
-- 2026-11-30 00:40&nbsp;&nbsp; [NetworkManager 与 netplan](linux/0268_Tools_Networks_NetworkManager)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:NetworkManager
 - 2026-11-30 00:40&nbsp;&nbsp; [LUKS](linux/0264_FileSystem_LUKS)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:LUKS
 - 2026-11-30 00:35&nbsp;&nbsp; [mount 与 fstab](linux/0260_Tools_OS_mount)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:mount
 - 2026-11-30 00:35&nbsp;&nbsp; [fdisk parted](linux/0259_Tools_OS_fdisk)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:fdisk
@@ -2388,9 +2518,6 @@
 - 2026-11-30 00:28&nbsp;&nbsp; [cmake](linux/0245_Tools_cmake)&nbsp;&nbsp; :bookmark:Tools :bookmark:cmake
 - 2026-11-30 00:24&nbsp;&nbsp; [screen](linux/0237_Tools_Remote_screen)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:screen
 - 2026-11-30 00:23&nbsp;&nbsp; [wget](linux/0241_Ubuntu_Download_wget)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Download :bookmark:wget
-- 2026-11-30 00:23&nbsp;&nbsp; [ssh 端口转发](linux/0236_Tools_Remote_ssh_Forward)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Forward
-- 2026-11-30 00:23&nbsp;&nbsp; [ssh config 与跳板机](linux/0235_Tools_Remote_ssh_Config)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Config
-- 2026-11-30 00:23&nbsp;&nbsp; [sftp](linux/0239_Tools_Remote_sftp)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:sftp
 - 2026-11-30 00:23&nbsp;&nbsp; [nano](linux/0233_Tools_Text_nano)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:nano
 - 2026-11-30 00:23&nbsp;&nbsp; [curl](linux/0240_Ubuntu_Download_curl)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Download :bookmark:curl
 - 2026-11-30 00:23&nbsp;&nbsp; [Vim 配置](linux/0234_Tools_Text_Vi_Config)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Vi :bookmark:Config
@@ -2447,8 +2574,6 @@
 - 2026-11-29 23:50&nbsp;&nbsp; [tar](linux/0189_Tools_File_tar)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:tar
 - 2026-11-29 23:50&nbsp;&nbsp; [systemd](linux/0187_Linux_systemd)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd
 - 2026-11-29 23:50&nbsp;&nbsp; [systemctl](linux/0186_Tools_OS_systemctl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:systemctl
-- 2026-11-29 23:50&nbsp;&nbsp; [ssh 密钥](linux/0188_Tools_Remote_ssh_Key)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Key
-- 2026-11-29 23:50&nbsp;&nbsp; [ip](linux/0190_Tools_Networks_ip)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ip
 - 2026-11-29 23:43&nbsp;&nbsp; [硬件](xwiki/0001_Hardware)&nbsp;&nbsp; :bookmark:Hardware
 - 2026-11-29 23:41&nbsp;&nbsp; [板级互连](xwiki/0444_Hardware_Board_Interconnect)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:Interconnect
 - 2026-11-29 23:41&nbsp;&nbsp; [intel-telemetry-tool](xwiki/0171_Hardware_GPU_iGPU_Tools_telemetry)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools :bookmark:telemetry
@@ -2579,7 +2704,6 @@
 - 2026-11-29 20:21&nbsp;&nbsp; [Bayesian Optimization History](aiwiki/0398_ML_AutoML_HPO_BO_History)&nbsp;&nbsp; :bookmark:ML :bookmark:AutoML :bookmark:HPO :bookmark:BO :bookmark:History
 - 2026-11-29 20:20&nbsp;&nbsp; [资源参考](aiwiki/0380_Reference)&nbsp;&nbsp; :bookmark:Reference
 - 2026-11-29 20:20&nbsp;&nbsp; [ML 架构](aiwiki/0376_ML_Arch)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch
-- 2026-11-29 20:20&nbsp;&nbsp; [Loss/Cost/ Object Function - 损失代价目标函数](aiwiki/0378_ML_Arch_Func)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:Func
 - 2026-11-29 20:20&nbsp;&nbsp; [ChatGPT](aiwiki/0373_Hot_AIGC_ChatGPT)&nbsp;&nbsp; :bookmark:Hot :bookmark:AIGC :bookmark:ChatGPT
 - 2026-11-29 20:19&nbsp;&nbsp; [PreProcessing](aiwiki/0369_ML_PreP)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP
 - 2026-11-29 20:19&nbsp;&nbsp; [PostProcessing](aiwiki/0370_ML_PostP)&nbsp;&nbsp; :bookmark:ML :bookmark:PostP
@@ -2650,9 +2774,7 @@
 - 2026-11-29 20:05&nbsp;&nbsp; [Install](aiwiki/0117_Media_Tools_GStreamer_Install)&nbsp;&nbsp; :bookmark:Media :bookmark:Tools :bookmark:GStreamer :bookmark:Install
 - 2026-11-29 20:05&nbsp;&nbsp; [FLANN](aiwiki/0122_ML_NNS_KDTree_FLANN)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:KDTree :bookmark:FLANN
 - 2026-11-29 20:04&nbsp;&nbsp; [gst-launch](aiwiki/0110_Media_Tools_GStreamer_gstlaunch)&nbsp;&nbsp; :bookmark:Media :bookmark:Tools :bookmark:GStreamer :bookmark:gstlaunch
-- 2026-11-29 20:04&nbsp;&nbsp; [Nearest Neighbor Search 最近邻搜索](aiwiki/0102_ML_NNS)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS
 - 2026-11-29 20:04&nbsp;&nbsp; [KDTree](aiwiki/0104_ML_NNS_KDTree)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:KDTree
-- 2026-11-29 20:04&nbsp;&nbsp; [Approximate Nearest Neighbor 近似最近邻](aiwiki/0103_ML_NNS_ANN)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:ANN
 - 2026-11-29 20:03&nbsp;&nbsp; [显存与带宽](xwiki/0391_Hardware_GPU_Memory)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Memory
 - 2026-11-29 20:03&nbsp;&nbsp; [nvidia-smi](xwiki/0393_Hardware_GPU_NVIDIA_SMI)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:NVIDIA :bookmark:SMI
 - 2026-11-29 20:03&nbsp;&nbsp; [Xe 核与 XMX](xwiki/0394_Hardware_GPU_iGPU_Xe)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Xe
@@ -2792,20 +2914,8 @@
 - 2026-11-26 23:41&nbsp;&nbsp; [Deploy](aiwiki/0820_LM_Deploy)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy
 - 2026-11-26 23:41&nbsp;&nbsp; [Data](aiwiki/0821_LM_Train_Data)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Data
 - 2026-11-26 23:16&nbsp;&nbsp; [像素格式](aiwiki/0119_Media_Image_Camera_PixelFormat)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:PixelFormat
-- 2026-11-26 18:28&nbsp;&nbsp; [V2Ray](linux/0066_Tools_Networks_Proxy_V2Ray)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray
-- 2026-11-26 18:28&nbsp;&nbsp; [Transport](linux/0181_Tools_Networks_Proxy_Transport)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Transport
 - 2026-11-26 18:28&nbsp;&nbsp; [ShadowSocks](linux/0067_Tools_Networks_Proxy_shadowsocks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:shadowsocks
-- 2026-11-26 18:27&nbsp;&nbsp; [Proxy](linux/0080_Tools_Networks_Proxy)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy
-- 2026-11-26 18:27&nbsp;&nbsp; [Protocol](linux/0182_Tools_Networks_Proxy_Protocol)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol
-- 2026-11-26 18:25&nbsp;&nbsp; [sing-box](linux/0176_Tools_Networks_Proxy_sing_box)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:sing :bookmark:box
-- 2026-11-26 18:25&nbsp;&nbsp; [Xray](linux/0175_Tools_Networks_Proxy_Xray)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Xray
-- 2026-11-26 18:25&nbsp;&nbsp; [TUIC](linux/0179_Tools_Networks_Proxy_TUIC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:TUIC
-- 2026-11-26 18:25&nbsp;&nbsp; [Hysteria](linux/0178_Tools_Networks_Proxy_Hysteria)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Hysteria
-- 2026-11-26 18:25&nbsp;&nbsp; [Comparison](linux/0180_Tools_Networks_Proxy_Comparison)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Comparison
-- 2026-11-26 18:25&nbsp;&nbsp; [Clash](linux/0177_Tools_Networks_Proxy_Clash)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Clash
 - 2026-11-26 18:24&nbsp;&nbsp; [Security](aiwiki/0176_Tools_OV_Security)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Security
-- 2026-11-26 18:22&nbsp;&nbsp; [Troubleshooting](linux/0174_Tools_Networks_Proxy_V2Ray_Troubleshooting)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray :bookmark:Troubleshooting
-- 2026-11-26 18:22&nbsp;&nbsp; [Transparent](linux/0170_Tools_Networks_Proxy_V2Ray_Transparent)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray :bookmark:Transparent
 - 2026-11-26 18:22&nbsp;&nbsp; [Systemd](linux/0171_Tools_Networks_Proxy_V2Ray_Systemd)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray :bookmark:Systemd
 - 2026-11-26 18:22&nbsp;&nbsp; [Nginx](linux/0172_Tools_Networks_Proxy_V2Ray_Nginx)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray :bookmark:Nginx
 - 2026-11-26 18:22&nbsp;&nbsp; [Client](linux/0173_Tools_Networks_Proxy_V2Ray_Client)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray :bookmark:Client
@@ -2813,33 +2923,10 @@
 - 2026-11-26 18:20&nbsp;&nbsp; [Mux](linux/0167_Tools_Networks_Proxy_V2Ray_Mux)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray :bookmark:Mux
 - 2026-11-26 18:20&nbsp;&nbsp; [API](linux/0169_Tools_Networks_Proxy_V2Ray_API)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray :bookmark:API
 - 2026-11-26 18:19&nbsp;&nbsp; [Sniffing](linux/0166_Tools_Networks_Proxy_V2Ray_Sniffing)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray :bookmark:Sniffing
-- 2026-11-26 18:19&nbsp;&nbsp; [Routing](linux/0164_Tools_Networks_Proxy_V2Ray_Routing)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray :bookmark:Routing
-- 2026-11-26 18:19&nbsp;&nbsp; [DNS](linux/0165_Tools_Networks_Proxy_V2Ray_DNS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray :bookmark:DNS
 - 2026-11-26 18:18&nbsp;&nbsp; [Blob Detection](aiwiki/0068_CV_Blob)&nbsp;&nbsp; :bookmark:CV :bookmark:Blob
-- 2026-11-26 18:17&nbsp;&nbsp; [XTLS](linux/0162_Tools_Networks_Proxy_Security_XTLS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Security :bookmark:XTLS
-- 2026-11-26 18:17&nbsp;&nbsp; [TLS](linux/0161_Tools_Networks_Proxy_Security_TLS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Security :bookmark:TLS
-- 2026-11-26 18:17&nbsp;&nbsp; [Reality](linux/0163_Tools_Networks_Proxy_Security_Reality)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Security :bookmark:Reality
-- 2026-11-26 18:16&nbsp;&nbsp; [mKCP](linux/0158_Tools_Networks_Proxy_Transport_mKCP)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Transport :bookmark:mKCP
-- 2026-11-26 18:16&nbsp;&nbsp; [gRPC](linux/0157_Tools_Networks_Proxy_Transport_gRPC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Transport :bookmark:gRPC
-- 2026-11-26 18:16&nbsp;&nbsp; [WebSocket](linux/0155_Tools_Networks_Proxy_Transport_WebSocket)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Transport :bookmark:WebSocket
-- 2026-11-26 18:16&nbsp;&nbsp; [TCP](linux/0154_Tools_Networks_Proxy_Transport_TCP)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Transport :bookmark:TCP
-- 2026-11-26 18:16&nbsp;&nbsp; [QUIC](linux/0159_Tools_Networks_Proxy_Transport_QUIC)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Transport :bookmark:QUIC
-- 2026-11-26 18:16&nbsp;&nbsp; [HTTP2](linux/0156_Tools_Networks_Proxy_Transport_HTTP2)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Transport :bookmark:HTTP2
-- 2026-11-26 18:16&nbsp;&nbsp; [DomainSocket](linux/0160_Tools_Networks_Proxy_Transport_DomainSocket)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Transport :bookmark:DomainSocket
 - 2026-11-26 18:15&nbsp;&nbsp; [Question](aiwiki/0447_x_Q)&nbsp;&nbsp; :bookmark:x :bookmark:Q
-- 2026-11-26 18:13&nbsp;&nbsp; [WireGuard](linux/0152_Tools_Networks_Proxy_Protocol_WireGuard)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:WireGuard
-- 2026-11-26 18:13&nbsp;&nbsp; [Socks](linux/0146_Tools_Networks_Proxy_Protocol_Socks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:Socks
-- 2026-11-26 18:13&nbsp;&nbsp; [MTProto](linux/0148_Tools_Networks_Proxy_Protocol_MTProto)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:MTProto
-- 2026-11-26 18:13&nbsp;&nbsp; [Loopback](linux/0153_Tools_Networks_Proxy_Protocol_Loopback)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:Loopback
-- 2026-11-26 18:13&nbsp;&nbsp; [HTTP](linux/0147_Tools_Networks_Proxy_Protocol_HTTP)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:HTTP
-- 2026-11-26 18:13&nbsp;&nbsp; [Freedom](linux/0149_Tools_Networks_Proxy_Protocol_Freedom)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:Freedom
 - 2026-11-26 18:13&nbsp;&nbsp; [DokodemoDoor](linux/0151_Tools_Networks_Proxy_Protocol_DokodemoDoor)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:DokodemoDoor
-- 2026-11-26 18:13&nbsp;&nbsp; [Blackhole](linux/0150_Tools_Networks_Proxy_Protocol_Blackhole)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:Blackhole
 - 2026-11-26 18:11&nbsp;&nbsp; [Inference Code 分析](aiwiki/0516_paper_AdaBLDM_InferenceCode)&nbsp;&nbsp; :bookmark:paper :bookmark:AdaBLDM :bookmark:InferenceCode
-- 2026-11-26 18:10&nbsp;&nbsp; [VMess](linux/0142_Tools_Networks_Proxy_Protocol_VMess)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:VMess
-- 2026-11-26 18:10&nbsp;&nbsp; [VLESS](linux/0143_Tools_Networks_Proxy_Protocol_VLESS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:VLESS
-- 2026-11-26 18:10&nbsp;&nbsp; [Trojan](linux/0145_Tools_Networks_Proxy_Protocol_Trojan)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:Trojan
-- 2026-11-26 18:10&nbsp;&nbsp; [Shadowsocks](linux/0144_Tools_Networks_Proxy_Protocol_Shadowsocks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Protocol :bookmark:Shadowsocks
 - 2026-11-26 18:09&nbsp;&nbsp; [distanceTransform 处理区域粘连](aiwiki/0346_OpenCV_IP_misc_distanceTransform)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IP :bookmark:misc :bookmark:distanceTransform
 - 2026-11-26 18:09&nbsp;&nbsp; [Visualization 可视化](aiwiki/0171_Tools_Pytorch_VIS)&nbsp;&nbsp; :bookmark:Tools :bookmark:Pytorch :bookmark:VIS
 - 2026-11-26 18:09&nbsp;&nbsp; [QBC](aiwiki/0272_ML_AL_QS_QBC)&nbsp;&nbsp; :bookmark:ML :bookmark:AL :bookmark:QS :bookmark:QBC
@@ -2853,10 +2940,7 @@
 - 2026-11-26 17:54&nbsp;&nbsp; [Numpy](aiwiki/0328_Tools_Numpy)&nbsp;&nbsp; :bookmark:Tools :bookmark:Numpy
 - 2026-11-26 17:54&nbsp;&nbsp; [DevCloud](aiwiki/0179_Tools_OV_DevCloud)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DevCloud
 - 2026-11-26 17:28&nbsp;&nbsp; [BSTree 二叉排序树](aiwiki/0332_ML_NNS_BSTree)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:BSTree
-- 2026-11-26 17:26&nbsp;&nbsp; [proxychains](linux/0140_Tools_Networks_Proxy_proxychains)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:proxychains
 - 2026-11-26 17:26&nbsp;&nbsp; [dev-sidecar](linux/0138_Tools_Networks_Proxy_dev_sidecar)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:dev :bookmark:sidecar
-- 2026-11-26 17:26&nbsp;&nbsp; [Squid](linux/0141_Tools_Networks_Proxy_Squid)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Squid
-- 2026-11-26 17:26&nbsp;&nbsp; [Privoxy](linux/0139_Tools_Networks_Proxy_Privoxy)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:Privoxy
 - 2026-11-26 17:16&nbsp;&nbsp; [低延迟](aiwiki/0037_Media_Image_Camera_LowLatency)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:LowLatency
 - 2026-11-26 17:16&nbsp;&nbsp; [GreedyProjectionTriangulation](aiwiki/0399_3D_Algos_triangulation)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:triangulation
 - 2026-11-26 17:16&nbsp;&nbsp; [GenICam Aravis](aiwiki/0108_Media_Image_Camera_GenICam_Aravis)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:GenICam :bookmark:Aravis
@@ -2892,7 +2976,6 @@
 - 2026-11-26 16:14&nbsp;&nbsp; [OpenVINO 算子融合](aiwiki/0563_Tools_OV_MO_Fusion)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MO :bookmark:Fusion
 - 2026-11-26 16:14&nbsp;&nbsp; [OpenVINO BatchNorm 折叠（BN Folding）](aiwiki/0564_Tools_OV_MO_BNFolding)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MO :bookmark:BNFolding
 - 2026-11-26 16:14&nbsp;&nbsp; [NNCF Weight Compression](aiwiki/0560_Tools_OV_NNCF_WC)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NNCF :bookmark:WC
-- 2026-11-26 16:14&nbsp;&nbsp; [NNCF - Neural Network Compression Framework](aiwiki/0451_Tools_OV_NNCF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NNCF
 - 2026-11-26 16:14&nbsp;&nbsp; [DreamBooth](aiwiki/0405_LM_FT_DreamBooth)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DreamBooth
 - 2026-11-26 16:14&nbsp;&nbsp; [Adapter FineTuning](aiwiki/0412_LM_FT_Adapter)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:Adapter
 - 2026-11-26 11:29&nbsp;&nbsp; [LeNet](aiwiki/0024_ML_Tasks_Image_Classification_LeNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:LeNet
@@ -3037,7 +3120,6 @@
 - 2026-11-24 16:15&nbsp;&nbsp; [anomalib](aiwiki/0321_Tools_anomalib)&nbsp;&nbsp; :bookmark:Tools :bookmark:anomalib
 - 2026-11-24 16:14&nbsp;&nbsp; [SuperADD 免训练的类别无关异常分割](aiwiki/0758_paper_SuperADD)&nbsp;&nbsp; :bookmark:paper :bookmark:SuperADD
 - 2026-11-24 13:37&nbsp;&nbsp; [t-SNE 非线性降维](aiwiki/0732_ML_OML_tSNE)&nbsp;&nbsp; :bookmark:ML :bookmark:OML :bookmark:tSNE
-- 2026-11-24 13:37&nbsp;&nbsp; [Traditional Machine Learning 传统机器学习](aiwiki/0367_ML_OML)&nbsp;&nbsp; :bookmark:ML :bookmark:OML
 - 2026-11-24 13:37&nbsp;&nbsp; [Statistical Significance 统计显著性](aiwiki/0720_ML_Metrics_Statistics)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Statistics
 - 2026-11-24 13:37&nbsp;&nbsp; [SVM 支持向量机](aiwiki/0115_ML_OML_SVM)&nbsp;&nbsp; :bookmark:ML :bookmark:OML :bookmark:SVM
 - 2026-11-24 13:37&nbsp;&nbsp; [Regression Metrics 回归指标](aiwiki/0710_ML_Metrics_Regression)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Regression
@@ -3310,7 +3392,6 @@
 - 2026-10-21 14:29&nbsp;&nbsp; [FGR - Fast Global Registration](aiwiki/0591_3D_Algos_Registration_FGR)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:Registration :bookmark:FGR
 - 2026-10-21 14:29&nbsp;&nbsp; [4PCS - 4-Point Congruent Sets](aiwiki/0589_3D_Algos_Registration_4PCS)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:Registration :bookmark:4PCS
 - 2026-10-21 14:25&nbsp;&nbsp; [NICP - Normal Iterative Closest Point](aiwiki/0594_3D_Algos_Registration_ICP_NICP)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:Registration :bookmark:ICP :bookmark:NICP
-- 2026-10-21 13:45&nbsp;&nbsp; [3D Cloud Features 点云特征描述子](aiwiki/0424_3D_Cloud_Features)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Features
 - 2026-10-21 13:39&nbsp;&nbsp; [NARF - Normal Aligned Radial Feature](aiwiki/0586_3D_Cloud_Features_NARF)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Features :bookmark:NARF
 - 2026-10-21 13:39&nbsp;&nbsp; [Harris 3D 关键点](aiwiki/0588_3D_Cloud_Features_Harris)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Features :bookmark:Harris
 - 2026-10-21 13:39&nbsp;&nbsp; [CVFH - Clustered Viewpoint Feature Histogram](aiwiki/0583_3D_Cloud_Features_CVFH)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Features :bookmark:CVFH
@@ -3443,7 +3524,6 @@
 - 2026-02-27 13:32&nbsp;&nbsp; [Deformable DETR](aiwiki/0484_paper_DeformableDETR)&nbsp;&nbsp; :bookmark:paper :bookmark:DeformableDETR
 - 2026-02-26 16:55&nbsp;&nbsp; [Intel GPUs - iGPU/dGPU](xwiki/0005_Hardware_GPU_iGPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU
 - 2026-02-26 16:45&nbsp;&nbsp; [BIOS](xwiki/0316_X_BIOS)&nbsp;&nbsp; :bookmark:X :bookmark:BIOS
-- 2026-01-22 13:31&nbsp;&nbsp; [SSH 连接不稳定](linux/0100_Tools_Remote_ssh_WorkUnStable)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:WorkUnStable
 - 2025-09-19 11:12&nbsp;&nbsp; [编译可执行文件](xwiki/0089_Programing_Python_BuildExe)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:BuildExe
 - 2025-07-31 10:50&nbsp;&nbsp; [Python](xwiki/0078_Programing_Python)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python
 - 2025-07-10 10:25&nbsp;&nbsp; [Docker](xwiki/0044_Hypervisor_Docker)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker
@@ -3503,7 +3583,6 @@
 - 2024-09-23 22:51&nbsp;&nbsp; [端口占用](linux/0133_Tools_OS_Port)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:Port
 - 2024-09-23 10:56&nbsp;&nbsp; [OS Tools](linux/0122_Tools_OS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS
 - 2024-09-11 15:26&nbsp;&nbsp; [Intel Vtune](opt/0006_Tools_Vtune)&nbsp;&nbsp; :bookmark:Tools :bookmark:Vtune
-- 2024-08-27 16:07&nbsp;&nbsp; [Linux 系统过载 无法通过 ssh 连接](linux/0132_Ubuntu_Issues_sshd)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Issues :bookmark:sshd
 - 2024-08-19 16:51&nbsp;&nbsp; [Hardware Information  查看工具](linux/0068_Tools_OS_HardwareInfo)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:HardwareInfo
 - 2024-08-19 16:46&nbsp;&nbsp; [ln 文件链接工具](linux/0033_Tools_File_ln)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:ln
 - 2024-08-19 16:34&nbsp;&nbsp; [FiLo](aiwiki/0472_paper_FiLo)&nbsp;&nbsp; :bookmark:paper :bookmark:FiLo
@@ -3619,7 +3698,6 @@
 - 2023-11-02 13:56&nbsp;&nbsp; [updatealternatives 多版本软件管理工具](linux/0016_Tools_OS_updatealternatives)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:updatealternatives
 - 2023-11-02 11:43&nbsp;&nbsp; [文件换行 Windows Linux CRLF LF](xwiki/0145_X_CRLF)&nbsp;&nbsp; :bookmark:X :bookmark:CRLF
 - 2023-10-28 14:39&nbsp;&nbsp; [Ubuntu Remote Desktop](linux/0058_Ubuntu_RemoteDesktop)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:RemoteDesktop
-- 2023-10-13 22:02&nbsp;&nbsp; [查看端口](linux/0056_Tools_Networks_Port)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Port
 - 2023-10-12 10:14&nbsp;&nbsp; [命令行不能进入 D 盘](xwiki/0293_Windows_Issues_cmdCannotIntoD)&nbsp;&nbsp; :bookmark:Windows :bookmark:Issues :bookmark:cmdCannotIntoD
 - 2023-10-10 09:04&nbsp;&nbsp; [Bilateral Filter 双边滤波](aiwiki/0317_OpenCV_IP_Filter_bilateralFilter)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IP :bookmark:Filter :bookmark:bilateralFilter
 - 2023-09-19 23:07&nbsp;&nbsp; [OpenCV 二值化](aiwiki/0330_OpenCV_IP_misc_BIN)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IP :bookmark:misc :bookmark:BIN
@@ -3758,7 +3836,6 @@
 - 2022-11-28 15:25&nbsp;&nbsp; [Bilateral Filtering for Gray and Color Images](aiwiki/0318_OpenCV_IP_Filter_bilateralFilter_BF)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IP :bookmark:Filter :bookmark:bilateralFilter :bookmark:BF
 - 2022-08-25 15:27&nbsp;&nbsp; [Host UI](xwiki/0051_Hypervisor_Docker_UI)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:UI
 - 2022-08-25 11:39&nbsp;&nbsp; [Issues](xwiki/0149_Hypervisor_Docker_Issues)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:Issues
-- 2022-08-23 11:45&nbsp;&nbsp; [Networks](linux/0060_Tools_Networks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks
 - 2022-07-11 09:39&nbsp;&nbsp; [Base64](xwiki/0208_X_Base64)&nbsp;&nbsp; :bookmark:X :bookmark:Base64
 - 2022-05-27 16:22&nbsp;&nbsp; [switch](xwiki/0081_Programing_CPP_switch)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:switch
 - 2022-04-14 16:42&nbsp;&nbsp; [计时方法](xwiki/0084_Programing_CPP_CountTime)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:CountTime
@@ -3786,7 +3863,6 @@
 - 2021-10-25 10:11&nbsp;&nbsp; [CPP](xwiki/0067_Tools_Jupyter_CPP)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:CPP
 - 2021-10-21 16:02&nbsp;&nbsp; [xset](linux/0008_Tools_OS_xset)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:xset
 - 2021-10-18 10:45&nbsp;&nbsp; [top](linux/0009_Tools_Process_top)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:top
-- 2021-10-11 11:46&nbsp;&nbsp; [ssh 远程管理工具](linux/0011_Tools_Remote_ssh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh
 - 2021-09-22 18:09&nbsp;&nbsp; [图像](xwiki/0139_Doc_Markdown_Image)&nbsp;&nbsp; :bookmark:Doc :bookmark:Markdown :bookmark:Image
 - 2021-09-22 18:07&nbsp;&nbsp; [表格](xwiki/0138_Doc_Markdown_Table)&nbsp;&nbsp; :bookmark:Doc :bookmark:Markdown :bookmark:Table
 - 2021-09-22 18:05&nbsp;&nbsp; [列表](xwiki/0137_Doc_Markdown_List)&nbsp;&nbsp; :bookmark:Doc :bookmark:Markdown :bookmark:List
@@ -3813,9 +3889,6 @@
 - 2021-01-13 16:15&nbsp;&nbsp; [JupyterLab](xwiki/0065_Tools_Jupyter_JupyterLab)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:JupyterLab
 - 2021-01-12 14:59&nbsp;&nbsp; [Tools](linux/0087_Linux_IPC_SharedMemory)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:SharedMemory
 - 2021-01-12 14:17&nbsp;&nbsp; [IPC](linux/0086_Linux_IPC)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC
-- 2021-01-12 11:57&nbsp;&nbsp; [Function](xwiki/0110_Programing_Socket_Function)&nbsp;&nbsp; :bookmark:Programing :bookmark:Socket :bookmark:Function
-- 2021-01-12 10:13&nbsp;&nbsp; [Socket](xwiki/0109_Programing_Socket)&nbsp;&nbsp; :bookmark:Programing :bookmark:Socket
-- 2020-12-18 20:02&nbsp;&nbsp; [网络性能测试工具](linux/0106_Tools_Networks_PerformanceTools)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:PerformanceTools
 - 2020-11-12 14:04&nbsp;&nbsp; [scikit-image 二值化](aiwiki/0331_CV_BIN_ScikitImage)&nbsp;&nbsp; :bookmark:CV :bookmark:BIN :bookmark:ScikitImage
 - 2020-11-07 16:12&nbsp;&nbsp; [Moravec Corner](aiwiki/0066_CV_Feature_Moravec)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:Moravec
 - 2020-11-06 18:24&nbsp;&nbsp; [Harris Corner](aiwiki/0067_CV_Feature_Harris)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:Harris
@@ -3874,7 +3947,6 @@
 - 2019-05-27 10:27&nbsp;&nbsp; [iostat IO性能监控](linux/0045_Tools_OS_iostat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:iostat
 - 2019-05-18 18:46&nbsp;&nbsp; [SIFT 尺度不变特征变换](aiwiki/0069_CV_Feature_SIFT)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:SIFT
 - 2019-05-11 15:10&nbsp;&nbsp; [JupyterHub](xwiki/0066_Tools_Jupyter_JupyterHub)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:JupyterHub
-- 2019-05-09 10:19&nbsp;&nbsp; [sar](linux/0048_Tools_Networks_sar)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:sar
 - 2019-05-07 13:19&nbsp;&nbsp; [jobs](linux/0047_Tools_TaskSchedule_jobs)&nbsp;&nbsp; :bookmark:Tools :bookmark:TaskSchedule :bookmark:jobs
 - 2019-04-30 16:32&nbsp;&nbsp; [硬盘大于 2TB](linux/0099_Ubuntu_Issues_DiskLargerThan2TB)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Issues :bookmark:DiskLargerThan2TB
 - 2019-04-21 12:40&nbsp;&nbsp; [前置耳机不工作](linux/0101_Ubuntu_Issues_FrontHeadPhoneNotWorking)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Issues :bookmark:FrontHeadPhoneNotWorking
@@ -3911,4 +3983,4 @@
 - 2018-07-27 14:10&nbsp;&nbsp; [Open Source License](xwiki/0147_X_OpenSourceLicense)&nbsp;&nbsp; :bookmark:X :bookmark:OpenSourceLicense
 
 <!-- tabs:end -->
-> `@2026.12.01 04:59:13`
+> `@2026.12.01 17:51:01`
