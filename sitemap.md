@@ -1,5 +1,5 @@
 # Junxnone
-> `@2026.12.01 17:51:00`
+> `@2026.12.02 15:42:12`
 ## Linux
 - [Linux RoadMap](linux/0130_Linux_RoadMap)
 - [Linux](linux/0001_Linux)
@@ -508,7 +508,7 @@
   - [显示管理器](linux/0286_Desktop_DisplayManager)
   - [X11 与 Wayland](linux/0285_Desktop_DisplayServer)
 
-<kbd><sub>@1618371201</sub></kbd>
+<kbd><sub>@2019471201</sub></kbd>
 ## X
 - [编程](xwiki/0193_Programing)
   - [编译器](xwiki/0012_Programing_Compiler)
@@ -530,7 +530,7 @@
     - [MinGW](xwiki/0502_Programing_Compiler_MinGW)
     - [预处理 编译 汇编 链接](xwiki/0495_Programing_Compiler_Stages)
   - [库 动态库 静态库](xwiki/0010_Programing_Library)
-    - [Tools](xwiki/0011_Programing_Library_Tools)
+    - [库相关工具](xwiki/0011_Programing_Library_Tools)
     - [API Vs ABI](xwiki/0252_X_APIvsABI)
     - [BLAS](xwiki/0179_X_BLAS)
       - [oneMKL](xwiki/0403_X_BLAS_oneMKL)
@@ -757,7 +757,7 @@
       - [BaiduMap](xwiki/0132_Tools_Github_Pages_BaiduMap)
         - [部署到 Gitee](xwiki/0172_Tools_Github_Pages_BaiduMap_Issues)
       - [Geojson Map](xwiki/0177_Tools_Github_Pages_GeojsonMap)
-      - [Markline Timeline](xwiki/0131_Tools_Github_Pages_Markline)
+      - [Markline](xwiki/0131_Tools_Github_Pages_Markline)
       - [自定义域名](xwiki/0566_Tools_Github_Pages_CustomDomain)
       - [Hugo](xwiki/0567_Tools_Github_Pages_Hugo)
       - [VitePress](xwiki/0568_Tools_Github_Pages_VitePress)
@@ -836,6 +836,198 @@
     - [SettingWithCopyWarning](xwiki/0185_Pandas_Issues_SettingWithCopyWarning)
     - [存储为 csv 再读入后, 单元格值 `list` 类型会变成 `str` 类型](xwiki/0213_Pandas_Issues_csvliststr)
 - [网络 RoadMap](xwiki/0569_Network_RoadMap)
+  - 1 基础与分层
+    - 总览
+      - [网络分层模型 OSI 与 TCP/IP](xwiki/0598_Network_OSI_TCPIP_Model)
+      - [数据封装与解封装](xwiki/0599_Network_Encapsulation)
+      - [网络术语与单位速查](xwiki/0600_Network_Terms_Units)
+      - [带宽 延迟 丢包 抖动](xwiki/0601_Network_Performance_Metrics)
+      - [网络学习路径与工具清单](xwiki/0602_Network_Learning_Path)
+    - 地址与命名
+      - [MAC 地址与 IP 地址](xwiki/0603_Network_MAC_IP_Address)
+      - [子网掩码与 CIDR](xwiki/0604_Network_Subnet_CIDR)
+      - [IPv4 与 IPv6](xwiki/0605_Network_IPv4_IPv6)
+      - [私有地址与公网地址](xwiki/0606_Network_Private_Public_Address)
+      - [端口与套接字地址](xwiki/0607_Network_Port_Socket_Address)
+  - 2 链路层与局域网
+    - 以太网
+      - [以太网帧格式](xwiki/0608_Network_Ethernet_Frame)
+      - [交换机与 MAC 地址表](xwiki/0609_Network_Switch_MAC_Table)
+      - [VLAN](xwiki/0610_Network_VLAN)
+      - [生成树 STP](xwiki/0611_Network_STP)
+      - [链路聚合 LACP](xwiki/0612_Network_LACP)
+      - [MTU 与 Jumbo Frame](xwiki/0613_Network_MTU_Jumbo)
+    - 地址解析
+      - [ARP 协议](xwiki/0614_Network_ARP)
+      - [NDP 与邻居发现](xwiki/0615_Network_NDP)
+      - [广播 组播 单播](xwiki/0616_Network_Cast_Types)
+    - 无线与接入
+      - [WiFi 基础与标准](xwiki/0617_Network_WiFi_Basics)
+      - [WiFi 信道与漫游](xwiki/0618_Network_WiFi_Channel_Roaming)
+      - [蓝牙网络](xwiki/0619_Network_Bluetooth)
+      - [以太网供电 PoE](xwiki/0620_Network_PoE)
+  - 3 网络层
+    - IP 协议
+      - [IPv4 报头](xwiki/0586_Network_IPv4_Header)
+      - [IPv6 报头与扩展头](xwiki/0587_Network_IPv6_Header)
+      - [分片与重组](xwiki/0588_Network_IP_Fragmentation)
+      - [ICMP 与 ping traceroute](xwiki/0589_Network_ICMP)
+    - 路由
+      - [路由表与最长前缀匹配](xwiki/0590_Network_Routing_Table)
+      - [静态路由与默认网关](xwiki/0591_Network_Static_Route)
+      - [RIP 与 OSPF](xwiki/0592_Network_RIP_OSPF)
+      - [BGP 基础](xwiki/0593_Network_BGP)
+      - [策略路由](xwiki/0594_Network_Policy_Routing)
+    - 地址转换与过滤
+      - [iptables 与 nftables](xwiki/0595_Network_iptables_nftables)
+      - [DHCP](xwiki/0596_Network_DHCP)
+      - [NAT 穿透 STUN TURN ICE](xwiki/0597_Network_NAT_Traversal)
+  - 4 传输层
+    - TCP
+      - [TCP 报文格式](xwiki/0570_Network_TCP_Header)
+      - [TCP 三次握手与四次挥手](xwiki/0571_Network_TCP_Handshake)
+      - [TCP 状态机与 TIME_WAIT](xwiki/0572_Network_TCP_State)
+      - [TCP 可靠传输](xwiki/0573_Network_TCP_Reliable)
+      - [TCP 滑动窗口与流量控制](xwiki/0574_Network_TCP_Window)
+      - [TCP 拥塞控制](xwiki/0575_Network_TCP_Congestion)
+      - [TCP 重传 快速重传 SACK](xwiki/0576_Network_TCP_Retransmission)
+      - [TCP Nagle 与延迟确认](xwiki/0577_Network_TCP_Nagle)
+      - [TCP Keepalive](xwiki/0578_Network_TCP_Keepalive)
+      - [TCP 参数调优](xwiki/0579_Network_TCP_Tuning)
+      - [TCP 常见故障排查](xwiki/0580_Network_TCP_Troubleshooting)
+    - UDP 与新协议
+      - [UDP 协议](xwiki/0581_Network_UDP)
+      - [QUIC 协议](xwiki/0582_Network_QUIC)
+      - [SCTP](xwiki/0583_Network_SCTP)
+      - [可靠 UDP 与 KCP](xwiki/0584_Network_ReliableUDP_KCP)
+      - [组播与 IGMP](xwiki/0585_Network_Multicast_IGMP)
+  - 5 应用层协议
+    - Web
+      - [HTTP/1.1](xwiki/0621_Network_HTTP1)
+      - [HTTP/2](xwiki/0622_Network_HTTP2)
+      - [HTTP/3](xwiki/0623_Network_HTTP3)
+      - [HTTP 方法 状态码 报头](xwiki/0624_Network_HTTP_Methods_Status)
+      - [Cookie 与 Session](xwiki/0625_Network_Cookie_Session)
+      - [缓存与 CDN](xwiki/0626_Network_Cache_CDN)
+      - [REST 与 API 设计](xwiki/0627_Network_REST_API)
+      - [CORS](xwiki/0628_Network_CORS)
+    - 实时通信
+      - [WebSocket](xwiki/0629_Network_WebSocket)
+      - [Server-Sent Events](xwiki/0630_Network_SSE)
+      - [gRPC 与 Protobuf](xwiki/0631_Network_gRPC_Protobuf)
+      - [MQTT](xwiki/0632_Network_MQTT)
+      - [WebRTC](xwiki/0633_Network_WebRTC)
+    - 名称与配置
+      - [DNS 解析流程与记录类型](xwiki/0634_Network_DNS_Resolution)
+      - [DoH 与 DoT](xwiki/0635_Network_DoH_DoT)
+      - [NTP 时间同步](xwiki/0636_Network_NTP)
+    - 文件与远程
+      - [FTP SMB NFS](xwiki/0637_Network_FTP_SMB_NFS)
+      - [SMTP IMAP 邮件协议](xwiki/0638_Network_Mail_SMTP_IMAP)
+  - 6 网络安全与加密
+    - 加密基础
+      - [对称加密与非对称加密](xwiki/0639_Network_Crypto_Basics)
+      - [哈希与数字签名](xwiki/0640_Network_Hash_Signature)
+      - [数字证书与 PKI](xwiki/0641_Network_Certificate_PKI)
+      - [证书链与根证书](xwiki/0642_Network_Cert_Chain)
+    - TLS
+      - [TLS 握手过程](xwiki/0643_Network_TLS_Handshake)
+      - [TLS 1.3](xwiki/0644_Network_TLS13)
+      - [HTTPS 与证书部署](xwiki/0645_Network_HTTPS_Deploy)
+      - [mTLS 双向认证](xwiki/0646_Network_mTLS)
+    - 防护
+      - [常见网络攻击 DDoS 中间人](xwiki/0647_Network_Attacks_DDoS_MITM)
+      - [防火墙与访问控制设计](xwiki/0648_Network_Access_Control_Design)
+      - [VPN 基础 IPsec WireGuard](xwiki/0649_Network_VPN_IPsec_WireGuard)
+      - [Zero Trust](xwiki/0650_Network_Zero_Trust)
+      - [抓包分析可疑流量](xwiki/0651_Network_Suspicious_Traffic)
+  - 7 Linux 网络工具
+    - 配置
+      - [netplan 与 systemd-networkd](xwiki/0652_Network_Netplan_Networkd)
+      - [网桥 bridge 与 veth](xwiki/0653_Network_Bridge_Veth)
+      - [虚拟网卡 TUN TAP](xwiki/0654_Network_TUN_TAP)
+    - 查看与排查
+      - [traceroute 与 mtr](xwiki/0655_Network_Traceroute_MTR)
+      - [curl 与 wget](xwiki/0656_Network_Curl_Wget)
+      - [nc 与 socat](xwiki/0657_Network_Nc_Socat)
+      - [nmap 端口扫描](xwiki/0658_Network_Nmap)
+      - [dig 与 nslookup](xwiki/0659_Network_Dig_Nslookup)
+    - 抓包
+      - [BPF 过滤表达式](xwiki/0660_Network_BPF_Filter)
+      - [解读抓包 握手与重传](xwiki/0661_Network_Capture_Reading)
+      - [TLS 抓包与解密](xwiki/0662_Network_TLS_Decrypt)
+    - 性能
+      - [带宽与时延测量方法](xwiki/0663_Network_Bandwidth_Latency_Measure)
+      - [丢包与重传分析](xwiki/0664_Network_Loss_Retransmission_Analysis)
+      - [网络流量监控 iftop nethogs](xwiki/0665_Network_Traffic_Monitor)
+  - 8 内核网络栈
+    - 收发路径
+      - [网卡中断与软中断](xwiki/0666_Network_IRQ_SoftIRQ)
+      - [一个包的接收与发送路径](xwiki/0667_Network_Packet_Path)
+    - IO 模型
+      - [阻塞 非阻塞 多路复用](xwiki/0668_Network_IO_Models)
+      - [Reactor 与 Proactor](xwiki/0669_Network_Reactor_Proactor)
+    - 内核参数
+      - [sysctl 网络参数](xwiki/0670_Network_Sysctl)
+      - [连接队列 backlog](xwiki/0671_Network_Backlog)
+      - [缓冲区与窗口大小](xwiki/0672_Network_Buffers)
+      - [conntrack 连接跟踪](xwiki/0673_Network_Conntrack)
+      - [eBPF 与 XDP 网络](xwiki/0674_Network_eBPF_XDP)
+  - 9 代理与隧道
+    - 通用隧道
+      - [SSH 隧道与端口转发](xwiki/0675_Network_SSH_Tunnel)
+      - [反向代理 Nginx](xwiki/0676_Network_Nginx_Reverse_Proxy)
+      - [内网穿透](xwiki/0677_Network_Intranet_Penetration)
+      - [VPN 选型](xwiki/0678_Network_VPN_Selection)
+  - 10 Socket 编程
+    - 基础
+      - [TCP 客户端与服务端示例](xwiki/0679_Network_Socket_TCP_Example)
+      - [UDP 收发示例](xwiki/0680_Network_Socket_UDP_Example)
+      - [字节序与协议封包](xwiki/0681_Network_Byte_Order_Framing)
+      - [粘包与拆包](xwiki/0682_Network_Sticky_Packet)
+    - 并发模型
+      - [多进程 多线程服务器](xwiki/0683_Network_Process_Thread_Server)
+      - [select poll epoll](xwiki/0684_Network_Select_Poll_Epoll)
+      - [Reactor 模型](xwiki/0685_Network_Reactor_Pattern)
+      - [异步 IO 框架](xwiki/0686_Network_Async_IO_Framework)
+      - [连接池与心跳](xwiki/0687_Network_Connection_Pool_Heartbeat)
+    - 库与框架
+      - [libuv 与 asio](xwiki/0688_Network_Libuv_Asio)
+      - [Python socket 与 asyncio](xwiki/0689_Network_Python_Socket_Asyncio)
+      - [Go net 包](xwiki/0690_Network_Go_Net)
+      - [HTTP 客户端库](xwiki/0691_Network_HTTP_Client)
+      - [序列化 JSON Protobuf](xwiki/0692_Network_Serialization)
+  - 11 高性能与数据中心网络
+    - 网卡与卸载
+      - [网卡中断合并与 RSS](xwiki/0693_Network_NIC_Coalescing_RSS)
+      - [TSO GSO GRO](xwiki/0694_Network_TSO_GSO_GRO)
+      - [SR-IOV 与虚拟网卡](xwiki/0695_Network_SRIOV)
+    - 旁路与加速
+      - [DPDK](xwiki/0696_Network_DPDK)
+      - [XDP 与 AF_XDP](xwiki/0697_Network_XDP_AF_XDP)
+      - [SmartNIC 与 DPU](xwiki/0698_Network_SmartNIC_DPU)
+    - 数据中心
+      - [Fat-Tree 与 Clos 拓扑](xwiki/0699_Network_Fat_Tree_Clos)
+      - [ECMP 与负载均衡](xwiki/0700_Network_ECMP_LB)
+      - [4 层与 7 层负载均衡](xwiki/0701_Network_L4_L7_LB)
+      - [LVS Nginx HAProxy](xwiki/0702_Network_LVS_Nginx_HAProxy)
+      - [云网络 VPC 与 SDN](xwiki/0703_Network_Cloud_VPC_SDN)
+      - [容器网络 CNI](xwiki/0704_Network_CNI)
+      - [服务网格](xwiki/0705_Network_Service_Mesh)
+      - [PTP 与精确时钟](xwiki/0706_Network_PTP)
+      - [网络遥测](xwiki/0707_Network_Telemetry)
+  - 12 实时与流媒体
+    - 协议
+      - [RTP 与 RTCP](xwiki/0708_Network_RTP_RTCP)
+      - [RTSP](xwiki/0709_Network_RTSP)
+      - [RTMP](xwiki/0710_Network_RTMP)
+      - [HLS 与 DASH](xwiki/0711_Network_HLS_DASH)
+      - [WebRTC 信令与媒体](xwiki/0712_Network_WebRTC_Signaling_Media)
+    - 质量
+      - [视频流延迟分析](xwiki/0713_Network_Video_Latency)
+      - [丢包恢复 FEC NACK](xwiki/0714_Network_FEC_NACK)
+      - [拥塞控制 GCC](xwiki/0715_Network_GCC)
+      - [抖动缓冲](xwiki/0716_Network_Jitter_Buffer)
 - [硬件](xwiki/0001_Hardware)
   - [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0339_Hardware_RoadMap)
   - [硬件阅读路径](xwiki/0453_Hardware_Paths)
@@ -1041,7 +1233,7 @@
   - [iso3dfd](xwiki/0209_X_iso3dfd)
 - [参考资源](xwiki/0247_Reference)
 
-<kbd><sub>@1556071201</sub></kbd>
+<kbd><sub>@1131441202</sub></kbd>
 ## AI
 - [AI RoadMap](aiwiki/0855_RoadMap)
 - [机器学习基础](aiwiki/0416_ML)
@@ -1056,7 +1248,7 @@
       - [GD 原理推导](aiwiki/0151_ML_Arch_GD_原理)
       - [BGD SGD MBGD](aiwiki/0148_ML_Arch_GD_xGD)
       - [Momentum](aiwiki/0150_ML_Arch_GD_Momentum)
-      - [梯度下降及其优化器的发展时间线](aiwiki/0149_ML_Arch_GD_History)
+      - [梯度下降及其优化器的发展时间线](aiwiki/0149_ML_Arch_GD_Timeline)
     - [Learning Rate 学习率](aiwiki/0265_ML_Arch_LR)
       - [学习率选择](aiwiki/0263_ML_Arch_LR_LRFinder)
       - [AnnealingLR 退火学习率](aiwiki/0372_ML_Arch_LR_AnnealingLR)
@@ -1149,7 +1341,7 @@
     - [Position Encoding](aiwiki/0213_ML_Attention_PE)
     - [Attention Is All You Need](aiwiki/0212_ML_Attention_S)
   - [Transformer](aiwiki/0229_ML_Transformer)
-    - [Transformer History](aiwiki/0664_ML_Transformer_History)
+    - [Transformer History](aiwiki/0664_ML_Transformer_Timeline)
     - [Vision](aiwiki/0226_ML_Transformer_Vision)
     - [ViT](aiwiki/0223_ML_Transformer_ViT)
     - [DeiT](aiwiki/0253_ML_Transformer_DeiT)
@@ -1730,7 +1922,7 @@
   - [模型性能优化技术](aiwiki/0471_MO)
     - [Model Precision](aiwiki/0450_x_Model_Precision)
     - [量化](aiwiki/0312_MO_Quantization)
-      - [量化发展历史](aiwiki/0688_MO_Quantization_History)
+      - [量化发展历史](aiwiki/0688_MO_Quantization_Timeline)
       - [量化基础原理](aiwiki/0699_MO_Quantization_Basics)
       - [量化数据类型（FP8/MX/NF4）](aiwiki/0700_MO_Quantization_DataType)
       - [量化校准（Calibration）](aiwiki/0701_MO_Quantization_Calibration)
@@ -1753,7 +1945,7 @@
       - [LLM 剪枝](aiwiki/0814_MO_Pruning_LLM)
       - [工具](aiwiki/0815_MO_Pruning_Tools)
     - [知识蒸馏](aiwiki/0207_MO_KD)
-      - [知识蒸馏发展历史](aiwiki/0336_MO_KD_History)
+      - [知识蒸馏发展历史](aiwiki/0336_MO_KD_Timeline)
       - [Distilling the Knowledge in a Neural Network](aiwiki/0208_MO_KD_s)
       - [蒸馏理论与实践](aiwiki/0698_MO_KD_Theory)
       - [响应蒸馏（Response-based KD）](aiwiki/0689_MO_KD_Response)
@@ -1869,7 +2061,7 @@
     - [ControlNet](aiwiki/0407_paper_ControlNet)
     - [TimesNet](aiwiki/0622_paper_TimesNet)
 - 专题与应用
-  - [AI 热点](aiwiki/0375_Hot)
+  - [AI 热点](aiwiki/0375_Hot_Timeline)
     - [DeepSeek](aiwiki/0496_Hot_DeepSeek)
     - [Agent Harness](aiwiki/0551_Hot_Harness)
       - [Harness Context Engineering](aiwiki/0552_Hot_Harness_Context)
@@ -1889,7 +2081,7 @@
 - [Knowledge Graph](aiwiki/0329_KnowledgeGraph)
 - [资源参考](aiwiki/0380_Reference)
 
-<kbd><sub>@0926251201</sub></kbd>
+<kbd><sub>@1155591202</sub></kbd>
 ## 性能优化
 - [[程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)](opt/0077_RoadMap)
 - [性能优化](opt/0003_OPT)
