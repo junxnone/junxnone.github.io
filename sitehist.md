@@ -2,6 +2,479 @@
 
 #### **Created**
 
+- 2026-12-03 12:26&nbsp;&nbsp; [预测结果与业务决策的衔接](aiwiki/1331_ML_Tasks_TimeSeries_Engineering_Decision)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Decision
+- 2026-12-03 12:26&nbsp;&nbsp; [预测监控与回溯评估](aiwiki/1330_ML_Tasks_TimeSeries_Engineering_Monitoring)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Monitoring
+- 2026-12-03 12:26&nbsp;&nbsp; [边缘端与流式推理](aiwiki/1327_ML_Tasks_TimeSeries_Engineering_EdgeStreaming)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:EdgeStreaming
+- 2026-12-03 12:26&nbsp;&nbsp; [特征管道与特征存储](aiwiki/1328_ML_Tasks_TimeSeries_Engineering_FeatureStore)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:FeatureStore
+- 2026-12-03 12:26&nbsp;&nbsp; [概念漂移与再训练策略](aiwiki/1329_ML_Tasks_TimeSeries_Engineering_Drift)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Drift
+- 2026-12-03 12:25&nbsp;&nbsp; [批量预测与在线更新](aiwiki/1326_ML_Tasks_TimeSeries_Engineering_BatchOnline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:BatchOnline
+- 2026-12-03 12:25&nbsp;&nbsp; [OpenVINO 部署时序模型](aiwiki/1325_ML_Tasks_TimeSeries_Engineering_OpenVINO)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:OpenVINO
+- 2026-12-03 12:21&nbsp;&nbsp; [tsai 与 tslearn](aiwiki/1324_ML_Tasks_TimeSeries_Tools_tsaitslearn)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:tsaitslearn
+- 2026-12-03 12:21&nbsp;&nbsp; [statsforecast 与 NeuralForecast](aiwiki/1320_ML_Tasks_TimeSeries_Tools_Nixtla)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:Nixtla
+- 2026-12-03 12:21&nbsp;&nbsp; [sktime 与 Darts](aiwiki/1321_ML_Tasks_TimeSeries_Tools_sktimeDarts)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:sktimeDarts
+- 2026-12-03 12:21&nbsp;&nbsp; [Time-Series-Library 复现](aiwiki/1323_ML_Tasks_TimeSeries_Tools_TimeSeriesLibrary)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:TimeSeriesLibrary
+- 2026-12-03 12:21&nbsp;&nbsp; [GluonTS 与 PyTorch Forecasting](aiwiki/1322_ML_Tasks_TimeSeries_Tools_GluonTSPTF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:GluonTSPTF
+- 2026-12-03 12:20&nbsp;&nbsp; [长期预测基准协议 与 Drop-last 陷阱](aiwiki/1316_ML_Tasks_TimeSeries_Eval_LTSFProtocol)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:LTSFProtocol
+- 2026-12-03 12:20&nbsp;&nbsp; [消融实验与超参数公平比较](aiwiki/1318_ML_Tasks_TimeSeries_Eval_Ablation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Ablation
+- 2026-12-03 12:20&nbsp;&nbsp; [基线对比与显著性检验 Diebold-Mariano](aiwiki/1315_ML_Tasks_TimeSeries_Eval_SignificanceTest)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:SignificanceTest
+- 2026-12-03 12:20&nbsp;&nbsp; [statsmodels 与 pmdarima](aiwiki/1319_ML_Tasks_TimeSeries_Tools_statsmodels)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:statsmodels
+- 2026-12-03 12:20&nbsp;&nbsp; [M4 M5 竞赛复盘](aiwiki/1317_ML_Tasks_TimeSeries_Eval_MCompetitions)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:MCompetitions
+- 2026-12-03 12:14&nbsp;&nbsp; [阈值选择 POT 与动态阈值](aiwiki/1307_ML_Tasks_TimeSeries_Anomaly_Threshold)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Threshold
+- 2026-12-03 12:14&nbsp;&nbsp; [点调整 PA 的陷阱与 VUS 指标](aiwiki/1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PointAdjust
+- 2026-12-03 12:14&nbsp;&nbsp; [滚动起点回测 expanding rolling](aiwiki/1314_ML_Tasks_TimeSeries_Eval_Backtesting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Backtesting
+- 2026-12-03 12:14&nbsp;&nbsp; [基准 TSB-AD 与数据质量问题](aiwiki/1308_ML_Tasks_TimeSeries_Anomaly_TSBAD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:TSBAD
+- 2026-12-03 12:14&nbsp;&nbsp; [告警降噪与根因分析](aiwiki/1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:AlertReduction
+- 2026-12-03 12:14&nbsp;&nbsp; [分层预测的一致性指标](aiwiki/1313_ML_Tasks_TimeSeries_Metrics_Hierarchical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:Hierarchical
+- 2026-12-03 12:14&nbsp;&nbsp; [分位数损失 覆盖率 与 CRPS](aiwiki/1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:QuantileCoverage
+- 2026-12-03 12:14&nbsp;&nbsp; [MAPE sMAPE MASE](aiwiki/1311_ML_Tasks_TimeSeries_Metrics_MAPEMASE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:MAPEMASE
+- 2026-12-03 12:14&nbsp;&nbsp; [MAE MSE RMSE 与尺度问题](aiwiki/1310_ML_Tasks_TimeSeries_Metrics_MAEMSE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:MAEMSE
+- 2026-12-03 12:13&nbsp;&nbsp; [LLM 零样本异常检测](aiwiki/1305_ML_Tasks_TimeSeries_Anomaly_LLMZeroShot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:LLMZeroShot
+- 2026-12-03 12:07&nbsp;&nbsp; [预测类 与 对比学习类](aiwiki/1304_ML_Tasks_TimeSeries_Anomaly_PredictionContrastive)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PredictionContrastive
+- 2026-12-03 12:07&nbsp;&nbsp; [重构类 USAD 与 LSTM-AE](aiwiki/1303_ML_Tasks_TimeSeries_Anomaly_Reconstruction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Reconstruction
+- 2026-12-03 12:07&nbsp;&nbsp; [距离与密度方法 LOF kNN](aiwiki/1300_ML_Tasks_TimeSeries_Anomaly_DistanceDensity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DistanceDensity
+- 2026-12-03 12:07&nbsp;&nbsp; [控制图 3σ CUSUM EWMA](aiwiki/1299_ML_Tasks_TimeSeries_Anomaly_ControlChart)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:ControlChart
+- 2026-12-03 12:07&nbsp;&nbsp; [基础模型选型与部署成本](aiwiki/1298_ML_Tasks_TimeSeries_Foundation_SelectionCost)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:SelectionCost
+- 2026-12-03 12:07&nbsp;&nbsp; [上下文长度与概率输出](aiwiki/1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ContextProbOutput
+- 2026-12-03 12:07&nbsp;&nbsp; [PCA 与残差方法](aiwiki/1301_ML_Tasks_TimeSeries_Anomaly_PCAResidual)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PCAResidual
+- 2026-12-03 12:07&nbsp;&nbsp; [Matrix Profile 子序列异常](aiwiki/1302_ML_Tasks_TimeSeries_Anomaly_MatrixProfile)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:MatrixProfile
+- 2026-12-03 12:06&nbsp;&nbsp; [微调 全参数 LoRA 线性探测](aiwiki/1295_ML_Tasks_TimeSeries_Foundation_FineTuning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:FineTuning
+- 2026-12-03 12:06&nbsp;&nbsp; [协变量与多变量支持](aiwiki/1296_ML_Tasks_TimeSeries_Foundation_Covariates)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:Covariates
+- 2026-12-03 12:00&nbsp;&nbsp; [零样本评估与基准 GIFT-Eval](aiwiki/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ZeroShotBenchmark
+- 2026-12-03 12:00&nbsp;&nbsp; [流匹配与时间序列](aiwiki/1291_ML_Tasks_TimeSeries_Generative_FlowMatching)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:FlowMatching
+- 2026-12-03 12:00&nbsp;&nbsp; [概率预测评估 CRPS](aiwiki/1293_ML_Tasks_TimeSeries_Generative_CRPS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:CRPS
+- 2026-12-03 12:00&nbsp;&nbsp; [扩散模型 TSDiff 与 DiffusionTS](aiwiki/1290_ML_Tasks_TimeSeries_Generative_DiffusionTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:DiffusionTS
+- 2026-12-03 12:00&nbsp;&nbsp; [合成数据与数据增强](aiwiki/1292_ML_Tasks_TimeSeries_Generative_SyntheticData)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:SyntheticData
+- 2026-12-03 12:00&nbsp;&nbsp; [TimeVAE 与 TimeGAN](aiwiki/1289_ML_Tasks_TimeSeries_Generative_TimeVAETimeGAN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TimeVAETimeGAN
+- 2026-12-03 12:00&nbsp;&nbsp; [SimMTM 掩码重构预训练](aiwiki/1288_ML_Tasks_TimeSeries_Generative_SimMTM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:SimMTM
+- 2026-12-03 11:59&nbsp;&nbsp; [TF-C 时频一致性对比](aiwiki/1287_ML_Tasks_TimeSeries_Generative_TFC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TFC
+- 2026-12-03 11:59&nbsp;&nbsp; [SSM 与 Transformer 的取舍](aiwiki/1285_ML_Tasks_TimeSeries_Deep_SSMvsTransformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SSMvsTransformer
+- 2026-12-03 11:59&nbsp;&nbsp; [CoST 与 TNC](aiwiki/1286_ML_Tasks_TimeSeries_Generative_CoSTTNC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:CoSTTNC
+- 2026-12-03 11:54&nbsp;&nbsp; [图时空模型 STGCN 与 Graph WaveNet](aiwiki/1283_ML_Tasks_TimeSeries_Deep_STGNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:STGNN
+- 2026-12-03 11:54&nbsp;&nbsp; [S5 与 LRU](aiwiki/1284_ML_Tasks_TimeSeries_Deep_S5LRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:S5LRU
+- 2026-12-03 11:53&nbsp;&nbsp; [超参数搜索与 Optuna](aiwiki/1276_ML_Tasks_TimeSeries_Deep_HPOOptuna)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:HPOOptuna
+- 2026-12-03 11:53&nbsp;&nbsp; [学习率调度与早停](aiwiki/1275_ML_Tasks_TimeSeries_Deep_LRScheduleEarlyStop)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LRScheduleEarlyStop
+- 2026-12-03 11:53&nbsp;&nbsp; [WaveNet](aiwiki/1279_ML_Tasks_TimeSeries_Deep_WaveNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:WaveNet
+- 2026-12-03 11:53&nbsp;&nbsp; [MLP 与 Transformer 之争](aiwiki/1281_ML_Tasks_TimeSeries_Deep_MLPvsTransformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MLPvsTransformer
+- 2026-12-03 11:53&nbsp;&nbsp; [LogTrans](aiwiki/1282_ML_Tasks_TimeSeries_Deep_LogTrans)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LogTrans
+- 2026-12-03 11:53&nbsp;&nbsp; [LSTNet](aiwiki/1280_ML_Tasks_TimeSeries_Deep_LSTNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LSTNet
+- 2026-12-03 11:53&nbsp;&nbsp; [LSTM 与 GRU 预测基线](aiwiki/1277_ML_Tasks_TimeSeries_Deep_LSTMGRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LSTMGRU
+- 2026-12-03 11:53&nbsp;&nbsp; [ES-RNN 统计与深度混合](aiwiki/1278_ML_Tasks_TimeSeries_Deep_ESRNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:ESRNN
+- 2026-12-03 11:48&nbsp;&nbsp; [滚动起点训练与验证集划分](aiwiki/1274_ML_Tasks_TimeSeries_Deep_TrainingSplit)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TrainingSplit
+- 2026-12-03 11:48&nbsp;&nbsp; [小数据与过拟合](aiwiki/1273_ML_Tasks_TimeSeries_Deep_SmallData)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SmallData
+- 2026-12-03 11:48&nbsp;&nbsp; [复杂度对比 RNN CNN 注意力 SSM](aiwiki/1272_ML_Tasks_TimeSeries_Deep_Complexity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Complexity
+- 2026-12-03 11:48&nbsp;&nbsp; [回看窗口长度的选择](aiwiki/1271_ML_Tasks_TimeSeries_Deep_LookbackWindow)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LookbackWindow
+- 2026-12-03 11:47&nbsp;&nbsp; [通道独立与通道混合](aiwiki/1270_ML_Tasks_TimeSeries_Deep_ChannelIndependence)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:ChannelIndependence
+- 2026-12-03 11:47&nbsp;&nbsp; [符号化 SAX 与 BOSS](aiwiki/1265_ML_Tasks_TimeSeries_ML_SAX)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:SAX
+- 2026-12-03 11:47&nbsp;&nbsp; [时间序列聚类与原型](aiwiki/1266_ML_Tasks_TimeSeries_ML_Clustering)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Clustering
+- 2026-12-03 11:47&nbsp;&nbsp; [因果卷积与膨胀卷积](aiwiki/1267_ML_Tasks_TimeSeries_Deep_CausalDilated)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:CausalDilated
+- 2026-12-03 11:47&nbsp;&nbsp; [分位数损失与概率输出头](aiwiki/1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:ProbabilisticHead
+- 2026-12-03 11:47&nbsp;&nbsp; [Token 化 点 token patch token 变量 token](aiwiki/1269_ML_Tasks_TimeSeries_Deep_Tokenization)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Tokenization
+- 2026-12-03 11:40&nbsp;&nbsp; [树模型为何不会外推](aiwiki/1256_ML_Tasks_TimeSeries_ML_Extrapolation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Extrapolation
+- 2026-12-03 11:40&nbsp;&nbsp; [岭回归与 SVR](aiwiki/1259_ML_Tasks_TimeSeries_ML_RidgeSVR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:RidgeSVR
+- 2026-12-03 11:40&nbsp;&nbsp; [分位数回归与 NGBoost](aiwiki/1258_ML_Tasks_TimeSeries_ML_QuantileRegression)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:QuantileRegression
+- 2026-12-03 11:40&nbsp;&nbsp; [全局模型与局部模型](aiwiki/1255_ML_Tasks_TimeSeries_ML_GlobalLocal)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:GlobalLocal
+- 2026-12-03 11:40&nbsp;&nbsp; [tsfresh 与 catch22 特征](aiwiki/1263_ML_Tasks_TimeSeries_ML_TsfreshCatch22)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:TsfreshCatch22
+- 2026-12-03 11:40&nbsp;&nbsp; [kNN 与 动态时间规整 DTW](aiwiki/1260_ML_Tasks_TimeSeries_ML_DTW)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:DTW
+- 2026-12-03 11:40&nbsp;&nbsp; [MiniRocket 与 MultiRocket](aiwiki/1261_ML_Tasks_TimeSeries_ML_MiniRocket)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MiniRocket
+- 2026-12-03 11:40&nbsp;&nbsp; [Matrix Profile 与 Shapelet](aiwiki/1264_ML_Tasks_TimeSeries_ML_MatrixProfile)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MatrixProfile
+- 2026-12-03 11:40&nbsp;&nbsp; [LightGBM 全局预测实战](aiwiki/1257_ML_Tasks_TimeSeries_ML_LightGBM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:LightGBM
+- 2026-12-03 11:40&nbsp;&nbsp; [HIVE-COTE 与区间 字典方法](aiwiki/1262_ML_Tasks_TimeSeries_ML_HIVECOTE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:HIVECOTE
+- 2026-12-03 11:34&nbsp;&nbsp; [预测组合](aiwiki/1250_ML_Tasks_TimeSeries_Classical_Combination)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Combination
+- 2026-12-03 11:34&nbsp;&nbsp; [滞后 滚动 日历与傅里叶特征](aiwiki/1253_ML_Tasks_TimeSeries_ML_Features)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Features
+- 2026-12-03 11:34&nbsp;&nbsp; [滑窗与多步预测策略](aiwiki/1252_ML_Tasks_TimeSeries_ML_Multistep)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Multistep
+- 2026-12-03 11:34&nbsp;&nbsp; [时序交叉验证与泄漏](aiwiki/1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:TimeSeriesCV
+- 2026-12-03 11:34&nbsp;&nbsp; [层级预测与协调](aiwiki/1249_ML_Tasks_TimeSeries_Classical_Hierarchical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Hierarchical
+- 2026-12-03 11:34&nbsp;&nbsp; [共形预测与预测区间校准](aiwiki/1251_ML_Tasks_TimeSeries_Classical_Conformal)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Conformal
+- 2026-12-03 11:33&nbsp;&nbsp; [间歇需求 Croston 与 TSB](aiwiki/1248_ML_Tasks_TimeSeries_Classical_Croston)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Croston
+- 2026-12-03 11:33&nbsp;&nbsp; [协整与 VECM](aiwiki/1245_ML_Tasks_TimeSeries_Classical_Cointegration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Cointegration
+- 2026-12-03 11:33&nbsp;&nbsp; [动态因子模型](aiwiki/1246_ML_Tasks_TimeSeries_Classical_DynamicFactor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:DynamicFactor
+- 2026-12-03 11:33&nbsp;&nbsp; [ARCH 与 GARCH 波动率](aiwiki/1247_ML_Tasks_TimeSeries_Classical_GARCH)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:GARCH
+- 2026-12-03 11:26&nbsp;&nbsp; [状态空间与 Kalman 滤波预测](aiwiki/1243_ML_Tasks_TimeSeries_Classical_StateSpace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StateSpace
+- 2026-12-03 11:26&nbsp;&nbsp; [VAR 向量自回归](aiwiki/1244_ML_Tasks_TimeSeries_Classical_VAR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:VAR
+- 2026-12-03 11:26&nbsp;&nbsp; [Prophet 与可加模型](aiwiki/1242_ML_Tasks_TimeSeries_Classical_Prophet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Prophet
+- 2026-12-03 11:25&nbsp;&nbsp; [简单 Holt Holt-Winters 指数平滑与 ETS](aiwiki/1239_ML_Tasks_TimeSeries_Classical_ExpSmoothing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ExpSmoothing
+- 2026-12-03 11:25&nbsp;&nbsp; [残差诊断](aiwiki/1238_ML_Tasks_TimeSeries_Classical_Diagnostics)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Diagnostics
+- 2026-12-03 11:25&nbsp;&nbsp; [模型定阶 ACF PACF 与信息准则](aiwiki/1237_ML_Tasks_TimeSeries_Classical_OrderSelection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:OrderSelection
+- 2026-12-03 11:25&nbsp;&nbsp; [Theta 方法](aiwiki/1240_ML_Tasks_TimeSeries_Classical_Theta)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Theta
+- 2026-12-03 11:25&nbsp;&nbsp; [TBATS 与多季节](aiwiki/1241_ML_Tasks_TimeSeries_Classical_TBATS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:TBATS
+- 2026-12-03 11:25&nbsp;&nbsp; [SARIMA 与 SARIMAX](aiwiki/1236_ML_Tasks_TimeSeries_Classical_SARIMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:SARIMA
+- 2026-12-03 11:25&nbsp;&nbsp; [AR MA ARMA 的识别与估计](aiwiki/1235_ML_Tasks_TimeSeries_Classical_ARMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ARMA
+- 2026-12-03 11:19&nbsp;&nbsp; [移动平均与加权平滑](aiwiki/1234_ML_Tasks_TimeSeries_Classical_MovingAverage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:MovingAverage
+- 2026-12-03 11:19&nbsp;&nbsp; [滑窗与样本构造](aiwiki/1231_ML_Tasks_TimeSeries_Data_Windowing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Windowing
+- 2026-12-03 11:19&nbsp;&nbsp; [朴素 季节朴素 漂移基线](aiwiki/1233_ML_Tasks_TimeSeries_Classical_Baselines)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Baselines
+- 2026-12-03 11:19&nbsp;&nbsp; [数据泄漏与前视偏差](aiwiki/1227_ML_Tasks_TimeSeries_Data_Leakage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Leakage
+- 2026-12-03 11:19&nbsp;&nbsp; [差分与对数变换 Box-Cox](aiwiki/1228_ML_Tasks_TimeSeries_Data_Transform)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Transform
+- 2026-12-03 11:19&nbsp;&nbsp; [季节 趋势分解 STL](aiwiki/1230_ML_Tasks_TimeSeries_Data_STL)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:STL
+- 2026-12-03 11:19&nbsp;&nbsp; [分层 分组序列的组织方式](aiwiki/1232_ML_Tasks_TimeSeries_Data_Hierarchy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Hierarchy
+- 2026-12-03 11:19&nbsp;&nbsp; [RevIN 可逆实例归一化](aiwiki/1229_ML_Tasks_TimeSeries_Data_RevIN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:RevIN
+- 2026-12-03 11:18&nbsp;&nbsp; [节假日与日历特征](aiwiki/1226_ML_Tasks_TimeSeries_Data_Calendar)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Calendar
+- 2026-12-03 11:18&nbsp;&nbsp; [异常值与突变点处理](aiwiki/1225_ML_Tasks_TimeSeries_Data_Outliers)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Outliers
+- 2026-12-03 11:10&nbsp;&nbsp; [重采样 对齐与时区处理](aiwiki/1223_ML_Tasks_TimeSeries_Data_Resampling)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Resampling
+- 2026-12-03 11:10&nbsp;&nbsp; [缺失值与不规则采样](aiwiki/1224_ML_Tasks_TimeSeries_Data_Missing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Missing
+- 2026-12-03 11:10&nbsp;&nbsp; [异常检测基准 SMD MSL SWaT UCR-Anomaly](aiwiki/1222_ML_Tasks_TimeSeries_Data_AnomalyBenchmarks)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:AnomalyBenchmarks
+- 2026-12-03 11:10&nbsp;&nbsp; [ETT Electricity Weather Traffic 长期预测基准](aiwiki/1221_ML_Tasks_TimeSeries_Data_LTSFBenchmarks)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:LTSFBenchmarks
+- 2026-12-03 11:09&nbsp;&nbsp; [自适应滤波与平滑](aiwiki/1217_ML_Tasks_TimeSeries_Math_AdaptiveFilter)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:AdaptiveFilter
+- 2026-12-03 11:09&nbsp;&nbsp; [动态模态分解 DMD 与 Koopman 视角](aiwiki/1218_ML_Tasks_TimeSeries_Math_DMDKoopman)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:DMDKoopman
+- 2026-12-03 11:09&nbsp;&nbsp; [功率谱与周期图](aiwiki/1216_ML_Tasks_TimeSeries_Math_Spectrum)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Spectrum
+- 2026-12-03 11:09&nbsp;&nbsp; [UCR 与 UEA 分类档案](aiwiki/1219_ML_Tasks_TimeSeries_Data_UCRUEA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:UCRUEA
+- 2026-12-03 11:09&nbsp;&nbsp; [M3 M4 M5 预测竞赛数据](aiwiki/1220_ML_Tasks_TimeSeries_Data_MCompetitions)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:MCompetitions
+- 2026-12-03 11:09&nbsp;&nbsp; [Ljung-Box 白噪声检验与序列相关检验](aiwiki/1215_ML_Tasks_TimeSeries_Math_ResidualTests)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ResidualTests
+- 2026-12-03 11:00&nbsp;&nbsp; [长记忆与分数差分](aiwiki/1213_ML_Tasks_TimeSeries_Math_LongMemory)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:LongMemory
+- 2026-12-03 11:00&nbsp;&nbsp; [单位根检验 ADF 与 KPSS](aiwiki/1214_ML_Tasks_TimeSeries_Math_UnitRoot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:UnitRoot
+- 2026-12-03 10:59&nbsp;&nbsp; [进阶项目 多变量长期预测基准复现](aiwiki/1207_ML_Tasks_TimeSeries_Project_LTSF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:LTSF
+- 2026-12-03 10:59&nbsp;&nbsp; [论文复现与消融实验方法](aiwiki/1209_ML_Tasks_TimeSeries_Intro_Reproduction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Reproduction
+- 2026-12-03 10:59&nbsp;&nbsp; [自协方差与自相关函数](aiwiki/1211_ML_Tasks_TimeSeries_Math_ACF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ACF
+- 2026-12-03 10:59&nbsp;&nbsp; [白噪声与随机游走](aiwiki/1210_ML_Tasks_TimeSeries_Math_WhiteNoiseRandomWalk)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:WhiteNoiseRandomWalk
+- 2026-12-03 10:59&nbsp;&nbsp; [模型选型决策树](aiwiki/1205_ML_Tasks_TimeSeries_Intro_ModelSelection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:ModelSelection
+- 2026-12-03 10:59&nbsp;&nbsp; [平稳性 弱平稳与严平稳](aiwiki/1212_ML_Tasks_TimeSeries_Math_Stationarity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Stationarity
+- 2026-12-03 10:59&nbsp;&nbsp; [工业项目 设备异常检测](aiwiki/1208_ML_Tasks_TimeSeries_Project_Anomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:Anomaly
+- 2026-12-03 10:59&nbsp;&nbsp; [入门项目 电力负荷预测](aiwiki/1206_ML_Tasks_TimeSeries_Project_Energy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:Energy
+- 2026-12-03 10:51&nbsp;&nbsp; [零售与供应链需求预测](aiwiki/1199_ML_Tasks_TimeSeries_Scenario_Retail)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Retail
+- 2026-12-03 10:51&nbsp;&nbsp; [金融波动率与风险](aiwiki/1201_ML_Tasks_TimeSeries_Scenario_Finance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Finance
+- 2026-12-03 10:51&nbsp;&nbsp; [能源负荷与新能源出力预测](aiwiki/1200_ML_Tasks_TimeSeries_Scenario_Energy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Energy
+- 2026-12-03 10:51&nbsp;&nbsp; [短期 中期 长期预测](aiwiki/1197_ML_Tasks_TimeSeries_Intro_Horizon)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Horizon
+- 2026-12-03 10:51&nbsp;&nbsp; [工业设备预测性维护](aiwiki/1202_ML_Tasks_TimeSeries_Scenario_Maintenance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Maintenance
+- 2026-12-03 10:51&nbsp;&nbsp; [单变量 多变量 与协变量](aiwiki/1198_ML_Tasks_TimeSeries_Intro_Variates)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Variates
+- 2026-12-03 10:51&nbsp;&nbsp; [医疗信号 ECG EEG 分类](aiwiki/1204_ML_Tasks_TimeSeries_Scenario_Medical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Medical
+- 2026-12-03 10:51&nbsp;&nbsp; [云运维与容量规划](aiwiki/1203_ML_Tasks_TimeSeries_Scenario_AIOps)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:AIOps
+- 2026-12-03 10:50&nbsp;&nbsp; [点预测与概率预测](aiwiki/1196_ML_Tasks_TimeSeries_Intro_ProbForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:ProbForecast
+- 2026-12-03 10:50&nbsp;&nbsp; [时间序列任务对照](aiwiki/1195_ML_Tasks_TimeSeries_Intro_TaskMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:TaskMap
+- 2026-12-03 10:31&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-02 23:06&nbsp;&nbsp; [对抗蒸馏](aiwiki/1193_MO_KD_LLM_Adversarial)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:Adversarial
+- 2026-12-02 22:55&nbsp;&nbsp; [大模型评估总览](aiwiki/1192_LM_Eval_Overview)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Overview
+- 2026-12-02 21:10&nbsp;&nbsp; [金融与法律大模型](aiwiki/1190_LM_Frontier_FinanceLegal)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:FinanceLegal
+- 2026-12-02 21:10&nbsp;&nbsp; [大模型与知识图谱](aiwiki/1191_LM_Frontier_KnowledgeGraph)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:KnowledgeGraph
+- 2026-12-02 21:09&nbsp;&nbsp; [生物医药大模型](aiwiki/1189_LM_Frontier_Biomedical)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:Biomedical
+- 2026-12-02 21:09&nbsp;&nbsp; [时序基础模型](aiwiki/1188_LM_Frontier_TimeSeries)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:TimeSeries
+- 2026-12-02 21:09&nbsp;&nbsp; [数字人与虚拟角色](aiwiki/1186_LM_Frontier_DigitalHuman)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:DigitalHuman
+- 2026-12-02 21:09&nbsp;&nbsp; [代码模型与领域模型](aiwiki/1187_LM_Frontier_CodeModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:CodeModels
+- 2026-12-02 21:02&nbsp;&nbsp; [Computer Use](aiwiki/1185_LM_Frontier_ComputerUse)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:ComputerUse
+- 2026-12-02 21:01&nbsp;&nbsp; [长思维链与测试时计算](aiwiki/1179_LM_Frontier_TestTimeCompute)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:TestTimeCompute
+- 2026-12-02 21:01&nbsp;&nbsp; [自动驾驶大模型](aiwiki/1184_LM_Frontier_AutonomousDriving)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:AutonomousDriving
+- 2026-12-02 21:01&nbsp;&nbsp; [科学发现与实验](aiwiki/1183_LM_Frontier_ScientificDiscovery)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:ScientificDiscovery
+- 2026-12-02 21:01&nbsp;&nbsp; [数学证明与形式化](aiwiki/1182_LM_Frontier_FormalMath)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:FormalMath
+- 2026-12-02 21:01&nbsp;&nbsp; [推理模型 o1 与 R1](aiwiki/1178_LM_Frontier_ReasoningModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:ReasoningModels
+- 2026-12-02 21:01&nbsp;&nbsp; [具身智能与机器人](aiwiki/1180_LM_Frontier_Embodied)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:Embodied
+- 2026-12-02 21:01&nbsp;&nbsp; [AI for Science](aiwiki/1181_LM_Frontier_AIForScience)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:AIForScience
+- 2026-12-02 20:52&nbsp;&nbsp; [长上下文新方法](aiwiki/1174_LM_Frontier_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:LongContext
+- 2026-12-02 20:52&nbsp;&nbsp; [线性注意力](aiwiki/1171_LM_Frontier_LinearAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:LinearAttention
+- 2026-12-02 20:52&nbsp;&nbsp; [混合架构 Jamba](aiwiki/1177_LM_Frontier_HybridArchitecture)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:HybridArchitecture
+- 2026-12-02 20:52&nbsp;&nbsp; [扩散语言模型](aiwiki/1172_LM_Frontier_DiffusionLM)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:DiffusionLM
+- 2026-12-02 20:52&nbsp;&nbsp; [小模型新进展](aiwiki/1176_LM_Frontier_SmallModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:SmallModels
+- 2026-12-02 20:52&nbsp;&nbsp; [多 Token 预测](aiwiki/1175_LM_Frontier_MultiTokenPrediction)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:MultiTokenPrediction
+- 2026-12-02 20:52&nbsp;&nbsp; [RWKV 与 RetNet](aiwiki/1173_LM_Frontier_RWKV)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:RWKV
+- 2026-12-02 20:52&nbsp;&nbsp; [MoE 新进展](aiwiki/1170_LM_Frontier_MoE)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:MoE
+- 2026-12-02 20:52&nbsp;&nbsp; [Mamba 与状态空间模型](aiwiki/1169_LM_Frontier_Mamba)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:Mamba
+- 2026-12-02 20:45&nbsp;&nbsp; [隐私与数据泄露](aiwiki/1165_LM_Safety_Privacy)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Privacy
+- 2026-12-02 20:45&nbsp;&nbsp; [红队测试与越狱](aiwiki/1163_LM_Safety_RedTeam)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:RedTeam
+- 2026-12-02 20:45&nbsp;&nbsp; [版权与合规](aiwiki/1168_LM_Safety_Copyright)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Copyright
+- 2026-12-02 20:45&nbsp;&nbsp; [水印与生成内容检测](aiwiki/1167_LM_Safety_Watermark)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Watermark
+- 2026-12-02 20:45&nbsp;&nbsp; [内容安全与护栏](aiwiki/1164_LM_Safety_Guardrails)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Guardrails
+- 2026-12-02 20:45&nbsp;&nbsp; [偏见与公平性](aiwiki/1166_LM_Safety_Bias)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Bias
+- 2026-12-02 20:39&nbsp;&nbsp; [输出过滤与审核](aiwiki/1157_LM_Safety_OutputModeration)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:OutputModeration
+- 2026-12-02 20:39&nbsp;&nbsp; [模型窃取](aiwiki/1156_LM_Safety_ModelStealing)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:ModelStealing
+- 2026-12-02 20:39&nbsp;&nbsp; [成员推断与数据抽取](aiwiki/1154_LM_Safety_MembershipInference)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:MembershipInference
+- 2026-12-02 20:39&nbsp;&nbsp; [幻觉检测与缓解](aiwiki/1162_LM_Safety_Hallucination)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Hallucination
+- 2026-12-02 20:39&nbsp;&nbsp; [对抗攻击与鲁棒性](aiwiki/1158_LM_Safety_Adversarial)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Adversarial
+- 2026-12-02 20:39&nbsp;&nbsp; [安全评测基准](aiwiki/1159_LM_Safety_Benchmarks)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Benchmarks
+- 2026-12-02 20:39&nbsp;&nbsp; [后门与投毒攻击](aiwiki/1155_LM_Safety_Poisoning)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Poisoning
+- 2026-12-02 20:39&nbsp;&nbsp; [合规与监管概览](aiwiki/1160_LM_Safety_Regulation)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Regulation
+- 2026-12-02 20:39&nbsp;&nbsp; [可解释性与可追溯](aiwiki/1161_LM_Safety_Interpretability)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Interpretability
+- 2026-12-02 20:32&nbsp;&nbsp; [长上下文评测](aiwiki/1148_LM_Eval_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:LongContext
+- 2026-12-02 20:32&nbsp;&nbsp; [评测集污染](aiwiki/1153_LM_Eval_Contamination)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Contamination
+- 2026-12-02 20:32&nbsp;&nbsp; [评测集构建](aiwiki/1149_LM_Eval_DatasetConstruction)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:DatasetConstruction
+- 2026-12-02 20:32&nbsp;&nbsp; [评测指标选取](aiwiki/1150_LM_Eval_MetricSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:MetricSelection
+- 2026-12-02 20:32&nbsp;&nbsp; [基准测试 MMLU 与 C-Eval](aiwiki/1145_LM_Eval_MMLU)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:MMLU
+- 2026-12-02 20:32&nbsp;&nbsp; [代码与数学评测](aiwiki/1146_LM_Eval_CodeMath)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:CodeMath
+- 2026-12-02 20:32&nbsp;&nbsp; [人工评测与 Arena](aiwiki/1152_LM_Eval_Arena)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Arena
+- 2026-12-02 20:32&nbsp;&nbsp; [LLM-as-Judge](aiwiki/1151_LM_Eval_LLMJudge)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:LLMJudge
+- 2026-12-02 20:32&nbsp;&nbsp; [HELM 与 OpenCompass](aiwiki/1147_LM_Eval_HELMOpenCompass)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:HELMOpenCompass
+- 2026-12-02 20:26&nbsp;&nbsp; [音乐与音频生成](aiwiki/1141_LM_Diffusion_AudioGeneration)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:AudioGeneration
+- 2026-12-02 20:26&nbsp;&nbsp; [采样器与步数](aiwiki/1137_LM_Diffusion_Samplers)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Samplers
+- 2026-12-02 20:26&nbsp;&nbsp; [训练自己的扩散模型](aiwiki/1143_LM_Diffusion_TrainOwn)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:TrainOwn
+- 2026-12-02 20:26&nbsp;&nbsp; [生成内容检测](aiwiki/1144_LM_AIGC_Detection)&nbsp;&nbsp; :bookmark:LM :bookmark:AIGC :bookmark:Detection
+- 2026-12-02 20:26&nbsp;&nbsp; [提示词与负向提示](aiwiki/1142_LM_Diffusion_Prompting)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Prompting
+- 2026-12-02 20:26&nbsp;&nbsp; [扩散模型加速 LCM](aiwiki/1140_LM_Diffusion_LCM)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:LCM
+- 2026-12-02 20:26&nbsp;&nbsp; [图像超分与修复](aiwiki/1139_LM_Diffusion_SuperResolution)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:SuperResolution
+- 2026-12-02 20:26&nbsp;&nbsp; [图像编辑 InstructPix2Pix](aiwiki/1138_LM_Diffusion_ImageEditing)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:ImageEditing
+- 2026-12-02 20:26&nbsp;&nbsp; [VAE 与 Latent 压缩](aiwiki/1136_LM_Diffusion_VAE)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:VAE
+- 2026-12-02 20:19&nbsp;&nbsp; [语音识别 ASR](aiwiki/1126_LM_Speech_ASR)&nbsp;&nbsp; :bookmark:LM :bookmark:Speech :bookmark:ASR
+- 2026-12-02 20:19&nbsp;&nbsp; [语音合成 TTS](aiwiki/1127_LM_Speech_TTS)&nbsp;&nbsp; :bookmark:LM :bookmark:Speech :bookmark:TTS
+- 2026-12-02 20:19&nbsp;&nbsp; [视频生成 Sora](aiwiki/1131_LM_Diffusion_VideoGeneration)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:VideoGeneration
+- 2026-12-02 20:19&nbsp;&nbsp; [全模态与实时语音](aiwiki/1128_LM_Speech_Omni)&nbsp;&nbsp; :bookmark:LM :bookmark:Speech :bookmark:Omni
+- 2026-12-02 20:19&nbsp;&nbsp; [SDXL 与 SD3](aiwiki/1135_LM_Diffusion_SDXLSD3)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:SDXLSD3
+- 2026-12-02 20:19&nbsp;&nbsp; [LoRA 在 SD 中的使用](aiwiki/1133_LM_Diffusion_LoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:LoRA
+- 2026-12-02 20:19&nbsp;&nbsp; [IP-Adapter](aiwiki/1134_LM_Diffusion_IPAdapter)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:IPAdapter
+- 2026-12-02 20:19&nbsp;&nbsp; [DiT 与 Flux](aiwiki/1130_LM_Diffusion_DiTFlux)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:DiTFlux
+- 2026-12-02 20:19&nbsp;&nbsp; [ControlNet](aiwiki/1129_LM_Diffusion_ControlNet)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:ControlNet
+- 2026-12-02 20:19&nbsp;&nbsp; [3D 生成](aiwiki/1132_LM_Diffusion_3DGeneration)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:3DGeneration
+- 2026-12-02 20:13&nbsp;&nbsp; [高分辨率与动态分辨率](aiwiki/1120_LM_VLM_HighResolution)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:HighResolution
+- 2026-12-02 20:13&nbsp;&nbsp; [文档与 OCR 理解](aiwiki/1123_LM_VLM_DocumentOCR)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:DocumentOCR
+- 2026-12-02 20:13&nbsp;&nbsp; [多模态预训练数据](aiwiki/1121_LM_VLM_PretrainData)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:PretrainData
+- 2026-12-02 20:13&nbsp;&nbsp; [多模态评测](aiwiki/1125_LM_VLM_Benchmarks)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:Benchmarks
+- 2026-12-02 20:13&nbsp;&nbsp; [多模态对齐与指令](aiwiki/1122_LM_VLM_InstructionTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:InstructionTuning
+- 2026-12-02 20:13&nbsp;&nbsp; [Qwen-VL 与 InternVL](aiwiki/1119_LM_VLM_QwenVLInternVL)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:QwenVLInternVL
+- 2026-12-02 20:13&nbsp;&nbsp; [GUI 与屏幕理解](aiwiki/1124_LM_VLM_GUIUnderstanding)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:GUIUnderstanding
+- 2026-12-02 20:12&nbsp;&nbsp; [视频理解](aiwiki/1118_LM_VLM_VideoUnderstanding)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:VideoUnderstanding
+- 2026-12-02 20:12&nbsp;&nbsp; [视觉编码器与投影层](aiwiki/1116_LM_VLM_VisionEncoder)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:VisionEncoder
+- 2026-12-02 20:12&nbsp;&nbsp; [LLaVA 类架构](aiwiki/1117_LM_VLM_LLaVA)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:LLaVA
+- 2026-12-02 20:12&nbsp;&nbsp; [CLIP 对比学习](aiwiki/1115_LM_VLM_CLIP)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:CLIP
+- 2026-12-02 20:06&nbsp;&nbsp; [测试与持续评估](aiwiki/1113_LM_App_ContinuousEval)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:ContinuousEval
+- 2026-12-02 20:06&nbsp;&nbsp; [日志与用户反馈闭环](aiwiki/1114_LM_App_FeedbackLoop)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:FeedbackLoop
+- 2026-12-02 20:06&nbsp;&nbsp; [成本延迟优化](aiwiki/1112_LM_App_CostLatency)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:CostLatency
+- 2026-12-02 20:05&nbsp;&nbsp; [聊天机器人与客服](aiwiki/1103_LM_App_CustomerService)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:CustomerService
+- 2026-12-02 20:05&nbsp;&nbsp; [智能搜索与问答](aiwiki/1104_LM_App_SmartSearch)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:SmartSearch
+- 2026-12-02 20:05&nbsp;&nbsp; [文档处理与摘要](aiwiki/1105_LM_App_Summarization)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:Summarization
+- 2026-12-02 20:05&nbsp;&nbsp; [数据分析与 Text2SQL](aiwiki/1106_LM_App_Text2SQL)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:Text2SQL
+- 2026-12-02 20:05&nbsp;&nbsp; [教育与医疗等行业应用](aiwiki/1109_LM_App_VerticalDomains)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:VerticalDomains
+- 2026-12-02 20:05&nbsp;&nbsp; [提示词与模型管理](aiwiki/1111_LM_App_PromptModelManagement)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:PromptModelManagement
+- 2026-12-02 20:05&nbsp;&nbsp; [应用评测与观测](aiwiki/1102_LM_App_Observability)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:Observability
+- 2026-12-02 20:05&nbsp;&nbsp; [对话系统设计](aiwiki/1101_LM_App_Chatbot)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:Chatbot
+- 2026-12-02 20:05&nbsp;&nbsp; [办公助手](aiwiki/1108_LM_App_Copilot)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:Copilot
+- 2026-12-02 20:05&nbsp;&nbsp; [写作与翻译](aiwiki/1107_LM_App_WritingTranslation)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:WritingTranslation
+- 2026-12-02 20:05&nbsp;&nbsp; [代码助手](aiwiki/1100_LM_App_CodeAssistant)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:CodeAssistant
+- 2026-12-02 20:05&nbsp;&nbsp; [LangChain 与 LlamaIndex](aiwiki/1099_LM_App_LangChain)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:LangChain
+- 2026-12-02 20:05&nbsp;&nbsp; [LLMOps 概览](aiwiki/1110_LM_App_LLMOps)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:LLMOps
+- 2026-12-02 19:57&nbsp;&nbsp; [A2A 协议](aiwiki/1098_LM_Agent_A2A)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:A2A
+- 2026-12-02 19:56&nbsp;&nbsp; [长期记忆与个性化](aiwiki/1096_LM_Agent_LongTermMemory)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:LongTermMemory
+- 2026-12-02 19:56&nbsp;&nbsp; [计划与反思](aiwiki/1091_LM_Agent_PlanReflect)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:PlanReflect
+- 2026-12-02 19:56&nbsp;&nbsp; [浏览器与电脑操控](aiwiki/1093_LM_Agent_ComputerUse)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:ComputerUse
+- 2026-12-02 19:56&nbsp;&nbsp; [工作流编排](aiwiki/1090_LM_Agent_Workflow)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Workflow
+- 2026-12-02 19:56&nbsp;&nbsp; [多 Agent 协作](aiwiki/1089_LM_Agent_MultiAgent)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:MultiAgent
+- 2026-12-02 19:56&nbsp;&nbsp; [代码解释器与沙箱](aiwiki/1092_LM_Agent_CodeSandbox)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:CodeSandbox
+- 2026-12-02 19:56&nbsp;&nbsp; [Multi-Agent 框架 AutoGen CrewAI](aiwiki/1097_LM_Agent_Frameworks)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Frameworks
+- 2026-12-02 19:56&nbsp;&nbsp; [MCP 与工具协议](aiwiki/1086_LM_Agent_MCP)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:MCP
+- 2026-12-02 19:56&nbsp;&nbsp; [Function Calling](aiwiki/1085_LM_Agent_FunctionCalling)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:FunctionCalling
+- 2026-12-02 19:56&nbsp;&nbsp; [Agent 评测](aiwiki/1094_LM_Agent_Evaluation)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Evaluation
+- 2026-12-02 19:56&nbsp;&nbsp; [Agent 记忆](aiwiki/1088_LM_Agent_Memory)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Memory
+- 2026-12-02 19:56&nbsp;&nbsp; [Agent 架构与规划](aiwiki/1087_LM_Agent_Architecture)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Architecture
+- 2026-12-02 19:56&nbsp;&nbsp; [Agent 安全](aiwiki/1095_LM_Agent_Security)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Security
+- 2026-12-02 19:48&nbsp;&nbsp; [知识库构建流程](aiwiki/1082_LM_RAG_KnowledgeBase)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:KnowledgeBase
+- 2026-12-02 19:48&nbsp;&nbsp; [混合检索 BM25 加向量](aiwiki/1079_LM_RAG_HybridSearch)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:HybridSearch
+- 2026-12-02 19:48&nbsp;&nbsp; [检索与重排序](aiwiki/1075_LM_RAG_Rerank)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Rerank
+- 2026-12-02 19:48&nbsp;&nbsp; [查询改写与扩展](aiwiki/1080_LM_RAG_QueryRewrite)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:QueryRewrite
+- 2026-12-02 19:48&nbsp;&nbsp; [文档切分与 Embedding](aiwiki/1073_LM_RAG_Chunking)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Chunking
+- 2026-12-02 19:48&nbsp;&nbsp; [多模态 RAG](aiwiki/1081_LM_RAG_Multimodal)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Multimodal
+- 2026-12-02 19:48&nbsp;&nbsp; [向量数据库](aiwiki/1074_LM_RAG_VectorDB)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:VectorDB
+- 2026-12-02 19:48&nbsp;&nbsp; [RAG 评估](aiwiki/1076_LM_RAG_Evaluation)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Evaluation
+- 2026-12-02 19:48&nbsp;&nbsp; [RAG 常见问题排查](aiwiki/1083_LM_RAG_Troubleshooting)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Troubleshooting
+- 2026-12-02 19:48&nbsp;&nbsp; [RAG 与微调的取舍](aiwiki/1084_LM_RAG_VsFineTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:VsFineTuning
+- 2026-12-02 19:48&nbsp;&nbsp; [GraphRAG](aiwiki/1077_LM_RAG_GraphRAG)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:GraphRAG
+- 2026-12-02 19:48&nbsp;&nbsp; [Embedding 模型选型](aiwiki/1078_LM_RAG_EmbeddingModels)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:EmbeddingModels
+- 2026-12-02 19:42&nbsp;&nbsp; [输出格式 JSON 与结构化](aiwiki/1068_LM_Prompt_StructuredOutput)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:StructuredOutput
+- 2026-12-02 19:42&nbsp;&nbsp; [自我一致性与反思](aiwiki/1069_LM_Prompt_SelfConsistency)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:SelfConsistency
+- 2026-12-02 19:42&nbsp;&nbsp; [系统提示与角色设定](aiwiki/1067_LM_Prompt_SystemPrompt)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:SystemPrompt
+- 2026-12-02 19:42&nbsp;&nbsp; [提示词评测与回归](aiwiki/1072_LM_Prompt_Evaluation)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Evaluation
+- 2026-12-02 19:42&nbsp;&nbsp; [提示词模板与版本管理](aiwiki/1065_LM_Prompt_Templates)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Templates
+- 2026-12-02 19:42&nbsp;&nbsp; [提示注入与防护](aiwiki/1066_LM_Prompt_Injection)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Injection
+- 2026-12-02 19:42&nbsp;&nbsp; [提示压缩与长文本](aiwiki/1071_LM_Prompt_Compression)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Compression
+- 2026-12-02 19:42&nbsp;&nbsp; [ReAct 与思维树](aiwiki/1070_LM_Prompt_ReActToT)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:ReActToT
+- 2026-12-02 19:41&nbsp;&nbsp; [Prompt 工程基础](aiwiki/1063_LM_Prompt_Basics)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Basics
+- 2026-12-02 19:41&nbsp;&nbsp; [Few-shot 与 CoT](aiwiki/1064_LM_Prompt_FewShotCoT)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:FewShotCoT
+- 2026-12-02 19:36&nbsp;&nbsp; [长任务与异步队列](aiwiki/1062_LM_Deploy_AsyncQueue)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:AsyncQueue
+- 2026-12-02 19:36&nbsp;&nbsp; [计费与限流](aiwiki/1053_LM_Deploy_RateLimit)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:RateLimit
+- 2026-12-02 19:36&nbsp;&nbsp; [灰度与回滚](aiwiki/1054_LM_Deploy_Canary)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Canary
+- 2026-12-02 19:36&nbsp;&nbsp; [流式输出 SSE](aiwiki/1061_LM_Deploy_Streaming)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Streaming
+- 2026-12-02 19:36&nbsp;&nbsp; [成本优化与削峰](aiwiki/1059_LM_Deploy_CostOptimization)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:CostOptimization
+- 2026-12-02 19:36&nbsp;&nbsp; [多模型路由](aiwiki/1055_LM_Deploy_ModelRouting)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:ModelRouting
+- 2026-12-02 19:36&nbsp;&nbsp; [可观测 日志指标追踪](aiwiki/1058_LM_Deploy_Observability)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Observability
+- 2026-12-02 19:36&nbsp;&nbsp; [SLA 与容量规划](aiwiki/1057_LM_Deploy_SLA)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:SLA
+- 2026-12-02 19:36&nbsp;&nbsp; [API 兼容 OpenAI 接口](aiwiki/1060_LM_Deploy_OpenAIAPI)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:OpenAIAPI
+- 2026-12-02 19:36&nbsp;&nbsp; [A/B 测试](aiwiki/1056_LM_Deploy_ABTest)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:ABTest
+- 2026-12-02 19:30&nbsp;&nbsp; [语义缓存](aiwiki/1052_LM_Deploy_SemanticCache)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:SemanticCache
+- 2026-12-02 19:30&nbsp;&nbsp; [端侧与手机部署](aiwiki/1043_LM_Deploy_Mobile)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Mobile
+- 2026-12-02 19:30&nbsp;&nbsp; [私有化部署方案](aiwiki/1050_LM_Deploy_OnPremise)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:OnPremise
+- 2026-12-02 19:30&nbsp;&nbsp; [模型热更新](aiwiki/1048_LM_Deploy_HotReload)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:HotReload
+- 2026-12-02 19:30&nbsp;&nbsp; [模型文件格式 safetensors GGUF](aiwiki/1047_LM_Deploy_FileFormats)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:FileFormats
+- 2026-12-02 19:30&nbsp;&nbsp; [弹性伸缩与排队](aiwiki/1051_LM_Deploy_Autoscaling)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Autoscaling
+- 2026-12-02 19:30&nbsp;&nbsp; [容器镜像与依赖](aiwiki/1049_LM_Deploy_Container)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Container
+- 2026-12-02 19:30&nbsp;&nbsp; [WebGPU 浏览器推理](aiwiki/1046_LM_Deploy_WebGPU)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:WebGPU
+- 2026-12-02 19:30&nbsp;&nbsp; [GPU 选型与成本](aiwiki/1042_LM_Deploy_GPUSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:GPUSelection
+- 2026-12-02 19:30&nbsp;&nbsp; [GPU 云服务选择](aiwiki/1044_LM_Deploy_CloudGPU)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:CloudGPU
+- 2026-12-02 19:30&nbsp;&nbsp; [CPU 与 NPU 推理](aiwiki/1045_LM_Deploy_CPUNPU)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:CPUNPU
+- 2026-12-02 19:24&nbsp;&nbsp; [蒸馏小模型实战](aiwiki/1036_MO_KD_LLM_Practice)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:Practice
+- 2026-12-02 19:24&nbsp;&nbsp; [编译优化 torch.compile](aiwiki/1039_MO_Compile_TorchCompile)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:TorchCompile
+- 2026-12-02 19:24&nbsp;&nbsp; [算子融合与 Triton](aiwiki/1040_MO_Compile_Triton)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:Triton
+- 2026-12-02 19:24&nbsp;&nbsp; [稀疏注意力](aiwiki/1032_LM_Compress_SparseAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Compress :bookmark:SparseAttention
+- 2026-12-02 19:24&nbsp;&nbsp; [早退出与动态计算](aiwiki/1037_LM_Compress_EarlyExit)&nbsp;&nbsp; :bookmark:LM :bookmark:Compress :bookmark:EarlyExit
+- 2026-12-02 19:24&nbsp;&nbsp; [推理图优化](aiwiki/1041_MO_Compile_GraphOptimization)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:GraphOptimization
+- 2026-12-02 19:24&nbsp;&nbsp; [层剪枝与深度压缩](aiwiki/1035_MO_Pruning_LLM_LayerPruning)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:LLM :bookmark:LayerPruning
+- 2026-12-02 19:24&nbsp;&nbsp; [小模型 SLM](aiwiki/1031_LM_Compress_SLM)&nbsp;&nbsp; :bookmark:LM :bookmark:Compress :bookmark:SLM
+- 2026-12-02 19:24&nbsp;&nbsp; [SparseGPT 与 Wanda](aiwiki/1034_MO_Pruning_LLM_SparseGPTWanda)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:LLM :bookmark:SparseGPTWanda
+- 2026-12-02 19:24&nbsp;&nbsp; [MoE 压缩](aiwiki/1038_LM_Compress_MoE)&nbsp;&nbsp; :bookmark:LM :bookmark:Compress :bookmark:MoE
+- 2026-12-02 19:24&nbsp;&nbsp; [2:4 稀疏推理](aiwiki/1033_MO_Pruning_LLM_Sparse24)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:LLM :bookmark:Sparse24
+- 2026-12-02 19:18&nbsp;&nbsp; [量化精度评估](aiwiki/1029_MO_Quantization_LLM_Evaluation)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:Evaluation
+- 2026-12-02 19:18&nbsp;&nbsp; [量化与吞吐实测](aiwiki/1030_MO_Quantization_LLM_Benchmark)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:Benchmark
+- 2026-12-02 19:18&nbsp;&nbsp; [SmoothQuant](aiwiki/1023_MO_Quantization_LLM_SmoothQuant)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:SmoothQuant
+- 2026-12-02 19:18&nbsp;&nbsp; [LLM.int8 与 NF4](aiwiki/1026_MO_Quantization_LLM_Int8NF4)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:Int8NF4
+- 2026-12-02 19:18&nbsp;&nbsp; [KV Cache 压缩](aiwiki/1028_MO_Quantization_LLM_KVCompression)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:KVCompression
+- 2026-12-02 19:18&nbsp;&nbsp; [GPTQ 与 AWQ](aiwiki/1022_MO_Quantization_LLM_GPTQAWQ)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:GPTQAWQ
+- 2026-12-02 19:18&nbsp;&nbsp; [GGUF 与 llama.cpp](aiwiki/1024_MO_Quantization_LLM_GGUF)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:GGUF
+- 2026-12-02 19:18&nbsp;&nbsp; [FP8 与 FP4 推理](aiwiki/1025_MO_Quantization_LLM_FP8FP4)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:FP8FP4
+- 2026-12-02 19:18&nbsp;&nbsp; [AQLM 与 QuIP 低比特](aiwiki/1027_MO_Quantization_LLM_AQLMQuIP)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:AQLMQuIP
+- 2026-12-02 19:13&nbsp;&nbsp; [推理成本估算](aiwiki/1014_LM_Infer_CostEstimate)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:CostEstimate
+- 2026-12-02 19:13&nbsp;&nbsp; [推理引擎选型](aiwiki/1021_LM_Infer_EngineSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:EngineSelection
+- 2026-12-02 19:13&nbsp;&nbsp; [vLLM](aiwiki/1015_LM_Infer_vLLM)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:vLLM
+- 2026-12-02 19:13&nbsp;&nbsp; [llama.cpp](aiwiki/1018_LM_Infer_LlamaCpp)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:LlamaCpp
+- 2026-12-02 19:13&nbsp;&nbsp; [TensorRT-LLM](aiwiki/1017_LM_Infer_TensorRTLLM)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:TensorRTLLM
+- 2026-12-02 19:13&nbsp;&nbsp; [SGLang](aiwiki/1016_LM_Infer_SGLang)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:SGLang
+- 2026-12-02 19:13&nbsp;&nbsp; [OpenVINO GenAI](aiwiki/1019_LM_Infer_OpenVINOGenAI)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:OpenVINOGenAI
+- 2026-12-02 19:13&nbsp;&nbsp; [MLC LLM 与 ONNX Runtime](aiwiki/1020_LM_Infer_MLCONNX)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:MLCONNX
+- 2026-12-02 19:09&nbsp;&nbsp; [长序列调度与抢占](aiwiki/1008_LM_Infer_Scheduling)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Scheduling
+- 2026-12-02 19:09&nbsp;&nbsp; [长上下文推理](aiwiki/1012_LM_Infer_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:LongContext
+- 2026-12-02 19:09&nbsp;&nbsp; [约束解码 Grammar](aiwiki/1010_LM_Infer_GrammarDecoding)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:GrammarDecoding
+- 2026-12-02 19:09&nbsp;&nbsp; [投机解码 Medusa EAGLE](aiwiki/1009_LM_Infer_MedusaEAGLE)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:MedusaEAGLE
+- 2026-12-02 19:09&nbsp;&nbsp; [RadixAttention](aiwiki/1005_LM_Infer_RadixAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:RadixAttention
+- 2026-12-02 19:09&nbsp;&nbsp; [Logprobs 与采样实现](aiwiki/1011_LM_Infer_Logprobs)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Logprobs
+- 2026-12-02 19:09&nbsp;&nbsp; [LoRA 动态加载](aiwiki/1007_LM_Infer_DynamicLoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:DynamicLoRA
+- 2026-12-02 19:09&nbsp;&nbsp; [KV Cache 卸载与分层](aiwiki/1006_LM_Infer_KVOffload)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:KVOffload
+- 2026-12-02 19:08&nbsp;&nbsp; [推理延迟与吞吐指标](aiwiki/0994_LM_Infer_LatencyThroughput)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:LatencyThroughput
+- 2026-12-02 19:08&nbsp;&nbsp; [批处理与吞吐](aiwiki/0997_LM_Infer_Batching)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Batching
+- 2026-12-02 19:08&nbsp;&nbsp; [TTFT 与 TPOT](aiwiki/0995_LM_Infer_TTFTTPOT)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:TTFTTPOT
+- 2026-12-02 19:08&nbsp;&nbsp; [Roofline 与访存瓶颈](aiwiki/0996_LM_Infer_MemoryBound)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:MemoryBound
+- 2026-12-02 19:08&nbsp;&nbsp; [Prefix Cache](aiwiki/1002_LM_Infer_PrefixCache)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:PrefixCache
+- 2026-12-02 19:08&nbsp;&nbsp; [Prefill 与 Decode](aiwiki/0993_LM_Infer_PrefillDecode)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:PrefillDecode
+- 2026-12-02 19:08&nbsp;&nbsp; [Prefill Decode 分离](aiwiki/1003_LM_Infer_Disaggregation)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Disaggregation
+- 2026-12-02 19:08&nbsp;&nbsp; [PagedAttention 与 vLLM](aiwiki/1000_LM_Infer_PagedAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:PagedAttention
+- 2026-12-02 19:08&nbsp;&nbsp; [GPU 利用率分析](aiwiki/0998_LM_Infer_GPUUtilization)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:GPUUtilization
+- 2026-12-02 19:08&nbsp;&nbsp; [FlashAttention](aiwiki/0999_LM_Infer_FlashAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:FlashAttention
+- 2026-12-02 19:08&nbsp;&nbsp; [Continuous Batching](aiwiki/1001_LM_Infer_ContinuousBatching)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:ContinuousBatching
+- 2026-12-02 19:08&nbsp;&nbsp; [Chunked Prefill](aiwiki/1004_LM_Infer_ChunkedPrefill)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:ChunkedPrefill
+- 2026-12-02 19:01&nbsp;&nbsp; [微调后的合并与导出](aiwiki/0992_LM_FT_ExportMerge)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:ExportMerge
+- 2026-12-02 19:00&nbsp;&nbsp; [过程奖励 PRM](aiwiki/0984_LM_FT_PRM)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PRM
+- 2026-12-02 19:00&nbsp;&nbsp; [蒸馏式对齐](aiwiki/0985_LM_FT_DistillAlignment)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DistillAlignment
+- 2026-12-02 19:00&nbsp;&nbsp; [微调框架对比](aiwiki/0986_LM_FT_Frameworks)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:Frameworks
+- 2026-12-02 19:00&nbsp;&nbsp; [微调显存估算](aiwiki/0987_LM_FT_MemoryEstimate)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:MemoryEstimate
+- 2026-12-02 19:00&nbsp;&nbsp; [微调失败排查](aiwiki/0991_LM_FT_Troubleshooting)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:Troubleshooting
+- 2026-12-02 19:00&nbsp;&nbsp; [奖励黑客与过优化](aiwiki/0983_LM_FT_RewardHacking)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:RewardHacking
+- 2026-12-02 19:00&nbsp;&nbsp; [奖励模型](aiwiki/0978_LM_FT_RewardModel)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:RewardModel
+- 2026-12-02 19:00&nbsp;&nbsp; [多卡微调 DeepSpeed](aiwiki/0990_LM_FT_MultiGPU)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:MultiGPU
+- 2026-12-02 19:00&nbsp;&nbsp; [偏好数据采集与标注](aiwiki/0979_LM_FT_PreferenceData)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PreferenceData
+- 2026-12-02 19:00&nbsp;&nbsp; [TRL 与 Axolotl](aiwiki/0989_LM_FT_TRL)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:TRL
+- 2026-12-02 19:00&nbsp;&nbsp; [RLHF 与 PPO](aiwiki/0975_LM_FT_RLHF)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:RLHF
+- 2026-12-02 19:00&nbsp;&nbsp; [RLAIF 与 Constitutional AI](aiwiki/0980_LM_FT_RLAIF)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:RLAIF
+- 2026-12-02 19:00&nbsp;&nbsp; [PPO 实现细节](aiwiki/0982_LM_FT_PPODetails)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PPODetails
+- 2026-12-02 19:00&nbsp;&nbsp; [LLaMA-Factory 与 Unsloth](aiwiki/0988_LM_FT_LLaMAFactory)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LLaMAFactory
+- 2026-12-02 19:00&nbsp;&nbsp; [KTO ORPO SimPO](aiwiki/0981_LM_FT_KTOORPO)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:KTOORPO
+- 2026-12-02 19:00&nbsp;&nbsp; [GRPO 与 RLVR](aiwiki/0977_LM_FT_GRPO)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:GRPO
+- 2026-12-02 19:00&nbsp;&nbsp; [DPO 与偏好优化](aiwiki/0976_LM_FT_DPO)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DPO
+- 2026-12-02 18:59&nbsp;&nbsp; [量化感知微调](aiwiki/0974_LM_FT_QAT)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:QAT
+- 2026-12-02 18:59&nbsp;&nbsp; [DoRA 与 LoRA+](aiwiki/0973_LM_FT_DoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DoRA
+- 2026-12-02 18:53&nbsp;&nbsp; [LoRA 秩与目标层选择](aiwiki/0972_LM_FT_LoRARank)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LoRARank
+- 2026-12-02 18:52&nbsp;&nbsp; [领域模型构建流程](aiwiki/0969_LM_FT_DomainModel)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DomainModel
+- 2026-12-02 18:52&nbsp;&nbsp; [长上下文微调](aiwiki/0967_LM_FT_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LongContext
+- 2026-12-02 18:52&nbsp;&nbsp; [词表扩展与中文化](aiwiki/0968_LM_FT_VocabExtension)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:VocabExtension
+- 2026-12-02 18:52&nbsp;&nbsp; [灾难性遗忘](aiwiki/0964_LM_FT_Forgetting)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:Forgetting
+- 2026-12-02 18:52&nbsp;&nbsp; [数据混合与领域适配](aiwiki/0965_LM_FT_DomainAdaptation)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DomainAdaptation
+- 2026-12-02 18:52&nbsp;&nbsp; [指令微调 SFT 实践](aiwiki/0962_LM_FT_SFT)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:SFT
+- 2026-12-02 18:52&nbsp;&nbsp; [持续预训练](aiwiki/0963_LM_FT_ContinualPretrain)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:ContinualPretrain
+- 2026-12-02 18:52&nbsp;&nbsp; [微调数据构造](aiwiki/0961_LM_FT_DataConstruction)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DataConstruction
+- 2026-12-02 18:52&nbsp;&nbsp; [多任务微调](aiwiki/0966_LM_FT_MultiTask)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:MultiTask
+- 2026-12-02 18:52&nbsp;&nbsp; [全参数微调与参数高效微调](aiwiki/0960_LM_FT_FullVsPEFT)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:FullVsPEFT
+- 2026-12-02 18:52&nbsp;&nbsp; [Prompt Tuning](aiwiki/0970_LM_FT_PromptTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PromptTuning
+- 2026-12-02 18:52&nbsp;&nbsp; [P-Tuning](aiwiki/0971_LM_FT_PTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PTuning
+- 2026-12-02 18:46&nbsp;&nbsp; [预训练复现与小模型实验](aiwiki/0959_LM_Train_SmallPretrain)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:SmallPretrain
+- 2026-12-02 18:46&nbsp;&nbsp; [通信 NCCL 与拓扑](aiwiki/0957_LM_Train_NCCL)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:NCCL
+- 2026-12-02 18:46&nbsp;&nbsp; [训练监控与排错](aiwiki/0952_LM_Train_Monitoring)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Monitoring
+- 2026-12-02 18:46&nbsp;&nbsp; [训练吞吐 MFU](aiwiki/0955_LM_Train_MFU)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:MFU
+- 2026-12-02 18:46&nbsp;&nbsp; [检查点格式转换](aiwiki/0958_LM_Train_CheckpointConvert)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CheckpointConvert
+- 2026-12-02 18:46&nbsp;&nbsp; [梯度裁剪与溢出](aiwiki/0953_LM_Train_GradClip)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:GradClip
+- 2026-12-02 18:46&nbsp;&nbsp; [断点续训与容错](aiwiki/0951_LM_Train_Checkpoint)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Checkpoint
+- 2026-12-02 18:46&nbsp;&nbsp; [张量并行与流水线并行](aiwiki/0950_LM_Train_TPPP)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:TPPP
+- 2026-12-02 18:46&nbsp;&nbsp; [Loss Spike 排查](aiwiki/0954_LM_Train_LossSpike)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LossSpike
+- 2026-12-02 18:46&nbsp;&nbsp; [DeepSpeed 与 Megatron](aiwiki/0956_LM_Train_DeepSpeedMegatron)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DeepSpeedMegatron
+- 2026-12-02 18:45&nbsp;&nbsp; [自定义算子](aiwiki/0948_Tools_OV_CustomOp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CustomOp
+- 2026-12-02 18:45&nbsp;&nbsp; [第一个推理程序](aiwiki/0935_Tools_OV_Quickstart)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Quickstart
+- 2026-12-02 18:45&nbsp;&nbsp; [模型缓存](aiwiki/0943_Tools_OV_ModelCache)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ModelCache
+- 2026-12-02 18:45&nbsp;&nbsp; [数据并行与 ZeRO FSDP](aiwiki/0949_LM_Train_ZeROFSDP)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:ZeROFSDP
+- 2026-12-02 18:45&nbsp;&nbsp; [损失曲线解读](aiwiki/0947_LM_Train_LossCurve)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LossCurve
+- 2026-12-02 18:45&nbsp;&nbsp; [批大小与梯度累积](aiwiki/0944_LM_Train_BatchSize)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:BatchSize
+- 2026-12-02 18:45&nbsp;&nbsp; [异步推理与多流](aiwiki/0941_Tools_OV_AsyncInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AsyncInfer
+- 2026-12-02 18:45&nbsp;&nbsp; [小模型消融实验](aiwiki/0939_LM_Train_Ablation)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Ablation
+- 2026-12-02 18:45&nbsp;&nbsp; [安装与环境配置](aiwiki/0933_Tools_OV_Install)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Install
+- 2026-12-02 18:45&nbsp;&nbsp; [学习率调度与预热](aiwiki/0942_LM_Train_LRSchedule)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LRSchedule
+- 2026-12-02 18:45&nbsp;&nbsp; [基准与对比方法](aiwiki/0938_Tools_OV_Benchmark)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Benchmark
+- 2026-12-02 18:45&nbsp;&nbsp; [ovc 与 convert_model](aiwiki/0940_Tools_OV_OVC)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVC
+- 2026-12-02 18:45&nbsp;&nbsp; [benchmark_app](aiwiki/0937_Tools_OV_BenchmarkApp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:BenchmarkApp
+- 2026-12-02 18:45&nbsp;&nbsp; [Scaling Law 与算力预算](aiwiki/0931_LM_Train_ScalingLaw)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:ScalingLaw
+- 2026-12-02 18:45&nbsp;&nbsp; [OpenVINO Notebooks](aiwiki/0936_Tools_OV_Notebooks)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Notebooks
+- 2026-12-02 18:45&nbsp;&nbsp; [OpenVINO Model Server](aiwiki/0945_Tools_OV_OVMS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMS
+- 2026-12-02 18:45&nbsp;&nbsp; [OpenVINO GenAI](aiwiki/0946_Tools_OV_GenAI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAI
+- 2026-12-02 18:45&nbsp;&nbsp; [Epoch 与过训练](aiwiki/0934_LM_Train_Overtraining)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Overtraining
+- 2026-12-02 18:45&nbsp;&nbsp; [Chinchilla 最优配比](aiwiki/0932_LM_Train_Chinchilla)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Chinchilla
+- 2026-12-02 18:32&nbsp;&nbsp; [语料格式与存储](aiwiki/0927_LM_Train_CorpusFormat)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CorpusFormat
+- 2026-12-02 18:32&nbsp;&nbsp; [数据去毒与过滤](aiwiki/0928_LM_Train_DataFiltering)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataFiltering
+- 2026-12-02 18:32&nbsp;&nbsp; [数据 Tokenize 与打包](aiwiki/0930_LM_Train_DataPacking)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataPacking
+- 2026-12-02 18:32&nbsp;&nbsp; [多语言与代码数据](aiwiki/0929_LM_Train_MultilingualCode)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:MultilingualCode
+- 2026-12-02 18:31&nbsp;&nbsp; [网页爬取与 Common Crawl](aiwiki/0926_LM_Train_CommonCrawl)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CommonCrawl
+- 2026-12-02 18:31&nbsp;&nbsp; [版权与数据合规](aiwiki/0925_LM_Train_DataCompliance)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataCompliance
+- 2026-12-02 18:31&nbsp;&nbsp; [数据配比与课程学习](aiwiki/0922_LM_Train_DataMixing)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataMixing
+- 2026-12-02 18:31&nbsp;&nbsp; [数据质量评估](aiwiki/0924_LM_Train_DataQuality)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataQuality
+- 2026-12-02 18:31&nbsp;&nbsp; [数据清洗与去重](aiwiki/0921_LM_Train_DataCleaning)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataCleaning
+- 2026-12-02 18:31&nbsp;&nbsp; [合成数据](aiwiki/0923_LM_Train_SyntheticData)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:SyntheticData
+- 2026-12-02 18:27&nbsp;&nbsp; [混合精度 FP16 BF16](aiwiki/0916_LM_Basics_MixedPrecision)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MixedPrecision
+- 2026-12-02 18:27&nbsp;&nbsp; [Tensor Core 与算力单位](aiwiki/0919_LM_Basics_TensorCore)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TensorCore
+- 2026-12-02 18:27&nbsp;&nbsp; [HBM 带宽与 Roofline](aiwiki/0920_LM_Basics_Roofline)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Roofline
+- 2026-12-02 18:27&nbsp;&nbsp; [GPU 显存与算力基础](aiwiki/0917_LM_Basics_GPUBasics)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GPUBasics
+- 2026-12-02 18:27&nbsp;&nbsp; [CUDA 与 GPU 架构入门](aiwiki/0918_LM_Basics_CUDA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:CUDA
+- 2026-12-02 18:26&nbsp;&nbsp; [采样策略 Top-k Top-p](aiwiki/0905_LM_Basics_Sampling)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Sampling
+- 2026-12-02 18:26&nbsp;&nbsp; [语言模型的训练目标 CLM 与 MLM](aiwiki/0907_LM_Basics_TrainingObjective)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TrainingObjective
+- 2026-12-02 18:26&nbsp;&nbsp; [词表与 Token 化概览](aiwiki/0909_LM_Basics_Tokenization)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Tokenization
+- 2026-12-02 18:26&nbsp;&nbsp; [训练 FLOPs 估算](aiwiki/0912_LM_Basics_TrainFLOPs)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TrainFLOPs
+- 2026-12-02 18:26&nbsp;&nbsp; [自回归语言建模](aiwiki/0902_LM_Basics_Autoregressive)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Autoregressive
+- 2026-12-02 18:26&nbsp;&nbsp; [显存占用估算](aiwiki/0913_LM_Basics_MemoryEstimate)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MemoryEstimate
+- 2026-12-02 18:26&nbsp;&nbsp; [困惑度 Perplexity](aiwiki/0903_LM_Basics_Perplexity)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Perplexity
+- 2026-12-02 18:26&nbsp;&nbsp; [反向传播与梯度](aiwiki/0914_LM_Basics_Backprop)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Backprop
+- 2026-12-02 18:26&nbsp;&nbsp; [参数量计算公式](aiwiki/0911_LM_Basics_ParamCount)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:ParamCount
+- 2026-12-02 18:26&nbsp;&nbsp; [优化器 SGD 与 Adam](aiwiki/0915_LM_Basics_Optimizers)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Optimizers
+- 2026-12-02 18:26&nbsp;&nbsp; [交叉熵损失](aiwiki/0908_LM_Basics_CrossEntropy)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:CrossEntropy
+- 2026-12-02 18:26&nbsp;&nbsp; [Softmax 与温度](aiwiki/0904_LM_Basics_SoftmaxTemperature)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:SoftmaxTemperature
+- 2026-12-02 18:26&nbsp;&nbsp; [Prompt 与上下文](aiwiki/0906_LM_Basics_PromptContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:PromptContext
+- 2026-12-02 18:26&nbsp;&nbsp; [BPE 与 SentencePiece](aiwiki/0910_LM_Basics_BPE)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:BPE
+- 2026-12-02 18:18&nbsp;&nbsp; [滑动窗口注意力](aiwiki/0899_LM_Basics_SlidingWindow)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:SlidingWindow
+- 2026-12-02 18:18&nbsp;&nbsp; [注意力复杂度分析](aiwiki/0900_LM_Basics_AttentionComplexity)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:AttentionComplexity
+- 2026-12-02 18:18&nbsp;&nbsp; [RoPE 与 ALiBi](aiwiki/0896_LM_Basics_RoPE)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:RoPE
+- 2026-12-02 18:18&nbsp;&nbsp; [MQA 与 GQA](aiwiki/0897_LM_Basics_GQA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GQA
+- 2026-12-02 18:18&nbsp;&nbsp; [MLA 多头潜在注意力](aiwiki/0898_LM_Basics_MLA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MLA
+- 2026-12-02 18:18&nbsp;&nbsp; [KV 的内存占用计算](aiwiki/0901_LM_Basics_KVMemory)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:KVMemory
+- 2026-12-02 18:18&nbsp;&nbsp; [Encoder-only BERT](aiwiki/0893_LM_Basics_BERT)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:BERT
+- 2026-12-02 18:18&nbsp;&nbsp; [Encoder-Decoder T5](aiwiki/0895_LM_Basics_T5)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:T5
+- 2026-12-02 18:18&nbsp;&nbsp; [Decoder-only GPT](aiwiki/0894_LM_Basics_GPT)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GPT
+- 2026-12-02 18:17&nbsp;&nbsp; [残差连接与归一化](aiwiki/0888_LM_Basics_ResidualNorm)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:ResidualNorm
+- 2026-12-02 18:17&nbsp;&nbsp; [RMSNorm](aiwiki/0891_LM_Basics_RMSNorm)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:RMSNorm
+- 2026-12-02 18:17&nbsp;&nbsp; [Pre-LN 与 Post-LN](aiwiki/0890_LM_Basics_PreLN)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:PreLN
+- 2026-12-02 18:17&nbsp;&nbsp; [GELU Swish 激活函数](aiwiki/0892_LM_Basics_Activation)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Activation
+- 2026-12-02 18:17&nbsp;&nbsp; [FFN 与 SwiGLU](aiwiki/0889_LM_Basics_FFNSwiGLU)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:FFNSwiGLU
+- 2026-12-02 18:17&nbsp;&nbsp; [Encoder 与 Decoder 架构](aiwiki/0887_LM_Basics_EncoderDecoder)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:EncoderDecoder
+- 2026-12-02 18:12&nbsp;&nbsp; [预训练 微调 对齐三阶段](aiwiki/0877_LM_Intro_ThreeStages)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ThreeStages
+- 2026-12-02 18:12&nbsp;&nbsp; [调用在线 API 入门](aiwiki/0885_LM_Intro_OnlineAPI)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OnlineAPI
+- 2026-12-02 18:12&nbsp;&nbsp; [语言模型 vs 基础模型](aiwiki/0876_LM_Intro_FoundationModel)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:FoundationModel
+- 2026-12-02 18:12&nbsp;&nbsp; [模型卡与许可证](aiwiki/0880_LM_Intro_ModelCardLicense)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ModelCardLicense
+- 2026-12-02 18:12&nbsp;&nbsp; [模型下载与缓存管理](aiwiki/0882_LM_Intro_ModelDownload)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ModelDownload
+- 2026-12-02 18:12&nbsp;&nbsp; [本地运行大模型 Ollama](aiwiki/0883_LM_Intro_Ollama)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Ollama
+- 2026-12-02 18:12&nbsp;&nbsp; [大模型与传统 NLP 的区别](aiwiki/0878_LM_Intro_VsNLP)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:VsNLP
+- 2026-12-02 18:12&nbsp;&nbsp; [入门项目 本地问答机器人](aiwiki/0886_LM_Intro_QAProject)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:QAProject
+- 2026-12-02 18:12&nbsp;&nbsp; [主流开源模型家族](aiwiki/0879_LM_Intro_OpenModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OpenModels
+- 2026-12-02 18:12&nbsp;&nbsp; [Transformers 推理入门](aiwiki/0884_LM_Intro_TransformersInfer)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:TransformersInfer
+- 2026-12-02 18:12&nbsp;&nbsp; [Hugging Face 生态入门](aiwiki/0881_LM_Intro_HuggingFace)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:HuggingFace
+- 2026-12-02 18:11&nbsp;&nbsp; [涌现能力与 Scaling Law](aiwiki/0872_LM_Intro_Emergence)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Emergence
+- 2026-12-02 18:11&nbsp;&nbsp; [大模型能做什么](aiwiki/0873_LM_Intro_Capabilities)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Capabilities
+- 2026-12-02 18:11&nbsp;&nbsp; [大模型的局限与幻觉](aiwiki/0874_LM_Intro_Limitations)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Limitations
+- 2026-12-02 18:11&nbsp;&nbsp; [上下文窗口与记忆](aiwiki/0875_LM_Intro_ContextWindow)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ContextWindow
+- 2026-12-02 18:06&nbsp;&nbsp; [模型与硬件匹配](aiwiki/0866_LM_Intro_HardwareMatch)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:HardwareMatch
+- 2026-12-02 18:06&nbsp;&nbsp; [大模型行业应用概览](aiwiki/0871_LM_Intro_Industries)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Industries
+- 2026-12-02 18:06&nbsp;&nbsp; [大模型学习路径](aiwiki/0867_LM_Intro_LearningPath)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:LearningPath
+- 2026-12-02 18:06&nbsp;&nbsp; [国产大模型概览](aiwiki/0869_LM_Intro_ChineseLLMs)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ChineseLLMs
+- 2026-12-02 18:06&nbsp;&nbsp; [商业模式与 API 计费](aiwiki/0870_LM_Intro_APIPricing)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:APIPricing
+- 2026-12-02 18:06&nbsp;&nbsp; [主流厂商与模型生态](aiwiki/0868_LM_Intro_Vendors)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Vendors
+- 2026-12-02 18:05&nbsp;&nbsp; [模型选型决策树](aiwiki/0865_LM_Intro_SelectionTree)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:SelectionTree
+- 2026-12-02 18:05&nbsp;&nbsp; [开源与闭源模型对比](aiwiki/0862_LM_Intro_OpenClosed)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OpenClosed
+- 2026-12-02 18:05&nbsp;&nbsp; [如何选择模型](aiwiki/0864_LM_Intro_ModelSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ModelSelection
+- 2026-12-02 18:05&nbsp;&nbsp; [大模型术语速查](aiwiki/0863_LM_Intro_Glossary)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Glossary
+- 2026-12-02 18:05&nbsp;&nbsp; [大模型发展简史](aiwiki/0860_LM_Intro_History)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:History
+- 2026-12-02 18:05&nbsp;&nbsp; [GPT 系列演进](aiwiki/0861_LM_Intro_GPTEvolution)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:GPTEvolution
+- 2026-12-02 17:59&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
+- 2026-12-02 17:52&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
 - 2026-12-01 23:14&nbsp;&nbsp; [拥塞控制 GCC](xwiki/0715_Network_GCC)&nbsp;&nbsp; :bookmark:Network :bookmark:GCC
 - 2026-12-01 23:14&nbsp;&nbsp; [抖动缓冲](xwiki/0716_Network_Jitter_Buffer)&nbsp;&nbsp; :bookmark:Network :bookmark:Jitter :bookmark:Buffer
 - 2026-12-01 23:14&nbsp;&nbsp; [丢包恢复 FEC NACK](xwiki/0714_Network_FEC_NACK)&nbsp;&nbsp; :bookmark:Network :bookmark:FEC :bookmark:NACK
@@ -1734,7 +2207,7 @@
 - 2021-02-18 13:46&nbsp;&nbsp; [Bottleneck Transformers](aiwiki/0228_ML_Transformer_BT)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:BT
 - 2021-02-18 13:34&nbsp;&nbsp; [T2T-ViT](aiwiki/0227_ML_Transformer_T2TViT)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:T2TViT
 - 2021-02-13 11:29&nbsp;&nbsp; [部署到 Gitee](xwiki/0172_Tools_Github_Pages_BaiduMap_Issues)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap :bookmark:Issues
-- 2021-02-09 17:21&nbsp;&nbsp; [BaiduMap](xwiki/0132_Tools_Github_Pages_BaiduMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap
+- 2021-02-09 17:21&nbsp;&nbsp; [Baidu Map](xwiki/0132_Tools_Github_Pages_BaiduMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap
 - 2021-02-08 11:53&nbsp;&nbsp; [README Stats](xwiki/0127_Tools_Github_Pages_ReadmeStats)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:ReadmeStats
 - 2021-02-07 19:41&nbsp;&nbsp; [Markline](xwiki/0131_Tools_Github_Pages_Markline)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:Markline
 - 2021-02-07 11:28&nbsp;&nbsp; [YUV Color Model](aiwiki/0121_Media_Image_Color_Model_YUV)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Color :bookmark:Model :bookmark:YUV
@@ -2003,7 +2476,7 @@
 - 2019-04-12 15:23&nbsp;&nbsp; [Linux Tools](linux/0059_Tools)&nbsp;&nbsp; :bookmark:Tools
 - 2019-04-10 15:37&nbsp;&nbsp; [Data Augmentation 数据增强](aiwiki/0255_ML_PreP_DataAug)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug
 - 2019-04-08 15:06&nbsp;&nbsp; [Image Anomaly Detection](aiwiki/0277_ML_Tasks_Image_Anomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Anomaly
-- 2019-04-08 14:11&nbsp;&nbsp; [Loss Function 损失函数](aiwiki/0281_ML_Arch_Func_LossFunction)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:Func :bookmark:LossFunction
+- 2019-04-08 14:11&nbsp;&nbsp; [Loss Function](aiwiki/0281_ML_Arch_Func_LossFunction)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:Func :bookmark:LossFunction
 - 2019-04-01 13:41&nbsp;&nbsp; [Defect/Anomaly Dataset 缺陷与异常检测数据集](aiwiki/0245_Datasets_Image2D_Defect)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Image2D :bookmark:Defect
 - 2019-03-28 11:26&nbsp;&nbsp; [Segmentation](aiwiki/0159_ML_Tasks_Image_Segmentation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation
 - 2019-03-25 19:02&nbsp;&nbsp; [Git Branch](xwiki/0115_Tools_Git_branch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:branch
@@ -2052,7 +2525,7 @@
 - 2019-01-29 15:38&nbsp;&nbsp; [netdata web资源监控工具](linux/0108_Tools_OS_netdata)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:netdata
 - 2019-01-28 13:58&nbsp;&nbsp; [Tools](aiwiki/0175_ML_AL_Tools)&nbsp;&nbsp; :bookmark:ML :bookmark:AL :bookmark:Tools
 - 2019-01-28 13:36&nbsp;&nbsp; [RCNN VS Fast RCNN VS Faster RCNN](aiwiki/0060_ML_Tasks_Image_Detection_RCNNs)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:RCNNs
-- 2019-01-28 10:29&nbsp;&nbsp; [Semi-Supervised Learning 半监督学习](aiwiki/0271_ML_SSL)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL
+- 2019-01-28 10:29&nbsp;&nbsp; [Semi-Supervised Learning](aiwiki/0271_ML_SSL)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL
 - 2019-01-26 07:32&nbsp;&nbsp; [Pytorch](aiwiki/0168_Tools_Pytorch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Pytorch
 - 2019-01-25 06:01&nbsp;&nbsp; [Instance Segmentation 实例分割](aiwiki/0167_ML_Tasks_Image_Segmentation_Instance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:Instance
 - 2019-01-25 04:39&nbsp;&nbsp; [Oxford-IIIT Pets](aiwiki/0029_Datasets_Image2D_Classification_Pets)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Image2D :bookmark:Classification :bookmark:Pets
@@ -2140,6 +2613,528 @@
 
 #### **Updated**
 
+- 2026-12-03 13:00&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-03 12:26&nbsp;&nbsp; [预测结果与业务决策的衔接](aiwiki/1331_ML_Tasks_TimeSeries_Engineering_Decision)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Decision
+- 2026-12-03 12:26&nbsp;&nbsp; [预测监控与回溯评估](aiwiki/1330_ML_Tasks_TimeSeries_Engineering_Monitoring)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Monitoring
+- 2026-12-03 12:26&nbsp;&nbsp; [边缘端与流式推理](aiwiki/1327_ML_Tasks_TimeSeries_Engineering_EdgeStreaming)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:EdgeStreaming
+- 2026-12-03 12:26&nbsp;&nbsp; [特征管道与特征存储](aiwiki/1328_ML_Tasks_TimeSeries_Engineering_FeatureStore)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:FeatureStore
+- 2026-12-03 12:26&nbsp;&nbsp; [概念漂移与再训练策略](aiwiki/1329_ML_Tasks_TimeSeries_Engineering_Drift)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:Drift
+- 2026-12-03 12:25&nbsp;&nbsp; [批量预测与在线更新](aiwiki/1326_ML_Tasks_TimeSeries_Engineering_BatchOnline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:BatchOnline
+- 2026-12-03 12:25&nbsp;&nbsp; [OpenVINO 部署时序模型](aiwiki/1325_ML_Tasks_TimeSeries_Engineering_OpenVINO)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Engineering :bookmark:OpenVINO
+- 2026-12-03 12:21&nbsp;&nbsp; [tsai 与 tslearn](aiwiki/1324_ML_Tasks_TimeSeries_Tools_tsaitslearn)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:tsaitslearn
+- 2026-12-03 12:21&nbsp;&nbsp; [statsforecast 与 NeuralForecast](aiwiki/1320_ML_Tasks_TimeSeries_Tools_Nixtla)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:Nixtla
+- 2026-12-03 12:21&nbsp;&nbsp; [sktime 与 Darts](aiwiki/1321_ML_Tasks_TimeSeries_Tools_sktimeDarts)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:sktimeDarts
+- 2026-12-03 12:21&nbsp;&nbsp; [Time-Series-Library 复现](aiwiki/1323_ML_Tasks_TimeSeries_Tools_TimeSeriesLibrary)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:TimeSeriesLibrary
+- 2026-12-03 12:21&nbsp;&nbsp; [GluonTS 与 PyTorch Forecasting](aiwiki/1322_ML_Tasks_TimeSeries_Tools_GluonTSPTF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:GluonTSPTF
+- 2026-12-03 12:20&nbsp;&nbsp; [长期预测基准协议 与 Drop-last 陷阱](aiwiki/1316_ML_Tasks_TimeSeries_Eval_LTSFProtocol)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:LTSFProtocol
+- 2026-12-03 12:20&nbsp;&nbsp; [消融实验与超参数公平比较](aiwiki/1318_ML_Tasks_TimeSeries_Eval_Ablation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Ablation
+- 2026-12-03 12:20&nbsp;&nbsp; [基线对比与显著性检验 Diebold-Mariano](aiwiki/1315_ML_Tasks_TimeSeries_Eval_SignificanceTest)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:SignificanceTest
+- 2026-12-03 12:20&nbsp;&nbsp; [statsmodels 与 pmdarima](aiwiki/1319_ML_Tasks_TimeSeries_Tools_statsmodels)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Tools :bookmark:statsmodels
+- 2026-12-03 12:20&nbsp;&nbsp; [M4 M5 竞赛复盘](aiwiki/1317_ML_Tasks_TimeSeries_Eval_MCompetitions)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:MCompetitions
+- 2026-12-03 12:14&nbsp;&nbsp; [阈值选择 POT 与动态阈值](aiwiki/1307_ML_Tasks_TimeSeries_Anomaly_Threshold)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Threshold
+- 2026-12-03 12:14&nbsp;&nbsp; [点调整 PA 的陷阱与 VUS 指标](aiwiki/1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PointAdjust
+- 2026-12-03 12:14&nbsp;&nbsp; [滚动起点回测 expanding rolling](aiwiki/1314_ML_Tasks_TimeSeries_Eval_Backtesting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Backtesting
+- 2026-12-03 12:14&nbsp;&nbsp; [基准 TSB-AD 与数据质量问题](aiwiki/1308_ML_Tasks_TimeSeries_Anomaly_TSBAD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:TSBAD
+- 2026-12-03 12:14&nbsp;&nbsp; [告警降噪与根因分析](aiwiki/1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:AlertReduction
+- 2026-12-03 12:14&nbsp;&nbsp; [分层预测的一致性指标](aiwiki/1313_ML_Tasks_TimeSeries_Metrics_Hierarchical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:Hierarchical
+- 2026-12-03 12:14&nbsp;&nbsp; [分位数损失 覆盖率 与 CRPS](aiwiki/1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:QuantileCoverage
+- 2026-12-03 12:14&nbsp;&nbsp; [MAPE sMAPE MASE](aiwiki/1311_ML_Tasks_TimeSeries_Metrics_MAPEMASE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:MAPEMASE
+- 2026-12-03 12:14&nbsp;&nbsp; [MAE MSE RMSE 与尺度问题](aiwiki/1310_ML_Tasks_TimeSeries_Metrics_MAEMSE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:MAEMSE
+- 2026-12-03 12:13&nbsp;&nbsp; [LLM 零样本异常检测](aiwiki/1305_ML_Tasks_TimeSeries_Anomaly_LLMZeroShot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:LLMZeroShot
+- 2026-12-03 12:07&nbsp;&nbsp; [预测类 与 对比学习类](aiwiki/1304_ML_Tasks_TimeSeries_Anomaly_PredictionContrastive)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PredictionContrastive
+- 2026-12-03 12:07&nbsp;&nbsp; [重构类 USAD 与 LSTM-AE](aiwiki/1303_ML_Tasks_TimeSeries_Anomaly_Reconstruction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:Reconstruction
+- 2026-12-03 12:07&nbsp;&nbsp; [距离与密度方法 LOF kNN](aiwiki/1300_ML_Tasks_TimeSeries_Anomaly_DistanceDensity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DistanceDensity
+- 2026-12-03 12:07&nbsp;&nbsp; [控制图 3σ CUSUM EWMA](aiwiki/1299_ML_Tasks_TimeSeries_Anomaly_ControlChart)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:ControlChart
+- 2026-12-03 12:07&nbsp;&nbsp; [基础模型选型与部署成本](aiwiki/1298_ML_Tasks_TimeSeries_Foundation_SelectionCost)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:SelectionCost
+- 2026-12-03 12:07&nbsp;&nbsp; [上下文长度与概率输出](aiwiki/1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ContextProbOutput
+- 2026-12-03 12:07&nbsp;&nbsp; [PCA 与残差方法](aiwiki/1301_ML_Tasks_TimeSeries_Anomaly_PCAResidual)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:PCAResidual
+- 2026-12-03 12:07&nbsp;&nbsp; [Matrix Profile 子序列异常](aiwiki/1302_ML_Tasks_TimeSeries_Anomaly_MatrixProfile)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:MatrixProfile
+- 2026-12-03 12:06&nbsp;&nbsp; [微调 全参数 LoRA 线性探测](aiwiki/1295_ML_Tasks_TimeSeries_Foundation_FineTuning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:FineTuning
+- 2026-12-03 12:06&nbsp;&nbsp; [协变量与多变量支持](aiwiki/1296_ML_Tasks_TimeSeries_Foundation_Covariates)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:Covariates
+- 2026-12-03 12:00&nbsp;&nbsp; [零样本评估与基准 GIFT-Eval](aiwiki/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Foundation :bookmark:ZeroShotBenchmark
+- 2026-12-03 12:00&nbsp;&nbsp; [流匹配与时间序列](aiwiki/1291_ML_Tasks_TimeSeries_Generative_FlowMatching)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:FlowMatching
+- 2026-12-03 12:00&nbsp;&nbsp; [概率预测评估 CRPS](aiwiki/1293_ML_Tasks_TimeSeries_Generative_CRPS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:CRPS
+- 2026-12-03 12:00&nbsp;&nbsp; [扩散模型 TSDiff 与 DiffusionTS](aiwiki/1290_ML_Tasks_TimeSeries_Generative_DiffusionTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:DiffusionTS
+- 2026-12-03 12:00&nbsp;&nbsp; [合成数据与数据增强](aiwiki/1292_ML_Tasks_TimeSeries_Generative_SyntheticData)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:SyntheticData
+- 2026-12-03 12:00&nbsp;&nbsp; [TimeVAE 与 TimeGAN](aiwiki/1289_ML_Tasks_TimeSeries_Generative_TimeVAETimeGAN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TimeVAETimeGAN
+- 2026-12-03 12:00&nbsp;&nbsp; [SimMTM 掩码重构预训练](aiwiki/1288_ML_Tasks_TimeSeries_Generative_SimMTM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:SimMTM
+- 2026-12-03 11:59&nbsp;&nbsp; [TF-C 时频一致性对比](aiwiki/1287_ML_Tasks_TimeSeries_Generative_TFC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TFC
+- 2026-12-03 11:59&nbsp;&nbsp; [SSM 与 Transformer 的取舍](aiwiki/1285_ML_Tasks_TimeSeries_Deep_SSMvsTransformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SSMvsTransformer
+- 2026-12-03 11:59&nbsp;&nbsp; [CoST 与 TNC](aiwiki/1286_ML_Tasks_TimeSeries_Generative_CoSTTNC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:CoSTTNC
+- 2026-12-03 11:54&nbsp;&nbsp; [图时空模型 STGCN 与 Graph WaveNet](aiwiki/1283_ML_Tasks_TimeSeries_Deep_STGNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:STGNN
+- 2026-12-03 11:54&nbsp;&nbsp; [S5 与 LRU](aiwiki/1284_ML_Tasks_TimeSeries_Deep_S5LRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:S5LRU
+- 2026-12-03 11:53&nbsp;&nbsp; [超参数搜索与 Optuna](aiwiki/1276_ML_Tasks_TimeSeries_Deep_HPOOptuna)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:HPOOptuna
+- 2026-12-03 11:53&nbsp;&nbsp; [学习率调度与早停](aiwiki/1275_ML_Tasks_TimeSeries_Deep_LRScheduleEarlyStop)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LRScheduleEarlyStop
+- 2026-12-03 11:53&nbsp;&nbsp; [WaveNet](aiwiki/1279_ML_Tasks_TimeSeries_Deep_WaveNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:WaveNet
+- 2026-12-03 11:53&nbsp;&nbsp; [MLP 与 Transformer 之争](aiwiki/1281_ML_Tasks_TimeSeries_Deep_MLPvsTransformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MLPvsTransformer
+- 2026-12-03 11:53&nbsp;&nbsp; [LogTrans](aiwiki/1282_ML_Tasks_TimeSeries_Deep_LogTrans)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LogTrans
+- 2026-12-03 11:53&nbsp;&nbsp; [LSTNet](aiwiki/1280_ML_Tasks_TimeSeries_Deep_LSTNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LSTNet
+- 2026-12-03 11:53&nbsp;&nbsp; [LSTM 与 GRU 预测基线](aiwiki/1277_ML_Tasks_TimeSeries_Deep_LSTMGRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LSTMGRU
+- 2026-12-03 11:53&nbsp;&nbsp; [ES-RNN 统计与深度混合](aiwiki/1278_ML_Tasks_TimeSeries_Deep_ESRNN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:ESRNN
+- 2026-12-03 11:48&nbsp;&nbsp; [滚动起点训练与验证集划分](aiwiki/1274_ML_Tasks_TimeSeries_Deep_TrainingSplit)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:TrainingSplit
+- 2026-12-03 11:48&nbsp;&nbsp; [小数据与过拟合](aiwiki/1273_ML_Tasks_TimeSeries_Deep_SmallData)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:SmallData
+- 2026-12-03 11:48&nbsp;&nbsp; [复杂度对比 RNN CNN 注意力 SSM](aiwiki/1272_ML_Tasks_TimeSeries_Deep_Complexity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Complexity
+- 2026-12-03 11:48&nbsp;&nbsp; [回看窗口长度的选择](aiwiki/1271_ML_Tasks_TimeSeries_Deep_LookbackWindow)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LookbackWindow
+- 2026-12-03 11:47&nbsp;&nbsp; [通道独立与通道混合](aiwiki/1270_ML_Tasks_TimeSeries_Deep_ChannelIndependence)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:ChannelIndependence
+- 2026-12-03 11:47&nbsp;&nbsp; [符号化 SAX 与 BOSS](aiwiki/1265_ML_Tasks_TimeSeries_ML_SAX)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:SAX
+- 2026-12-03 11:47&nbsp;&nbsp; [时间序列聚类与原型](aiwiki/1266_ML_Tasks_TimeSeries_ML_Clustering)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Clustering
+- 2026-12-03 11:47&nbsp;&nbsp; [因果卷积与膨胀卷积](aiwiki/1267_ML_Tasks_TimeSeries_Deep_CausalDilated)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:CausalDilated
+- 2026-12-03 11:47&nbsp;&nbsp; [分位数损失与概率输出头](aiwiki/1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:ProbabilisticHead
+- 2026-12-03 11:47&nbsp;&nbsp; [Token 化 点 token patch token 变量 token](aiwiki/1269_ML_Tasks_TimeSeries_Deep_Tokenization)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:Tokenization
+- 2026-12-03 11:42&nbsp;&nbsp; [全局模型与局部模型](aiwiki/1255_ML_Tasks_TimeSeries_ML_GlobalLocal)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:GlobalLocal
+- 2026-12-03 11:40&nbsp;&nbsp; [树模型为何不会外推](aiwiki/1256_ML_Tasks_TimeSeries_ML_Extrapolation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Extrapolation
+- 2026-12-03 11:40&nbsp;&nbsp; [岭回归与 SVR](aiwiki/1259_ML_Tasks_TimeSeries_ML_RidgeSVR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:RidgeSVR
+- 2026-12-03 11:40&nbsp;&nbsp; [分位数回归与 NGBoost](aiwiki/1258_ML_Tasks_TimeSeries_ML_QuantileRegression)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:QuantileRegression
+- 2026-12-03 11:40&nbsp;&nbsp; [tsfresh 与 catch22 特征](aiwiki/1263_ML_Tasks_TimeSeries_ML_TsfreshCatch22)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:TsfreshCatch22
+- 2026-12-03 11:40&nbsp;&nbsp; [kNN 与 动态时间规整 DTW](aiwiki/1260_ML_Tasks_TimeSeries_ML_DTW)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:DTW
+- 2026-12-03 11:40&nbsp;&nbsp; [MiniRocket 与 MultiRocket](aiwiki/1261_ML_Tasks_TimeSeries_ML_MiniRocket)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MiniRocket
+- 2026-12-03 11:40&nbsp;&nbsp; [Matrix Profile 与 Shapelet](aiwiki/1264_ML_Tasks_TimeSeries_ML_MatrixProfile)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:MatrixProfile
+- 2026-12-03 11:40&nbsp;&nbsp; [LightGBM 全局预测实战](aiwiki/1257_ML_Tasks_TimeSeries_ML_LightGBM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:LightGBM
+- 2026-12-03 11:40&nbsp;&nbsp; [HIVE-COTE 与区间 字典方法](aiwiki/1262_ML_Tasks_TimeSeries_ML_HIVECOTE)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:HIVECOTE
+- 2026-12-03 11:34&nbsp;&nbsp; [预测组合](aiwiki/1250_ML_Tasks_TimeSeries_Classical_Combination)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Combination
+- 2026-12-03 11:34&nbsp;&nbsp; [滞后 滚动 日历与傅里叶特征](aiwiki/1253_ML_Tasks_TimeSeries_ML_Features)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Features
+- 2026-12-03 11:34&nbsp;&nbsp; [滑窗与多步预测策略](aiwiki/1252_ML_Tasks_TimeSeries_ML_Multistep)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:Multistep
+- 2026-12-03 11:34&nbsp;&nbsp; [时序交叉验证与泄漏](aiwiki/1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:TimeSeriesCV
+- 2026-12-03 11:34&nbsp;&nbsp; [层级预测与协调](aiwiki/1249_ML_Tasks_TimeSeries_Classical_Hierarchical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Hierarchical
+- 2026-12-03 11:34&nbsp;&nbsp; [共形预测与预测区间校准](aiwiki/1251_ML_Tasks_TimeSeries_Classical_Conformal)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Conformal
+- 2026-12-03 11:33&nbsp;&nbsp; [间歇需求 Croston 与 TSB](aiwiki/1248_ML_Tasks_TimeSeries_Classical_Croston)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Croston
+- 2026-12-03 11:33&nbsp;&nbsp; [协整与 VECM](aiwiki/1245_ML_Tasks_TimeSeries_Classical_Cointegration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Cointegration
+- 2026-12-03 11:33&nbsp;&nbsp; [动态因子模型](aiwiki/1246_ML_Tasks_TimeSeries_Classical_DynamicFactor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:DynamicFactor
+- 2026-12-03 11:33&nbsp;&nbsp; [ARCH 与 GARCH 波动率](aiwiki/1247_ML_Tasks_TimeSeries_Classical_GARCH)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:GARCH
+- 2026-12-03 11:26&nbsp;&nbsp; [状态空间与 Kalman 滤波预测](aiwiki/1243_ML_Tasks_TimeSeries_Classical_StateSpace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StateSpace
+- 2026-12-03 11:26&nbsp;&nbsp; [VAR 向量自回归](aiwiki/1244_ML_Tasks_TimeSeries_Classical_VAR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:VAR
+- 2026-12-03 11:26&nbsp;&nbsp; [Prophet 与可加模型](aiwiki/1242_ML_Tasks_TimeSeries_Classical_Prophet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Prophet
+- 2026-12-03 11:25&nbsp;&nbsp; [简单 Holt Holt-Winters 指数平滑与 ETS](aiwiki/1239_ML_Tasks_TimeSeries_Classical_ExpSmoothing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ExpSmoothing
+- 2026-12-03 11:25&nbsp;&nbsp; [残差诊断](aiwiki/1238_ML_Tasks_TimeSeries_Classical_Diagnostics)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Diagnostics
+- 2026-12-03 11:25&nbsp;&nbsp; [模型定阶 ACF PACF 与信息准则](aiwiki/1237_ML_Tasks_TimeSeries_Classical_OrderSelection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:OrderSelection
+- 2026-12-03 11:25&nbsp;&nbsp; [Theta 方法](aiwiki/1240_ML_Tasks_TimeSeries_Classical_Theta)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Theta
+- 2026-12-03 11:25&nbsp;&nbsp; [TBATS 与多季节](aiwiki/1241_ML_Tasks_TimeSeries_Classical_TBATS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:TBATS
+- 2026-12-03 11:25&nbsp;&nbsp; [SARIMA 与 SARIMAX](aiwiki/1236_ML_Tasks_TimeSeries_Classical_SARIMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:SARIMA
+- 2026-12-03 11:25&nbsp;&nbsp; [AR MA ARMA 的识别与估计](aiwiki/1235_ML_Tasks_TimeSeries_Classical_ARMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ARMA
+- 2026-12-03 11:19&nbsp;&nbsp; [移动平均与加权平滑](aiwiki/1234_ML_Tasks_TimeSeries_Classical_MovingAverage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:MovingAverage
+- 2026-12-03 11:19&nbsp;&nbsp; [滑窗与样本构造](aiwiki/1231_ML_Tasks_TimeSeries_Data_Windowing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Windowing
+- 2026-12-03 11:19&nbsp;&nbsp; [朴素 季节朴素 漂移基线](aiwiki/1233_ML_Tasks_TimeSeries_Classical_Baselines)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:Baselines
+- 2026-12-03 11:19&nbsp;&nbsp; [数据泄漏与前视偏差](aiwiki/1227_ML_Tasks_TimeSeries_Data_Leakage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Leakage
+- 2026-12-03 11:19&nbsp;&nbsp; [差分与对数变换 Box-Cox](aiwiki/1228_ML_Tasks_TimeSeries_Data_Transform)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Transform
+- 2026-12-03 11:19&nbsp;&nbsp; [季节 趋势分解 STL](aiwiki/1230_ML_Tasks_TimeSeries_Data_STL)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:STL
+- 2026-12-03 11:19&nbsp;&nbsp; [分层 分组序列的组织方式](aiwiki/1232_ML_Tasks_TimeSeries_Data_Hierarchy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Hierarchy
+- 2026-12-03 11:19&nbsp;&nbsp; [RevIN 可逆实例归一化](aiwiki/1229_ML_Tasks_TimeSeries_Data_RevIN)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:RevIN
+- 2026-12-03 11:18&nbsp;&nbsp; [节假日与日历特征](aiwiki/1226_ML_Tasks_TimeSeries_Data_Calendar)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Calendar
+- 2026-12-03 11:18&nbsp;&nbsp; [异常值与突变点处理](aiwiki/1225_ML_Tasks_TimeSeries_Data_Outliers)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Outliers
+- 2026-12-03 11:10&nbsp;&nbsp; [重采样 对齐与时区处理](aiwiki/1223_ML_Tasks_TimeSeries_Data_Resampling)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Resampling
+- 2026-12-03 11:10&nbsp;&nbsp; [缺失值与不规则采样](aiwiki/1224_ML_Tasks_TimeSeries_Data_Missing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Missing
+- 2026-12-03 11:10&nbsp;&nbsp; [异常检测基准 SMD MSL SWaT UCR-Anomaly](aiwiki/1222_ML_Tasks_TimeSeries_Data_AnomalyBenchmarks)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:AnomalyBenchmarks
+- 2026-12-03 11:10&nbsp;&nbsp; [ETT Electricity Weather Traffic 长期预测基准](aiwiki/1221_ML_Tasks_TimeSeries_Data_LTSFBenchmarks)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:LTSFBenchmarks
+- 2026-12-03 11:09&nbsp;&nbsp; [自适应滤波与平滑](aiwiki/1217_ML_Tasks_TimeSeries_Math_AdaptiveFilter)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:AdaptiveFilter
+- 2026-12-03 11:09&nbsp;&nbsp; [动态模态分解 DMD 与 Koopman 视角](aiwiki/1218_ML_Tasks_TimeSeries_Math_DMDKoopman)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:DMDKoopman
+- 2026-12-03 11:09&nbsp;&nbsp; [功率谱与周期图](aiwiki/1216_ML_Tasks_TimeSeries_Math_Spectrum)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Spectrum
+- 2026-12-03 11:09&nbsp;&nbsp; [UCR 与 UEA 分类档案](aiwiki/1219_ML_Tasks_TimeSeries_Data_UCRUEA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:UCRUEA
+- 2026-12-03 11:09&nbsp;&nbsp; [M3 M4 M5 预测竞赛数据](aiwiki/1220_ML_Tasks_TimeSeries_Data_MCompetitions)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:MCompetitions
+- 2026-12-03 11:09&nbsp;&nbsp; [Ljung-Box 白噪声检验与序列相关检验](aiwiki/1215_ML_Tasks_TimeSeries_Math_ResidualTests)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ResidualTests
+- 2026-12-03 11:02&nbsp;&nbsp; [长记忆与分数差分](aiwiki/1213_ML_Tasks_TimeSeries_Math_LongMemory)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:LongMemory
+- 2026-12-03 11:00&nbsp;&nbsp; [单位根检验 ADF 与 KPSS](aiwiki/1214_ML_Tasks_TimeSeries_Math_UnitRoot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:UnitRoot
+- 2026-12-03 10:59&nbsp;&nbsp; [进阶项目 多变量长期预测基准复现](aiwiki/1207_ML_Tasks_TimeSeries_Project_LTSF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:LTSF
+- 2026-12-03 10:59&nbsp;&nbsp; [论文复现与消融实验方法](aiwiki/1209_ML_Tasks_TimeSeries_Intro_Reproduction)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Reproduction
+- 2026-12-03 10:59&nbsp;&nbsp; [自协方差与自相关函数](aiwiki/1211_ML_Tasks_TimeSeries_Math_ACF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ACF
+- 2026-12-03 10:59&nbsp;&nbsp; [白噪声与随机游走](aiwiki/1210_ML_Tasks_TimeSeries_Math_WhiteNoiseRandomWalk)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:WhiteNoiseRandomWalk
+- 2026-12-03 10:59&nbsp;&nbsp; [模型选型决策树](aiwiki/1205_ML_Tasks_TimeSeries_Intro_ModelSelection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:ModelSelection
+- 2026-12-03 10:59&nbsp;&nbsp; [平稳性 弱平稳与严平稳](aiwiki/1212_ML_Tasks_TimeSeries_Math_Stationarity)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Stationarity
+- 2026-12-03 10:59&nbsp;&nbsp; [工业项目 设备异常检测](aiwiki/1208_ML_Tasks_TimeSeries_Project_Anomaly)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:Anomaly
+- 2026-12-03 10:59&nbsp;&nbsp; [入门项目 电力负荷预测](aiwiki/1206_ML_Tasks_TimeSeries_Project_Energy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:Energy
+- 2026-12-03 10:51&nbsp;&nbsp; [零售与供应链需求预测](aiwiki/1199_ML_Tasks_TimeSeries_Scenario_Retail)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Retail
+- 2026-12-03 10:51&nbsp;&nbsp; [金融波动率与风险](aiwiki/1201_ML_Tasks_TimeSeries_Scenario_Finance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Finance
+- 2026-12-03 10:51&nbsp;&nbsp; [能源负荷与新能源出力预测](aiwiki/1200_ML_Tasks_TimeSeries_Scenario_Energy)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Energy
+- 2026-12-03 10:51&nbsp;&nbsp; [短期 中期 长期预测](aiwiki/1197_ML_Tasks_TimeSeries_Intro_Horizon)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Horizon
+- 2026-12-03 10:51&nbsp;&nbsp; [工业设备预测性维护](aiwiki/1202_ML_Tasks_TimeSeries_Scenario_Maintenance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Maintenance
+- 2026-12-03 10:51&nbsp;&nbsp; [单变量 多变量 与协变量](aiwiki/1198_ML_Tasks_TimeSeries_Intro_Variates)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Variates
+- 2026-12-03 10:51&nbsp;&nbsp; [医疗信号 ECG EEG 分类](aiwiki/1204_ML_Tasks_TimeSeries_Scenario_Medical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Medical
+- 2026-12-03 10:51&nbsp;&nbsp; [云运维与容量规划](aiwiki/1203_ML_Tasks_TimeSeries_Scenario_AIOps)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:AIOps
+- 2026-12-03 10:50&nbsp;&nbsp; [点预测与概率预测](aiwiki/1196_ML_Tasks_TimeSeries_Intro_ProbForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:ProbForecast
+- 2026-12-03 10:50&nbsp;&nbsp; [时间序列任务对照](aiwiki/1195_ML_Tasks_TimeSeries_Intro_TaskMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:TaskMap
+- 2026-12-02 23:07&nbsp;&nbsp; [[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0858_LM_RoadMap)&nbsp;&nbsp; :bookmark:LM :bookmark:RoadMap
+- 2026-12-02 23:06&nbsp;&nbsp; [对抗蒸馏](aiwiki/1193_MO_KD_LLM_Adversarial)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:Adversarial
+- 2026-12-02 22:55&nbsp;&nbsp; [大模型评估总览](aiwiki/1192_LM_Eval_Overview)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Overview
+- 2026-12-02 21:22&nbsp;&nbsp; [数据 Tokenize 与打包](aiwiki/0930_LM_Train_DataPacking)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataPacking
+- 2026-12-02 21:22&nbsp;&nbsp; [损失曲线解读](aiwiki/0947_LM_Train_LossCurve)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LossCurve
+- 2026-12-02 21:22&nbsp;&nbsp; [批大小与梯度累积](aiwiki/0944_LM_Train_BatchSize)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:BatchSize
+- 2026-12-02 21:22&nbsp;&nbsp; [小模型消融实验](aiwiki/0939_LM_Train_Ablation)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Ablation
+- 2026-12-02 21:22&nbsp;&nbsp; [学习率调度与预热](aiwiki/0942_LM_Train_LRSchedule)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LRSchedule
+- 2026-12-02 21:22&nbsp;&nbsp; [Scaling Law 与算力预算](aiwiki/0931_LM_Train_ScalingLaw)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:ScalingLaw
+- 2026-12-02 21:22&nbsp;&nbsp; [Epoch 与过训练](aiwiki/0934_LM_Train_Overtraining)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Overtraining
+- 2026-12-02 21:22&nbsp;&nbsp; [Chinchilla 最优配比](aiwiki/0932_LM_Train_Chinchilla)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Chinchilla
+- 2026-12-02 21:21&nbsp;&nbsp; [采样策略 Top-k Top-p](aiwiki/0905_LM_Basics_Sampling)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Sampling
+- 2026-12-02 21:21&nbsp;&nbsp; [语言模型的训练目标 CLM 与 MLM](aiwiki/0907_LM_Basics_TrainingObjective)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TrainingObjective
+- 2026-12-02 21:21&nbsp;&nbsp; [语料格式与存储](aiwiki/0927_LM_Train_CorpusFormat)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CorpusFormat
+- 2026-12-02 21:21&nbsp;&nbsp; [词表与 Token 化概览](aiwiki/0909_LM_Basics_Tokenization)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Tokenization
+- 2026-12-02 21:21&nbsp;&nbsp; [训练 FLOPs 估算](aiwiki/0912_LM_Basics_TrainFLOPs)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TrainFLOPs
+- 2026-12-02 21:21&nbsp;&nbsp; [自回归语言建模](aiwiki/0902_LM_Basics_Autoregressive)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Autoregressive
+- 2026-12-02 21:21&nbsp;&nbsp; [版权与数据合规](aiwiki/0925_LM_Train_DataCompliance)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataCompliance
+- 2026-12-02 21:21&nbsp;&nbsp; [混合精度 FP16 BF16](aiwiki/0916_LM_Basics_MixedPrecision)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MixedPrecision
+- 2026-12-02 21:21&nbsp;&nbsp; [显存占用估算](aiwiki/0913_LM_Basics_MemoryEstimate)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MemoryEstimate
+- 2026-12-02 21:21&nbsp;&nbsp; [数据配比与课程学习](aiwiki/0922_LM_Train_DataMixing)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataMixing
+- 2026-12-02 21:21&nbsp;&nbsp; [数据质量评估](aiwiki/0924_LM_Train_DataQuality)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataQuality
+- 2026-12-02 21:21&nbsp;&nbsp; [数据清洗与去重](aiwiki/0921_LM_Train_DataCleaning)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataCleaning
+- 2026-12-02 21:21&nbsp;&nbsp; [数据去毒与过滤](aiwiki/0928_LM_Train_DataFiltering)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DataFiltering
+- 2026-12-02 21:21&nbsp;&nbsp; [多语言与代码数据](aiwiki/0929_LM_Train_MultilingualCode)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:MultilingualCode
+- 2026-12-02 21:21&nbsp;&nbsp; [困惑度 Perplexity](aiwiki/0903_LM_Basics_Perplexity)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Perplexity
+- 2026-12-02 21:21&nbsp;&nbsp; [合成数据](aiwiki/0923_LM_Train_SyntheticData)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:SyntheticData
+- 2026-12-02 21:21&nbsp;&nbsp; [反向传播与梯度](aiwiki/0914_LM_Basics_Backprop)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Backprop
+- 2026-12-02 21:21&nbsp;&nbsp; [优化器 SGD 与 Adam](aiwiki/0915_LM_Basics_Optimizers)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Optimizers
+- 2026-12-02 21:21&nbsp;&nbsp; [交叉熵损失](aiwiki/0908_LM_Basics_CrossEntropy)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:CrossEntropy
+- 2026-12-02 21:21&nbsp;&nbsp; [Tensor Core 与算力单位](aiwiki/0919_LM_Basics_TensorCore)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:TensorCore
+- 2026-12-02 21:21&nbsp;&nbsp; [Softmax 与温度](aiwiki/0904_LM_Basics_SoftmaxTemperature)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:SoftmaxTemperature
+- 2026-12-02 21:21&nbsp;&nbsp; [Prompt 与上下文](aiwiki/0906_LM_Basics_PromptContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:PromptContext
+- 2026-12-02 21:21&nbsp;&nbsp; [KV 的内存占用计算](aiwiki/0901_LM_Basics_KVMemory)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:KVMemory
+- 2026-12-02 21:21&nbsp;&nbsp; [HBM 带宽与 Roofline](aiwiki/0920_LM_Basics_Roofline)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Roofline
+- 2026-12-02 21:21&nbsp;&nbsp; [GPU 显存与算力基础](aiwiki/0917_LM_Basics_GPUBasics)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GPUBasics
+- 2026-12-02 21:21&nbsp;&nbsp; [CUDA 与 GPU 架构入门](aiwiki/0918_LM_Basics_CUDA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:CUDA
+- 2026-12-02 21:20&nbsp;&nbsp; [调用在线 API 入门](aiwiki/0885_LM_Intro_OnlineAPI)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OnlineAPI
+- 2026-12-02 21:20&nbsp;&nbsp; [滑动窗口注意力](aiwiki/0899_LM_Basics_SlidingWindow)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:SlidingWindow
+- 2026-12-02 21:20&nbsp;&nbsp; [注意力复杂度分析](aiwiki/0900_LM_Basics_AttentionComplexity)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:AttentionComplexity
+- 2026-12-02 21:20&nbsp;&nbsp; [残差连接与归一化](aiwiki/0888_LM_Basics_ResidualNorm)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:ResidualNorm
+- 2026-12-02 21:20&nbsp;&nbsp; [模型卡与许可证](aiwiki/0880_LM_Intro_ModelCardLicense)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ModelCardLicense
+- 2026-12-02 21:20&nbsp;&nbsp; [模型下载与缓存管理](aiwiki/0882_LM_Intro_ModelDownload)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ModelDownload
+- 2026-12-02 21:20&nbsp;&nbsp; [本地运行大模型 Ollama](aiwiki/0883_LM_Intro_Ollama)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Ollama
+- 2026-12-02 21:20&nbsp;&nbsp; [入门项目 本地问答机器人](aiwiki/0886_LM_Intro_QAProject)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:QAProject
+- 2026-12-02 21:20&nbsp;&nbsp; [主流开源模型家族](aiwiki/0879_LM_Intro_OpenModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OpenModels
+- 2026-12-02 21:20&nbsp;&nbsp; [Transformers 推理入门](aiwiki/0884_LM_Intro_TransformersInfer)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:TransformersInfer
+- 2026-12-02 21:20&nbsp;&nbsp; [RoPE 与 ALiBi](aiwiki/0896_LM_Basics_RoPE)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:RoPE
+- 2026-12-02 21:20&nbsp;&nbsp; [RMSNorm](aiwiki/0891_LM_Basics_RMSNorm)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:RMSNorm
+- 2026-12-02 21:20&nbsp;&nbsp; [Pre-LN 与 Post-LN](aiwiki/0890_LM_Basics_PreLN)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:PreLN
+- 2026-12-02 21:20&nbsp;&nbsp; [MQA 与 GQA](aiwiki/0897_LM_Basics_GQA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GQA
+- 2026-12-02 21:20&nbsp;&nbsp; [MLA 多头潜在注意力](aiwiki/0898_LM_Basics_MLA)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:MLA
+- 2026-12-02 21:20&nbsp;&nbsp; [Hugging Face 生态入门](aiwiki/0881_LM_Intro_HuggingFace)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:HuggingFace
+- 2026-12-02 21:20&nbsp;&nbsp; [GELU Swish 激活函数](aiwiki/0892_LM_Basics_Activation)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:Activation
+- 2026-12-02 21:20&nbsp;&nbsp; [FFN 与 SwiGLU](aiwiki/0889_LM_Basics_FFNSwiGLU)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:FFNSwiGLU
+- 2026-12-02 21:20&nbsp;&nbsp; [Encoder-only BERT](aiwiki/0893_LM_Basics_BERT)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:BERT
+- 2026-12-02 21:20&nbsp;&nbsp; [Encoder-Decoder T5](aiwiki/0895_LM_Basics_T5)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:T5
+- 2026-12-02 21:20&nbsp;&nbsp; [Encoder 与 Decoder 架构](aiwiki/0887_LM_Basics_EncoderDecoder)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:EncoderDecoder
+- 2026-12-02 21:20&nbsp;&nbsp; [Decoder-only GPT](aiwiki/0894_LM_Basics_GPT)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:GPT
+- 2026-12-02 21:19&nbsp;&nbsp; [预训练 微调 对齐三阶段](aiwiki/0877_LM_Intro_ThreeStages)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ThreeStages
+- 2026-12-02 21:19&nbsp;&nbsp; [语言模型 vs 基础模型](aiwiki/0876_LM_Intro_FoundationModel)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:FoundationModel
+- 2026-12-02 21:19&nbsp;&nbsp; [涌现能力与 Scaling Law](aiwiki/0872_LM_Intro_Emergence)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Emergence
+- 2026-12-02 21:19&nbsp;&nbsp; [模型选型决策树](aiwiki/0865_LM_Intro_SelectionTree)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:SelectionTree
+- 2026-12-02 21:19&nbsp;&nbsp; [模型与硬件匹配](aiwiki/0866_LM_Intro_HardwareMatch)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:HardwareMatch
+- 2026-12-02 21:19&nbsp;&nbsp; [开源与闭源模型对比](aiwiki/0862_LM_Intro_OpenClosed)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:OpenClosed
+- 2026-12-02 21:19&nbsp;&nbsp; [如何选择模型](aiwiki/0864_LM_Intro_ModelSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ModelSelection
+- 2026-12-02 21:19&nbsp;&nbsp; [大模型行业应用概览](aiwiki/0871_LM_Intro_Industries)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Industries
+- 2026-12-02 21:19&nbsp;&nbsp; [大模型能做什么](aiwiki/0873_LM_Intro_Capabilities)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Capabilities
+- 2026-12-02 21:19&nbsp;&nbsp; [大模型的局限与幻觉](aiwiki/0874_LM_Intro_Limitations)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Limitations
+- 2026-12-02 21:19&nbsp;&nbsp; [大模型学习路径](aiwiki/0867_LM_Intro_LearningPath)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:LearningPath
+- 2026-12-02 21:19&nbsp;&nbsp; [大模型与传统 NLP 的区别](aiwiki/0878_LM_Intro_VsNLP)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:VsNLP
+- 2026-12-02 21:19&nbsp;&nbsp; [国产大模型概览](aiwiki/0869_LM_Intro_ChineseLLMs)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ChineseLLMs
+- 2026-12-02 21:19&nbsp;&nbsp; [商业模式与 API 计费](aiwiki/0870_LM_Intro_APIPricing)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:APIPricing
+- 2026-12-02 21:19&nbsp;&nbsp; [主流厂商与模型生态](aiwiki/0868_LM_Intro_Vendors)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Vendors
+- 2026-12-02 21:19&nbsp;&nbsp; [上下文窗口与记忆](aiwiki/0875_LM_Intro_ContextWindow)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:ContextWindow
+- 2026-12-02 21:19&nbsp;&nbsp; [GPT 系列演进](aiwiki/0861_LM_Intro_GPTEvolution)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:GPTEvolution
+- 2026-12-02 21:10&nbsp;&nbsp; [金融与法律大模型](aiwiki/1190_LM_Frontier_FinanceLegal)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:FinanceLegal
+- 2026-12-02 21:10&nbsp;&nbsp; [大模型与知识图谱](aiwiki/1191_LM_Frontier_KnowledgeGraph)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:KnowledgeGraph
+- 2026-12-02 21:09&nbsp;&nbsp; [生物医药大模型](aiwiki/1189_LM_Frontier_Biomedical)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:Biomedical
+- 2026-12-02 21:09&nbsp;&nbsp; [时序基础模型](aiwiki/1188_LM_Frontier_TimeSeries)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:TimeSeries
+- 2026-12-02 21:09&nbsp;&nbsp; [数字人与虚拟角色](aiwiki/1186_LM_Frontier_DigitalHuman)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:DigitalHuman
+- 2026-12-02 21:09&nbsp;&nbsp; [代码模型与领域模型](aiwiki/1187_LM_Frontier_CodeModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:CodeModels
+- 2026-12-02 21:02&nbsp;&nbsp; [Computer Use](aiwiki/1185_LM_Frontier_ComputerUse)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:ComputerUse
+- 2026-12-02 21:01&nbsp;&nbsp; [长思维链与测试时计算](aiwiki/1179_LM_Frontier_TestTimeCompute)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:TestTimeCompute
+- 2026-12-02 21:01&nbsp;&nbsp; [自动驾驶大模型](aiwiki/1184_LM_Frontier_AutonomousDriving)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:AutonomousDriving
+- 2026-12-02 21:01&nbsp;&nbsp; [科学发现与实验](aiwiki/1183_LM_Frontier_ScientificDiscovery)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:ScientificDiscovery
+- 2026-12-02 21:01&nbsp;&nbsp; [数学证明与形式化](aiwiki/1182_LM_Frontier_FormalMath)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:FormalMath
+- 2026-12-02 21:01&nbsp;&nbsp; [推理模型 o1 与 R1](aiwiki/1178_LM_Frontier_ReasoningModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:ReasoningModels
+- 2026-12-02 21:01&nbsp;&nbsp; [具身智能与机器人](aiwiki/1180_LM_Frontier_Embodied)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:Embodied
+- 2026-12-02 21:01&nbsp;&nbsp; [AI for Science](aiwiki/1181_LM_Frontier_AIForScience)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:AIForScience
+- 2026-12-02 20:52&nbsp;&nbsp; [长上下文新方法](aiwiki/1174_LM_Frontier_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:LongContext
+- 2026-12-02 20:52&nbsp;&nbsp; [线性注意力](aiwiki/1171_LM_Frontier_LinearAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:LinearAttention
+- 2026-12-02 20:52&nbsp;&nbsp; [混合架构 Jamba](aiwiki/1177_LM_Frontier_HybridArchitecture)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:HybridArchitecture
+- 2026-12-02 20:52&nbsp;&nbsp; [扩散语言模型](aiwiki/1172_LM_Frontier_DiffusionLM)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:DiffusionLM
+- 2026-12-02 20:52&nbsp;&nbsp; [小模型新进展](aiwiki/1176_LM_Frontier_SmallModels)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:SmallModels
+- 2026-12-02 20:52&nbsp;&nbsp; [多 Token 预测](aiwiki/1175_LM_Frontier_MultiTokenPrediction)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:MultiTokenPrediction
+- 2026-12-02 20:52&nbsp;&nbsp; [RWKV 与 RetNet](aiwiki/1173_LM_Frontier_RWKV)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:RWKV
+- 2026-12-02 20:52&nbsp;&nbsp; [MoE 新进展](aiwiki/1170_LM_Frontier_MoE)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:MoE
+- 2026-12-02 20:52&nbsp;&nbsp; [Mamba 与状态空间模型](aiwiki/1169_LM_Frontier_Mamba)&nbsp;&nbsp; :bookmark:LM :bookmark:Frontier :bookmark:Mamba
+- 2026-12-02 20:48&nbsp;&nbsp; [kill 停止进程](linux/0019_Tools_Process_kill)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:kill
+- 2026-12-02 20:45&nbsp;&nbsp; [隐私与数据泄露](aiwiki/1165_LM_Safety_Privacy)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Privacy
+- 2026-12-02 20:45&nbsp;&nbsp; [红队测试与越狱](aiwiki/1163_LM_Safety_RedTeam)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:RedTeam
+- 2026-12-02 20:45&nbsp;&nbsp; [版权与合规](aiwiki/1168_LM_Safety_Copyright)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Copyright
+- 2026-12-02 20:45&nbsp;&nbsp; [水印与生成内容检测](aiwiki/1167_LM_Safety_Watermark)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Watermark
+- 2026-12-02 20:45&nbsp;&nbsp; [内容安全与护栏](aiwiki/1164_LM_Safety_Guardrails)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Guardrails
+- 2026-12-02 20:45&nbsp;&nbsp; [偏见与公平性](aiwiki/1166_LM_Safety_Bias)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Bias
+- 2026-12-02 20:39&nbsp;&nbsp; [输出过滤与审核](aiwiki/1157_LM_Safety_OutputModeration)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:OutputModeration
+- 2026-12-02 20:39&nbsp;&nbsp; [模型窃取](aiwiki/1156_LM_Safety_ModelStealing)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:ModelStealing
+- 2026-12-02 20:39&nbsp;&nbsp; [成员推断与数据抽取](aiwiki/1154_LM_Safety_MembershipInference)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:MembershipInference
+- 2026-12-02 20:39&nbsp;&nbsp; [幻觉检测与缓解](aiwiki/1162_LM_Safety_Hallucination)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Hallucination
+- 2026-12-02 20:39&nbsp;&nbsp; [对抗攻击与鲁棒性](aiwiki/1158_LM_Safety_Adversarial)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Adversarial
+- 2026-12-02 20:39&nbsp;&nbsp; [安全评测基准](aiwiki/1159_LM_Safety_Benchmarks)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Benchmarks
+- 2026-12-02 20:39&nbsp;&nbsp; [后门与投毒攻击](aiwiki/1155_LM_Safety_Poisoning)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Poisoning
+- 2026-12-02 20:39&nbsp;&nbsp; [合规与监管概览](aiwiki/1160_LM_Safety_Regulation)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Regulation
+- 2026-12-02 20:39&nbsp;&nbsp; [可解释性与可追溯](aiwiki/1161_LM_Safety_Interpretability)&nbsp;&nbsp; :bookmark:LM :bookmark:Safety :bookmark:Interpretability
+- 2026-12-02 20:32&nbsp;&nbsp; [长上下文评测](aiwiki/1148_LM_Eval_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:LongContext
+- 2026-12-02 20:32&nbsp;&nbsp; [评测集污染](aiwiki/1153_LM_Eval_Contamination)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Contamination
+- 2026-12-02 20:32&nbsp;&nbsp; [评测集构建](aiwiki/1149_LM_Eval_DatasetConstruction)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:DatasetConstruction
+- 2026-12-02 20:32&nbsp;&nbsp; [评测指标选取](aiwiki/1150_LM_Eval_MetricSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:MetricSelection
+- 2026-12-02 20:32&nbsp;&nbsp; [基准测试 MMLU 与 C-Eval](aiwiki/1145_LM_Eval_MMLU)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:MMLU
+- 2026-12-02 20:32&nbsp;&nbsp; [代码与数学评测](aiwiki/1146_LM_Eval_CodeMath)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:CodeMath
+- 2026-12-02 20:32&nbsp;&nbsp; [人工评测与 Arena](aiwiki/1152_LM_Eval_Arena)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:Arena
+- 2026-12-02 20:32&nbsp;&nbsp; [LLM-as-Judge](aiwiki/1151_LM_Eval_LLMJudge)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:LLMJudge
+- 2026-12-02 20:32&nbsp;&nbsp; [HELM 与 OpenCompass](aiwiki/1147_LM_Eval_HELMOpenCompass)&nbsp;&nbsp; :bookmark:LM :bookmark:Eval :bookmark:HELMOpenCompass
+- 2026-12-02 20:26&nbsp;&nbsp; [音乐与音频生成](aiwiki/1141_LM_Diffusion_AudioGeneration)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:AudioGeneration
+- 2026-12-02 20:26&nbsp;&nbsp; [采样器与步数](aiwiki/1137_LM_Diffusion_Samplers)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Samplers
+- 2026-12-02 20:26&nbsp;&nbsp; [训练自己的扩散模型](aiwiki/1143_LM_Diffusion_TrainOwn)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:TrainOwn
+- 2026-12-02 20:26&nbsp;&nbsp; [生成内容检测](aiwiki/1144_LM_AIGC_Detection)&nbsp;&nbsp; :bookmark:LM :bookmark:AIGC :bookmark:Detection
+- 2026-12-02 20:26&nbsp;&nbsp; [提示词与负向提示](aiwiki/1142_LM_Diffusion_Prompting)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Prompting
+- 2026-12-02 20:26&nbsp;&nbsp; [扩散模型加速 LCM](aiwiki/1140_LM_Diffusion_LCM)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:LCM
+- 2026-12-02 20:26&nbsp;&nbsp; [图像超分与修复](aiwiki/1139_LM_Diffusion_SuperResolution)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:SuperResolution
+- 2026-12-02 20:26&nbsp;&nbsp; [图像编辑 InstructPix2Pix](aiwiki/1138_LM_Diffusion_ImageEditing)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:ImageEditing
+- 2026-12-02 20:26&nbsp;&nbsp; [VAE 与 Latent 压缩](aiwiki/1136_LM_Diffusion_VAE)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:VAE
+- 2026-12-02 20:19&nbsp;&nbsp; [语音识别 ASR](aiwiki/1126_LM_Speech_ASR)&nbsp;&nbsp; :bookmark:LM :bookmark:Speech :bookmark:ASR
+- 2026-12-02 20:19&nbsp;&nbsp; [语音合成 TTS](aiwiki/1127_LM_Speech_TTS)&nbsp;&nbsp; :bookmark:LM :bookmark:Speech :bookmark:TTS
+- 2026-12-02 20:19&nbsp;&nbsp; [视频生成 Sora](aiwiki/1131_LM_Diffusion_VideoGeneration)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:VideoGeneration
+- 2026-12-02 20:19&nbsp;&nbsp; [全模态与实时语音](aiwiki/1128_LM_Speech_Omni)&nbsp;&nbsp; :bookmark:LM :bookmark:Speech :bookmark:Omni
+- 2026-12-02 20:19&nbsp;&nbsp; [SDXL 与 SD3](aiwiki/1135_LM_Diffusion_SDXLSD3)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:SDXLSD3
+- 2026-12-02 20:19&nbsp;&nbsp; [LoRA 在 SD 中的使用](aiwiki/1133_LM_Diffusion_LoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:LoRA
+- 2026-12-02 20:19&nbsp;&nbsp; [IP-Adapter](aiwiki/1134_LM_Diffusion_IPAdapter)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:IPAdapter
+- 2026-12-02 20:19&nbsp;&nbsp; [DiT 与 Flux](aiwiki/1130_LM_Diffusion_DiTFlux)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:DiTFlux
+- 2026-12-02 20:19&nbsp;&nbsp; [ControlNet](aiwiki/1129_LM_Diffusion_ControlNet)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:ControlNet
+- 2026-12-02 20:19&nbsp;&nbsp; [3D 生成](aiwiki/1132_LM_Diffusion_3DGeneration)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:3DGeneration
+- 2026-12-02 20:13&nbsp;&nbsp; [高分辨率与动态分辨率](aiwiki/1120_LM_VLM_HighResolution)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:HighResolution
+- 2026-12-02 20:13&nbsp;&nbsp; [文档与 OCR 理解](aiwiki/1123_LM_VLM_DocumentOCR)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:DocumentOCR
+- 2026-12-02 20:13&nbsp;&nbsp; [多模态预训练数据](aiwiki/1121_LM_VLM_PretrainData)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:PretrainData
+- 2026-12-02 20:13&nbsp;&nbsp; [多模态评测](aiwiki/1125_LM_VLM_Benchmarks)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:Benchmarks
+- 2026-12-02 20:13&nbsp;&nbsp; [多模态对齐与指令](aiwiki/1122_LM_VLM_InstructionTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:InstructionTuning
+- 2026-12-02 20:13&nbsp;&nbsp; [Qwen-VL 与 InternVL](aiwiki/1119_LM_VLM_QwenVLInternVL)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:QwenVLInternVL
+- 2026-12-02 20:13&nbsp;&nbsp; [GUI 与屏幕理解](aiwiki/1124_LM_VLM_GUIUnderstanding)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:GUIUnderstanding
+- 2026-12-02 20:12&nbsp;&nbsp; [视频理解](aiwiki/1118_LM_VLM_VideoUnderstanding)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:VideoUnderstanding
+- 2026-12-02 20:12&nbsp;&nbsp; [视觉编码器与投影层](aiwiki/1116_LM_VLM_VisionEncoder)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:VisionEncoder
+- 2026-12-02 20:12&nbsp;&nbsp; [LLaVA 类架构](aiwiki/1117_LM_VLM_LLaVA)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:LLaVA
+- 2026-12-02 20:12&nbsp;&nbsp; [CLIP 对比学习](aiwiki/1115_LM_VLM_CLIP)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:CLIP
+- 2026-12-02 20:06&nbsp;&nbsp; [测试与持续评估](aiwiki/1113_LM_App_ContinuousEval)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:ContinuousEval
+- 2026-12-02 20:06&nbsp;&nbsp; [日志与用户反馈闭环](aiwiki/1114_LM_App_FeedbackLoop)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:FeedbackLoop
+- 2026-12-02 20:06&nbsp;&nbsp; [成本延迟优化](aiwiki/1112_LM_App_CostLatency)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:CostLatency
+- 2026-12-02 20:05&nbsp;&nbsp; [聊天机器人与客服](aiwiki/1103_LM_App_CustomerService)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:CustomerService
+- 2026-12-02 20:05&nbsp;&nbsp; [智能搜索与问答](aiwiki/1104_LM_App_SmartSearch)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:SmartSearch
+- 2026-12-02 20:05&nbsp;&nbsp; [文档处理与摘要](aiwiki/1105_LM_App_Summarization)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:Summarization
+- 2026-12-02 20:05&nbsp;&nbsp; [数据分析与 Text2SQL](aiwiki/1106_LM_App_Text2SQL)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:Text2SQL
+- 2026-12-02 20:05&nbsp;&nbsp; [教育与医疗等行业应用](aiwiki/1109_LM_App_VerticalDomains)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:VerticalDomains
+- 2026-12-02 20:05&nbsp;&nbsp; [提示词与模型管理](aiwiki/1111_LM_App_PromptModelManagement)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:PromptModelManagement
+- 2026-12-02 20:05&nbsp;&nbsp; [应用评测与观测](aiwiki/1102_LM_App_Observability)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:Observability
+- 2026-12-02 20:05&nbsp;&nbsp; [对话系统设计](aiwiki/1101_LM_App_Chatbot)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:Chatbot
+- 2026-12-02 20:05&nbsp;&nbsp; [办公助手](aiwiki/1108_LM_App_Copilot)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:Copilot
+- 2026-12-02 20:05&nbsp;&nbsp; [写作与翻译](aiwiki/1107_LM_App_WritingTranslation)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:WritingTranslation
+- 2026-12-02 20:05&nbsp;&nbsp; [代码助手](aiwiki/1100_LM_App_CodeAssistant)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:CodeAssistant
+- 2026-12-02 20:05&nbsp;&nbsp; [LangChain 与 LlamaIndex](aiwiki/1099_LM_App_LangChain)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:LangChain
+- 2026-12-02 20:05&nbsp;&nbsp; [LLMOps 概览](aiwiki/1110_LM_App_LLMOps)&nbsp;&nbsp; :bookmark:LM :bookmark:App :bookmark:LLMOps
+- 2026-12-02 19:57&nbsp;&nbsp; [A2A 协议](aiwiki/1098_LM_Agent_A2A)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:A2A
+- 2026-12-02 19:56&nbsp;&nbsp; [长期记忆与个性化](aiwiki/1096_LM_Agent_LongTermMemory)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:LongTermMemory
+- 2026-12-02 19:56&nbsp;&nbsp; [计划与反思](aiwiki/1091_LM_Agent_PlanReflect)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:PlanReflect
+- 2026-12-02 19:56&nbsp;&nbsp; [浏览器与电脑操控](aiwiki/1093_LM_Agent_ComputerUse)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:ComputerUse
+- 2026-12-02 19:56&nbsp;&nbsp; [工作流编排](aiwiki/1090_LM_Agent_Workflow)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Workflow
+- 2026-12-02 19:56&nbsp;&nbsp; [多 Agent 协作](aiwiki/1089_LM_Agent_MultiAgent)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:MultiAgent
+- 2026-12-02 19:56&nbsp;&nbsp; [代码解释器与沙箱](aiwiki/1092_LM_Agent_CodeSandbox)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:CodeSandbox
+- 2026-12-02 19:56&nbsp;&nbsp; [Multi-Agent 框架 AutoGen CrewAI](aiwiki/1097_LM_Agent_Frameworks)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Frameworks
+- 2026-12-02 19:56&nbsp;&nbsp; [MCP 与工具协议](aiwiki/1086_LM_Agent_MCP)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:MCP
+- 2026-12-02 19:56&nbsp;&nbsp; [Function Calling](aiwiki/1085_LM_Agent_FunctionCalling)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:FunctionCalling
+- 2026-12-02 19:56&nbsp;&nbsp; [Agent 评测](aiwiki/1094_LM_Agent_Evaluation)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Evaluation
+- 2026-12-02 19:56&nbsp;&nbsp; [Agent 记忆](aiwiki/1088_LM_Agent_Memory)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Memory
+- 2026-12-02 19:56&nbsp;&nbsp; [Agent 架构与规划](aiwiki/1087_LM_Agent_Architecture)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Architecture
+- 2026-12-02 19:56&nbsp;&nbsp; [Agent 安全](aiwiki/1095_LM_Agent_Security)&nbsp;&nbsp; :bookmark:LM :bookmark:Agent :bookmark:Security
+- 2026-12-02 19:48&nbsp;&nbsp; [知识库构建流程](aiwiki/1082_LM_RAG_KnowledgeBase)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:KnowledgeBase
+- 2026-12-02 19:48&nbsp;&nbsp; [混合检索 BM25 加向量](aiwiki/1079_LM_RAG_HybridSearch)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:HybridSearch
+- 2026-12-02 19:48&nbsp;&nbsp; [检索与重排序](aiwiki/1075_LM_RAG_Rerank)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Rerank
+- 2026-12-02 19:48&nbsp;&nbsp; [查询改写与扩展](aiwiki/1080_LM_RAG_QueryRewrite)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:QueryRewrite
+- 2026-12-02 19:48&nbsp;&nbsp; [文档切分与 Embedding](aiwiki/1073_LM_RAG_Chunking)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Chunking
+- 2026-12-02 19:48&nbsp;&nbsp; [多模态 RAG](aiwiki/1081_LM_RAG_Multimodal)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Multimodal
+- 2026-12-02 19:48&nbsp;&nbsp; [向量数据库](aiwiki/1074_LM_RAG_VectorDB)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:VectorDB
+- 2026-12-02 19:48&nbsp;&nbsp; [RAG 评估](aiwiki/1076_LM_RAG_Evaluation)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Evaluation
+- 2026-12-02 19:48&nbsp;&nbsp; [RAG 常见问题排查](aiwiki/1083_LM_RAG_Troubleshooting)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:Troubleshooting
+- 2026-12-02 19:48&nbsp;&nbsp; [RAG 与微调的取舍](aiwiki/1084_LM_RAG_VsFineTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:VsFineTuning
+- 2026-12-02 19:48&nbsp;&nbsp; [GraphRAG](aiwiki/1077_LM_RAG_GraphRAG)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:GraphRAG
+- 2026-12-02 19:48&nbsp;&nbsp; [Embedding 模型选型](aiwiki/1078_LM_RAG_EmbeddingModels)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:EmbeddingModels
+- 2026-12-02 19:45&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
+- 2026-12-02 19:42&nbsp;&nbsp; [输出格式 JSON 与结构化](aiwiki/1068_LM_Prompt_StructuredOutput)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:StructuredOutput
+- 2026-12-02 19:42&nbsp;&nbsp; [自我一致性与反思](aiwiki/1069_LM_Prompt_SelfConsistency)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:SelfConsistency
+- 2026-12-02 19:42&nbsp;&nbsp; [系统提示与角色设定](aiwiki/1067_LM_Prompt_SystemPrompt)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:SystemPrompt
+- 2026-12-02 19:42&nbsp;&nbsp; [提示词评测与回归](aiwiki/1072_LM_Prompt_Evaluation)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Evaluation
+- 2026-12-02 19:42&nbsp;&nbsp; [提示词模板与版本管理](aiwiki/1065_LM_Prompt_Templates)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Templates
+- 2026-12-02 19:42&nbsp;&nbsp; [提示注入与防护](aiwiki/1066_LM_Prompt_Injection)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Injection
+- 2026-12-02 19:42&nbsp;&nbsp; [提示压缩与长文本](aiwiki/1071_LM_Prompt_Compression)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Compression
+- 2026-12-02 19:42&nbsp;&nbsp; [ReAct 与思维树](aiwiki/1070_LM_Prompt_ReActToT)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:ReActToT
+- 2026-12-02 19:41&nbsp;&nbsp; [Prompt 工程基础](aiwiki/1063_LM_Prompt_Basics)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:Basics
+- 2026-12-02 19:41&nbsp;&nbsp; [Few-shot 与 CoT](aiwiki/1064_LM_Prompt_FewShotCoT)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:FewShotCoT
+- 2026-12-02 19:36&nbsp;&nbsp; [长任务与异步队列](aiwiki/1062_LM_Deploy_AsyncQueue)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:AsyncQueue
+- 2026-12-02 19:36&nbsp;&nbsp; [计费与限流](aiwiki/1053_LM_Deploy_RateLimit)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:RateLimit
+- 2026-12-02 19:36&nbsp;&nbsp; [灰度与回滚](aiwiki/1054_LM_Deploy_Canary)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Canary
+- 2026-12-02 19:36&nbsp;&nbsp; [流式输出 SSE](aiwiki/1061_LM_Deploy_Streaming)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Streaming
+- 2026-12-02 19:36&nbsp;&nbsp; [成本优化与削峰](aiwiki/1059_LM_Deploy_CostOptimization)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:CostOptimization
+- 2026-12-02 19:36&nbsp;&nbsp; [多模型路由](aiwiki/1055_LM_Deploy_ModelRouting)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:ModelRouting
+- 2026-12-02 19:36&nbsp;&nbsp; [可观测 日志指标追踪](aiwiki/1058_LM_Deploy_Observability)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Observability
+- 2026-12-02 19:36&nbsp;&nbsp; [SLA 与容量规划](aiwiki/1057_LM_Deploy_SLA)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:SLA
+- 2026-12-02 19:36&nbsp;&nbsp; [API 兼容 OpenAI 接口](aiwiki/1060_LM_Deploy_OpenAIAPI)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:OpenAIAPI
+- 2026-12-02 19:36&nbsp;&nbsp; [A/B 测试](aiwiki/1056_LM_Deploy_ABTest)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:ABTest
+- 2026-12-02 19:30&nbsp;&nbsp; [语义缓存](aiwiki/1052_LM_Deploy_SemanticCache)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:SemanticCache
+- 2026-12-02 19:30&nbsp;&nbsp; [端侧与手机部署](aiwiki/1043_LM_Deploy_Mobile)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Mobile
+- 2026-12-02 19:30&nbsp;&nbsp; [私有化部署方案](aiwiki/1050_LM_Deploy_OnPremise)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:OnPremise
+- 2026-12-02 19:30&nbsp;&nbsp; [模型热更新](aiwiki/1048_LM_Deploy_HotReload)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:HotReload
+- 2026-12-02 19:30&nbsp;&nbsp; [模型文件格式 safetensors GGUF](aiwiki/1047_LM_Deploy_FileFormats)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:FileFormats
+- 2026-12-02 19:30&nbsp;&nbsp; [弹性伸缩与排队](aiwiki/1051_LM_Deploy_Autoscaling)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Autoscaling
+- 2026-12-02 19:30&nbsp;&nbsp; [容器镜像与依赖](aiwiki/1049_LM_Deploy_Container)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:Container
+- 2026-12-02 19:30&nbsp;&nbsp; [WebGPU 浏览器推理](aiwiki/1046_LM_Deploy_WebGPU)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:WebGPU
+- 2026-12-02 19:30&nbsp;&nbsp; [GPU 选型与成本](aiwiki/1042_LM_Deploy_GPUSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:GPUSelection
+- 2026-12-02 19:30&nbsp;&nbsp; [GPU 云服务选择](aiwiki/1044_LM_Deploy_CloudGPU)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:CloudGPU
+- 2026-12-02 19:30&nbsp;&nbsp; [CPU 与 NPU 推理](aiwiki/1045_LM_Deploy_CPUNPU)&nbsp;&nbsp; :bookmark:LM :bookmark:Deploy :bookmark:CPUNPU
+- 2026-12-02 19:24&nbsp;&nbsp; [蒸馏小模型实战](aiwiki/1036_MO_KD_LLM_Practice)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:Practice
+- 2026-12-02 19:24&nbsp;&nbsp; [编译优化 torch.compile](aiwiki/1039_MO_Compile_TorchCompile)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:TorchCompile
+- 2026-12-02 19:24&nbsp;&nbsp; [算子融合与 Triton](aiwiki/1040_MO_Compile_Triton)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:Triton
+- 2026-12-02 19:24&nbsp;&nbsp; [稀疏注意力](aiwiki/1032_LM_Compress_SparseAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Compress :bookmark:SparseAttention
+- 2026-12-02 19:24&nbsp;&nbsp; [早退出与动态计算](aiwiki/1037_LM_Compress_EarlyExit)&nbsp;&nbsp; :bookmark:LM :bookmark:Compress :bookmark:EarlyExit
+- 2026-12-02 19:24&nbsp;&nbsp; [推理图优化](aiwiki/1041_MO_Compile_GraphOptimization)&nbsp;&nbsp; :bookmark:MO :bookmark:Compile :bookmark:GraphOptimization
+- 2026-12-02 19:24&nbsp;&nbsp; [层剪枝与深度压缩](aiwiki/1035_MO_Pruning_LLM_LayerPruning)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:LLM :bookmark:LayerPruning
+- 2026-12-02 19:24&nbsp;&nbsp; [小模型 SLM](aiwiki/1031_LM_Compress_SLM)&nbsp;&nbsp; :bookmark:LM :bookmark:Compress :bookmark:SLM
+- 2026-12-02 19:24&nbsp;&nbsp; [SparseGPT 与 Wanda](aiwiki/1034_MO_Pruning_LLM_SparseGPTWanda)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:LLM :bookmark:SparseGPTWanda
+- 2026-12-02 19:24&nbsp;&nbsp; [MoE 压缩](aiwiki/1038_LM_Compress_MoE)&nbsp;&nbsp; :bookmark:LM :bookmark:Compress :bookmark:MoE
+- 2026-12-02 19:24&nbsp;&nbsp; [2:4 稀疏推理](aiwiki/1033_MO_Pruning_LLM_Sparse24)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:LLM :bookmark:Sparse24
+- 2026-12-02 19:18&nbsp;&nbsp; [量化精度评估](aiwiki/1029_MO_Quantization_LLM_Evaluation)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:Evaluation
+- 2026-12-02 19:18&nbsp;&nbsp; [量化与吞吐实测](aiwiki/1030_MO_Quantization_LLM_Benchmark)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:Benchmark
+- 2026-12-02 19:18&nbsp;&nbsp; [SmoothQuant](aiwiki/1023_MO_Quantization_LLM_SmoothQuant)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:SmoothQuant
+- 2026-12-02 19:18&nbsp;&nbsp; [LLM.int8 与 NF4](aiwiki/1026_MO_Quantization_LLM_Int8NF4)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:Int8NF4
+- 2026-12-02 19:18&nbsp;&nbsp; [KV Cache 压缩](aiwiki/1028_MO_Quantization_LLM_KVCompression)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:KVCompression
+- 2026-12-02 19:18&nbsp;&nbsp; [GPTQ 与 AWQ](aiwiki/1022_MO_Quantization_LLM_GPTQAWQ)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:GPTQAWQ
+- 2026-12-02 19:18&nbsp;&nbsp; [GGUF 与 llama.cpp](aiwiki/1024_MO_Quantization_LLM_GGUF)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:GGUF
+- 2026-12-02 19:18&nbsp;&nbsp; [FP8 与 FP4 推理](aiwiki/1025_MO_Quantization_LLM_FP8FP4)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:FP8FP4
+- 2026-12-02 19:18&nbsp;&nbsp; [AQLM 与 QuIP 低比特](aiwiki/1027_MO_Quantization_LLM_AQLMQuIP)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:AQLMQuIP
+- 2026-12-02 19:13&nbsp;&nbsp; [蒸馏理论与实践](aiwiki/0698_MO_KD_Theory)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Theory
+- 2026-12-02 19:13&nbsp;&nbsp; [模型性能优化技术](aiwiki/0471_MO)&nbsp;&nbsp; :bookmark:MO
+- 2026-12-02 19:13&nbsp;&nbsp; [检测/分割/ViT 蒸馏](aiwiki/0695_MO_KD_CV)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:CV
+- 2026-12-02 19:13&nbsp;&nbsp; [无数据蒸馏（Data-Free KD）](aiwiki/0694_MO_KD_DataFree)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:DataFree
+- 2026-12-02 19:13&nbsp;&nbsp; [推理成本估算](aiwiki/1014_LM_Infer_CostEstimate)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:CostEstimate
+- 2026-12-02 19:13&nbsp;&nbsp; [推理引擎选型](aiwiki/1021_LM_Infer_EngineSelection)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:EngineSelection
+- 2026-12-02 19:13&nbsp;&nbsp; [vLLM](aiwiki/1015_LM_Infer_vLLM)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:vLLM
+- 2026-12-02 19:13&nbsp;&nbsp; [llama.cpp](aiwiki/1018_LM_Infer_LlamaCpp)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:LlamaCpp
+- 2026-12-02 19:13&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
+- 2026-12-02 19:13&nbsp;&nbsp; [[AI RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0855_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0855_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
+- 2026-12-02 19:13&nbsp;&nbsp; [TensorRT-LLM](aiwiki/1017_LM_Infer_TensorRTLLM)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:TensorRTLLM
+- 2026-12-02 19:13&nbsp;&nbsp; [SGLang](aiwiki/1016_LM_Infer_SGLang)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:SGLang
+- 2026-12-02 19:13&nbsp;&nbsp; [OpenVINO GenAI](aiwiki/1019_LM_Infer_OpenVINOGenAI)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:OpenVINOGenAI
+- 2026-12-02 19:13&nbsp;&nbsp; [MLC LLM 与 ONNX Runtime](aiwiki/1020_LM_Infer_MLCONNX)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:MLCONNX
+- 2026-12-02 19:13&nbsp;&nbsp; [LLM 黑盒蒸馏](aiwiki/0697_MO_KD_LLM_BlackBox)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:BlackBox
+- 2026-12-02 19:13&nbsp;&nbsp; [LLM 白盒蒸馏](aiwiki/0696_MO_KD_LLM_WhiteBox)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:WhiteBox
+- 2026-12-02 19:12&nbsp;&nbsp; [量化](aiwiki/0312_MO_Quantization)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization
+- 2026-12-02 19:12&nbsp;&nbsp; [自蒸馏（Self-Distillation）](aiwiki/0693_MO_KD_Self)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Self
+- 2026-12-02 19:12&nbsp;&nbsp; [知识蒸馏](aiwiki/0207_MO_KD)&nbsp;&nbsp; :bookmark:MO :bookmark:KD
+- 2026-12-02 19:12&nbsp;&nbsp; [特征蒸馏（Feature-based KD）](aiwiki/0690_MO_KD_Feature)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Feature
+- 2026-12-02 19:12&nbsp;&nbsp; [在线蒸馏（Online KD）](aiwiki/0692_MO_KD_Online)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Online
+- 2026-12-02 19:12&nbsp;&nbsp; [响应蒸馏（Response-based KD）](aiwiki/0689_MO_KD_Response)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Response
+- 2026-12-02 19:12&nbsp;&nbsp; [关系蒸馏（Relation-based KD）](aiwiki/0691_MO_KD_Relation)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Relation
+- 2026-12-02 19:09&nbsp;&nbsp; [长序列调度与抢占](aiwiki/1008_LM_Infer_Scheduling)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Scheduling
+- 2026-12-02 19:09&nbsp;&nbsp; [长上下文推理](aiwiki/1012_LM_Infer_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:LongContext
+- 2026-12-02 19:09&nbsp;&nbsp; [约束解码 Grammar](aiwiki/1010_LM_Infer_GrammarDecoding)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:GrammarDecoding
+- 2026-12-02 19:09&nbsp;&nbsp; [投机解码 Medusa EAGLE](aiwiki/1009_LM_Infer_MedusaEAGLE)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:MedusaEAGLE
+- 2026-12-02 19:09&nbsp;&nbsp; [RadixAttention](aiwiki/1005_LM_Infer_RadixAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:RadixAttention
+- 2026-12-02 19:09&nbsp;&nbsp; [Logprobs 与采样实现](aiwiki/1011_LM_Infer_Logprobs)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Logprobs
+- 2026-12-02 19:09&nbsp;&nbsp; [LoRA 动态加载](aiwiki/1007_LM_Infer_DynamicLoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:DynamicLoRA
+- 2026-12-02 19:09&nbsp;&nbsp; [KV Cache 卸载与分层](aiwiki/1006_LM_Infer_KVOffload)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:KVOffload
+- 2026-12-02 19:08&nbsp;&nbsp; [推理延迟与吞吐指标](aiwiki/0994_LM_Infer_LatencyThroughput)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:LatencyThroughput
+- 2026-12-02 19:08&nbsp;&nbsp; [批处理与吞吐](aiwiki/0997_LM_Infer_Batching)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Batching
+- 2026-12-02 19:08&nbsp;&nbsp; [TTFT 与 TPOT](aiwiki/0995_LM_Infer_TTFTTPOT)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:TTFTTPOT
+- 2026-12-02 19:08&nbsp;&nbsp; [Roofline 与访存瓶颈](aiwiki/0996_LM_Infer_MemoryBound)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:MemoryBound
+- 2026-12-02 19:08&nbsp;&nbsp; [Prefix Cache](aiwiki/1002_LM_Infer_PrefixCache)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:PrefixCache
+- 2026-12-02 19:08&nbsp;&nbsp; [Prefill 与 Decode](aiwiki/0993_LM_Infer_PrefillDecode)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:PrefillDecode
+- 2026-12-02 19:08&nbsp;&nbsp; [Prefill Decode 分离](aiwiki/1003_LM_Infer_Disaggregation)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:Disaggregation
+- 2026-12-02 19:08&nbsp;&nbsp; [PagedAttention 与 vLLM](aiwiki/1000_LM_Infer_PagedAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:PagedAttention
+- 2026-12-02 19:08&nbsp;&nbsp; [GPU 利用率分析](aiwiki/0998_LM_Infer_GPUUtilization)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:GPUUtilization
+- 2026-12-02 19:08&nbsp;&nbsp; [FlashAttention](aiwiki/0999_LM_Infer_FlashAttention)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:FlashAttention
+- 2026-12-02 19:08&nbsp;&nbsp; [Continuous Batching](aiwiki/1001_LM_Infer_ContinuousBatching)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:ContinuousBatching
+- 2026-12-02 19:08&nbsp;&nbsp; [Chunked Prefill](aiwiki/1004_LM_Infer_ChunkedPrefill)&nbsp;&nbsp; :bookmark:LM :bookmark:Infer :bookmark:ChunkedPrefill
+- 2026-12-02 19:01&nbsp;&nbsp; [微调后的合并与导出](aiwiki/0992_LM_FT_ExportMerge)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:ExportMerge
+- 2026-12-02 19:00&nbsp;&nbsp; [过程奖励 PRM](aiwiki/0984_LM_FT_PRM)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PRM
+- 2026-12-02 19:00&nbsp;&nbsp; [蒸馏式对齐](aiwiki/0985_LM_FT_DistillAlignment)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DistillAlignment
+- 2026-12-02 19:00&nbsp;&nbsp; [微调框架对比](aiwiki/0986_LM_FT_Frameworks)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:Frameworks
+- 2026-12-02 19:00&nbsp;&nbsp; [微调显存估算](aiwiki/0987_LM_FT_MemoryEstimate)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:MemoryEstimate
+- 2026-12-02 19:00&nbsp;&nbsp; [微调失败排查](aiwiki/0991_LM_FT_Troubleshooting)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:Troubleshooting
+- 2026-12-02 19:00&nbsp;&nbsp; [奖励黑客与过优化](aiwiki/0983_LM_FT_RewardHacking)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:RewardHacking
+- 2026-12-02 19:00&nbsp;&nbsp; [奖励模型](aiwiki/0978_LM_FT_RewardModel)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:RewardModel
+- 2026-12-02 19:00&nbsp;&nbsp; [多卡微调 DeepSpeed](aiwiki/0990_LM_FT_MultiGPU)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:MultiGPU
+- 2026-12-02 19:00&nbsp;&nbsp; [偏好数据采集与标注](aiwiki/0979_LM_FT_PreferenceData)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PreferenceData
+- 2026-12-02 19:00&nbsp;&nbsp; [TRL 与 Axolotl](aiwiki/0989_LM_FT_TRL)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:TRL
+- 2026-12-02 19:00&nbsp;&nbsp; [RLHF 与 PPO](aiwiki/0975_LM_FT_RLHF)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:RLHF
+- 2026-12-02 19:00&nbsp;&nbsp; [RLAIF 与 Constitutional AI](aiwiki/0980_LM_FT_RLAIF)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:RLAIF
+- 2026-12-02 19:00&nbsp;&nbsp; [PPO 实现细节](aiwiki/0982_LM_FT_PPODetails)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PPODetails
+- 2026-12-02 19:00&nbsp;&nbsp; [LLaMA-Factory 与 Unsloth](aiwiki/0988_LM_FT_LLaMAFactory)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LLaMAFactory
+- 2026-12-02 19:00&nbsp;&nbsp; [KTO ORPO SimPO](aiwiki/0981_LM_FT_KTOORPO)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:KTOORPO
+- 2026-12-02 19:00&nbsp;&nbsp; [GRPO 与 RLVR](aiwiki/0977_LM_FT_GRPO)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:GRPO
+- 2026-12-02 19:00&nbsp;&nbsp; [DPO 与偏好优化](aiwiki/0976_LM_FT_DPO)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DPO
+- 2026-12-02 18:59&nbsp;&nbsp; [量化感知微调](aiwiki/0974_LM_FT_QAT)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:QAT
+- 2026-12-02 18:59&nbsp;&nbsp; [DoRA 与 LoRA+](aiwiki/0973_LM_FT_DoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DoRA
+- 2026-12-02 18:53&nbsp;&nbsp; [LoRA 秩与目标层选择](aiwiki/0972_LM_FT_LoRARank)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LoRARank
+- 2026-12-02 18:52&nbsp;&nbsp; [领域模型构建流程](aiwiki/0969_LM_FT_DomainModel)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DomainModel
+- 2026-12-02 18:52&nbsp;&nbsp; [长上下文微调](aiwiki/0967_LM_FT_LongContext)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LongContext
+- 2026-12-02 18:52&nbsp;&nbsp; [词表扩展与中文化](aiwiki/0968_LM_FT_VocabExtension)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:VocabExtension
+- 2026-12-02 18:52&nbsp;&nbsp; [灾难性遗忘](aiwiki/0964_LM_FT_Forgetting)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:Forgetting
+- 2026-12-02 18:52&nbsp;&nbsp; [数据混合与领域适配](aiwiki/0965_LM_FT_DomainAdaptation)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DomainAdaptation
+- 2026-12-02 18:52&nbsp;&nbsp; [指令微调 SFT 实践](aiwiki/0962_LM_FT_SFT)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:SFT
+- 2026-12-02 18:52&nbsp;&nbsp; [持续预训练](aiwiki/0963_LM_FT_ContinualPretrain)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:ContinualPretrain
+- 2026-12-02 18:52&nbsp;&nbsp; [微调数据构造](aiwiki/0961_LM_FT_DataConstruction)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DataConstruction
+- 2026-12-02 18:52&nbsp;&nbsp; [多任务微调](aiwiki/0966_LM_FT_MultiTask)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:MultiTask
+- 2026-12-02 18:52&nbsp;&nbsp; [全参数微调与参数高效微调](aiwiki/0960_LM_FT_FullVsPEFT)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:FullVsPEFT
+- 2026-12-02 18:52&nbsp;&nbsp; [Prompt Tuning](aiwiki/0970_LM_FT_PromptTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PromptTuning
+- 2026-12-02 18:52&nbsp;&nbsp; [P-Tuning](aiwiki/0971_LM_FT_PTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:PTuning
+- 2026-12-02 18:48&nbsp;&nbsp; [Tips](aiwiki/0184_Tools_OV_Tips)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Tips
+- 2026-12-02 18:48&nbsp;&nbsp; [OpenVINO](aiwiki/0185_Tools_OV)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV
+- 2026-12-02 18:48&nbsp;&nbsp; [OpenVINO 性能分析工具合集](aiwiki/0580_Tools_OV_Profiling)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Profiling
+- 2026-12-02 18:48&nbsp;&nbsp; [OpenVINO 优化](aiwiki/0509_Tools_OV_Optimizations)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Optimizations
+- 2026-12-02 18:48&nbsp;&nbsp; [OpenVINO Debug](aiwiki/0527_Tools_OV_Debug)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Debug
+- 2026-12-02 18:48&nbsp;&nbsp; [OPs NPU Impl](aiwiki/0575_Tools_OV_OPs_NPUImpl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:NPUImpl
+- 2026-12-02 18:48&nbsp;&nbsp; [OPs CPU Impl](aiwiki/0534_Tools_OV_OPs_CPUImpl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:CPUImpl
+- 2026-12-02 18:48&nbsp;&nbsp; [NNCF](aiwiki/0451_Tools_OV_NNCF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NNCF
+- 2026-12-02 18:48&nbsp;&nbsp; [AUTO / HETERO / MULTI 插件调度](aiwiki/0578_Tools_OV_OPs_PluginScheduling)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:PluginScheduling
+- 2026-12-02 18:47&nbsp;&nbsp; [自定义算子](aiwiki/0948_Tools_OV_CustomOp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CustomOp
+- 2026-12-02 18:47&nbsp;&nbsp; [模型缓存](aiwiki/0943_Tools_OV_ModelCache)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ModelCache
+- 2026-12-02 18:47&nbsp;&nbsp; [异步推理与多流](aiwiki/0941_Tools_OV_AsyncInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AsyncInfer
+- 2026-12-02 18:47&nbsp;&nbsp; [基准与对比方法](aiwiki/0938_Tools_OV_Benchmark)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Benchmark
+- 2026-12-02 18:47&nbsp;&nbsp; [~~POT~~](aiwiki/0177_Tools_OV_POT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:POT
+- 2026-12-02 18:47&nbsp;&nbsp; [ovc 与 convert_model](aiwiki/0940_Tools_OV_OVC)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVC
+- 2026-12-02 18:47&nbsp;&nbsp; [Workbench](aiwiki/0178_Tools_OV_Workbench)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Workbench
+- 2026-12-02 18:47&nbsp;&nbsp; [Security](aiwiki/0176_Tools_OV_Security)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Security
+- 2026-12-02 18:47&nbsp;&nbsp; [OpenVINO Model Server](aiwiki/0945_Tools_OV_OVMS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMS
+- 2026-12-02 18:47&nbsp;&nbsp; [OpenVINO INT8 Model](aiwiki/0182_Tools_OV_INT8Model)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:INT8Model
+- 2026-12-02 18:47&nbsp;&nbsp; [OpenVINO GenAI](aiwiki/0946_Tools_OV_GenAI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAI
+- 2026-12-02 18:47&nbsp;&nbsp; [OpenVINO Blob](aiwiki/0183_Tools_OV_CompileTool)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CompileTool
+- 2026-12-02 18:47&nbsp;&nbsp; [Model Optimizer (Converter)](aiwiki/0181_Tools_OV_MO)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MO
+- 2026-12-02 18:47&nbsp;&nbsp; [Inference Engine](aiwiki/0180_Tools_OV_IE)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:IE
+- 2026-12-02 18:47&nbsp;&nbsp; [DevCloud](aiwiki/0179_Tools_OV_DevCloud)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DevCloud
+- 2026-12-02 18:46&nbsp;&nbsp; [预训练复现与小模型实验](aiwiki/0959_LM_Train_SmallPretrain)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:SmallPretrain
+- 2026-12-02 18:46&nbsp;&nbsp; [通信 NCCL 与拓扑](aiwiki/0957_LM_Train_NCCL)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:NCCL
+- 2026-12-02 18:46&nbsp;&nbsp; [训练监控与排错](aiwiki/0952_LM_Train_Monitoring)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Monitoring
+- 2026-12-02 18:46&nbsp;&nbsp; [训练吞吐 MFU](aiwiki/0955_LM_Train_MFU)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:MFU
+- 2026-12-02 18:46&nbsp;&nbsp; [第一个推理程序](aiwiki/0935_Tools_OV_Quickstart)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Quickstart
+- 2026-12-02 18:46&nbsp;&nbsp; [检查点格式转换](aiwiki/0958_LM_Train_CheckpointConvert)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CheckpointConvert
+- 2026-12-02 18:46&nbsp;&nbsp; [梯度裁剪与溢出](aiwiki/0953_LM_Train_GradClip)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:GradClip
+- 2026-12-02 18:46&nbsp;&nbsp; [断点续训与容错](aiwiki/0951_LM_Train_Checkpoint)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Checkpoint
+- 2026-12-02 18:46&nbsp;&nbsp; [张量并行与流水线并行](aiwiki/0950_LM_Train_TPPP)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:TPPP
+- 2026-12-02 18:46&nbsp;&nbsp; [安装与环境配置](aiwiki/0933_Tools_OV_Install)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Install
+- 2026-12-02 18:46&nbsp;&nbsp; [benchmark_app](aiwiki/0937_Tools_OV_BenchmarkApp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:BenchmarkApp
+- 2026-12-02 18:46&nbsp;&nbsp; [OpenVINO Notebooks](aiwiki/0936_Tools_OV_Notebooks)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Notebooks
+- 2026-12-02 18:46&nbsp;&nbsp; [Loss Spike 排查](aiwiki/0954_LM_Train_LossSpike)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:LossSpike
+- 2026-12-02 18:46&nbsp;&nbsp; [DeepSpeed 与 Megatron](aiwiki/0956_LM_Train_DeepSpeedMegatron)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:DeepSpeedMegatron
+- 2026-12-02 18:45&nbsp;&nbsp; [数据并行与 ZeRO FSDP](aiwiki/0949_LM_Train_ZeROFSDP)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:ZeROFSDP
+- 2026-12-02 18:31&nbsp;&nbsp; [网页爬取与 Common Crawl](aiwiki/0926_LM_Train_CommonCrawl)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:CommonCrawl
+- 2026-12-02 18:26&nbsp;&nbsp; [参数量计算公式](aiwiki/0911_LM_Basics_ParamCount)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:ParamCount
+- 2026-12-02 18:26&nbsp;&nbsp; [BPE 与 SentencePiece](aiwiki/0910_LM_Basics_BPE)&nbsp;&nbsp; :bookmark:LM :bookmark:Basics :bookmark:BPE
+- 2026-12-02 18:05&nbsp;&nbsp; [大模型术语速查](aiwiki/0863_LM_Intro_Glossary)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:Glossary
+- 2026-12-02 18:05&nbsp;&nbsp; [大模型发展简史](aiwiki/0860_LM_Intro_History)&nbsp;&nbsp; :bookmark:LM :bookmark:Intro :bookmark:History
+- 2026-12-02 17:45&nbsp;&nbsp; [Stream-based Selective Sampling](aiwiki/0273_ML_AL_QS_StreamBasedSelectiveSampling)&nbsp;&nbsp; :bookmark:ML :bookmark:AL :bookmark:QS :bookmark:StreamBasedSelectiveSampling
+- 2026-12-02 17:44&nbsp;&nbsp; [One Cycle Policy](aiwiki/0264_ML_Arch_LR_OCP)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:LR :bookmark:OCP
+- 2026-12-02 17:42&nbsp;&nbsp; [assert](xwiki/0094_Programing_Python_assert)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:assert
+- 2026-12-02 17:41&nbsp;&nbsp; [Dockerfile](xwiki/0048_Hypervisor_Docker_Dockerfile)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:Dockerfile
+- 2026-12-02 17:39&nbsp;&nbsp; [Host UI](xwiki/0051_Hypervisor_Docker_UI)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:UI
+- 2026-12-02 17:38&nbsp;&nbsp; [TextRecognitionDataGenerator](aiwiki/0187_ML_Tasks_Image_OCR_Tools_TextRecognitionDataGenerator)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Tools :bookmark:TextRecognitionDataGenerator
+- 2026-12-02 17:36&nbsp;&nbsp; [Semi-Supervised Learning](aiwiki/0271_ML_SSL)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL
+- 2026-12-02 17:35&nbsp;&nbsp; [Vi 用例](linux/0018_Tools_Text_Vi_UseCase)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Vi :bookmark:UseCase
+- 2026-12-02 17:34&nbsp;&nbsp; [Momentum](aiwiki/0150_ML_Arch_GD_Momentum)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:GD :bookmark:Momentum
+- 2026-12-02 17:33&nbsp;&nbsp; [JupyterLab](xwiki/0065_Tools_Jupyter_JupyterLab)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:JupyterLab
+- 2026-12-02 17:27&nbsp;&nbsp; [SMBO](aiwiki/0218_ML_AutoML_HPO_BO_SMBO)&nbsp;&nbsp; :bookmark:ML :bookmark:AutoML :bookmark:HPO :bookmark:BO :bookmark:SMBO
+- 2026-12-02 17:26&nbsp;&nbsp; [Build PCL with Windows](aiwiki/0078_3D_Tools_PCL_Install_Windows)&nbsp;&nbsp; :bookmark:3D :bookmark:Tools :bookmark:PCL :bookmark:Install :bookmark:Windows
+- 2026-12-02 17:25&nbsp;&nbsp; [Loss Function](aiwiki/0281_ML_Arch_Func_LossFunction)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:Func :bookmark:LossFunction
+- 2026-12-02 17:20&nbsp;&nbsp; [Learning Rate 学习率](aiwiki/0265_ML_Arch_LR)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:LR
+- 2026-12-02 17:18&nbsp;&nbsp; [target 与现代 CMake](xwiki/0509_Build_Cmake_Target)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Target
+- 2026-12-02 17:16&nbsp;&nbsp; [Baidu Map](xwiki/0132_Tools_Github_Pages_BaiduMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap
 - 2026-12-02 11:55&nbsp;&nbsp; [AI 热点](aiwiki/0375_Hot_Timeline)&nbsp;&nbsp; :bookmark:Hot :bookmark:Timeline
 - 2026-12-02 11:32&nbsp;&nbsp; [量化发展历史](aiwiki/0688_MO_Quantization_Timeline)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Timeline
 - 2026-12-02 11:32&nbsp;&nbsp; [知识蒸馏发展历史](aiwiki/0336_MO_KD_Timeline)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Timeline
@@ -2397,7 +3392,6 @@
 - 2026-12-01 09:22&nbsp;&nbsp; [EditorConfig](xwiki/0552_Programing_Format_EditorConfig)&nbsp;&nbsp; :bookmark:Programing :bookmark:Format :bookmark:EditorConfig
 - 2026-12-01 09:22&nbsp;&nbsp; [CTest](xwiki/0547_Programing_test_CTest)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:CTest
 - 2026-12-01 09:21&nbsp;&nbsp; [mock](xwiki/0544_Programing_test_mock)&nbsp;&nbsp; :bookmark:Programing :bookmark:test :bookmark:mock
-- 2026-12-01 09:21&nbsp;&nbsp; [NNCF](aiwiki/0451_Tools_OV_NNCF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NNCF
 - 2026-12-01 09:21&nbsp;&nbsp; [ANN 近似最近邻](aiwiki/0103_ML_NNS_ANN)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:ANN
 - 2026-12-01 09:20&nbsp;&nbsp; [损失代价目标函数](aiwiki/0378_ML_Arch_Func)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:Func
 - 2026-12-01 09:19&nbsp;&nbsp; [传统机器学习](aiwiki/0367_ML_OML)&nbsp;&nbsp; :bookmark:ML :bookmark:OML
@@ -2432,7 +3426,6 @@
 - 2026-12-01 04:04&nbsp;&nbsp; [MSBuild](xwiki/0516_Build_MSBuild)&nbsp;&nbsp; :bookmark:Build :bookmark:MSBuild
 - 2026-12-01 04:04&nbsp;&nbsp; [Bazel](xwiki/0515_Build_Bazel)&nbsp;&nbsp; :bookmark:Build :bookmark:Bazel
 - 2026-12-01 03:58&nbsp;&nbsp; [工具链文件](xwiki/0513_Build_Cmake_Toolchain)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Toolchain
-- 2026-12-01 03:58&nbsp;&nbsp; [target 与现代 CMake](xwiki/0509_Build_Cmake_Target)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Target
 - 2026-12-01 03:58&nbsp;&nbsp; [find_package 与 Config 文件](xwiki/0510_Build_Cmake_FindPackage)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:FindPackage
 - 2026-12-01 03:58&nbsp;&nbsp; [FetchContent](xwiki/0511_Build_Cmake_FetchContent)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:FetchContent
 - 2026-12-01 03:58&nbsp;&nbsp; [CMakePresets](xwiki/0512_Build_Cmake_Presets)&nbsp;&nbsp; :bookmark:Build :bookmark:Cmake :bookmark:Presets
@@ -2492,9 +3485,7 @@
 - 2026-12-01 03:19&nbsp;&nbsp; [.gitignore](xwiki/0458_Tools_Git_ignore)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ignore
 - 2026-12-01 00:12&nbsp;&nbsp; [[程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)](opt/0077_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-12-01 00:12&nbsp;&nbsp; [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
-- 2026-12-01 00:12&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
 - 2026-12-01 00:12&nbsp;&nbsp; [[C/C++ RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0335_Programing_CPP_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0335_Programing_CPP_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:RoadMap
-- 2026-11-30 23:14&nbsp;&nbsp; [[AI RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0855_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0855_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
 - 2026-11-30 18:52&nbsp;&nbsp; [负载均衡](opt/0160_PARA_Sync_LoadBalance)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LoadBalance
 - 2026-11-30 18:51&nbsp;&nbsp; [算子融合](opt/0183_AI_OperatorFusion)&nbsp;&nbsp; :bookmark:AI :bookmark:OperatorFusion
 - 2026-11-30 18:51&nbsp;&nbsp; [内存复用](opt/0184_AI_MemoryReuse)&nbsp;&nbsp; :bookmark:AI :bookmark:MemoryReuse
@@ -2954,7 +3945,6 @@
 - 2026-11-29 20:36&nbsp;&nbsp; [DualAnoDiff](aiwiki/0522_paper_DualAnoDiff)&nbsp;&nbsp; :bookmark:paper :bookmark:DualAnoDiff
 - 2026-11-29 20:36&nbsp;&nbsp; [AdaBLDM 环境设置](aiwiki/0524_paper_AdaBLDM_envs)&nbsp;&nbsp; :bookmark:paper :bookmark:AdaBLDM :bookmark:envs
 - 2026-11-29 20:35&nbsp;&nbsp; [多模态大模型](aiwiki/0505_LM_LMMs)&nbsp;&nbsp; :bookmark:LM :bookmark:LMMs
-- 2026-11-29 20:35&nbsp;&nbsp; [OpenVINO 优化](aiwiki/0509_Tools_OV_Optimizations)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Optimizations
 - 2026-11-29 20:35&nbsp;&nbsp; [AnomalyDiffusion](aiwiki/0513_paper_AnomalyDiffusion)&nbsp;&nbsp; :bookmark:paper :bookmark:AnomalyDiffusion
 - 2026-11-29 20:34&nbsp;&nbsp; [OPEA](aiwiki/0501_LM_Tools_OPEA)&nbsp;&nbsp; :bookmark:LM :bookmark:Tools :bookmark:OPEA
 - 2026-11-29 20:34&nbsp;&nbsp; [LLaMA](aiwiki/0504_LM_LLMs_LLaMA)&nbsp;&nbsp; :bookmark:LM :bookmark:LLMs :bookmark:LLaMA
@@ -2963,7 +3953,6 @@
 - 2026-11-29 20:33&nbsp;&nbsp; [MTA](aiwiki/0479_paper_MTA)&nbsp;&nbsp; :bookmark:paper :bookmark:MTA
 - 2026-11-29 20:33&nbsp;&nbsp; [CoOP](aiwiki/0474_paper_CoOP)&nbsp;&nbsp; :bookmark:paper :bookmark:CoOP
 - 2026-11-29 20:33&nbsp;&nbsp; [CaFo](aiwiki/0476_paper_CaFo)&nbsp;&nbsp; :bookmark:paper :bookmark:CaFo
-- 2026-11-29 20:32&nbsp;&nbsp; [模型性能优化技术](aiwiki/0471_MO)&nbsp;&nbsp; :bookmark:MO
 - 2026-11-29 20:32&nbsp;&nbsp; [OpenCV Mat](aiwiki/0473_OpenCV_IO_Mat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IO :bookmark:Mat
 - 2026-11-29 20:32&nbsp;&nbsp; [Eureka](aiwiki/0470_paper_Eureka)&nbsp;&nbsp; :bookmark:paper :bookmark:Eureka
 - 2026-11-29 20:31&nbsp;&nbsp; [有趣的工具](aiwiki/0462_有趣的工具)&nbsp;&nbsp; :bookmark:有趣的工具
@@ -3034,7 +4023,6 @@
 - 2026-11-29 20:14&nbsp;&nbsp; [KinectFusion](aiwiki/0306_3D_Algos_Reconstruction_KinectFusion)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:Reconstruction :bookmark:KinectFusion
 - 2026-11-29 20:14&nbsp;&nbsp; [AABB OBB](aiwiki/0315_3D_Tools_PCL_Bbox)&nbsp;&nbsp; :bookmark:3D :bookmark:Tools :bookmark:PCL :bookmark:Bbox
 - 2026-11-29 20:14&nbsp;&nbsp; [3D 重建](aiwiki/0305_3D_Algos_Reconstruction)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:Reconstruction
-- 2026-11-29 20:13&nbsp;&nbsp; [Stream-based Selective Sampling](aiwiki/0273_ML_AL_QS_StreamBasedSelectiveSampling)&nbsp;&nbsp; :bookmark:ML :bookmark:AL :bookmark:QS :bookmark:StreamBasedSelectiveSampling
 - 2026-11-29 20:13&nbsp;&nbsp; [Eigen](aiwiki/0303_Tools_Eigen)&nbsp;&nbsp; :bookmark:Tools :bookmark:Eigen
 - 2026-11-29 20:13&nbsp;&nbsp; [Cost Function 代价函数](aiwiki/0282_ML_Arch_Func_CostFunction)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:Func :bookmark:CostFunction
 - 2026-11-29 20:13&nbsp;&nbsp; [AIDE](aiwiki/0270_ML_AL_Tools_AIDE)&nbsp;&nbsp; :bookmark:ML :bookmark:AL :bookmark:Tools :bookmark:AIDE
@@ -3057,9 +4045,6 @@
 - 2026-11-29 20:10&nbsp;&nbsp; [Intel iGPU Tools](xwiki/0153_Hardware_GPU_iGPU_Tools)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU :bookmark:Tools
 - 2026-11-29 20:10&nbsp;&nbsp; [Grid Search](aiwiki/0205_ML_AutoML_HPO_GridSearch)&nbsp;&nbsp; :bookmark:ML :bookmark:AutoML :bookmark:HPO :bookmark:GridSearch
 - 2026-11-29 20:10&nbsp;&nbsp; [CPU-Z 与 HWiNFO](xwiki/0402_Hardware_Info_CPUZ)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Info :bookmark:CPUZ
-- 2026-11-29 20:09&nbsp;&nbsp; [Workbench](aiwiki/0178_Tools_OV_Workbench)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Workbench
-- 2026-11-29 20:09&nbsp;&nbsp; [OpenVINO](aiwiki/0185_Tools_OV)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV
-- 2026-11-29 20:09&nbsp;&nbsp; [OpenVINO INT8 Model](aiwiki/0182_Tools_OV_INT8Model)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:INT8Model
 - 2026-11-29 20:08&nbsp;&nbsp; [Traditional Image Segmentation 传统图像分割](aiwiki/0158_CV_TIS)&nbsp;&nbsp; :bookmark:CV :bookmark:TIS
 - 2026-11-29 20:08&nbsp;&nbsp; [Tools](aiwiki/0175_ML_AL_Tools)&nbsp;&nbsp; :bookmark:ML :bookmark:AL :bookmark:Tools
 - 2026-11-29 20:08&nbsp;&nbsp; [Metric Learning](aiwiki/0157_ML_Tasks_MetricLearning)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:MetricLearning
@@ -3216,7 +4201,6 @@
 - 2026-11-26 23:41&nbsp;&nbsp; [Data](aiwiki/0821_LM_Train_Data)&nbsp;&nbsp; :bookmark:LM :bookmark:Train :bookmark:Data
 - 2026-11-26 23:16&nbsp;&nbsp; [像素格式](aiwiki/0119_Media_Image_Camera_PixelFormat)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:PixelFormat
 - 2026-11-26 18:28&nbsp;&nbsp; [ShadowSocks](linux/0067_Tools_Networks_Proxy_shadowsocks)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:shadowsocks
-- 2026-11-26 18:24&nbsp;&nbsp; [Security](aiwiki/0176_Tools_OV_Security)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Security
 - 2026-11-26 18:22&nbsp;&nbsp; [Systemd](linux/0171_Tools_Networks_Proxy_V2Ray_Systemd)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray :bookmark:Systemd
 - 2026-11-26 18:22&nbsp;&nbsp; [Nginx](linux/0172_Tools_Networks_Proxy_V2Ray_Nginx)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray :bookmark:Nginx
 - 2026-11-26 18:22&nbsp;&nbsp; [Client](linux/0173_Tools_Networks_Proxy_V2Ray_Client)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:V2Ray :bookmark:Client
@@ -3236,10 +4220,7 @@
 - 2026-11-26 18:07&nbsp;&nbsp; [OpenCV parallel_for_](aiwiki/0437_OpenCV_ParallelFor)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor
 - 2026-11-26 18:07&nbsp;&nbsp; [OpenCV js](aiwiki/0339_OpenCV_js)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:js
 - 2026-11-26 18:07&nbsp;&nbsp; [ColorMaps](aiwiki/0349_OpenCV_IP_Colormaps)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IP :bookmark:Colormaps
-- 2026-11-26 17:54&nbsp;&nbsp; [~~POT~~](aiwiki/0177_Tools_OV_POT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:POT
-- 2026-11-26 17:54&nbsp;&nbsp; [Tips](aiwiki/0184_Tools_OV_Tips)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Tips
 - 2026-11-26 17:54&nbsp;&nbsp; [Numpy](aiwiki/0328_Tools_Numpy)&nbsp;&nbsp; :bookmark:Tools :bookmark:Numpy
-- 2026-11-26 17:54&nbsp;&nbsp; [DevCloud](aiwiki/0179_Tools_OV_DevCloud)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DevCloud
 - 2026-11-26 17:28&nbsp;&nbsp; [BSTree 二叉排序树](aiwiki/0332_ML_NNS_BSTree)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:BSTree
 - 2026-11-26 17:26&nbsp;&nbsp; [dev-sidecar](linux/0138_Tools_Networks_Proxy_dev_sidecar)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Proxy :bookmark:dev :bookmark:sidecar
 - 2026-11-26 17:16&nbsp;&nbsp; [低延迟](aiwiki/0037_Media_Image_Camera_LowLatency)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:LowLatency
@@ -3266,7 +4247,6 @@
 - 2026-11-26 16:17&nbsp;&nbsp; [Triplet Network](aiwiki/0156_ML_Tasks_Image_Retrieval_CBIR_TripletNetwork)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Retrieval :bookmark:CBIR :bookmark:TripletNetwork
 - 2026-11-26 16:17&nbsp;&nbsp; [Thresholding 二值化](aiwiki/0099_CV_BIN)&nbsp;&nbsp; :bookmark:CV :bookmark:BIN
 - 2026-11-26 16:17&nbsp;&nbsp; [TextScanner](aiwiki/0192_ML_Tasks_Image_OCR_TextScanner)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:TextScanner
-- 2026-11-26 16:17&nbsp;&nbsp; [Momentum](aiwiki/0150_ML_Arch_GD_Momentum)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:GD :bookmark:Momentum
 - 2026-11-26 16:17&nbsp;&nbsp; [Linformer](aiwiki/0224_ML_Transformer_Linformer)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:Linformer
 - 2026-11-26 16:17&nbsp;&nbsp; [Color Model 色彩模型](aiwiki/0125_Media_Image_Color_Model)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Color :bookmark:Model
 - 2026-11-26 16:16&nbsp;&nbsp; [Structure Tensor 结构张量](aiwiki/0070_CV_StructureTensor)&nbsp;&nbsp; :bookmark:CV :bookmark:StructureTensor
@@ -3280,7 +4260,6 @@
 - 2026-11-26 16:14&nbsp;&nbsp; [DreamBooth](aiwiki/0405_LM_FT_DreamBooth)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:DreamBooth
 - 2026-11-26 16:14&nbsp;&nbsp; [Adapter FineTuning](aiwiki/0412_LM_FT_Adapter)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:Adapter
 - 2026-11-26 11:29&nbsp;&nbsp; [LeNet](aiwiki/0024_ML_Tasks_Image_Classification_LeNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:LeNet
-- 2026-11-26 09:48&nbsp;&nbsp; [量化](aiwiki/0312_MO_Quantization)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization
 - 2026-11-26 09:48&nbsp;&nbsp; [时间序列模型发展时间线](aiwiki/0611_ML_Tasks_TimeSeries_Timeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Timeline
 - 2026-11-26 09:30&nbsp;&nbsp; [SSD](aiwiki/0802_ML_Tasks_Image_Detection_SSD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:SSD
 - 2026-11-26 09:30&nbsp;&nbsp; [SENet](aiwiki/0800_ML_Tasks_Image_Classification_SENet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:SENet
@@ -3294,7 +4273,6 @@
 - 2026-11-26 09:29&nbsp;&nbsp; [ArcFace](aiwiki/0807_ML_Tasks_Image_Retrieval_ArcFace)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Retrieval :bookmark:ArcFace
 - 2026-11-26 09:27&nbsp;&nbsp; [VLAD](aiwiki/0154_ML_Tasks_Image_Retrieval_CBIR_VLAD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Retrieval :bookmark:CBIR :bookmark:VLAD
 - 2026-11-26 09:27&nbsp;&nbsp; [UNet](aiwiki/0161_ML_Tasks_Image_Segmentation_UNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:UNet
-- 2026-11-26 09:27&nbsp;&nbsp; [TextRecognitionDataGenerator](aiwiki/0187_ML_Tasks_Image_OCR_Tools_TextRecognitionDataGenerator)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Tools :bookmark:TextRecognitionDataGenerator
 - 2026-11-26 09:27&nbsp;&nbsp; [Sliding Windows CNN CTC](aiwiki/0188_ML_Tasks_Image_OCR_SW)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:SW
 - 2026-11-26 09:27&nbsp;&nbsp; [Siamese Network](aiwiki/0153_ML_Tasks_Image_Retrieval_CBIR_SiameseNetwork)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Retrieval :bookmark:CBIR :bookmark:SiameseNetwork
 - 2026-11-26 09:27&nbsp;&nbsp; [Segmentation](aiwiki/0159_ML_Tasks_Image_Segmentation)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation
@@ -3461,7 +4439,6 @@
 - 2026-11-24 10:49&nbsp;&nbsp; [Clustering Metrics 聚类指标](aiwiki/0719_ML_Metrics_Clustering)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Clustering
 - 2026-11-24 10:49&nbsp;&nbsp; [AP & mAP & AR 平均精度与召回](aiwiki/0382_ML_Metrics_Detection_APmAPAR)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Detection :bookmark:APmAPAR
 - 2026-11-24 09:04&nbsp;&nbsp; [Segmentation Metrics](aiwiki/0231_ML_Metrics_Segmentation)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Segmentation
-- 2026-11-23 17:23&nbsp;&nbsp; [知识蒸馏](aiwiki/0207_MO_KD)&nbsp;&nbsp; :bookmark:MO :bookmark:KD
 - 2026-11-23 14:17&nbsp;&nbsp; [经典统计时间序列模型](aiwiki/0604_ML_Tasks_TimeSeries_Classical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical
 - 2026-11-23 14:17&nbsp;&nbsp; [生成式时间序列模型](aiwiki/0607_ML_Tasks_TimeSeries_Generative)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative
 - 2026-11-23 14:17&nbsp;&nbsp; [深度学习时间序列模型](aiwiki/0606_ML_Tasks_TimeSeries_Deep)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep
@@ -3477,21 +4454,11 @@
 - 2026-11-23 10:43&nbsp;&nbsp; [量化工具对比](aiwiki/0709_MO_Quantization_Tools)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Tools
 - 2026-11-23 10:43&nbsp;&nbsp; [量化基础原理](aiwiki/0699_MO_Quantization_Basics)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Basics
 - 2026-11-23 10:43&nbsp;&nbsp; [训练后量化（PTQ）](aiwiki/0702_MO_Quantization_PTQ)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:PTQ
-- 2026-11-23 10:43&nbsp;&nbsp; [蒸馏理论与实践](aiwiki/0698_MO_KD_Theory)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Theory
 - 2026-11-23 10:43&nbsp;&nbsp; [混合精度量化](aiwiki/0705_MO_Quantization_MixedPrecision)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:MixedPrecision
 - 2026-11-23 10:43&nbsp;&nbsp; [低比特量化（二值/三值）](aiwiki/0704_MO_Quantization_LowBit)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LowBit
-- 2026-11-23 10:43&nbsp;&nbsp; [LLM 黑盒蒸馏](aiwiki/0697_MO_KD_LLM_BlackBox)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:BlackBox
 - 2026-11-23 10:43&nbsp;&nbsp; [LLM 权重量化](aiwiki/0706_MO_Quantization_LLM_Weight)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:Weight
 - 2026-11-23 10:43&nbsp;&nbsp; [LLM 权重+激活量化](aiwiki/0707_MO_Quantization_LLM_WA)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:LLM :bookmark:WA
 - 2026-11-23 10:43&nbsp;&nbsp; [KV Cache 量化](aiwiki/0708_MO_Quantization_KVCache)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:KVCache
-- 2026-11-23 10:42&nbsp;&nbsp; [自蒸馏（Self-Distillation）](aiwiki/0693_MO_KD_Self)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Self
-- 2026-11-23 10:42&nbsp;&nbsp; [特征蒸馏（Feature-based KD）](aiwiki/0690_MO_KD_Feature)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Feature
-- 2026-11-23 10:42&nbsp;&nbsp; [检测/分割/ViT 蒸馏](aiwiki/0695_MO_KD_CV)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:CV
-- 2026-11-23 10:42&nbsp;&nbsp; [无数据蒸馏（Data-Free KD）](aiwiki/0694_MO_KD_DataFree)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:DataFree
-- 2026-11-23 10:42&nbsp;&nbsp; [在线蒸馏（Online KD）](aiwiki/0692_MO_KD_Online)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Online
-- 2026-11-23 10:42&nbsp;&nbsp; [响应蒸馏（Response-based KD）](aiwiki/0689_MO_KD_Response)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Response
-- 2026-11-23 10:42&nbsp;&nbsp; [关系蒸馏（Relation-based KD）](aiwiki/0691_MO_KD_Relation)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:Relation
-- 2026-11-23 10:42&nbsp;&nbsp; [LLM 白盒蒸馏](aiwiki/0696_MO_KD_LLM_WhiteBox)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:LLM :bookmark:WhiteBox
 - 2026-11-23 10:36&nbsp;&nbsp; [ruff](xwiki/0332_Programing_Python_Tools_ruff)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:ruff
 - 2026-11-23 10:01&nbsp;&nbsp; [Distilling the Knowledge in a Neural Network](aiwiki/0208_MO_KD_s)&nbsp;&nbsp; :bookmark:MO :bookmark:KD :bookmark:s
 - 2026-11-20 17:27&nbsp;&nbsp; [MambaSingleLayer](aiwiki/0687_ML_Tasks_TimeSeries_Deep_MambaSingleLayer)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:MambaSingleLayer
@@ -3707,14 +4674,9 @@
 - 2026-10-21 13:10&nbsp;&nbsp; [3D Cloud 点云](aiwiki/0423_3D_Cloud)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud
 - 2026-10-21 11:21&nbsp;&nbsp; [3D 深度学习技术综述](aiwiki/0233_3D_DL)&nbsp;&nbsp; :bookmark:3D :bookmark:DL
 - 2026-10-21 10:41&nbsp;&nbsp; [静态 Shape vs 动态 Shape](aiwiki/0581_Tools_OV_InputShape)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:InputShape
-- 2026-10-21 10:30&nbsp;&nbsp; [OpenVINO Blob](aiwiki/0183_Tools_OV_CompileTool)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CompileTool
-- 2026-10-21 09:31&nbsp;&nbsp; [AUTO / HETERO / MULTI 插件调度](aiwiki/0578_Tools_OV_OPs_PluginScheduling)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:PluginScheduling
 - 2026-10-21 09:29&nbsp;&nbsp; [oneDNN Post-ops](aiwiki/0577_Tools_OV_OneDNN_PostOps)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OneDNN :bookmark:PostOps
-- 2026-10-21 09:27&nbsp;&nbsp; [OPs NPU Impl](aiwiki/0575_Tools_OV_OPs_NPUImpl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:NPUImpl
-- 2026-10-21 09:25&nbsp;&nbsp; [OPs CPU Impl](aiwiki/0534_Tools_OV_OPs_CPUImpl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:CPUImpl
 - 2026-10-21 09:22&nbsp;&nbsp; [OPs GPU Impl](aiwiki/0531_Tools_OV_OPs_GPUImpl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:GPUImpl
 - 2026-10-21 09:20&nbsp;&nbsp; [OpenVINO Ops](aiwiki/0528_Tools_OV_OPs)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs
-- 2026-10-21 09:16&nbsp;&nbsp; [OpenVINO 性能分析工具合集](aiwiki/0580_Tools_OV_Profiling)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Profiling
 - 2026-10-21 09:14&nbsp;&nbsp; [LPT（Low Precision Transformations，低精度转换）](aiwiki/0579_Tools_OV_LPT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LPT
 - 2026-10-21 09:08&nbsp;&nbsp; [Snippets（CPU 子图 JIT 编译器）](aiwiki/0576_Tools_OV_OPs_CPUImpl_Snippets)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:CPUImpl :bookmark:Snippets
 - 2026-10-20 16:15&nbsp;&nbsp; [LoRA](aiwiki/0406_LM_FT_LoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:LoRA
@@ -3729,7 +4691,6 @@
 - 2026-10-20 15:06&nbsp;&nbsp; [GaLore / ReLoRA：用低秩技巧做全参数训练](aiwiki/0569_LM_FT_GaLoreReLoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:GaLoreReLoRA
 - 2026-10-20 15:00&nbsp;&nbsp; [QLoRA](aiwiki/0567_LM_FT_QLoRA)&nbsp;&nbsp; :bookmark:LM :bookmark:FT :bookmark:QLoRA
 - 2026-10-20 11:03&nbsp;&nbsp; [世界模型（World Model）](aiwiki/0566_Hot_WorldModel)&nbsp;&nbsp; :bookmark:Hot :bookmark:WorldModel
-- 2026-10-20 10:19&nbsp;&nbsp; [Model Optimizer (Converter)](aiwiki/0181_Tools_OV_MO)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MO
 - 2026-10-20 10:07&nbsp;&nbsp; [GPU Impl Reorder](aiwiki/0529_Tools_OV_OPs_GPUImpl_Reorder)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:GPUImpl :bookmark:Reorder
 - 2026-10-20 10:06&nbsp;&nbsp; [OpenVINO 布局重排（Layout Transformation）](aiwiki/0565_Tools_OV_MO_Layout)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MO :bookmark:Layout
 - 2026-10-20 09:53&nbsp;&nbsp; [NNCF Training-time Optimization](aiwiki/0562_Tools_OV_NNCF_TTOP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NNCF :bookmark:TTOP
@@ -3815,7 +4776,6 @@
 - 2026-03-20 09:54&nbsp;&nbsp; [GPU Impl Permute](aiwiki/0532_Tools_OV_OPs_GPUImpl_Permute)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:GPUImpl :bookmark:Permute
 - 2026-03-20 09:54&nbsp;&nbsp; [GPU Impl Crop](aiwiki/0530_Tools_OV_OPs_GPUImpl_Crop)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:GPUImpl :bookmark:Crop
 - 2026-03-20 09:49&nbsp;&nbsp; [OpenVINO Ops Impl](aiwiki/0533_Tools_OV_OPs_Impl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OPs :bookmark:Impl
-- 2026-03-02 13:54&nbsp;&nbsp; [OpenVINO Debug](aiwiki/0527_Tools_OV_Debug)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Debug
 - 2026-02-28 09:46&nbsp;&nbsp; [cProfile](xwiki/0318_Programing_Python_Tools_cProfile)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:Tools :bookmark:cProfile
 - 2026-02-27 13:32&nbsp;&nbsp; [Deformable DETR](aiwiki/0484_paper_DeformableDETR)&nbsp;&nbsp; :bookmark:paper :bookmark:DeformableDETR
 - 2026-02-26 16:55&nbsp;&nbsp; [Intel GPUs - iGPU/dGPU](xwiki/0005_Hardware_GPU_iGPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:iGPU
@@ -4109,14 +5069,10 @@
 - 2023-03-14 11:08&nbsp;&nbsp; [运算符重载](xwiki/0222_Programing_CPP_opoverloading)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:opoverloading
 - 2023-03-08 17:43&nbsp;&nbsp; [MediaInfo](linux/0053_Tools_Media_mediainfo)&nbsp;&nbsp; :bookmark:Tools :bookmark:Media :bookmark:mediainfo
 - 2023-03-01 15:58&nbsp;&nbsp; [lambda](xwiki/0214_Programing_CPP_lambda)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:lambda
-- 2023-02-23 16:35&nbsp;&nbsp; [BaiduMap](xwiki/0132_Tools_Github_Pages_BaiduMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap
 - 2023-02-06 09:59&nbsp;&nbsp; [Dice Loss](aiwiki/0283_ML_Arch_Func_LossFunction_DiceLoss)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:Func :bookmark:LossFunction :bookmark:DiceLoss
-- 2023-02-06 09:58&nbsp;&nbsp; [Loss Function 损失函数](aiwiki/0281_ML_Arch_Func_LossFunction)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:Func :bookmark:LossFunction
 - 2023-02-02 17:32&nbsp;&nbsp; [GD 原理推导](aiwiki/0151_ML_Arch_GD_原理)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:GD :bookmark:原理
 - 2023-02-02 17:32&nbsp;&nbsp; [BGD SGD MBGD](aiwiki/0148_ML_Arch_GD_xGD)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:GD :bookmark:xGD
 - 2023-02-02 17:14&nbsp;&nbsp; [Data Augmentation 数据增强](aiwiki/0255_ML_PreP_DataAug)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug
-- 2023-02-02 16:54&nbsp;&nbsp; [One Cycle Policy](aiwiki/0264_ML_Arch_LR_OCP)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:LR :bookmark:OCP
-- 2023-02-02 16:54&nbsp;&nbsp; [Learning Rate 学习率](aiwiki/0265_ML_Arch_LR)&nbsp;&nbsp; :bookmark:ML :bookmark:Arch :bookmark:LR
 - 2023-01-17 20:35&nbsp;&nbsp; [NVIDIA GPU Driver 问题](linux/0110_Ubuntu_Issues_NVIDIAGPUDriver)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Issues :bookmark:NVIDIAGPUDriver
 - 2023-01-05 14:53&nbsp;&nbsp; [Image](aiwiki/0361_OpenCV_IO_Image)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IO :bookmark:Image
 - 2022-12-29 14:33&nbsp;&nbsp; [GithubEmoji](xwiki/0160_Doc_Markdown_GithubEmoji)&nbsp;&nbsp; :bookmark:Doc :bookmark:Markdown :bookmark:GithubEmoji
@@ -4130,7 +5086,6 @@
 - 2022-12-15 09:59&nbsp;&nbsp; [manim](xwiki/0141_Tools_manim)&nbsp;&nbsp; :bookmark:Tools :bookmark:manim
 - 2022-11-29 11:17&nbsp;&nbsp; [boxFilter](aiwiki/0319_OpenCV_IP_Filter_boxFilter)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IP :bookmark:Filter :bookmark:boxFilter
 - 2022-11-28 15:25&nbsp;&nbsp; [Bilateral Filtering for Gray and Color Images](aiwiki/0318_OpenCV_IP_Filter_bilateralFilter_BF)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IP :bookmark:Filter :bookmark:bilateralFilter :bookmark:BF
-- 2022-08-25 15:27&nbsp;&nbsp; [Host UI](xwiki/0051_Hypervisor_Docker_UI)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:UI
 - 2022-08-25 11:39&nbsp;&nbsp; [Issues](xwiki/0149_Hypervisor_Docker_Issues)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:Issues
 - 2022-07-11 09:39&nbsp;&nbsp; [Base64](xwiki/0208_X_Base64)&nbsp;&nbsp; :bookmark:X :bookmark:Base64
 - 2022-05-27 16:22&nbsp;&nbsp; [switch](xwiki/0081_Programing_CPP_switch)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:switch
@@ -4168,19 +5123,16 @@
 - 2021-08-05 14:17&nbsp;&nbsp; [Vector](xwiki/0080_Programing_CPP_Vector)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:Vector
 - 2021-07-30 14:51&nbsp;&nbsp; [3D 图像](aiwiki/0039_Media_Image_3DImage)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:3DImage
 - 2021-07-29 13:33&nbsp;&nbsp; [ICX Intel Compiler](xwiki/0013_Programing_Compiler_ICX)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:ICX
-- 2021-05-19 10:16&nbsp;&nbsp; [Build PCL with Windows](aiwiki/0078_3D_Tools_PCL_Install_Windows)&nbsp;&nbsp; :bookmark:3D :bookmark:Tools :bookmark:PCL :bookmark:Install :bookmark:Windows
 - 2021-05-11 15:29&nbsp;&nbsp; [PPF](aiwiki/0083_3D_Tools_PCL_PPF)&nbsp;&nbsp; :bookmark:3D :bookmark:Tools :bookmark:PCL :bookmark:PPF
 - 2021-05-10 14:55&nbsp;&nbsp; [3D](aiwiki/0076_3D)&nbsp;&nbsp; :bookmark:3D
 - 2021-03-30 15:40&nbsp;&nbsp; [BOHB](aiwiki/0219_ML_AutoML_HPO_BO_BOHB)&nbsp;&nbsp; :bookmark:ML :bookmark:AutoML :bookmark:HPO :bookmark:BO :bookmark:BOHB
 - 2021-03-30 15:38&nbsp;&nbsp; [TPE](aiwiki/0221_ML_AutoML_HPO_BO_TPE)&nbsp;&nbsp; :bookmark:ML :bookmark:AutoML :bookmark:HPO :bookmark:BO :bookmark:TPE
 - 2021-03-30 10:28&nbsp;&nbsp; [Acquisition Function](aiwiki/0222_ML_AutoML_HPO_BO_AF)&nbsp;&nbsp; :bookmark:ML :bookmark:AutoML :bookmark:HPO :bookmark:BO :bookmark:AF
-- 2021-03-22 14:58&nbsp;&nbsp; [SMBO](aiwiki/0218_ML_AutoML_HPO_BO_SMBO)&nbsp;&nbsp; :bookmark:ML :bookmark:AutoML :bookmark:HPO :bookmark:BO :bookmark:SMBO
 - 2021-03-02 20:27&nbsp;&nbsp; [Ubuntu Install Steam](linux/0063_Ubuntu_InstallSteam)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:InstallSteam
 - 2021-02-13 11:29&nbsp;&nbsp; [部署到 Gitee](xwiki/0172_Tools_Github_Pages_BaiduMap_Issues)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:BaiduMap :bookmark:Issues
 - 2021-02-08 11:53&nbsp;&nbsp; [README Stats](xwiki/0127_Tools_Github_Pages_ReadmeStats)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:ReadmeStats
 - 2021-02-06 18:45&nbsp;&nbsp; [Geojson Map](xwiki/0177_Tools_Github_Pages_GeojsonMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:Pages :bookmark:GeojsonMap
 - 2021-01-19 11:09&nbsp;&nbsp; [Semaphore](linux/0088_Linux_IPC_Semaphore)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:Semaphore
-- 2021-01-13 16:15&nbsp;&nbsp; [JupyterLab](xwiki/0065_Tools_Jupyter_JupyterLab)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:JupyterLab
 - 2021-01-12 14:59&nbsp;&nbsp; [Tools](linux/0087_Linux_IPC_SharedMemory)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:SharedMemory
 - 2021-01-12 14:17&nbsp;&nbsp; [IPC](linux/0086_Linux_IPC)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC
 - 2020-11-12 14:04&nbsp;&nbsp; [scikit-image 二值化](aiwiki/0331_CV_BIN_ScikitImage)&nbsp;&nbsp; :bookmark:CV :bookmark:BIN :bookmark:ScikitImage
@@ -4196,9 +5148,7 @@
 - 2020-07-06 16:44&nbsp;&nbsp; [Query Strategy 查询/抽样 策略](aiwiki/0276_ML_AL_QS)&nbsp;&nbsp; :bookmark:ML :bookmark:AL :bookmark:QS
 - 2020-07-06 15:16&nbsp;&nbsp; [Uncertainty Sampling](aiwiki/0275_ML_AL_QS_UncertaintySampling)&nbsp;&nbsp; :bookmark:ML :bookmark:AL :bookmark:QS :bookmark:UncertaintySampling
 - 2020-06-18 15:00&nbsp;&nbsp; [参数](xwiki/0106_Programing_Shell_ARG)&nbsp;&nbsp; :bookmark:Programing :bookmark:Shell :bookmark:ARG
-- 2020-06-15 14:51&nbsp;&nbsp; [kill 停止进程](linux/0019_Tools_Process_kill)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:kill
 - 2020-06-06 23:32&nbsp;&nbsp; [aria2](linux/0091_Ubuntu_Download_aria2)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Download :bookmark:aria2
-- 2020-06-06 16:04&nbsp;&nbsp; [Vi 用例](linux/0018_Tools_Text_Vi_UseCase)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Vi :bookmark:UseCase
 - 2020-06-06 15:54&nbsp;&nbsp; [Vi 常用插件](linux/0017_Tools_Text_Vi_Plugins)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Vi :bookmark:Plugins
 - 2020-06-05 14:50&nbsp;&nbsp; [Make](xwiki/0063_Build_Make)&nbsp;&nbsp; :bookmark:Build :bookmark:Make
 - 2020-06-03 10:29&nbsp;&nbsp; [Ubuntu Install](xwiki/0166_Programing_Compiler_GCC_UbuntuInstall)&nbsp;&nbsp; :bookmark:Programing :bookmark:Compiler :bookmark:GCC :bookmark:UbuntuInstall
@@ -4214,8 +5164,6 @@
 - 2020-02-01 17:01&nbsp;&nbsp; [文件系统格式](linux/0081_FileSystem_Format)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Format
 - 2019-12-27 15:36&nbsp;&nbsp; [进程管理工具](linux/0032_Tools_Process)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process
 - 2019-12-08 00:50&nbsp;&nbsp; [Arch](xwiki/0069_Tools_Jupyter_Arch)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:Arch
-- 2019-11-18 13:35&nbsp;&nbsp; [Dockerfile](xwiki/0048_Hypervisor_Docker_Dockerfile)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:Dockerfile
-- 2019-11-15 14:21&nbsp;&nbsp; [assert](xwiki/0094_Programing_Python_assert)&nbsp;&nbsp; :bookmark:Programing :bookmark:Python :bookmark:assert
 - 2019-11-15 10:20&nbsp;&nbsp; [CICD](xwiki/0134_Tools_Gitlab_CICD)&nbsp;&nbsp; :bookmark:Tools :bookmark:Gitlab :bookmark:CICD
 - 2019-10-29 11:46&nbsp;&nbsp; [UseLocalPackage](xwiki/0068_Tools_Jupyter_UseLocalPackage)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jupyter :bookmark:UseLocalPackage
 - 2019-10-14 11:19&nbsp;&nbsp; [File System](linux/0064_FileSystem)&nbsp;&nbsp; :bookmark:FileSystem
@@ -4253,7 +5201,6 @@
 - 2019-02-28 14:51&nbsp;&nbsp; [json](linux/0042_Tools_Text_json)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:json
 - 2019-02-03 10:21&nbsp;&nbsp; [ChromeExtensions](xwiki/0124_Tools_Github_ChromeExtensions)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:ChromeExtensions
 - 2019-02-03 09:39&nbsp;&nbsp; [Sourcegraph](xwiki/0125_Tools_Github_ChromeExtensions_Sourcegraph)&nbsp;&nbsp; :bookmark:Tools :bookmark:Github :bookmark:ChromeExtensions :bookmark:Sourcegraph
-- 2019-01-28 10:29&nbsp;&nbsp; [Semi-Supervised Learning 半监督学习](aiwiki/0271_ML_SSL)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL
 - 2018-12-20 16:46&nbsp;&nbsp; [膨胀腐蚀](aiwiki/0344_OpenCV_IP_Filter_morphology)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IP :bookmark:Filter :bookmark:morphology
 - 2018-12-14 15:28&nbsp;&nbsp; [rename](linux/0050_Tools_File_rename)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:rename
 - 2018-12-13 21:39&nbsp;&nbsp; [CVAT](aiwiki/0073_Tools_Label_CVAT)&nbsp;&nbsp; :bookmark:Tools :bookmark:Label :bookmark:CVAT
@@ -4265,7 +5212,6 @@
 - 2018-11-25 18:08&nbsp;&nbsp; [putty](xwiki/0161_Tools_putty)&nbsp;&nbsp; :bookmark:Tools :bookmark:putty
 - 2018-11-25 02:39&nbsp;&nbsp; [mosquitto](xwiki/0142_Tools_mosquitto)&nbsp;&nbsp; :bookmark:Tools :bookmark:mosquitto
 - 2018-11-23 12:31&nbsp;&nbsp; [Task 管理工具 crontab](linux/0071_Tools_TaskSchedule_crontab)&nbsp;&nbsp; :bookmark:Tools :bookmark:TaskSchedule :bookmark:crontab
-- 2018-11-11 23:07&nbsp;&nbsp; [Inference Engine](aiwiki/0180_Tools_OV_IE)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:IE
 - 2018-11-06 14:43&nbsp;&nbsp; [桌面不显示](linux/0095_Ubuntu_Issues_DesktopDisplay)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:Issues :bookmark:DesktopDisplay
 - 2018-10-29 14:57&nbsp;&nbsp; [Network](xwiki/0045_Hypervisor_Docker_Network)&nbsp;&nbsp; :bookmark:Hypervisor :bookmark:Docker :bookmark:Network
 - 2018-10-26 14:35&nbsp;&nbsp; [设置静态IP](linux/0085_Linux_Yocto_SetStaticIP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Yocto :bookmark:SetStaticIP
@@ -4277,4 +5223,4 @@
 - 2018-07-27 14:10&nbsp;&nbsp; [Open Source License](xwiki/0147_X_OpenSourceLicense)&nbsp;&nbsp; :bookmark:X :bookmark:OpenSourceLicense
 
 <!-- tabs:end -->
-> `@2026.12.02 15:42:13`
+> `@2026.12.03 17:59:50`

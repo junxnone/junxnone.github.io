@@ -9237,7 +9237,7 @@
     {
       "id": "xwiki Tools Github Pages BaiduMap",
       "group": 4,
-      "title": "BaiduMap",
+      "title": "Baidu Map",
       "url": "https://junxnone.github.io/xwiki/#/0132_Tools_Github_Pages_BaiduMap",
       "visible": true,
       "expand": true,
@@ -10704,7 +10704,7 @@
     {
       "id": "aiwiki ML SSL",
       "group": 2,
-      "title": "Semi-Supervised Learning 半监督学习",
+      "title": "Semi-Supervised Learning",
       "url": "https://junxnone.github.io/aiwiki/#/0271_ML_SSL",
       "visible": true,
       "expand": true,
@@ -11947,6 +11947,15 @@
       "id": "aiwiki CV RoadMap",
       "group": 2,
       "title": "[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)",
+      "url": "https://junxnone.github.io/aiwiki/#/",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RoadMap",
+      "group": 2,
+      "title": "[LM RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0858_LM_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)",
       "url": "https://junxnone.github.io/aiwiki/#/",
       "visible": true,
       "expand": true,
@@ -14554,6 +14563,2886 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Tools OV RoadMap",
+      "group": 3,
+      "title": "[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)",
+      "url": "https://junxnone.github.io/aiwiki/#/",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro History",
+      "group": 3,
+      "title": "大模型发展简史",
+      "url": "https://junxnone.github.io/aiwiki/#/0860_LM_Intro_History",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro GPTEvolution",
+      "group": 3,
+      "title": "GPT 系列演进",
+      "url": "https://junxnone.github.io/aiwiki/#/0861_LM_Intro_GPTEvolution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro OpenClosed",
+      "group": 3,
+      "title": "开源与闭源模型对比",
+      "url": "https://junxnone.github.io/aiwiki/#/0862_LM_Intro_OpenClosed",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro Glossary",
+      "group": 3,
+      "title": "大模型术语速查",
+      "url": "https://junxnone.github.io/aiwiki/#/0863_LM_Intro_Glossary",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro ModelSelection",
+      "group": 3,
+      "title": "如何选择模型",
+      "url": "https://junxnone.github.io/aiwiki/#/0864_LM_Intro_ModelSelection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro SelectionTree",
+      "group": 3,
+      "title": "模型选型决策树",
+      "url": "https://junxnone.github.io/aiwiki/#/0865_LM_Intro_SelectionTree",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro HardwareMatch",
+      "group": 3,
+      "title": "模型与硬件匹配",
+      "url": "https://junxnone.github.io/aiwiki/#/0866_LM_Intro_HardwareMatch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro LearningPath",
+      "group": 3,
+      "title": "大模型学习路径",
+      "url": "https://junxnone.github.io/aiwiki/#/0867_LM_Intro_LearningPath",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro Vendors",
+      "group": 3,
+      "title": "主流厂商与模型生态",
+      "url": "https://junxnone.github.io/aiwiki/#/0868_LM_Intro_Vendors",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro ChineseLLMs",
+      "group": 3,
+      "title": "国产大模型概览",
+      "url": "https://junxnone.github.io/aiwiki/#/0869_LM_Intro_ChineseLLMs",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro APIPricing",
+      "group": 3,
+      "title": "商业模式与 API 计费",
+      "url": "https://junxnone.github.io/aiwiki/#/0870_LM_Intro_APIPricing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro Industries",
+      "group": 3,
+      "title": "大模型行业应用概览",
+      "url": "https://junxnone.github.io/aiwiki/#/0871_LM_Intro_Industries",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro Emergence",
+      "group": 3,
+      "title": "涌现能力与 Scaling Law",
+      "url": "https://junxnone.github.io/aiwiki/#/0872_LM_Intro_Emergence",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro Capabilities",
+      "group": 3,
+      "title": "大模型能做什么",
+      "url": "https://junxnone.github.io/aiwiki/#/0873_LM_Intro_Capabilities",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro Limitations",
+      "group": 3,
+      "title": "大模型的局限与幻觉",
+      "url": "https://junxnone.github.io/aiwiki/#/0874_LM_Intro_Limitations",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro ContextWindow",
+      "group": 3,
+      "title": "上下文窗口与记忆",
+      "url": "https://junxnone.github.io/aiwiki/#/0875_LM_Intro_ContextWindow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro FoundationModel",
+      "group": 3,
+      "title": "语言模型 vs 基础模型",
+      "url": "https://junxnone.github.io/aiwiki/#/0876_LM_Intro_FoundationModel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro ThreeStages",
+      "group": 3,
+      "title": "预训练 微调 对齐三阶段",
+      "url": "https://junxnone.github.io/aiwiki/#/0877_LM_Intro_ThreeStages",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro VsNLP",
+      "group": 3,
+      "title": "大模型与传统 NLP 的区别",
+      "url": "https://junxnone.github.io/aiwiki/#/0878_LM_Intro_VsNLP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro OpenModels",
+      "group": 3,
+      "title": "主流开源模型家族",
+      "url": "https://junxnone.github.io/aiwiki/#/0879_LM_Intro_OpenModels",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro ModelCardLicense",
+      "group": 3,
+      "title": "模型卡与许可证",
+      "url": "https://junxnone.github.io/aiwiki/#/0880_LM_Intro_ModelCardLicense",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro HuggingFace",
+      "group": 3,
+      "title": "Hugging Face 生态入门",
+      "url": "https://junxnone.github.io/aiwiki/#/0881_LM_Intro_HuggingFace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro ModelDownload",
+      "group": 3,
+      "title": "模型下载与缓存管理",
+      "url": "https://junxnone.github.io/aiwiki/#/0882_LM_Intro_ModelDownload",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro Ollama",
+      "group": 3,
+      "title": "本地运行大模型 Ollama",
+      "url": "https://junxnone.github.io/aiwiki/#/0883_LM_Intro_Ollama",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro TransformersInfer",
+      "group": 3,
+      "title": "Transformers 推理入门",
+      "url": "https://junxnone.github.io/aiwiki/#/0884_LM_Intro_TransformersInfer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro OnlineAPI",
+      "group": 3,
+      "title": "调用在线 API 入门",
+      "url": "https://junxnone.github.io/aiwiki/#/0885_LM_Intro_OnlineAPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Intro QAProject",
+      "group": 3,
+      "title": "入门项目 本地问答机器人",
+      "url": "https://junxnone.github.io/aiwiki/#/0886_LM_Intro_QAProject",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics EncoderDecoder",
+      "group": 3,
+      "title": "Encoder 与 Decoder 架构",
+      "url": "https://junxnone.github.io/aiwiki/#/0887_LM_Basics_EncoderDecoder",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics ResidualNorm",
+      "group": 3,
+      "title": "残差连接与归一化",
+      "url": "https://junxnone.github.io/aiwiki/#/0888_LM_Basics_ResidualNorm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics FFNSwiGLU",
+      "group": 3,
+      "title": "FFN 与 SwiGLU",
+      "url": "https://junxnone.github.io/aiwiki/#/0889_LM_Basics_FFNSwiGLU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics PreLN",
+      "group": 3,
+      "title": "Pre-LN 与 Post-LN",
+      "url": "https://junxnone.github.io/aiwiki/#/0890_LM_Basics_PreLN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics RMSNorm",
+      "group": 3,
+      "title": "RMSNorm",
+      "url": "https://junxnone.github.io/aiwiki/#/0891_LM_Basics_RMSNorm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics Activation",
+      "group": 3,
+      "title": "GELU Swish 激活函数",
+      "url": "https://junxnone.github.io/aiwiki/#/0892_LM_Basics_Activation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics BERT",
+      "group": 3,
+      "title": "Encoder-only BERT",
+      "url": "https://junxnone.github.io/aiwiki/#/0893_LM_Basics_BERT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics GPT",
+      "group": 3,
+      "title": "Decoder-only GPT",
+      "url": "https://junxnone.github.io/aiwiki/#/0894_LM_Basics_GPT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics T5",
+      "group": 3,
+      "title": "Encoder-Decoder T5",
+      "url": "https://junxnone.github.io/aiwiki/#/0895_LM_Basics_T5",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics RoPE",
+      "group": 3,
+      "title": "RoPE 与 ALiBi",
+      "url": "https://junxnone.github.io/aiwiki/#/0896_LM_Basics_RoPE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics GQA",
+      "group": 3,
+      "title": "MQA 与 GQA",
+      "url": "https://junxnone.github.io/aiwiki/#/0897_LM_Basics_GQA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics MLA",
+      "group": 3,
+      "title": "MLA 多头潜在注意力",
+      "url": "https://junxnone.github.io/aiwiki/#/0898_LM_Basics_MLA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics SlidingWindow",
+      "group": 3,
+      "title": "滑动窗口注意力",
+      "url": "https://junxnone.github.io/aiwiki/#/0899_LM_Basics_SlidingWindow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics AttentionComplexity",
+      "group": 3,
+      "title": "注意力复杂度分析",
+      "url": "https://junxnone.github.io/aiwiki/#/0900_LM_Basics_AttentionComplexity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics KVMemory",
+      "group": 3,
+      "title": "KV 的内存占用计算",
+      "url": "https://junxnone.github.io/aiwiki/#/0901_LM_Basics_KVMemory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics Autoregressive",
+      "group": 3,
+      "title": "自回归语言建模",
+      "url": "https://junxnone.github.io/aiwiki/#/0902_LM_Basics_Autoregressive",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics Perplexity",
+      "group": 3,
+      "title": "困惑度 Perplexity",
+      "url": "https://junxnone.github.io/aiwiki/#/0903_LM_Basics_Perplexity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics SoftmaxTemperature",
+      "group": 3,
+      "title": "Softmax 与温度",
+      "url": "https://junxnone.github.io/aiwiki/#/0904_LM_Basics_SoftmaxTemperature",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics Sampling",
+      "group": 3,
+      "title": "采样策略 Top-k Top-p",
+      "url": "https://junxnone.github.io/aiwiki/#/0905_LM_Basics_Sampling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics PromptContext",
+      "group": 3,
+      "title": "Prompt 与上下文",
+      "url": "https://junxnone.github.io/aiwiki/#/0906_LM_Basics_PromptContext",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics TrainingObjective",
+      "group": 3,
+      "title": "语言模型的训练目标 CLM 与 MLM",
+      "url": "https://junxnone.github.io/aiwiki/#/0907_LM_Basics_TrainingObjective",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics CrossEntropy",
+      "group": 3,
+      "title": "交叉熵损失",
+      "url": "https://junxnone.github.io/aiwiki/#/0908_LM_Basics_CrossEntropy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics Tokenization",
+      "group": 3,
+      "title": "词表与 Token 化概览",
+      "url": "https://junxnone.github.io/aiwiki/#/0909_LM_Basics_Tokenization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics BPE",
+      "group": 3,
+      "title": "BPE 与 SentencePiece",
+      "url": "https://junxnone.github.io/aiwiki/#/0910_LM_Basics_BPE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics ParamCount",
+      "group": 3,
+      "title": "参数量计算公式",
+      "url": "https://junxnone.github.io/aiwiki/#/0911_LM_Basics_ParamCount",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics TrainFLOPs",
+      "group": 3,
+      "title": "训练 FLOPs 估算",
+      "url": "https://junxnone.github.io/aiwiki/#/0912_LM_Basics_TrainFLOPs",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics MemoryEstimate",
+      "group": 3,
+      "title": "显存占用估算",
+      "url": "https://junxnone.github.io/aiwiki/#/0913_LM_Basics_MemoryEstimate",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics Backprop",
+      "group": 3,
+      "title": "反向传播与梯度",
+      "url": "https://junxnone.github.io/aiwiki/#/0914_LM_Basics_Backprop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics Optimizers",
+      "group": 3,
+      "title": "优化器 SGD 与 Adam",
+      "url": "https://junxnone.github.io/aiwiki/#/0915_LM_Basics_Optimizers",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics MixedPrecision",
+      "group": 3,
+      "title": "混合精度 FP16 BF16",
+      "url": "https://junxnone.github.io/aiwiki/#/0916_LM_Basics_MixedPrecision",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics GPUBasics",
+      "group": 3,
+      "title": "GPU 显存与算力基础",
+      "url": "https://junxnone.github.io/aiwiki/#/0917_LM_Basics_GPUBasics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics CUDA",
+      "group": 3,
+      "title": "CUDA 与 GPU 架构入门",
+      "url": "https://junxnone.github.io/aiwiki/#/0918_LM_Basics_CUDA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics TensorCore",
+      "group": 3,
+      "title": "Tensor Core 与算力单位",
+      "url": "https://junxnone.github.io/aiwiki/#/0919_LM_Basics_TensorCore",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Basics Roofline",
+      "group": 3,
+      "title": "HBM 带宽与 Roofline",
+      "url": "https://junxnone.github.io/aiwiki/#/0920_LM_Basics_Roofline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train DataCleaning",
+      "group": 3,
+      "title": "数据清洗与去重",
+      "url": "https://junxnone.github.io/aiwiki/#/0921_LM_Train_DataCleaning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train DataMixing",
+      "group": 3,
+      "title": "数据配比与课程学习",
+      "url": "https://junxnone.github.io/aiwiki/#/0922_LM_Train_DataMixing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train SyntheticData",
+      "group": 3,
+      "title": "合成数据",
+      "url": "https://junxnone.github.io/aiwiki/#/0923_LM_Train_SyntheticData",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train DataQuality",
+      "group": 3,
+      "title": "数据质量评估",
+      "url": "https://junxnone.github.io/aiwiki/#/0924_LM_Train_DataQuality",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train DataCompliance",
+      "group": 3,
+      "title": "版权与数据合规",
+      "url": "https://junxnone.github.io/aiwiki/#/0925_LM_Train_DataCompliance",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train CommonCrawl",
+      "group": 3,
+      "title": "网页爬取与 Common Crawl",
+      "url": "https://junxnone.github.io/aiwiki/#/0926_LM_Train_CommonCrawl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train CorpusFormat",
+      "group": 3,
+      "title": "语料格式与存储",
+      "url": "https://junxnone.github.io/aiwiki/#/0927_LM_Train_CorpusFormat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train DataFiltering",
+      "group": 3,
+      "title": "数据去毒与过滤",
+      "url": "https://junxnone.github.io/aiwiki/#/0928_LM_Train_DataFiltering",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train MultilingualCode",
+      "group": 3,
+      "title": "多语言与代码数据",
+      "url": "https://junxnone.github.io/aiwiki/#/0929_LM_Train_MultilingualCode",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train DataPacking",
+      "group": 3,
+      "title": "数据 Tokenize 与打包",
+      "url": "https://junxnone.github.io/aiwiki/#/0930_LM_Train_DataPacking",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train ScalingLaw",
+      "group": 3,
+      "title": "Scaling Law 与算力预算",
+      "url": "https://junxnone.github.io/aiwiki/#/0931_LM_Train_ScalingLaw",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train Chinchilla",
+      "group": 3,
+      "title": "Chinchilla 最优配比",
+      "url": "https://junxnone.github.io/aiwiki/#/0932_LM_Train_Chinchilla",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Install",
+      "group": 3,
+      "title": "安装与环境配置",
+      "url": "https://junxnone.github.io/aiwiki/#/0933_Tools_OV_Install",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train Overtraining",
+      "group": 3,
+      "title": "Epoch 与过训练",
+      "url": "https://junxnone.github.io/aiwiki/#/0934_LM_Train_Overtraining",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Quickstart",
+      "group": 3,
+      "title": "第一个推理程序",
+      "url": "https://junxnone.github.io/aiwiki/#/0935_Tools_OV_Quickstart",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Notebooks",
+      "group": 3,
+      "title": "OpenVINO Notebooks",
+      "url": "https://junxnone.github.io/aiwiki/#/0936_Tools_OV_Notebooks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV BenchmarkApp",
+      "group": 3,
+      "title": "benchmark_app",
+      "url": "https://junxnone.github.io/aiwiki/#/0937_Tools_OV_BenchmarkApp",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV Benchmark",
+      "group": 3,
+      "title": "基准与对比方法",
+      "url": "https://junxnone.github.io/aiwiki/#/0938_Tools_OV_Benchmark",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train Ablation",
+      "group": 3,
+      "title": "小模型消融实验",
+      "url": "https://junxnone.github.io/aiwiki/#/0939_LM_Train_Ablation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OVC",
+      "group": 3,
+      "title": "ovc 与 convert_model",
+      "url": "https://junxnone.github.io/aiwiki/#/0940_Tools_OV_OVC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV AsyncInfer",
+      "group": 3,
+      "title": "异步推理与多流",
+      "url": "https://junxnone.github.io/aiwiki/#/0941_Tools_OV_AsyncInfer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train LRSchedule",
+      "group": 3,
+      "title": "学习率调度与预热",
+      "url": "https://junxnone.github.io/aiwiki/#/0942_LM_Train_LRSchedule",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV ModelCache",
+      "group": 3,
+      "title": "模型缓存",
+      "url": "https://junxnone.github.io/aiwiki/#/0943_Tools_OV_ModelCache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train BatchSize",
+      "group": 3,
+      "title": "批大小与梯度累积",
+      "url": "https://junxnone.github.io/aiwiki/#/0944_LM_Train_BatchSize",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV OVMS",
+      "group": 3,
+      "title": "OpenVINO Model Server",
+      "url": "https://junxnone.github.io/aiwiki/#/0945_Tools_OV_OVMS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV GenAI",
+      "group": 3,
+      "title": "OpenVINO GenAI",
+      "url": "https://junxnone.github.io/aiwiki/#/0946_Tools_OV_GenAI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train LossCurve",
+      "group": 3,
+      "title": "损失曲线解读",
+      "url": "https://junxnone.github.io/aiwiki/#/0947_LM_Train_LossCurve",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV CustomOp",
+      "group": 3,
+      "title": "自定义算子",
+      "url": "https://junxnone.github.io/aiwiki/#/0948_Tools_OV_CustomOp",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train ZeROFSDP",
+      "group": 3,
+      "title": "数据并行与 ZeRO FSDP",
+      "url": "https://junxnone.github.io/aiwiki/#/0949_LM_Train_ZeROFSDP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train TPPP",
+      "group": 3,
+      "title": "张量并行与流水线并行",
+      "url": "https://junxnone.github.io/aiwiki/#/0950_LM_Train_TPPP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train Checkpoint",
+      "group": 3,
+      "title": "断点续训与容错",
+      "url": "https://junxnone.github.io/aiwiki/#/0951_LM_Train_Checkpoint",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train Monitoring",
+      "group": 3,
+      "title": "训练监控与排错",
+      "url": "https://junxnone.github.io/aiwiki/#/0952_LM_Train_Monitoring",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train GradClip",
+      "group": 3,
+      "title": "梯度裁剪与溢出",
+      "url": "https://junxnone.github.io/aiwiki/#/0953_LM_Train_GradClip",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train LossSpike",
+      "group": 3,
+      "title": "Loss Spike 排查",
+      "url": "https://junxnone.github.io/aiwiki/#/0954_LM_Train_LossSpike",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train MFU",
+      "group": 3,
+      "title": "训练吞吐 MFU",
+      "url": "https://junxnone.github.io/aiwiki/#/0955_LM_Train_MFU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train DeepSpeedMegatron",
+      "group": 3,
+      "title": "DeepSpeed 与 Megatron",
+      "url": "https://junxnone.github.io/aiwiki/#/0956_LM_Train_DeepSpeedMegatron",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train NCCL",
+      "group": 3,
+      "title": "通信 NCCL 与拓扑",
+      "url": "https://junxnone.github.io/aiwiki/#/0957_LM_Train_NCCL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train CheckpointConvert",
+      "group": 3,
+      "title": "检查点格式转换",
+      "url": "https://junxnone.github.io/aiwiki/#/0958_LM_Train_CheckpointConvert",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Train SmallPretrain",
+      "group": 3,
+      "title": "预训练复现与小模型实验",
+      "url": "https://junxnone.github.io/aiwiki/#/0959_LM_Train_SmallPretrain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT FullVsPEFT",
+      "group": 3,
+      "title": "全参数微调与参数高效微调",
+      "url": "https://junxnone.github.io/aiwiki/#/0960_LM_FT_FullVsPEFT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT DataConstruction",
+      "group": 3,
+      "title": "微调数据构造",
+      "url": "https://junxnone.github.io/aiwiki/#/0961_LM_FT_DataConstruction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT SFT",
+      "group": 3,
+      "title": "指令微调 SFT 实践",
+      "url": "https://junxnone.github.io/aiwiki/#/0962_LM_FT_SFT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT ContinualPretrain",
+      "group": 3,
+      "title": "持续预训练",
+      "url": "https://junxnone.github.io/aiwiki/#/0963_LM_FT_ContinualPretrain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT Forgetting",
+      "group": 3,
+      "title": "灾难性遗忘",
+      "url": "https://junxnone.github.io/aiwiki/#/0964_LM_FT_Forgetting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT DomainAdaptation",
+      "group": 3,
+      "title": "数据混合与领域适配",
+      "url": "https://junxnone.github.io/aiwiki/#/0965_LM_FT_DomainAdaptation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT MultiTask",
+      "group": 3,
+      "title": "多任务微调",
+      "url": "https://junxnone.github.io/aiwiki/#/0966_LM_FT_MultiTask",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT LongContext",
+      "group": 3,
+      "title": "长上下文微调",
+      "url": "https://junxnone.github.io/aiwiki/#/0967_LM_FT_LongContext",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT VocabExtension",
+      "group": 3,
+      "title": "词表扩展与中文化",
+      "url": "https://junxnone.github.io/aiwiki/#/0968_LM_FT_VocabExtension",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT DomainModel",
+      "group": 3,
+      "title": "领域模型构建流程",
+      "url": "https://junxnone.github.io/aiwiki/#/0969_LM_FT_DomainModel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT PromptTuning",
+      "group": 3,
+      "title": "Prompt Tuning",
+      "url": "https://junxnone.github.io/aiwiki/#/0970_LM_FT_PromptTuning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT PTuning",
+      "group": 3,
+      "title": "P-Tuning",
+      "url": "https://junxnone.github.io/aiwiki/#/0971_LM_FT_PTuning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT LoRARank",
+      "group": 3,
+      "title": "LoRA 秩与目标层选择",
+      "url": "https://junxnone.github.io/aiwiki/#/0972_LM_FT_LoRARank",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT DoRA",
+      "group": 3,
+      "title": "DoRA 与 LoRA+",
+      "url": "https://junxnone.github.io/aiwiki/#/0973_LM_FT_DoRA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT QAT",
+      "group": 3,
+      "title": "量化感知微调",
+      "url": "https://junxnone.github.io/aiwiki/#/0974_LM_FT_QAT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT RLHF",
+      "group": 3,
+      "title": "RLHF 与 PPO",
+      "url": "https://junxnone.github.io/aiwiki/#/0975_LM_FT_RLHF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT DPO",
+      "group": 3,
+      "title": "DPO 与偏好优化",
+      "url": "https://junxnone.github.io/aiwiki/#/0976_LM_FT_DPO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT GRPO",
+      "group": 3,
+      "title": "GRPO 与 RLVR",
+      "url": "https://junxnone.github.io/aiwiki/#/0977_LM_FT_GRPO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT RewardModel",
+      "group": 3,
+      "title": "奖励模型",
+      "url": "https://junxnone.github.io/aiwiki/#/0978_LM_FT_RewardModel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT PreferenceData",
+      "group": 3,
+      "title": "偏好数据采集与标注",
+      "url": "https://junxnone.github.io/aiwiki/#/0979_LM_FT_PreferenceData",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT RLAIF",
+      "group": 3,
+      "title": "RLAIF 与 Constitutional AI",
+      "url": "https://junxnone.github.io/aiwiki/#/0980_LM_FT_RLAIF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT KTOORPO",
+      "group": 3,
+      "title": "KTO ORPO SimPO",
+      "url": "https://junxnone.github.io/aiwiki/#/0981_LM_FT_KTOORPO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT PPODetails",
+      "group": 3,
+      "title": "PPO 实现细节",
+      "url": "https://junxnone.github.io/aiwiki/#/0982_LM_FT_PPODetails",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT RewardHacking",
+      "group": 3,
+      "title": "奖励黑客与过优化",
+      "url": "https://junxnone.github.io/aiwiki/#/0983_LM_FT_RewardHacking",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT PRM",
+      "group": 3,
+      "title": "过程奖励 PRM",
+      "url": "https://junxnone.github.io/aiwiki/#/0984_LM_FT_PRM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT DistillAlignment",
+      "group": 3,
+      "title": "蒸馏式对齐",
+      "url": "https://junxnone.github.io/aiwiki/#/0985_LM_FT_DistillAlignment",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT Frameworks",
+      "group": 3,
+      "title": "微调框架对比",
+      "url": "https://junxnone.github.io/aiwiki/#/0986_LM_FT_Frameworks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT MemoryEstimate",
+      "group": 3,
+      "title": "微调显存估算",
+      "url": "https://junxnone.github.io/aiwiki/#/0987_LM_FT_MemoryEstimate",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT LLaMAFactory",
+      "group": 3,
+      "title": "LLaMA-Factory 与 Unsloth",
+      "url": "https://junxnone.github.io/aiwiki/#/0988_LM_FT_LLaMAFactory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT TRL",
+      "group": 3,
+      "title": "TRL 与 Axolotl",
+      "url": "https://junxnone.github.io/aiwiki/#/0989_LM_FT_TRL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT MultiGPU",
+      "group": 3,
+      "title": "多卡微调 DeepSpeed",
+      "url": "https://junxnone.github.io/aiwiki/#/0990_LM_FT_MultiGPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT Troubleshooting",
+      "group": 3,
+      "title": "微调失败排查",
+      "url": "https://junxnone.github.io/aiwiki/#/0991_LM_FT_Troubleshooting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM FT ExportMerge",
+      "group": 3,
+      "title": "微调后的合并与导出",
+      "url": "https://junxnone.github.io/aiwiki/#/0992_LM_FT_ExportMerge",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer PrefillDecode",
+      "group": 3,
+      "title": "Prefill 与 Decode",
+      "url": "https://junxnone.github.io/aiwiki/#/0993_LM_Infer_PrefillDecode",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer LatencyThroughput",
+      "group": 3,
+      "title": "推理延迟与吞吐指标",
+      "url": "https://junxnone.github.io/aiwiki/#/0994_LM_Infer_LatencyThroughput",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer TTFTTPOT",
+      "group": 3,
+      "title": "TTFT 与 TPOT",
+      "url": "https://junxnone.github.io/aiwiki/#/0995_LM_Infer_TTFTTPOT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer MemoryBound",
+      "group": 3,
+      "title": "Roofline 与访存瓶颈",
+      "url": "https://junxnone.github.io/aiwiki/#/0996_LM_Infer_MemoryBound",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer Batching",
+      "group": 3,
+      "title": "批处理与吞吐",
+      "url": "https://junxnone.github.io/aiwiki/#/0997_LM_Infer_Batching",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer GPUUtilization",
+      "group": 3,
+      "title": "GPU 利用率分析",
+      "url": "https://junxnone.github.io/aiwiki/#/0998_LM_Infer_GPUUtilization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer FlashAttention",
+      "group": 3,
+      "title": "FlashAttention",
+      "url": "https://junxnone.github.io/aiwiki/#/0999_LM_Infer_FlashAttention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer PagedAttention",
+      "group": 3,
+      "title": "PagedAttention 与 vLLM",
+      "url": "https://junxnone.github.io/aiwiki/#/1000_LM_Infer_PagedAttention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer ContinuousBatching",
+      "group": 3,
+      "title": "Continuous Batching",
+      "url": "https://junxnone.github.io/aiwiki/#/1001_LM_Infer_ContinuousBatching",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer PrefixCache",
+      "group": 3,
+      "title": "Prefix Cache",
+      "url": "https://junxnone.github.io/aiwiki/#/1002_LM_Infer_PrefixCache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer Disaggregation",
+      "group": 3,
+      "title": "Prefill Decode 分离",
+      "url": "https://junxnone.github.io/aiwiki/#/1003_LM_Infer_Disaggregation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer ChunkedPrefill",
+      "group": 3,
+      "title": "Chunked Prefill",
+      "url": "https://junxnone.github.io/aiwiki/#/1004_LM_Infer_ChunkedPrefill",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer RadixAttention",
+      "group": 3,
+      "title": "RadixAttention",
+      "url": "https://junxnone.github.io/aiwiki/#/1005_LM_Infer_RadixAttention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer KVOffload",
+      "group": 3,
+      "title": "KV Cache 卸载与分层",
+      "url": "https://junxnone.github.io/aiwiki/#/1006_LM_Infer_KVOffload",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer DynamicLoRA",
+      "group": 3,
+      "title": "LoRA 动态加载",
+      "url": "https://junxnone.github.io/aiwiki/#/1007_LM_Infer_DynamicLoRA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer Scheduling",
+      "group": 3,
+      "title": "长序列调度与抢占",
+      "url": "https://junxnone.github.io/aiwiki/#/1008_LM_Infer_Scheduling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer MedusaEAGLE",
+      "group": 3,
+      "title": "投机解码 Medusa EAGLE",
+      "url": "https://junxnone.github.io/aiwiki/#/1009_LM_Infer_MedusaEAGLE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer GrammarDecoding",
+      "group": 3,
+      "title": "约束解码 Grammar",
+      "url": "https://junxnone.github.io/aiwiki/#/1010_LM_Infer_GrammarDecoding",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer Logprobs",
+      "group": 3,
+      "title": "Logprobs 与采样实现",
+      "url": "https://junxnone.github.io/aiwiki/#/1011_LM_Infer_Logprobs",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer LongContext",
+      "group": 3,
+      "title": "长上下文推理",
+      "url": "https://junxnone.github.io/aiwiki/#/1012_LM_Infer_LongContext",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer CostEstimate",
+      "group": 3,
+      "title": "推理成本估算",
+      "url": "https://junxnone.github.io/aiwiki/#/1014_LM_Infer_CostEstimate",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer vLLM",
+      "group": 3,
+      "title": "vLLM",
+      "url": "https://junxnone.github.io/aiwiki/#/1015_LM_Infer_vLLM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer SGLang",
+      "group": 3,
+      "title": "SGLang",
+      "url": "https://junxnone.github.io/aiwiki/#/1016_LM_Infer_SGLang",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer TensorRTLLM",
+      "group": 3,
+      "title": "TensorRT-LLM",
+      "url": "https://junxnone.github.io/aiwiki/#/1017_LM_Infer_TensorRTLLM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer LlamaCpp",
+      "group": 3,
+      "title": "llama.cpp",
+      "url": "https://junxnone.github.io/aiwiki/#/1018_LM_Infer_LlamaCpp",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer OpenVINOGenAI",
+      "group": 3,
+      "title": "OpenVINO GenAI",
+      "url": "https://junxnone.github.io/aiwiki/#/1019_LM_Infer_OpenVINOGenAI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer MLCONNX",
+      "group": 3,
+      "title": "MLC LLM 与 ONNX Runtime",
+      "url": "https://junxnone.github.io/aiwiki/#/1020_LM_Infer_MLCONNX",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Infer EngineSelection",
+      "group": 3,
+      "title": "推理引擎选型",
+      "url": "https://junxnone.github.io/aiwiki/#/1021_LM_Infer_EngineSelection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Compress SLM",
+      "group": 3,
+      "title": "小模型 SLM",
+      "url": "https://junxnone.github.io/aiwiki/#/1031_LM_Compress_SLM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Compress SparseAttention",
+      "group": 3,
+      "title": "稀疏注意力",
+      "url": "https://junxnone.github.io/aiwiki/#/1032_LM_Compress_SparseAttention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Compress EarlyExit",
+      "group": 3,
+      "title": "早退出与动态计算",
+      "url": "https://junxnone.github.io/aiwiki/#/1037_LM_Compress_EarlyExit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Compress MoE",
+      "group": 3,
+      "title": "MoE 压缩",
+      "url": "https://junxnone.github.io/aiwiki/#/1038_LM_Compress_MoE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Compile TorchCompile",
+      "group": 3,
+      "title": "编译优化 torch.compile",
+      "url": "https://junxnone.github.io/aiwiki/#/1039_MO_Compile_TorchCompile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Compile Triton",
+      "group": 3,
+      "title": "算子融合与 Triton",
+      "url": "https://junxnone.github.io/aiwiki/#/1040_MO_Compile_Triton",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Compile GraphOptimization",
+      "group": 3,
+      "title": "推理图优化",
+      "url": "https://junxnone.github.io/aiwiki/#/1041_MO_Compile_GraphOptimization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy GPUSelection",
+      "group": 3,
+      "title": "GPU 选型与成本",
+      "url": "https://junxnone.github.io/aiwiki/#/1042_LM_Deploy_GPUSelection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy Mobile",
+      "group": 3,
+      "title": "端侧与手机部署",
+      "url": "https://junxnone.github.io/aiwiki/#/1043_LM_Deploy_Mobile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy CloudGPU",
+      "group": 3,
+      "title": "GPU 云服务选择",
+      "url": "https://junxnone.github.io/aiwiki/#/1044_LM_Deploy_CloudGPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy CPUNPU",
+      "group": 3,
+      "title": "CPU 与 NPU 推理",
+      "url": "https://junxnone.github.io/aiwiki/#/1045_LM_Deploy_CPUNPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy WebGPU",
+      "group": 3,
+      "title": "WebGPU 浏览器推理",
+      "url": "https://junxnone.github.io/aiwiki/#/1046_LM_Deploy_WebGPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy FileFormats",
+      "group": 3,
+      "title": "模型文件格式 safetensors GGUF",
+      "url": "https://junxnone.github.io/aiwiki/#/1047_LM_Deploy_FileFormats",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy HotReload",
+      "group": 3,
+      "title": "模型热更新",
+      "url": "https://junxnone.github.io/aiwiki/#/1048_LM_Deploy_HotReload",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy Container",
+      "group": 3,
+      "title": "容器镜像与依赖",
+      "url": "https://junxnone.github.io/aiwiki/#/1049_LM_Deploy_Container",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy OnPremise",
+      "group": 3,
+      "title": "私有化部署方案",
+      "url": "https://junxnone.github.io/aiwiki/#/1050_LM_Deploy_OnPremise",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy Autoscaling",
+      "group": 3,
+      "title": "弹性伸缩与排队",
+      "url": "https://junxnone.github.io/aiwiki/#/1051_LM_Deploy_Autoscaling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy SemanticCache",
+      "group": 3,
+      "title": "语义缓存",
+      "url": "https://junxnone.github.io/aiwiki/#/1052_LM_Deploy_SemanticCache",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy RateLimit",
+      "group": 3,
+      "title": "计费与限流",
+      "url": "https://junxnone.github.io/aiwiki/#/1053_LM_Deploy_RateLimit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy Canary",
+      "group": 3,
+      "title": "灰度与回滚",
+      "url": "https://junxnone.github.io/aiwiki/#/1054_LM_Deploy_Canary",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy ModelRouting",
+      "group": 3,
+      "title": "多模型路由",
+      "url": "https://junxnone.github.io/aiwiki/#/1055_LM_Deploy_ModelRouting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy ABTest",
+      "group": 3,
+      "title": "A/B 测试",
+      "url": "https://junxnone.github.io/aiwiki/#/B 测试](",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy SLA",
+      "group": 3,
+      "title": "SLA 与容量规划",
+      "url": "https://junxnone.github.io/aiwiki/#/1057_LM_Deploy_SLA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy Observability",
+      "group": 3,
+      "title": "可观测 日志指标追踪",
+      "url": "https://junxnone.github.io/aiwiki/#/1058_LM_Deploy_Observability",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy CostOptimization",
+      "group": 3,
+      "title": "成本优化与削峰",
+      "url": "https://junxnone.github.io/aiwiki/#/1059_LM_Deploy_CostOptimization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy OpenAIAPI",
+      "group": 3,
+      "title": "API 兼容 OpenAI 接口",
+      "url": "https://junxnone.github.io/aiwiki/#/1060_LM_Deploy_OpenAIAPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy Streaming",
+      "group": 3,
+      "title": "流式输出 SSE",
+      "url": "https://junxnone.github.io/aiwiki/#/1061_LM_Deploy_Streaming",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Deploy AsyncQueue",
+      "group": 3,
+      "title": "长任务与异步队列",
+      "url": "https://junxnone.github.io/aiwiki/#/1062_LM_Deploy_AsyncQueue",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt Basics",
+      "group": 3,
+      "title": "Prompt 工程基础",
+      "url": "https://junxnone.github.io/aiwiki/#/1063_LM_Prompt_Basics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt FewShotCoT",
+      "group": 3,
+      "title": "Few-shot 与 CoT",
+      "url": "https://junxnone.github.io/aiwiki/#/1064_LM_Prompt_FewShotCoT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt Templates",
+      "group": 3,
+      "title": "提示词模板与版本管理",
+      "url": "https://junxnone.github.io/aiwiki/#/1065_LM_Prompt_Templates",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt Injection",
+      "group": 3,
+      "title": "提示注入与防护",
+      "url": "https://junxnone.github.io/aiwiki/#/1066_LM_Prompt_Injection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt SystemPrompt",
+      "group": 3,
+      "title": "系统提示与角色设定",
+      "url": "https://junxnone.github.io/aiwiki/#/1067_LM_Prompt_SystemPrompt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt StructuredOutput",
+      "group": 3,
+      "title": "输出格式 JSON 与结构化",
+      "url": "https://junxnone.github.io/aiwiki/#/1068_LM_Prompt_StructuredOutput",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt SelfConsistency",
+      "group": 3,
+      "title": "自我一致性与反思",
+      "url": "https://junxnone.github.io/aiwiki/#/1069_LM_Prompt_SelfConsistency",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt ReActToT",
+      "group": 3,
+      "title": "ReAct 与思维树",
+      "url": "https://junxnone.github.io/aiwiki/#/1070_LM_Prompt_ReActToT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt Compression",
+      "group": 3,
+      "title": "提示压缩与长文本",
+      "url": "https://junxnone.github.io/aiwiki/#/1071_LM_Prompt_Compression",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Prompt Evaluation",
+      "group": 3,
+      "title": "提示词评测与回归",
+      "url": "https://junxnone.github.io/aiwiki/#/1072_LM_Prompt_Evaluation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG Chunking",
+      "group": 3,
+      "title": "文档切分与 Embedding",
+      "url": "https://junxnone.github.io/aiwiki/#/1073_LM_RAG_Chunking",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG VectorDB",
+      "group": 3,
+      "title": "向量数据库",
+      "url": "https://junxnone.github.io/aiwiki/#/1074_LM_RAG_VectorDB",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG Rerank",
+      "group": 3,
+      "title": "检索与重排序",
+      "url": "https://junxnone.github.io/aiwiki/#/1075_LM_RAG_Rerank",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG Evaluation",
+      "group": 3,
+      "title": "RAG 评估",
+      "url": "https://junxnone.github.io/aiwiki/#/1076_LM_RAG_Evaluation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG GraphRAG",
+      "group": 3,
+      "title": "GraphRAG",
+      "url": "https://junxnone.github.io/aiwiki/#/1077_LM_RAG_GraphRAG",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG EmbeddingModels",
+      "group": 3,
+      "title": "Embedding 模型选型",
+      "url": "https://junxnone.github.io/aiwiki/#/1078_LM_RAG_EmbeddingModels",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG HybridSearch",
+      "group": 3,
+      "title": "混合检索 BM25 加向量",
+      "url": "https://junxnone.github.io/aiwiki/#/1079_LM_RAG_HybridSearch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG QueryRewrite",
+      "group": 3,
+      "title": "查询改写与扩展",
+      "url": "https://junxnone.github.io/aiwiki/#/1080_LM_RAG_QueryRewrite",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG Multimodal",
+      "group": 3,
+      "title": "多模态 RAG",
+      "url": "https://junxnone.github.io/aiwiki/#/1081_LM_RAG_Multimodal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG KnowledgeBase",
+      "group": 3,
+      "title": "知识库构建流程",
+      "url": "https://junxnone.github.io/aiwiki/#/1082_LM_RAG_KnowledgeBase",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG Troubleshooting",
+      "group": 3,
+      "title": "RAG 常见问题排查",
+      "url": "https://junxnone.github.io/aiwiki/#/1083_LM_RAG_Troubleshooting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM RAG VsFineTuning",
+      "group": 3,
+      "title": "RAG 与微调的取舍",
+      "url": "https://junxnone.github.io/aiwiki/#/1084_LM_RAG_VsFineTuning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Agent FunctionCalling",
+      "group": 3,
+      "title": "Function Calling",
+      "url": "https://junxnone.github.io/aiwiki/#/1085_LM_Agent_FunctionCalling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Agent MCP",
+      "group": 3,
+      "title": "MCP 与工具协议",
+      "url": "https://junxnone.github.io/aiwiki/#/1086_LM_Agent_MCP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Agent Architecture",
+      "group": 3,
+      "title": "Agent 架构与规划",
+      "url": "https://junxnone.github.io/aiwiki/#/1087_LM_Agent_Architecture",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Agent Memory",
+      "group": 3,
+      "title": "Agent 记忆",
+      "url": "https://junxnone.github.io/aiwiki/#/1088_LM_Agent_Memory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Agent MultiAgent",
+      "group": 3,
+      "title": "多 Agent 协作",
+      "url": "https://junxnone.github.io/aiwiki/#/1089_LM_Agent_MultiAgent",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Agent Workflow",
+      "group": 3,
+      "title": "工作流编排",
+      "url": "https://junxnone.github.io/aiwiki/#/1090_LM_Agent_Workflow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Agent PlanReflect",
+      "group": 3,
+      "title": "计划与反思",
+      "url": "https://junxnone.github.io/aiwiki/#/1091_LM_Agent_PlanReflect",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Agent CodeSandbox",
+      "group": 3,
+      "title": "代码解释器与沙箱",
+      "url": "https://junxnone.github.io/aiwiki/#/1092_LM_Agent_CodeSandbox",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Agent ComputerUse",
+      "group": 3,
+      "title": "浏览器与电脑操控",
+      "url": "https://junxnone.github.io/aiwiki/#/1093_LM_Agent_ComputerUse",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Agent Evaluation",
+      "group": 3,
+      "title": "Agent 评测",
+      "url": "https://junxnone.github.io/aiwiki/#/1094_LM_Agent_Evaluation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Agent Security",
+      "group": 3,
+      "title": "Agent 安全",
+      "url": "https://junxnone.github.io/aiwiki/#/1095_LM_Agent_Security",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Agent LongTermMemory",
+      "group": 3,
+      "title": "长期记忆与个性化",
+      "url": "https://junxnone.github.io/aiwiki/#/1096_LM_Agent_LongTermMemory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Agent Frameworks",
+      "group": 3,
+      "title": "Multi-Agent 框架 AutoGen CrewAI",
+      "url": "https://junxnone.github.io/aiwiki/#/1097_LM_Agent_Frameworks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Agent A2A",
+      "group": 3,
+      "title": "A2A 协议",
+      "url": "https://junxnone.github.io/aiwiki/#/1098_LM_Agent_A2A",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App LangChain",
+      "group": 3,
+      "title": "LangChain 与 LlamaIndex",
+      "url": "https://junxnone.github.io/aiwiki/#/1099_LM_App_LangChain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App CodeAssistant",
+      "group": 3,
+      "title": "代码助手",
+      "url": "https://junxnone.github.io/aiwiki/#/1100_LM_App_CodeAssistant",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App Chatbot",
+      "group": 3,
+      "title": "对话系统设计",
+      "url": "https://junxnone.github.io/aiwiki/#/1101_LM_App_Chatbot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App Observability",
+      "group": 3,
+      "title": "应用评测与观测",
+      "url": "https://junxnone.github.io/aiwiki/#/1102_LM_App_Observability",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App CustomerService",
+      "group": 3,
+      "title": "聊天机器人与客服",
+      "url": "https://junxnone.github.io/aiwiki/#/1103_LM_App_CustomerService",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App SmartSearch",
+      "group": 3,
+      "title": "智能搜索与问答",
+      "url": "https://junxnone.github.io/aiwiki/#/1104_LM_App_SmartSearch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App Summarization",
+      "group": 3,
+      "title": "文档处理与摘要",
+      "url": "https://junxnone.github.io/aiwiki/#/1105_LM_App_Summarization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App Text2SQL",
+      "group": 3,
+      "title": "数据分析与 Text2SQL",
+      "url": "https://junxnone.github.io/aiwiki/#/1106_LM_App_Text2SQL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App WritingTranslation",
+      "group": 3,
+      "title": "写作与翻译",
+      "url": "https://junxnone.github.io/aiwiki/#/1107_LM_App_WritingTranslation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App Copilot",
+      "group": 3,
+      "title": "办公助手",
+      "url": "https://junxnone.github.io/aiwiki/#/1108_LM_App_Copilot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App VerticalDomains",
+      "group": 3,
+      "title": "教育与医疗等行业应用",
+      "url": "https://junxnone.github.io/aiwiki/#/1109_LM_App_VerticalDomains",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App LLMOps",
+      "group": 3,
+      "title": "LLMOps 概览",
+      "url": "https://junxnone.github.io/aiwiki/#/1110_LM_App_LLMOps",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App PromptModelManagement",
+      "group": 3,
+      "title": "提示词与模型管理",
+      "url": "https://junxnone.github.io/aiwiki/#/1111_LM_App_PromptModelManagement",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App CostLatency",
+      "group": 3,
+      "title": "成本延迟优化",
+      "url": "https://junxnone.github.io/aiwiki/#/1112_LM_App_CostLatency",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App ContinuousEval",
+      "group": 3,
+      "title": "测试与持续评估",
+      "url": "https://junxnone.github.io/aiwiki/#/1113_LM_App_ContinuousEval",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM App FeedbackLoop",
+      "group": 3,
+      "title": "日志与用户反馈闭环",
+      "url": "https://junxnone.github.io/aiwiki/#/1114_LM_App_FeedbackLoop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM CLIP",
+      "group": 3,
+      "title": "CLIP 对比学习",
+      "url": "https://junxnone.github.io/aiwiki/#/1115_LM_VLM_CLIP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM VisionEncoder",
+      "group": 3,
+      "title": "视觉编码器与投影层",
+      "url": "https://junxnone.github.io/aiwiki/#/1116_LM_VLM_VisionEncoder",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM LLaVA",
+      "group": 3,
+      "title": "LLaVA 类架构",
+      "url": "https://junxnone.github.io/aiwiki/#/1117_LM_VLM_LLaVA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM VideoUnderstanding",
+      "group": 3,
+      "title": "视频理解",
+      "url": "https://junxnone.github.io/aiwiki/#/1118_LM_VLM_VideoUnderstanding",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM QwenVLInternVL",
+      "group": 3,
+      "title": "Qwen-VL 与 InternVL",
+      "url": "https://junxnone.github.io/aiwiki/#/1119_LM_VLM_QwenVLInternVL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM HighResolution",
+      "group": 3,
+      "title": "高分辨率与动态分辨率",
+      "url": "https://junxnone.github.io/aiwiki/#/1120_LM_VLM_HighResolution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM PretrainData",
+      "group": 3,
+      "title": "多模态预训练数据",
+      "url": "https://junxnone.github.io/aiwiki/#/1121_LM_VLM_PretrainData",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM InstructionTuning",
+      "group": 3,
+      "title": "多模态对齐与指令",
+      "url": "https://junxnone.github.io/aiwiki/#/1122_LM_VLM_InstructionTuning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM DocumentOCR",
+      "group": 3,
+      "title": "文档与 OCR 理解",
+      "url": "https://junxnone.github.io/aiwiki/#/1123_LM_VLM_DocumentOCR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM GUIUnderstanding",
+      "group": 3,
+      "title": "GUI 与屏幕理解",
+      "url": "https://junxnone.github.io/aiwiki/#/1124_LM_VLM_GUIUnderstanding",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM Benchmarks",
+      "group": 3,
+      "title": "多模态评测",
+      "url": "https://junxnone.github.io/aiwiki/#/1125_LM_VLM_Benchmarks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Speech ASR",
+      "group": 3,
+      "title": "语音识别 ASR",
+      "url": "https://junxnone.github.io/aiwiki/#/1126_LM_Speech_ASR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Speech TTS",
+      "group": 3,
+      "title": "语音合成 TTS",
+      "url": "https://junxnone.github.io/aiwiki/#/1127_LM_Speech_TTS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Speech Omni",
+      "group": 3,
+      "title": "全模态与实时语音",
+      "url": "https://junxnone.github.io/aiwiki/#/1128_LM_Speech_Omni",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion ControlNet",
+      "group": 3,
+      "title": "ControlNet",
+      "url": "https://junxnone.github.io/aiwiki/#/1129_LM_Diffusion_ControlNet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion DiTFlux",
+      "group": 3,
+      "title": "DiT 与 Flux",
+      "url": "https://junxnone.github.io/aiwiki/#/1130_LM_Diffusion_DiTFlux",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion VideoGeneration",
+      "group": 3,
+      "title": "视频生成 Sora",
+      "url": "https://junxnone.github.io/aiwiki/#/1131_LM_Diffusion_VideoGeneration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion 3DGeneration",
+      "group": 3,
+      "title": "3D 生成",
+      "url": "https://junxnone.github.io/aiwiki/#/1132_LM_Diffusion_3DGeneration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion LoRA",
+      "group": 3,
+      "title": "LoRA 在 SD 中的使用",
+      "url": "https://junxnone.github.io/aiwiki/#/1133_LM_Diffusion_LoRA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion IPAdapter",
+      "group": 3,
+      "title": "IP-Adapter",
+      "url": "https://junxnone.github.io/aiwiki/#/1134_LM_Diffusion_IPAdapter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion SDXLSD3",
+      "group": 3,
+      "title": "SDXL 与 SD3",
+      "url": "https://junxnone.github.io/aiwiki/#/1135_LM_Diffusion_SDXLSD3",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion VAE",
+      "group": 3,
+      "title": "VAE 与 Latent 压缩",
+      "url": "https://junxnone.github.io/aiwiki/#/1136_LM_Diffusion_VAE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion Samplers",
+      "group": 3,
+      "title": "采样器与步数",
+      "url": "https://junxnone.github.io/aiwiki/#/1137_LM_Diffusion_Samplers",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion ImageEditing",
+      "group": 3,
+      "title": "图像编辑 InstructPix2Pix",
+      "url": "https://junxnone.github.io/aiwiki/#/1138_LM_Diffusion_ImageEditing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion SuperResolution",
+      "group": 3,
+      "title": "图像超分与修复",
+      "url": "https://junxnone.github.io/aiwiki/#/1139_LM_Diffusion_SuperResolution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion LCM",
+      "group": 3,
+      "title": "扩散模型加速 LCM",
+      "url": "https://junxnone.github.io/aiwiki/#/1140_LM_Diffusion_LCM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion AudioGeneration",
+      "group": 3,
+      "title": "音乐与音频生成",
+      "url": "https://junxnone.github.io/aiwiki/#/1141_LM_Diffusion_AudioGeneration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion Prompting",
+      "group": 3,
+      "title": "提示词与负向提示",
+      "url": "https://junxnone.github.io/aiwiki/#/1142_LM_Diffusion_Prompting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion TrainOwn",
+      "group": 3,
+      "title": "训练自己的扩散模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1143_LM_Diffusion_TrainOwn",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM AIGC Detection",
+      "group": 3,
+      "title": "生成内容检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1144_LM_AIGC_Detection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval MMLU",
+      "group": 3,
+      "title": "基准测试 MMLU 与 C-Eval",
+      "url": "https://junxnone.github.io/aiwiki/#/1145_LM_Eval_MMLU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval CodeMath",
+      "group": 3,
+      "title": "代码与数学评测",
+      "url": "https://junxnone.github.io/aiwiki/#/1146_LM_Eval_CodeMath",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval HELMOpenCompass",
+      "group": 3,
+      "title": "HELM 与 OpenCompass",
+      "url": "https://junxnone.github.io/aiwiki/#/1147_LM_Eval_HELMOpenCompass",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval LongContext",
+      "group": 3,
+      "title": "长上下文评测",
+      "url": "https://junxnone.github.io/aiwiki/#/1148_LM_Eval_LongContext",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval DatasetConstruction",
+      "group": 3,
+      "title": "评测集构建",
+      "url": "https://junxnone.github.io/aiwiki/#/1149_LM_Eval_DatasetConstruction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval MetricSelection",
+      "group": 3,
+      "title": "评测指标选取",
+      "url": "https://junxnone.github.io/aiwiki/#/1150_LM_Eval_MetricSelection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval LLMJudge",
+      "group": 3,
+      "title": "LLM-as-Judge",
+      "url": "https://junxnone.github.io/aiwiki/#/1151_LM_Eval_LLMJudge",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval Arena",
+      "group": 3,
+      "title": "人工评测与 Arena",
+      "url": "https://junxnone.github.io/aiwiki/#/1152_LM_Eval_Arena",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval Contamination",
+      "group": 3,
+      "title": "评测集污染",
+      "url": "https://junxnone.github.io/aiwiki/#/1153_LM_Eval_Contamination",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Safety MembershipInference",
+      "group": 3,
+      "title": "成员推断与数据抽取",
+      "url": "https://junxnone.github.io/aiwiki/#/1154_LM_Safety_MembershipInference",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Safety Poisoning",
+      "group": 3,
+      "title": "后门与投毒攻击",
+      "url": "https://junxnone.github.io/aiwiki/#/1155_LM_Safety_Poisoning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Safety ModelStealing",
+      "group": 3,
+      "title": "模型窃取",
+      "url": "https://junxnone.github.io/aiwiki/#/1156_LM_Safety_ModelStealing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Safety OutputModeration",
+      "group": 3,
+      "title": "输出过滤与审核",
+      "url": "https://junxnone.github.io/aiwiki/#/1157_LM_Safety_OutputModeration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Safety Adversarial",
+      "group": 3,
+      "title": "对抗攻击与鲁棒性",
+      "url": "https://junxnone.github.io/aiwiki/#/1158_LM_Safety_Adversarial",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Safety Benchmarks",
+      "group": 3,
+      "title": "安全评测基准",
+      "url": "https://junxnone.github.io/aiwiki/#/1159_LM_Safety_Benchmarks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Safety Regulation",
+      "group": 3,
+      "title": "合规与监管概览",
+      "url": "https://junxnone.github.io/aiwiki/#/1160_LM_Safety_Regulation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Safety Interpretability",
+      "group": 3,
+      "title": "可解释性与可追溯",
+      "url": "https://junxnone.github.io/aiwiki/#/1161_LM_Safety_Interpretability",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Safety Hallucination",
+      "group": 3,
+      "title": "幻觉检测与缓解",
+      "url": "https://junxnone.github.io/aiwiki/#/1162_LM_Safety_Hallucination",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Safety RedTeam",
+      "group": 3,
+      "title": "红队测试与越狱",
+      "url": "https://junxnone.github.io/aiwiki/#/1163_LM_Safety_RedTeam",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Safety Guardrails",
+      "group": 3,
+      "title": "内容安全与护栏",
+      "url": "https://junxnone.github.io/aiwiki/#/1164_LM_Safety_Guardrails",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Safety Privacy",
+      "group": 3,
+      "title": "隐私与数据泄露",
+      "url": "https://junxnone.github.io/aiwiki/#/1165_LM_Safety_Privacy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Safety Bias",
+      "group": 3,
+      "title": "偏见与公平性",
+      "url": "https://junxnone.github.io/aiwiki/#/1166_LM_Safety_Bias",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Safety Watermark",
+      "group": 3,
+      "title": "水印与生成内容检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1167_LM_Safety_Watermark",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Safety Copyright",
+      "group": 3,
+      "title": "版权与合规",
+      "url": "https://junxnone.github.io/aiwiki/#/1168_LM_Safety_Copyright",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier Mamba",
+      "group": 3,
+      "title": "Mamba 与状态空间模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1169_LM_Frontier_Mamba",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier MoE",
+      "group": 3,
+      "title": "MoE 新进展",
+      "url": "https://junxnone.github.io/aiwiki/#/1170_LM_Frontier_MoE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier LinearAttention",
+      "group": 3,
+      "title": "线性注意力",
+      "url": "https://junxnone.github.io/aiwiki/#/1171_LM_Frontier_LinearAttention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier DiffusionLM",
+      "group": 3,
+      "title": "扩散语言模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1172_LM_Frontier_DiffusionLM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier RWKV",
+      "group": 3,
+      "title": "RWKV 与 RetNet",
+      "url": "https://junxnone.github.io/aiwiki/#/1173_LM_Frontier_RWKV",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier LongContext",
+      "group": 3,
+      "title": "长上下文新方法",
+      "url": "https://junxnone.github.io/aiwiki/#/1174_LM_Frontier_LongContext",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier MultiTokenPrediction",
+      "group": 3,
+      "title": "多 Token 预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1175_LM_Frontier_MultiTokenPrediction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier SmallModels",
+      "group": 3,
+      "title": "小模型新进展",
+      "url": "https://junxnone.github.io/aiwiki/#/1176_LM_Frontier_SmallModels",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier HybridArchitecture",
+      "group": 3,
+      "title": "混合架构 Jamba",
+      "url": "https://junxnone.github.io/aiwiki/#/1177_LM_Frontier_HybridArchitecture",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier ReasoningModels",
+      "group": 3,
+      "title": "推理模型 o1 与 R1",
+      "url": "https://junxnone.github.io/aiwiki/#/1178_LM_Frontier_ReasoningModels",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier TestTimeCompute",
+      "group": 3,
+      "title": "长思维链与测试时计算",
+      "url": "https://junxnone.github.io/aiwiki/#/1179_LM_Frontier_TestTimeCompute",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier Embodied",
+      "group": 3,
+      "title": "具身智能与机器人",
+      "url": "https://junxnone.github.io/aiwiki/#/1180_LM_Frontier_Embodied",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier AIForScience",
+      "group": 3,
+      "title": "AI for Science",
+      "url": "https://junxnone.github.io/aiwiki/#/1181_LM_Frontier_AIForScience",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier FormalMath",
+      "group": 3,
+      "title": "数学证明与形式化",
+      "url": "https://junxnone.github.io/aiwiki/#/1182_LM_Frontier_FormalMath",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier ScientificDiscovery",
+      "group": 3,
+      "title": "科学发现与实验",
+      "url": "https://junxnone.github.io/aiwiki/#/1183_LM_Frontier_ScientificDiscovery",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier AutonomousDriving",
+      "group": 3,
+      "title": "自动驾驶大模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1184_LM_Frontier_AutonomousDriving",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier ComputerUse",
+      "group": 3,
+      "title": "Computer Use",
+      "url": "https://junxnone.github.io/aiwiki/#/1185_LM_Frontier_ComputerUse",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier DigitalHuman",
+      "group": 3,
+      "title": "数字人与虚拟角色",
+      "url": "https://junxnone.github.io/aiwiki/#/1186_LM_Frontier_DigitalHuman",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier CodeModels",
+      "group": 3,
+      "title": "代码模型与领域模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1187_LM_Frontier_CodeModels",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier TimeSeries",
+      "group": 3,
+      "title": "时序基础模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1188_LM_Frontier_TimeSeries",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier Biomedical",
+      "group": 3,
+      "title": "生物医药大模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1189_LM_Frontier_Biomedical",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier FinanceLegal",
+      "group": 3,
+      "title": "金融与法律大模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1190_LM_Frontier_FinanceLegal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Frontier KnowledgeGraph",
+      "group": 3,
+      "title": "大模型与知识图谱",
+      "url": "https://junxnone.github.io/aiwiki/#/1191_LM_Frontier_KnowledgeGraph",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Eval Overview",
+      "group": 3,
+      "title": "大模型评估总览",
+      "url": "https://junxnone.github.io/aiwiki/#/1192_LM_Eval_Overview",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -15195,7 +18084,7 @@
     {
       "id": "aiwiki ML Arch Func LossFunction",
       "group": 4,
-      "title": "Loss Function 损失函数",
+      "title": "Loss Function",
       "url": "https://junxnone.github.io/aiwiki/#/0281_ML_Arch_Func_LossFunction",
       "visible": true,
       "expand": true,
@@ -16142,6 +19031,141 @@
       "group": 4,
       "title": "Exposure",
       "url": "https://junxnone.github.io/aiwiki/#/0789_Media_Image_Camera_Exposure",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization LLM GPTQAWQ",
+      "group": 4,
+      "title": "GPTQ 与 AWQ",
+      "url": "https://junxnone.github.io/aiwiki/#/1022_MO_Quantization_LLM_GPTQAWQ",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization LLM SmoothQuant",
+      "group": 4,
+      "title": "SmoothQuant",
+      "url": "https://junxnone.github.io/aiwiki/#/1023_MO_Quantization_LLM_SmoothQuant",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization LLM GGUF",
+      "group": 4,
+      "title": "GGUF 与 llama.cpp",
+      "url": "https://junxnone.github.io/aiwiki/#/1024_MO_Quantization_LLM_GGUF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization LLM FP8FP4",
+      "group": 4,
+      "title": "FP8 与 FP4 推理",
+      "url": "https://junxnone.github.io/aiwiki/#/1025_MO_Quantization_LLM_FP8FP4",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization LLM Int8NF4",
+      "group": 4,
+      "title": "LLM.int8 与 NF4",
+      "url": "https://junxnone.github.io/aiwiki/#/1026_MO_Quantization_LLM_Int8NF4",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization LLM AQLMQuIP",
+      "group": 4,
+      "title": "AQLM 与 QuIP 低比特",
+      "url": "https://junxnone.github.io/aiwiki/#/1027_MO_Quantization_LLM_AQLMQuIP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization LLM KVCompression",
+      "group": 4,
+      "title": "KV Cache 压缩",
+      "url": "https://junxnone.github.io/aiwiki/#/1028_MO_Quantization_LLM_KVCompression",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization LLM Evaluation",
+      "group": 4,
+      "title": "量化精度评估",
+      "url": "https://junxnone.github.io/aiwiki/#/1029_MO_Quantization_LLM_Evaluation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization LLM Benchmark",
+      "group": 4,
+      "title": "量化与吞吐实测",
+      "url": "https://junxnone.github.io/aiwiki/#/1030_MO_Quantization_LLM_Benchmark",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Pruning LLM Sparse24",
+      "group": 4,
+      "title": "2:4 稀疏推理",
+      "url": "https://junxnone.github.io/aiwiki/#/1033_MO_Pruning_LLM_Sparse24",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Pruning LLM SparseGPTWanda",
+      "group": 4,
+      "title": "SparseGPT 与 Wanda",
+      "url": "https://junxnone.github.io/aiwiki/#/1034_MO_Pruning_LLM_SparseGPTWanda",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Pruning LLM LayerPruning",
+      "group": 4,
+      "title": "层剪枝与深度压缩",
+      "url": "https://junxnone.github.io/aiwiki/#/1035_MO_Pruning_LLM_LayerPruning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO KD LLM Practice",
+      "group": 4,
+      "title": "蒸馏小模型实战",
+      "url": "https://junxnone.github.io/aiwiki/#/1036_MO_KD_LLM_Practice",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO KD LLM Adversarial",
+      "group": 4,
+      "title": "对抗蒸馏",
+      "url": "https://junxnone.github.io/aiwiki/#/1193_MO_KD_LLM_Adversarial",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries RoadMap",
+      "group": 4,
+      "title": "[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)",
+      "url": "https://junxnone.github.io/aiwiki/#/",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -17456,6 +20480,1239 @@
       "group": 5,
       "title": "ArcFace",
       "url": "https://junxnone.github.io/aiwiki/#/0807_ML_Tasks_Image_Retrieval_ArcFace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Intro TaskMap",
+      "group": 5,
+      "title": "时间序列任务对照",
+      "url": "https://junxnone.github.io/aiwiki/#/1195_ML_Tasks_TimeSeries_Intro_TaskMap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Intro ProbForecast",
+      "group": 5,
+      "title": "点预测与概率预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1196_ML_Tasks_TimeSeries_Intro_ProbForecast",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Intro Horizon",
+      "group": 5,
+      "title": "短期 中期 长期预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1197_ML_Tasks_TimeSeries_Intro_Horizon",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Intro Variates",
+      "group": 5,
+      "title": "单变量 多变量 与协变量",
+      "url": "https://junxnone.github.io/aiwiki/#/1198_ML_Tasks_TimeSeries_Intro_Variates",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Scenario Retail",
+      "group": 5,
+      "title": "零售与供应链需求预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1199_ML_Tasks_TimeSeries_Scenario_Retail",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Scenario Energy",
+      "group": 5,
+      "title": "能源负荷与新能源出力预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1200_ML_Tasks_TimeSeries_Scenario_Energy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Scenario Finance",
+      "group": 5,
+      "title": "金融波动率与风险",
+      "url": "https://junxnone.github.io/aiwiki/#/1201_ML_Tasks_TimeSeries_Scenario_Finance",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Scenario Maintenance",
+      "group": 5,
+      "title": "工业设备预测性维护",
+      "url": "https://junxnone.github.io/aiwiki/#/1202_ML_Tasks_TimeSeries_Scenario_Maintenance",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Scenario AIOps",
+      "group": 5,
+      "title": "云运维与容量规划",
+      "url": "https://junxnone.github.io/aiwiki/#/1203_ML_Tasks_TimeSeries_Scenario_AIOps",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Scenario Medical",
+      "group": 5,
+      "title": "医疗信号 ECG EEG 分类",
+      "url": "https://junxnone.github.io/aiwiki/#/1204_ML_Tasks_TimeSeries_Scenario_Medical",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Intro ModelSelection",
+      "group": 5,
+      "title": "模型选型决策树",
+      "url": "https://junxnone.github.io/aiwiki/#/1205_ML_Tasks_TimeSeries_Intro_ModelSelection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Project Energy",
+      "group": 5,
+      "title": "入门项目 电力负荷预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1206_ML_Tasks_TimeSeries_Project_Energy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Project LTSF",
+      "group": 5,
+      "title": "进阶项目 多变量长期预测基准复现",
+      "url": "https://junxnone.github.io/aiwiki/#/1207_ML_Tasks_TimeSeries_Project_LTSF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Project Anomaly",
+      "group": 5,
+      "title": "工业项目 设备异常检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1208_ML_Tasks_TimeSeries_Project_Anomaly",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Intro Reproduction",
+      "group": 5,
+      "title": "论文复现与消融实验方法",
+      "url": "https://junxnone.github.io/aiwiki/#/1209_ML_Tasks_TimeSeries_Intro_Reproduction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math WhiteNoiseRandomWalk",
+      "group": 5,
+      "title": "白噪声与随机游走",
+      "url": "https://junxnone.github.io/aiwiki/#/1210_ML_Tasks_TimeSeries_Math_WhiteNoiseRandomWalk",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math ACF",
+      "group": 5,
+      "title": "自协方差与自相关函数",
+      "url": "https://junxnone.github.io/aiwiki/#/1211_ML_Tasks_TimeSeries_Math_ACF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math Stationarity",
+      "group": 5,
+      "title": "平稳性 弱平稳与严平稳",
+      "url": "https://junxnone.github.io/aiwiki/#/1212_ML_Tasks_TimeSeries_Math_Stationarity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math LongMemory",
+      "group": 5,
+      "title": "长记忆与分数差分",
+      "url": "https://junxnone.github.io/aiwiki/#/1213_ML_Tasks_TimeSeries_Math_LongMemory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math UnitRoot",
+      "group": 5,
+      "title": "单位根检验 ADF 与 KPSS",
+      "url": "https://junxnone.github.io/aiwiki/#/1214_ML_Tasks_TimeSeries_Math_UnitRoot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math ResidualTests",
+      "group": 5,
+      "title": "Ljung-Box 白噪声检验与序列相关检验",
+      "url": "https://junxnone.github.io/aiwiki/#/1215_ML_Tasks_TimeSeries_Math_ResidualTests",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math Spectrum",
+      "group": 5,
+      "title": "功率谱与周期图",
+      "url": "https://junxnone.github.io/aiwiki/#/1216_ML_Tasks_TimeSeries_Math_Spectrum",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math AdaptiveFilter",
+      "group": 5,
+      "title": "自适应滤波与平滑",
+      "url": "https://junxnone.github.io/aiwiki/#/1217_ML_Tasks_TimeSeries_Math_AdaptiveFilter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math DMDKoopman",
+      "group": 5,
+      "title": "动态模态分解 DMD 与 Koopman 视角",
+      "url": "https://junxnone.github.io/aiwiki/#/1218_ML_Tasks_TimeSeries_Math_DMDKoopman",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data UCRUEA",
+      "group": 5,
+      "title": "UCR 与 UEA 分类档案",
+      "url": "https://junxnone.github.io/aiwiki/#/1219_ML_Tasks_TimeSeries_Data_UCRUEA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data MCompetitions",
+      "group": 5,
+      "title": "M3 M4 M5 预测竞赛数据",
+      "url": "https://junxnone.github.io/aiwiki/#/1220_ML_Tasks_TimeSeries_Data_MCompetitions",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data LTSFBenchmarks",
+      "group": 5,
+      "title": "ETT Electricity Weather Traffic 长期预测基准",
+      "url": "https://junxnone.github.io/aiwiki/#/1221_ML_Tasks_TimeSeries_Data_LTSFBenchmarks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data AnomalyBenchmarks",
+      "group": 5,
+      "title": "异常检测基准 SMD MSL SWaT UCR-Anomaly",
+      "url": "https://junxnone.github.io/aiwiki/#/1222_ML_Tasks_TimeSeries_Data_AnomalyBenchmarks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data Resampling",
+      "group": 5,
+      "title": "重采样 对齐与时区处理",
+      "url": "https://junxnone.github.io/aiwiki/#/1223_ML_Tasks_TimeSeries_Data_Resampling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data Missing",
+      "group": 5,
+      "title": "缺失值与不规则采样",
+      "url": "https://junxnone.github.io/aiwiki/#/1224_ML_Tasks_TimeSeries_Data_Missing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data Outliers",
+      "group": 5,
+      "title": "异常值与突变点处理",
+      "url": "https://junxnone.github.io/aiwiki/#/1225_ML_Tasks_TimeSeries_Data_Outliers",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data Calendar",
+      "group": 5,
+      "title": "节假日与日历特征",
+      "url": "https://junxnone.github.io/aiwiki/#/1226_ML_Tasks_TimeSeries_Data_Calendar",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data Leakage",
+      "group": 5,
+      "title": "数据泄漏与前视偏差",
+      "url": "https://junxnone.github.io/aiwiki/#/1227_ML_Tasks_TimeSeries_Data_Leakage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data Transform",
+      "group": 5,
+      "title": "差分与对数变换 Box-Cox",
+      "url": "https://junxnone.github.io/aiwiki/#/1228_ML_Tasks_TimeSeries_Data_Transform",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data RevIN",
+      "group": 5,
+      "title": "RevIN 可逆实例归一化",
+      "url": "https://junxnone.github.io/aiwiki/#/1229_ML_Tasks_TimeSeries_Data_RevIN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data STL",
+      "group": 5,
+      "title": "季节 趋势分解 STL",
+      "url": "https://junxnone.github.io/aiwiki/#/1230_ML_Tasks_TimeSeries_Data_STL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data Windowing",
+      "group": 5,
+      "title": "滑窗与样本构造",
+      "url": "https://junxnone.github.io/aiwiki/#/1231_ML_Tasks_TimeSeries_Data_Windowing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data Hierarchy",
+      "group": 5,
+      "title": "分层 分组序列的组织方式",
+      "url": "https://junxnone.github.io/aiwiki/#/1232_ML_Tasks_TimeSeries_Data_Hierarchy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical Baselines",
+      "group": 5,
+      "title": "朴素 季节朴素 漂移基线",
+      "url": "https://junxnone.github.io/aiwiki/#/1233_ML_Tasks_TimeSeries_Classical_Baselines",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical MovingAverage",
+      "group": 5,
+      "title": "移动平均与加权平滑",
+      "url": "https://junxnone.github.io/aiwiki/#/1234_ML_Tasks_TimeSeries_Classical_MovingAverage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical ARMA",
+      "group": 5,
+      "title": "AR MA ARMA 的识别与估计",
+      "url": "https://junxnone.github.io/aiwiki/#/1235_ML_Tasks_TimeSeries_Classical_ARMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical SARIMA",
+      "group": 5,
+      "title": "SARIMA 与 SARIMAX",
+      "url": "https://junxnone.github.io/aiwiki/#/1236_ML_Tasks_TimeSeries_Classical_SARIMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical OrderSelection",
+      "group": 5,
+      "title": "模型定阶 ACF PACF 与信息准则",
+      "url": "https://junxnone.github.io/aiwiki/#/1237_ML_Tasks_TimeSeries_Classical_OrderSelection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical Diagnostics",
+      "group": 5,
+      "title": "残差诊断",
+      "url": "https://junxnone.github.io/aiwiki/#/1238_ML_Tasks_TimeSeries_Classical_Diagnostics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical ExpSmoothing",
+      "group": 5,
+      "title": "简单 Holt Holt-Winters 指数平滑与 ETS",
+      "url": "https://junxnone.github.io/aiwiki/#/1239_ML_Tasks_TimeSeries_Classical_ExpSmoothing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical Theta",
+      "group": 5,
+      "title": "Theta 方法",
+      "url": "https://junxnone.github.io/aiwiki/#/1240_ML_Tasks_TimeSeries_Classical_Theta",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical TBATS",
+      "group": 5,
+      "title": "TBATS 与多季节",
+      "url": "https://junxnone.github.io/aiwiki/#/1241_ML_Tasks_TimeSeries_Classical_TBATS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical Prophet",
+      "group": 5,
+      "title": "Prophet 与可加模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1242_ML_Tasks_TimeSeries_Classical_Prophet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical StateSpace",
+      "group": 5,
+      "title": "状态空间与 Kalman 滤波预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1243_ML_Tasks_TimeSeries_Classical_StateSpace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical VAR",
+      "group": 5,
+      "title": "VAR 向量自回归",
+      "url": "https://junxnone.github.io/aiwiki/#/1244_ML_Tasks_TimeSeries_Classical_VAR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical Cointegration",
+      "group": 5,
+      "title": "协整与 VECM",
+      "url": "https://junxnone.github.io/aiwiki/#/1245_ML_Tasks_TimeSeries_Classical_Cointegration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical DynamicFactor",
+      "group": 5,
+      "title": "动态因子模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1246_ML_Tasks_TimeSeries_Classical_DynamicFactor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical GARCH",
+      "group": 5,
+      "title": "ARCH 与 GARCH 波动率",
+      "url": "https://junxnone.github.io/aiwiki/#/1247_ML_Tasks_TimeSeries_Classical_GARCH",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical Croston",
+      "group": 5,
+      "title": "间歇需求 Croston 与 TSB",
+      "url": "https://junxnone.github.io/aiwiki/#/1248_ML_Tasks_TimeSeries_Classical_Croston",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical Hierarchical",
+      "group": 5,
+      "title": "层级预测与协调",
+      "url": "https://junxnone.github.io/aiwiki/#/1249_ML_Tasks_TimeSeries_Classical_Hierarchical",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical Combination",
+      "group": 5,
+      "title": "预测组合",
+      "url": "https://junxnone.github.io/aiwiki/#/1250_ML_Tasks_TimeSeries_Classical_Combination",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical Conformal",
+      "group": 5,
+      "title": "共形预测与预测区间校准",
+      "url": "https://junxnone.github.io/aiwiki/#/1251_ML_Tasks_TimeSeries_Classical_Conformal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML Multistep",
+      "group": 5,
+      "title": "滑窗与多步预测策略",
+      "url": "https://junxnone.github.io/aiwiki/#/1252_ML_Tasks_TimeSeries_ML_Multistep",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML Features",
+      "group": 5,
+      "title": "滞后 滚动 日历与傅里叶特征",
+      "url": "https://junxnone.github.io/aiwiki/#/1253_ML_Tasks_TimeSeries_ML_Features",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML TimeSeriesCV",
+      "group": 5,
+      "title": "时序交叉验证与泄漏",
+      "url": "https://junxnone.github.io/aiwiki/#/1254_ML_Tasks_TimeSeries_ML_TimeSeriesCV",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML GlobalLocal",
+      "group": 5,
+      "title": "全局模型与局部模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1255_ML_Tasks_TimeSeries_ML_GlobalLocal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML Extrapolation",
+      "group": 5,
+      "title": "树模型为何不会外推",
+      "url": "https://junxnone.github.io/aiwiki/#/1256_ML_Tasks_TimeSeries_ML_Extrapolation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML LightGBM",
+      "group": 5,
+      "title": "LightGBM 全局预测实战",
+      "url": "https://junxnone.github.io/aiwiki/#/1257_ML_Tasks_TimeSeries_ML_LightGBM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML QuantileRegression",
+      "group": 5,
+      "title": "分位数回归与 NGBoost",
+      "url": "https://junxnone.github.io/aiwiki/#/1258_ML_Tasks_TimeSeries_ML_QuantileRegression",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML RidgeSVR",
+      "group": 5,
+      "title": "岭回归与 SVR",
+      "url": "https://junxnone.github.io/aiwiki/#/1259_ML_Tasks_TimeSeries_ML_RidgeSVR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML DTW",
+      "group": 5,
+      "title": "kNN 与 动态时间规整 DTW",
+      "url": "https://junxnone.github.io/aiwiki/#/1260_ML_Tasks_TimeSeries_ML_DTW",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML MiniRocket",
+      "group": 5,
+      "title": "MiniRocket 与 MultiRocket",
+      "url": "https://junxnone.github.io/aiwiki/#/1261_ML_Tasks_TimeSeries_ML_MiniRocket",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML HIVECOTE",
+      "group": 5,
+      "title": "HIVE-COTE 与区间 字典方法",
+      "url": "https://junxnone.github.io/aiwiki/#/1262_ML_Tasks_TimeSeries_ML_HIVECOTE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML TsfreshCatch22",
+      "group": 5,
+      "title": "tsfresh 与 catch22 特征",
+      "url": "https://junxnone.github.io/aiwiki/#/1263_ML_Tasks_TimeSeries_ML_TsfreshCatch22",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML MatrixProfile",
+      "group": 5,
+      "title": "Matrix Profile 与 Shapelet",
+      "url": "https://junxnone.github.io/aiwiki/#/1264_ML_Tasks_TimeSeries_ML_MatrixProfile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML SAX",
+      "group": 5,
+      "title": "符号化 SAX 与 BOSS",
+      "url": "https://junxnone.github.io/aiwiki/#/1265_ML_Tasks_TimeSeries_ML_SAX",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML Clustering",
+      "group": 5,
+      "title": "时间序列聚类与原型",
+      "url": "https://junxnone.github.io/aiwiki/#/1266_ML_Tasks_TimeSeries_ML_Clustering",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep CausalDilated",
+      "group": 5,
+      "title": "因果卷积与膨胀卷积",
+      "url": "https://junxnone.github.io/aiwiki/#/1267_ML_Tasks_TimeSeries_Deep_CausalDilated",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep ProbabilisticHead",
+      "group": 5,
+      "title": "分位数损失与概率输出头",
+      "url": "https://junxnone.github.io/aiwiki/#/1268_ML_Tasks_TimeSeries_Deep_ProbabilisticHead",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep Tokenization",
+      "group": 5,
+      "title": "Token 化 点 token patch token 变量 token",
+      "url": "https://junxnone.github.io/aiwiki/#/1269_ML_Tasks_TimeSeries_Deep_Tokenization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep ChannelIndependence",
+      "group": 5,
+      "title": "通道独立与通道混合",
+      "url": "https://junxnone.github.io/aiwiki/#/1270_ML_Tasks_TimeSeries_Deep_ChannelIndependence",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep LookbackWindow",
+      "group": 5,
+      "title": "回看窗口长度的选择",
+      "url": "https://junxnone.github.io/aiwiki/#/1271_ML_Tasks_TimeSeries_Deep_LookbackWindow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep Complexity",
+      "group": 5,
+      "title": "复杂度对比 RNN CNN 注意力 SSM",
+      "url": "https://junxnone.github.io/aiwiki/#/1272_ML_Tasks_TimeSeries_Deep_Complexity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep SmallData",
+      "group": 5,
+      "title": "小数据与过拟合",
+      "url": "https://junxnone.github.io/aiwiki/#/1273_ML_Tasks_TimeSeries_Deep_SmallData",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep TrainingSplit",
+      "group": 5,
+      "title": "滚动起点训练与验证集划分",
+      "url": "https://junxnone.github.io/aiwiki/#/1274_ML_Tasks_TimeSeries_Deep_TrainingSplit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep LRScheduleEarlyStop",
+      "group": 5,
+      "title": "学习率调度与早停",
+      "url": "https://junxnone.github.io/aiwiki/#/1275_ML_Tasks_TimeSeries_Deep_LRScheduleEarlyStop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep HPOOptuna",
+      "group": 5,
+      "title": "超参数搜索与 Optuna",
+      "url": "https://junxnone.github.io/aiwiki/#/1276_ML_Tasks_TimeSeries_Deep_HPOOptuna",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep LSTMGRU",
+      "group": 5,
+      "title": "LSTM 与 GRU 预测基线",
+      "url": "https://junxnone.github.io/aiwiki/#/1277_ML_Tasks_TimeSeries_Deep_LSTMGRU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep ESRNN",
+      "group": 5,
+      "title": "ES-RNN 统计与深度混合",
+      "url": "https://junxnone.github.io/aiwiki/#/1278_ML_Tasks_TimeSeries_Deep_ESRNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep WaveNet",
+      "group": 5,
+      "title": "WaveNet",
+      "url": "https://junxnone.github.io/aiwiki/#/1279_ML_Tasks_TimeSeries_Deep_WaveNet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep LSTNet",
+      "group": 5,
+      "title": "LSTNet",
+      "url": "https://junxnone.github.io/aiwiki/#/1280_ML_Tasks_TimeSeries_Deep_LSTNet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep MLPvsTransformer",
+      "group": 5,
+      "title": "MLP 与 Transformer 之争",
+      "url": "https://junxnone.github.io/aiwiki/#/1281_ML_Tasks_TimeSeries_Deep_MLPvsTransformer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep LogTrans",
+      "group": 5,
+      "title": "LogTrans",
+      "url": "https://junxnone.github.io/aiwiki/#/1282_ML_Tasks_TimeSeries_Deep_LogTrans",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep STGNN",
+      "group": 5,
+      "title": "图时空模型 STGCN 与 Graph WaveNet",
+      "url": "https://junxnone.github.io/aiwiki/#/1283_ML_Tasks_TimeSeries_Deep_STGNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep S5LRU",
+      "group": 5,
+      "title": "S5 与 LRU",
+      "url": "https://junxnone.github.io/aiwiki/#/1284_ML_Tasks_TimeSeries_Deep_S5LRU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep SSMvsTransformer",
+      "group": 5,
+      "title": "SSM 与 Transformer 的取舍",
+      "url": "https://junxnone.github.io/aiwiki/#/1285_ML_Tasks_TimeSeries_Deep_SSMvsTransformer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative CoSTTNC",
+      "group": 5,
+      "title": "CoST 与 TNC",
+      "url": "https://junxnone.github.io/aiwiki/#/1286_ML_Tasks_TimeSeries_Generative_CoSTTNC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative TFC",
+      "group": 5,
+      "title": "TF-C 时频一致性对比",
+      "url": "https://junxnone.github.io/aiwiki/#/1287_ML_Tasks_TimeSeries_Generative_TFC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative SimMTM",
+      "group": 5,
+      "title": "SimMTM 掩码重构预训练",
+      "url": "https://junxnone.github.io/aiwiki/#/1288_ML_Tasks_TimeSeries_Generative_SimMTM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative TimeVAETimeGAN",
+      "group": 5,
+      "title": "TimeVAE 与 TimeGAN",
+      "url": "https://junxnone.github.io/aiwiki/#/1289_ML_Tasks_TimeSeries_Generative_TimeVAETimeGAN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative DiffusionTS",
+      "group": 5,
+      "title": "扩散模型 TSDiff 与 DiffusionTS",
+      "url": "https://junxnone.github.io/aiwiki/#/1290_ML_Tasks_TimeSeries_Generative_DiffusionTS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative FlowMatching",
+      "group": 5,
+      "title": "流匹配与时间序列",
+      "url": "https://junxnone.github.io/aiwiki/#/1291_ML_Tasks_TimeSeries_Generative_FlowMatching",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative SyntheticData",
+      "group": 5,
+      "title": "合成数据与数据增强",
+      "url": "https://junxnone.github.io/aiwiki/#/1292_ML_Tasks_TimeSeries_Generative_SyntheticData",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative CRPS",
+      "group": 5,
+      "title": "概率预测评估 CRPS",
+      "url": "https://junxnone.github.io/aiwiki/#/1293_ML_Tasks_TimeSeries_Generative_CRPS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation ZeroShotBenchmark",
+      "group": 5,
+      "title": "零样本评估与基准 GIFT-Eval",
+      "url": "https://junxnone.github.io/aiwiki/#/1294_ML_Tasks_TimeSeries_Foundation_ZeroShotBenchmark",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation FineTuning",
+      "group": 5,
+      "title": "微调 全参数 LoRA 线性探测",
+      "url": "https://junxnone.github.io/aiwiki/#/1295_ML_Tasks_TimeSeries_Foundation_FineTuning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation Covariates",
+      "group": 5,
+      "title": "协变量与多变量支持",
+      "url": "https://junxnone.github.io/aiwiki/#/1296_ML_Tasks_TimeSeries_Foundation_Covariates",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation ContextProbOutput",
+      "group": 5,
+      "title": "上下文长度与概率输出",
+      "url": "https://junxnone.github.io/aiwiki/#/1297_ML_Tasks_TimeSeries_Foundation_ContextProbOutput",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation SelectionCost",
+      "group": 5,
+      "title": "基础模型选型与部署成本",
+      "url": "https://junxnone.github.io/aiwiki/#/1298_ML_Tasks_TimeSeries_Foundation_SelectionCost",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly ControlChart",
+      "group": 5,
+      "title": "控制图 3σ CUSUM EWMA",
+      "url": "https://junxnone.github.io/aiwiki/#/1299_ML_Tasks_TimeSeries_Anomaly_ControlChart",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly DistanceDensity",
+      "group": 5,
+      "title": "距离与密度方法 LOF kNN",
+      "url": "https://junxnone.github.io/aiwiki/#/1300_ML_Tasks_TimeSeries_Anomaly_DistanceDensity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly PCAResidual",
+      "group": 5,
+      "title": "PCA 与残差方法",
+      "url": "https://junxnone.github.io/aiwiki/#/1301_ML_Tasks_TimeSeries_Anomaly_PCAResidual",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly MatrixProfile",
+      "group": 5,
+      "title": "Matrix Profile 子序列异常",
+      "url": "https://junxnone.github.io/aiwiki/#/1302_ML_Tasks_TimeSeries_Anomaly_MatrixProfile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly Reconstruction",
+      "group": 5,
+      "title": "重构类 USAD 与 LSTM-AE",
+      "url": "https://junxnone.github.io/aiwiki/#/1303_ML_Tasks_TimeSeries_Anomaly_Reconstruction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly PredictionContrastive",
+      "group": 5,
+      "title": "预测类 与 对比学习类",
+      "url": "https://junxnone.github.io/aiwiki/#/1304_ML_Tasks_TimeSeries_Anomaly_PredictionContrastive",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly LLMZeroShot",
+      "group": 5,
+      "title": "LLM 零样本异常检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1305_ML_Tasks_TimeSeries_Anomaly_LLMZeroShot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly PointAdjust",
+      "group": 5,
+      "title": "点调整 PA 的陷阱与 VUS 指标",
+      "url": "https://junxnone.github.io/aiwiki/#/1306_ML_Tasks_TimeSeries_Anomaly_PointAdjust",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly Threshold",
+      "group": 5,
+      "title": "阈值选择 POT 与动态阈值",
+      "url": "https://junxnone.github.io/aiwiki/#/1307_ML_Tasks_TimeSeries_Anomaly_Threshold",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly TSBAD",
+      "group": 5,
+      "title": "基准 TSB-AD 与数据质量问题",
+      "url": "https://junxnone.github.io/aiwiki/#/1308_ML_Tasks_TimeSeries_Anomaly_TSBAD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly AlertReduction",
+      "group": 5,
+      "title": "告警降噪与根因分析",
+      "url": "https://junxnone.github.io/aiwiki/#/1309_ML_Tasks_TimeSeries_Anomaly_AlertReduction",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Metrics MAEMSE",
+      "group": 5,
+      "title": "MAE MSE RMSE 与尺度问题",
+      "url": "https://junxnone.github.io/aiwiki/#/1310_ML_Tasks_TimeSeries_Metrics_MAEMSE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Metrics MAPEMASE",
+      "group": 5,
+      "title": "MAPE sMAPE MASE",
+      "url": "https://junxnone.github.io/aiwiki/#/1311_ML_Tasks_TimeSeries_Metrics_MAPEMASE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Metrics QuantileCoverage",
+      "group": 5,
+      "title": "分位数损失 覆盖率 与 CRPS",
+      "url": "https://junxnone.github.io/aiwiki/#/1312_ML_Tasks_TimeSeries_Metrics_QuantileCoverage",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Metrics Hierarchical",
+      "group": 5,
+      "title": "分层预测的一致性指标",
+      "url": "https://junxnone.github.io/aiwiki/#/1313_ML_Tasks_TimeSeries_Metrics_Hierarchical",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Eval Backtesting",
+      "group": 5,
+      "title": "滚动起点回测 expanding rolling",
+      "url": "https://junxnone.github.io/aiwiki/#/1314_ML_Tasks_TimeSeries_Eval_Backtesting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Eval SignificanceTest",
+      "group": 5,
+      "title": "基线对比与显著性检验 Diebold-Mariano",
+      "url": "https://junxnone.github.io/aiwiki/#/1315_ML_Tasks_TimeSeries_Eval_SignificanceTest",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Eval LTSFProtocol",
+      "group": 5,
+      "title": "长期预测基准协议 与 Drop-last 陷阱",
+      "url": "https://junxnone.github.io/aiwiki/#/1316_ML_Tasks_TimeSeries_Eval_LTSFProtocol",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Eval MCompetitions",
+      "group": 5,
+      "title": "M4 M5 竞赛复盘",
+      "url": "https://junxnone.github.io/aiwiki/#/1317_ML_Tasks_TimeSeries_Eval_MCompetitions",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Eval Ablation",
+      "group": 5,
+      "title": "消融实验与超参数公平比较",
+      "url": "https://junxnone.github.io/aiwiki/#/1318_ML_Tasks_TimeSeries_Eval_Ablation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Tools statsmodels",
+      "group": 5,
+      "title": "statsmodels 与 pmdarima",
+      "url": "https://junxnone.github.io/aiwiki/#/1319_ML_Tasks_TimeSeries_Tools_statsmodels",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Tools Nixtla",
+      "group": 5,
+      "title": "statsforecast 与 NeuralForecast",
+      "url": "https://junxnone.github.io/aiwiki/#/1320_ML_Tasks_TimeSeries_Tools_Nixtla",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Tools sktimeDarts",
+      "group": 5,
+      "title": "sktime 与 Darts",
+      "url": "https://junxnone.github.io/aiwiki/#/1321_ML_Tasks_TimeSeries_Tools_sktimeDarts",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Tools GluonTSPTF",
+      "group": 5,
+      "title": "GluonTS 与 PyTorch Forecasting",
+      "url": "https://junxnone.github.io/aiwiki/#/1322_ML_Tasks_TimeSeries_Tools_GluonTSPTF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Tools TimeSeriesLibrary",
+      "group": 5,
+      "title": "Time-Series-Library 复现",
+      "url": "https://junxnone.github.io/aiwiki/#/1323_ML_Tasks_TimeSeries_Tools_TimeSeriesLibrary",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Tools tsaitslearn",
+      "group": 5,
+      "title": "tsai 与 tslearn",
+      "url": "https://junxnone.github.io/aiwiki/#/1324_ML_Tasks_TimeSeries_Tools_tsaitslearn",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering OpenVINO",
+      "group": 5,
+      "title": "OpenVINO 部署时序模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1325_ML_Tasks_TimeSeries_Engineering_OpenVINO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering BatchOnline",
+      "group": 5,
+      "title": "批量预测与在线更新",
+      "url": "https://junxnone.github.io/aiwiki/#/1326_ML_Tasks_TimeSeries_Engineering_BatchOnline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering EdgeStreaming",
+      "group": 5,
+      "title": "边缘端与流式推理",
+      "url": "https://junxnone.github.io/aiwiki/#/1327_ML_Tasks_TimeSeries_Engineering_EdgeStreaming",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering FeatureStore",
+      "group": 5,
+      "title": "特征管道与特征存储",
+      "url": "https://junxnone.github.io/aiwiki/#/1328_ML_Tasks_TimeSeries_Engineering_FeatureStore",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering Drift",
+      "group": 5,
+      "title": "概念漂移与再训练策略",
+      "url": "https://junxnone.github.io/aiwiki/#/1329_ML_Tasks_TimeSeries_Engineering_Drift",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering Monitoring",
+      "group": 5,
+      "title": "预测监控与回溯评估",
+      "url": "https://junxnone.github.io/aiwiki/#/1330_ML_Tasks_TimeSeries_Engineering_Monitoring",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering Decision",
+      "group": 5,
+      "title": "预测结果与业务决策的衔接",
+      "url": "https://junxnone.github.io/aiwiki/#/1331_ML_Tasks_TimeSeries_Engineering_Decision",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -25918,6 +30175,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki LM",
+      "target": "aiwiki LM RoadMap",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki Tools",
       "target": "aiwiki Tools TIHistory",
       "value": 2,
@@ -26835,6 +31099,90 @@
       "expand": true
     },
     {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV RoadMap",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Install",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Quickstart",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Notebooks",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV BenchmarkApp",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV Benchmark",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OVC",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV AsyncInfer",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV ModelCache",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV OVMS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV GenAI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV CustomOp",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki MO KD",
       "target": "aiwiki MO KD s",
       "value": 3,
@@ -27556,6 +31904,237 @@
       "expand": true
     },
     {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT FullVsPEFT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT DataConstruction",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT SFT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT ContinualPretrain",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT Forgetting",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT DomainAdaptation",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT MultiTask",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT LongContext",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT VocabExtension",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT DomainModel",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT PromptTuning",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT PTuning",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT LoRARank",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT DoRA",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT QAT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT RLHF",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT DPO",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT GRPO",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT RewardModel",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT PreferenceData",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT RLAIF",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT KTOORPO",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT PPODetails",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT RewardHacking",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT PRM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT DistillAlignment",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT Frameworks",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT MemoryEstimate",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT LLaMAFactory",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT TRL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT MultiGPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT Troubleshooting",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM FT",
+      "target": "aiwiki LM FT ExportMerge",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki 3D Tools",
       "target": "aiwiki 3D Tools PCL",
       "value": 3,
@@ -27766,6 +32345,90 @@
       "expand": true
     },
     {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG Chunking",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG VectorDB",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG Rerank",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG Evaluation",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG GraphRAG",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG EmbeddingModels",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG HybridSearch",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG QueryRewrite",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG Multimodal",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG KnowledgeBase",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG Troubleshooting",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM RAG",
+      "target": "aiwiki LM RAG VsFineTuning",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki paper GroundingDINO",
       "target": "aiwiki paper GroundingDINO cn",
       "value": 3,
@@ -27824,6 +32487,83 @@
     {
       "source": "aiwiki LM VLM",
       "target": "aiwiki LM VLM GLIP",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM CLIP",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM VisionEncoder",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM LLaVA",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM VideoUnderstanding",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM QwenVLInternVL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM HighResolution",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM PretrainData",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM InstructionTuning",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM DocumentOCR",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM GUIUnderstanding",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM Benchmarks",
       "value": 3,
       "visible": true,
       "expand": true
@@ -28088,6 +32828,202 @@
       "expand": true
     },
     {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train DataCleaning",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train DataMixing",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train SyntheticData",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train DataQuality",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train DataCompliance",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train CommonCrawl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train CorpusFormat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train DataFiltering",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train MultilingualCode",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train DataPacking",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train ScalingLaw",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train Chinchilla",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train Overtraining",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train Ablation",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train LRSchedule",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train BatchSize",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train LossCurve",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train ZeROFSDP",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train TPPP",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train Checkpoint",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train Monitoring",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train GradClip",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train LossSpike",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train MFU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train DeepSpeedMegatron",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train NCCL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train CheckpointConvert",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Train",
+      "target": "aiwiki LM Train SmallPretrain",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki LM Infer",
       "target": "aiwiki LM Infer Basics",
       "value": 3,
@@ -28139,6 +33075,202 @@
     {
       "source": "aiwiki LM Infer",
       "target": "aiwiki LM Infer CPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer PrefillDecode",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer LatencyThroughput",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer TTFTTPOT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer MemoryBound",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer Batching",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer GPUUtilization",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer FlashAttention",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer PagedAttention",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer ContinuousBatching",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer PrefixCache",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer Disaggregation",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer ChunkedPrefill",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer RadixAttention",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer KVOffload",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer DynamicLoRA",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer Scheduling",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer MedusaEAGLE",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer GrammarDecoding",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer Logprobs",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer LongContext",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer CostEstimate",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer vLLM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer SGLang",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer TensorRTLLM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer LlamaCpp",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer OpenVINOGenAI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer MLCONNX",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Infer",
+      "target": "aiwiki LM Infer EngineSelection",
       "value": 3,
       "visible": true,
       "expand": true
@@ -28230,6 +33362,153 @@
     {
       "source": "aiwiki LM Deploy",
       "target": "aiwiki LM Deploy Edge",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy GPUSelection",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy Mobile",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy CloudGPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy CPUNPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy WebGPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy FileFormats",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy HotReload",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy Container",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy OnPremise",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy Autoscaling",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy SemanticCache",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy RateLimit",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy Canary",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy ModelRouting",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy ABTest",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy SLA",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy Observability",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy CostOptimization",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy OpenAIAPI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy Streaming",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM Deploy",
+      "target": "aiwiki LM Deploy AsyncQueue",
       "value": 3,
       "visible": true,
       "expand": true
@@ -29383,6 +34662,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks TimeSeries",
+      "target": "aiwiki ML Tasks TimeSeries RoadMap",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Op Norm",
       "target": "aiwiki ML Op Norm BatchNorm",
       "value": 4,
@@ -29406,6 +34692,27 @@
     {
       "source": "aiwiki ML OML Ensemble",
       "target": "aiwiki ML OML Ensemble XGBoost",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki MO Pruning LLM",
+      "target": "aiwiki MO Pruning LLM Sparse24",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki MO Pruning LLM",
+      "target": "aiwiki MO Pruning LLM SparseGPTWanda",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki MO Pruning LLM",
+      "target": "aiwiki MO Pruning LLM LayerPruning",
       "value": 4,
       "visible": true,
       "expand": true
@@ -30006,6 +35313,139 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Baselines",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical MovingAverage",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical ARMA",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical SARIMA",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical OrderSelection",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Diagnostics",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical ExpSmoothing",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Theta",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical TBATS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Prophet",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical StateSpace",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical VAR",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Cointegration",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical DynamicFactor",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical GARCH",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Croston",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Hierarchical",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Combination",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical Conformal",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks TimeSeries ML",
       "target": "aiwiki ML Tasks TimeSeries ML ROCKET",
       "value": 5,
@@ -30015,6 +35455,111 @@
     {
       "source": "aiwiki ML Tasks TimeSeries ML",
       "target": "aiwiki ML Tasks TimeSeries ML GBDT",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML Multistep",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML Features",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML TimeSeriesCV",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML GlobalLocal",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML Extrapolation",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML LightGBM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML QuantileRegression",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML RidgeSVR",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML DTW",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML MiniRocket",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML HIVECOTE",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML TsfreshCatch22",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML MatrixProfile",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML SAX",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML Clustering",
       "value": 5,
       "visible": true,
       "expand": true
@@ -30286,6 +35831,139 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep CausalDilated",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep ProbabilisticHead",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep Tokenization",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep ChannelIndependence",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep LookbackWindow",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep Complexity",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep SmallData",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep TrainingSplit",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep LRScheduleEarlyStop",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep HPOOptuna",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep LSTMGRU",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep ESRNN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep WaveNet",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep LSTNet",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep MLPvsTransformer",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep LogTrans",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep STGNN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep S5LRU",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep SSMvsTransformer",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks TimeSeries Generative",
       "target": "aiwiki ML Tasks TimeSeries Generative TimeGrad",
       "value": 5,
@@ -30302,6 +35980,62 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Generative",
       "target": "aiwiki ML Tasks TimeSeries Generative CSDI",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative CoSTTNC",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative TFC",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative SimMTM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative TimeVAETimeGAN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative DiffusionTS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative FlowMatching",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative SyntheticData",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative CRPS",
       "value": 5,
       "visible": true,
       "expand": true
@@ -30412,6 +36146,41 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation ZeroShotBenchmark",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation FineTuning",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation Covariates",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation ContextProbOutput",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation SelectionCost",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks TimeSeries Anomaly",
       "target": "aiwiki ML Tasks TimeSeries Anomaly AnomalyTransformer",
       "value": 5,
@@ -30428,6 +36197,111 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Anomaly",
       "target": "aiwiki ML Tasks TimeSeries Anomaly KANAD",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly ControlChart",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly DistanceDensity",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly PCAResidual",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly MatrixProfile",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly Reconstruction",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly PredictionContrastive",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly LLMZeroShot",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly PointAdjust",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly Threshold",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly TSBAD",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly AlertReduction",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Metrics",
+      "target": "aiwiki ML Tasks TimeSeries Metrics MAEMSE",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Metrics",
+      "target": "aiwiki ML Tasks TimeSeries Metrics MAPEMASE",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Metrics",
+      "target": "aiwiki ML Tasks TimeSeries Metrics QuantileCoverage",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Metrics",
+      "target": "aiwiki ML Tasks TimeSeries Metrics Hierarchical",
       "value": 5,
       "visible": true,
       "expand": true
