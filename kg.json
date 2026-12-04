@@ -21718,6 +21718,168 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries Math Ergodicity",
+      "group": 5,
+      "title": "遍历性与单条序列估计",
+      "url": "https://junxnone.github.io/aiwiki/#/1332_ML_Tasks_TimeSeries_Math_Ergodicity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Math SerialCorrelationTests",
+      "group": 5,
+      "title": "序列相关与异方差检验",
+      "url": "https://junxnone.github.io/aiwiki/#/1333_ML_Tasks_TimeSeries_Math_SerialCorrelationTests",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Data X13MSTL",
+      "group": 5,
+      "title": "X-13 与 MSTL 分解",
+      "url": "https://junxnone.github.io/aiwiki/#/1334_ML_Tasks_TimeSeries_Data_X13MSTL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical ETSStateSpace",
+      "group": 5,
+      "title": "ETS 状态空间框架",
+      "url": "https://junxnone.github.io/aiwiki/#/1335_ML_Tasks_TimeSeries_Classical_ETSStateSpace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical StructuralTS",
+      "group": 5,
+      "title": "结构时间序列",
+      "url": "https://junxnone.github.io/aiwiki/#/1336_ML_Tasks_TimeSeries_Classical_StructuralTS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML DTWAlgorithm",
+      "group": 5,
+      "title": "DTW 算法与约束",
+      "url": "https://junxnone.github.io/aiwiki/#/1337_ML_Tasks_TimeSeries_ML_DTWAlgorithm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical MultivariateGARCH",
+      "group": 5,
+      "title": "DCC 与 BEKK 多元 GARCH",
+      "url": "https://junxnone.github.io/aiwiki/#/1338_ML_Tasks_TimeSeries_Classical_MultivariateGARCH",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical ConformalTimeSeries",
+      "group": 5,
+      "title": "时序共形 ACI 与 EnbPI",
+      "url": "https://junxnone.github.io/aiwiki/#/1339_ML_Tasks_TimeSeries_Classical_ConformalTimeSeries",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classical VARImpulseResponse",
+      "group": 5,
+      "title": "VAR 脉冲响应与方差分解",
+      "url": "https://junxnone.github.io/aiwiki/#/1340_ML_Tasks_TimeSeries_Classical_VARImpulseResponse",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Tools statsforecast",
+      "group": 5,
+      "title": "statsforecast 详解",
+      "url": "https://junxnone.github.io/aiwiki/#/1341_ML_Tasks_TimeSeries_Tools_statsforecast",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Tools mlforecast",
+      "group": 5,
+      "title": "mlforecast 详解",
+      "url": "https://junxnone.github.io/aiwiki/#/1342_ML_Tasks_TimeSeries_Tools_mlforecast",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Tools neuralforecast",
+      "group": 5,
+      "title": "neuralforecast 详解",
+      "url": "https://junxnone.github.io/aiwiki/#/1343_ML_Tasks_TimeSeries_Tools_neuralforecast",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML IntervalClassifiers",
+      "group": 5,
+      "title": "区间方法 CIF 与 DrCIF",
+      "url": "https://junxnone.github.io/aiwiki/#/1344_ML_Tasks_TimeSeries_ML_IntervalClassifiers",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML DictionaryClassifiers",
+      "group": 5,
+      "title": "字典方法 TDE 与 WEASEL",
+      "url": "https://junxnone.github.io/aiwiki/#/1345_ML_Tasks_TimeSeries_ML_DictionaryClassifiers",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML MultiRocket",
+      "group": 5,
+      "title": "MultiRocket 多池化算子",
+      "url": "https://junxnone.github.io/aiwiki/#/1346_ML_Tasks_TimeSeries_ML_MultiRocket",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation GIFTEval",
+      "group": 5,
+      "title": "GIFT-Eval 基准详解",
+      "url": "https://junxnone.github.io/aiwiki/#/1347_ML_Tasks_TimeSeries_Foundation_GIFTEval",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep LRU",
+      "group": 5,
+      "title": "LRU 线性循环单元",
+      "url": "https://junxnone.github.io/aiwiki/#/1348_ML_Tasks_TimeSeries_Deep_LRU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative TNC",
+      "group": 5,
+      "title": "TNC 时间邻域编码",
+      "url": "https://junxnone.github.io/aiwiki/#/1349_ML_Tasks_TimeSeries_Generative_TNC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -35446,6 +35608,41 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical ETSStateSpace",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical StructuralTS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical MultivariateGARCH",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical ConformalTimeSeries",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Classical",
+      "target": "aiwiki ML Tasks TimeSeries Classical VARImpulseResponse",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks TimeSeries ML",
       "target": "aiwiki ML Tasks TimeSeries ML ROCKET",
       "value": 5,
@@ -35560,6 +35757,34 @@
     {
       "source": "aiwiki ML Tasks TimeSeries ML",
       "target": "aiwiki ML Tasks TimeSeries ML Clustering",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML DTWAlgorithm",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML IntervalClassifiers",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML DictionaryClassifiers",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML MultiRocket",
       "value": 5,
       "visible": true,
       "expand": true
@@ -35964,6 +36189,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep LRU",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks TimeSeries Generative",
       "target": "aiwiki ML Tasks TimeSeries Generative TimeGrad",
       "value": 5,
@@ -36036,6 +36268,13 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Generative",
       "target": "aiwiki ML Tasks TimeSeries Generative CRPS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative TNC",
       "value": 5,
       "visible": true,
       "expand": true
@@ -36176,6 +36415,13 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Foundation",
       "target": "aiwiki ML Tasks TimeSeries Foundation SelectionCost",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation GIFTEval",
       "value": 5,
       "visible": true,
       "expand": true
