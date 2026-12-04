@@ -2,6 +2,86 @@
 
 #### **Created**
 
+- 2026-12-04 18:15&nbsp;&nbsp; [实体嵌入与序列 ID 嵌入](aiwiki/1426_ML_Tasks_TimeSeries_ML_EntityEmbedding)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:EntityEmbedding
+- 2026-12-04 18:15&nbsp;&nbsp; [分位数随机森林与 ExtraTrees](aiwiki/1429_ML_Tasks_TimeSeries_ML_QuantileForest)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:QuantileForest
+- 2026-12-04 18:15&nbsp;&nbsp; [XGBoost 时序实战](aiwiki/1427_ML_Tasks_TimeSeries_ML_XGBoost)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:XGBoost
+- 2026-12-04 18:15&nbsp;&nbsp; [CatBoost 预测](aiwiki/1428_ML_Tasks_TimeSeries_ML_CatBoost)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:CatBoost
+- 2026-12-04 18:14&nbsp;&nbsp; [预测区间的 bootstrap](aiwiki/1421_ML_Tasks_TimeSeries_Classical_BootstrapIntervals)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:BootstrapIntervals
+- 2026-12-04 18:14&nbsp;&nbsp; [非参数预测 核回归与 LOESS](aiwiki/1422_ML_Tasks_TimeSeries_Classical_NonparametricForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:NonparametricForecast
+- 2026-12-04 18:14&nbsp;&nbsp; [自动预测流程 auto.arima](aiwiki/1420_ML_Tasks_TimeSeries_Classical_AutoForecasting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:AutoForecasting
+- 2026-12-04 18:14&nbsp;&nbsp; [目标编码与类别特征](aiwiki/1425_ML_Tasks_TimeSeries_ML_TargetEncoding)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:TargetEncoding
+- 2026-12-04 18:14&nbsp;&nbsp; [特征选择与滚动重要性](aiwiki/1423_ML_Tasks_TimeSeries_ML_FeatureSelection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:FeatureSelection
+- 2026-12-04 18:14&nbsp;&nbsp; [SHAP 与时序可解释](aiwiki/1424_ML_Tasks_TimeSeries_ML_SHAP)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:SHAP
+- 2026-12-04 18:08&nbsp;&nbsp; [鲁棒 ARIMA 与异常值调整](aiwiki/1419_ML_Tasks_TimeSeries_Classical_RobustARIMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:RobustARIMA
+- 2026-12-04 18:07&nbsp;&nbsp; [面板时间序列](aiwiki/1418_ML_Tasks_TimeSeries_Classical_PanelTimeSeries)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:PanelTimeSeries
+- 2026-12-04 18:07&nbsp;&nbsp; [随机波动率模型 SV](aiwiki/1415_ML_Tasks_TimeSeries_Classical_StochasticVolatility)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StochasticVolatility
+- 2026-12-04 18:07&nbsp;&nbsp; [门限协整](aiwiki/1417_ML_Tasks_TimeSeries_Classical_ThresholdCointegration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ThresholdCointegration
+- 2026-12-04 18:07&nbsp;&nbsp; [贝叶斯结构时间序列 BSTS](aiwiki/1410_ML_Tasks_TimeSeries_Classical_BayesianStructuralTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:BayesianStructuralTS
+- 2026-12-04 18:07&nbsp;&nbsp; [贝叶斯 VAR](aiwiki/1411_ML_Tasks_TimeSeries_Classical_BayesianVAR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:BayesianVAR
+- 2026-12-04 18:07&nbsp;&nbsp; [干预分析与传递函数模型](aiwiki/1412_ML_Tasks_TimeSeries_Classical_InterventionAnalysis)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:InterventionAnalysis
+- 2026-12-04 18:07&nbsp;&nbsp; [双重差分 DiD 与事件研究](aiwiki/1414_ML_Tasks_TimeSeries_Classical_DiffInDiff)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:DiffInDiff
+- 2026-12-04 18:07&nbsp;&nbsp; [CausalImpact 与合成控制](aiwiki/1413_ML_Tasks_TimeSeries_Classical_CausalImpact)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:CausalImpact
+- 2026-12-04 18:07&nbsp;&nbsp; [ARFIMA 分数整合](aiwiki/1416_ML_Tasks_TimeSeries_Classical_ARFIMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ARFIMA
+- 2026-12-04 18:01&nbsp;&nbsp; [隐半马尔可夫模型](aiwiki/1409_ML_Tasks_TimeSeries_Classical_HiddenSemiMarkov)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:HiddenSemiMarkov
+- 2026-12-04 18:01&nbsp;&nbsp; [阈值自回归 TAR 与 STAR](aiwiki/1408_ML_Tasks_TimeSeries_Classical_ThresholdAR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ThresholdAR
+- 2026-12-04 18:01&nbsp;&nbsp; [结构突变检验 Chow 与 Bai-Perron](aiwiki/1406_ML_Tasks_TimeSeries_Classical_StructuralBreakTests)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StructuralBreakTests
+- 2026-12-04 18:01&nbsp;&nbsp; [因果评估 A/B 与 Uplift](aiwiki/1403_ML_Tasks_TimeSeries_Eval_ABTestUplift)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ABTestUplift
+- 2026-12-04 18:01&nbsp;&nbsp; [可解释性评估](aiwiki/1404_ML_Tasks_TimeSeries_Eval_ExplainabilityEval)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ExplainabilityEval
+- 2026-12-04 18:01&nbsp;&nbsp; [变点检测 PELT 与 BOCPD](aiwiki/1405_ML_Tasks_TimeSeries_Classical_ChangePoint)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ChangePoint
+- 2026-12-04 18:01&nbsp;&nbsp; [Markov switching 区制转换](aiwiki/1407_ML_Tasks_TimeSeries_Classical_MarkovSwitching)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:MarkovSwitching
+- 2026-12-04 18:00&nbsp;&nbsp; [鲁棒性评估 噪声与扰动](aiwiki/1401_ML_Tasks_TimeSeries_Eval_Robustness)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Robustness
+- 2026-12-04 18:00&nbsp;&nbsp; [评估数据污染检查](aiwiki/1402_ML_Tasks_TimeSeries_Eval_Contamination)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Contamination
+- 2026-12-04 18:00&nbsp;&nbsp; [Friedman Nemenyi 与 CD 图](aiwiki/1400_ML_Tasks_TimeSeries_Eval_FriedmanNemenyi)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:FriedmanNemenyi
+- 2026-12-04 17:54&nbsp;&nbsp; [预测价值 FVA](aiwiki/1398_ML_Tasks_TimeSeries_Eval_ForecastValueAdded)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ForecastValueAdded
+- 2026-12-04 17:54&nbsp;&nbsp; [模型置信集 MCS](aiwiki/1399_ML_Tasks_TimeSeries_Eval_ModelConfidenceSet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ModelConfidenceSet
+- 2026-12-04 17:53&nbsp;&nbsp; [多尺度分解与特征](aiwiki/1392_ML_Tasks_TimeSeries_Data_MultiScaleFeatures)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:MultiScaleFeatures
+- 2026-12-04 17:53&nbsp;&nbsp; [多变量能量得分与 Variogram](aiwiki/1396_ML_Tasks_TimeSeries_Metrics_EnergyScore)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:EnergyScore
+- 2026-12-04 17:53&nbsp;&nbsp; [增强管线设计](aiwiki/1393_ML_Tasks_TimeSeries_Data_AugmentationPipeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:AugmentationPipeline
+- 2026-12-04 17:53&nbsp;&nbsp; [周期检测与季节长度估计](aiwiki/1391_ML_Tasks_TimeSeries_Data_PeriodDetection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:PeriodDetection
+- 2026-12-04 17:53&nbsp;&nbsp; [区间评分 Winkler 与 MSIS](aiwiki/1397_ML_Tasks_TimeSeries_Metrics_WinklerMSIS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:WinklerMSIS
+- 2026-12-04 17:53&nbsp;&nbsp; [分位数变换与经验分布](aiwiki/1390_ML_Tasks_TimeSeries_Data_QuantileTransform)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:QuantileTransform
+- 2026-12-04 17:53&nbsp;&nbsp; [分位数交叉与修正](aiwiki/1395_ML_Tasks_TimeSeries_Metrics_QuantileCrossing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:QuantileCrossing
+- 2026-12-04 17:53&nbsp;&nbsp; [PIT 直方图与可靠性图](aiwiki/1394_ML_Tasks_TimeSeries_Metrics_PITReliability)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:PITReliability
+- 2026-12-04 17:47&nbsp;&nbsp; [采样率转换与抗混叠](aiwiki/1385_ML_Tasks_TimeSeries_Data_SampleRateConversion)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:SampleRateConversion
+- 2026-12-04 17:47&nbsp;&nbsp; [趋势估计与去趋势](aiwiki/1389_ML_Tasks_TimeSeries_Data_Detrending)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Detrending
+- 2026-12-04 17:47&nbsp;&nbsp; [时空数据集 METR-LA 与 PEMS](aiwiki/1381_ML_Tasks_TimeSeries_Data_METRLAPEMS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:METRLAPEMS
+- 2026-12-04 17:47&nbsp;&nbsp; [时序数据库 InfluxDB 与 TimescaleDB](aiwiki/1382_ML_Tasks_TimeSeries_Data_TimeSeriesDatabase)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:TimeSeriesDatabase
+- 2026-12-04 17:47&nbsp;&nbsp; [日志与事件数据转时序](aiwiki/1387_ML_Tasks_TimeSeries_Data_LogsToSeries)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:LogsToSeries
+- 2026-12-04 17:47&nbsp;&nbsp; [数据质量评分与监控](aiwiki/1388_ML_Tasks_TimeSeries_Data_QualityScore)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:QualityScore
+- 2026-12-04 17:47&nbsp;&nbsp; [多源数据时间对齐与融合](aiwiki/1384_ML_Tasks_TimeSeries_Data_MultiSourceFusion)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:MultiSourceFusion
+- 2026-12-04 17:47&nbsp;&nbsp; [传感器漂移与校准](aiwiki/1386_ML_Tasks_TimeSeries_Data_SensorDrift)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:SensorDrift
+- 2026-12-04 17:47&nbsp;&nbsp; [Parquet 与时序数据存储](aiwiki/1383_ML_Tasks_TimeSeries_Data_ParquetStorage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:ParquetStorage
+- 2026-12-04 17:46&nbsp;&nbsp; [工业退化数据集 C-MAPSS](aiwiki/1380_ML_Tasks_TimeSeries_Data_CMAPSS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:CMAPSS
+- 2026-12-04 17:41&nbsp;&nbsp; [金融行情数据源](aiwiki/1379_ML_Tasks_TimeSeries_Data_MarketData)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:MarketData
+- 2026-12-04 17:41&nbsp;&nbsp; [能源 气象 交通公开数据集](aiwiki/1377_ML_Tasks_TimeSeries_Data_PublicDatasets)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:PublicDatasets
+- 2026-12-04 17:41&nbsp;&nbsp; [最优传输与 Wasserstein 距离](aiwiki/1375_ML_Tasks_TimeSeries_Math_OptimalTransport)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:OptimalTransport
+- 2026-12-04 17:41&nbsp;&nbsp; [医疗生理信号数据集 PhysioNet](aiwiki/1378_ML_Tasks_TimeSeries_Data_PhysioNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:PhysioNet
+- 2026-12-04 17:41&nbsp;&nbsp; [ADMM 与凸优化](aiwiki/1376_ML_Tasks_TimeSeries_Math_ADMM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ADMM
+- 2026-12-04 17:40&nbsp;&nbsp; [谱图与时频图](aiwiki/1372_ML_Tasks_TimeSeries_Math_Spectrogram)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Spectrogram
+- 2026-12-04 17:40&nbsp;&nbsp; [稀疏表示与 Lasso 路径](aiwiki/1374_ML_Tasks_TimeSeries_Math_SparseLasso)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:SparseLasso
+- 2026-12-04 17:40&nbsp;&nbsp; [数字滤波器设计 FIR IIR](aiwiki/1371_ML_Tasks_TimeSeries_Math_DigitalFilter)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:DigitalFilter
+- 2026-12-04 17:40&nbsp;&nbsp; [低秩近似与张量分解](aiwiki/1373_ML_Tasks_TimeSeries_Math_LowRankTensor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:LowRankTensor
+- 2026-12-04 17:39&nbsp;&nbsp; [希尔伯特变换与包络](aiwiki/1370_ML_Tasks_TimeSeries_Math_HilbertTransform)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:HilbertTransform
+- 2026-12-04 17:34&nbsp;&nbsp; [非参数核回归与 LOESS](aiwiki/1366_ML_Tasks_TimeSeries_Math_KernelRegressionLOESS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:KernelRegressionLOESS
+- 2026-12-04 17:34&nbsp;&nbsp; [经验模态分解 EMD 与 VMD](aiwiki/1367_ML_Tasks_TimeSeries_Math_EMDVMD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:EMDVMD
+- 2026-12-04 17:34&nbsp;&nbsp; [小波变换与多分辨率分析](aiwiki/1368_ML_Tasks_TimeSeries_Math_Wavelet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Wavelet
+- 2026-12-04 17:34&nbsp;&nbsp; [奇异谱分析 SSA](aiwiki/1369_ML_Tasks_TimeSeries_Math_SSA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:SSA
+- 2026-12-04 17:34&nbsp;&nbsp; [因果推断基础 潜在结果](aiwiki/1365_ML_Tasks_TimeSeries_Math_PotentialOutcomes)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:PotentialOutcomes
+- 2026-12-04 17:33&nbsp;&nbsp; [鞅与随机游走检验](aiwiki/1360_ML_Tasks_TimeSeries_Math_Martingale)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Martingale
+- 2026-12-04 17:33&nbsp;&nbsp; [贝叶斯层次模型](aiwiki/1363_ML_Tasks_TimeSeries_Math_BayesHierarchical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:BayesHierarchical
+- 2026-12-04 17:33&nbsp;&nbsp; [格兰杰因果检验](aiwiki/1364_ML_Tasks_TimeSeries_Math_GrangerTest)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:GrangerTest
+- 2026-12-04 17:33&nbsp;&nbsp; [块自助法与时序自助法](aiwiki/1362_ML_Tasks_TimeSeries_Math_BlockBootstrap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:BlockBootstrap
+- 2026-12-04 17:33&nbsp;&nbsp; [信息论 熵与互信息](aiwiki/1361_ML_Tasks_TimeSeries_Math_InformationTheory)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:InformationTheory
+- 2026-12-04 17:28&nbsp;&nbsp; [马尔可夫链与平稳分布](aiwiki/1357_ML_Tasks_TimeSeries_Math_MarkovChain)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:MarkovChain
+- 2026-12-04 17:28&nbsp;&nbsp; [综述与经典论文阅读清单](aiwiki/1356_ML_Tasks_TimeSeries_Intro_ReadingList)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:ReadingList
+- 2026-12-04 17:28&nbsp;&nbsp; [泊松过程与点过程](aiwiki/1358_ML_Tasks_TimeSeries_Math_PoissonProcess)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:PoissonProcess
+- 2026-12-04 17:28&nbsp;&nbsp; [极值理论 GEV 与 GPD](aiwiki/1359_ML_Tasks_TimeSeries_Math_ExtremeValue)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ExtremeValue
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 零售需求预测与补货仿真](aiwiki/1350_ML_Tasks_TimeSeries_Project_RetailForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:RetailForecast
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 金融波动率预测与回测](aiwiki/1352_ML_Tasks_TimeSeries_Project_VolatilityBacktest)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:VolatilityBacktest
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 时序分类 UCR 基准](aiwiki/1354_ML_Tasks_TimeSeries_Project_UCRClassification)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:UCRClassification
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 基础模型零样本对比实验](aiwiki/1353_ML_Tasks_TimeSeries_Project_FoundationModelCompare)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:FoundationModelCompare
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 交通流量时空预测](aiwiki/1351_ML_Tasks_TimeSeries_Project_TrafficForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:TrafficForecast
+- 2026-12-04 17:27&nbsp;&nbsp; [时序术语表与符号约定](aiwiki/1355_ML_Tasks_TimeSeries_Intro_Glossary)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Glossary
 - 2026-12-04 11:46&nbsp;&nbsp; [TNC 时间邻域编码](aiwiki/1349_ML_Tasks_TimeSeries_Generative_TNC)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Generative :bookmark:TNC
 - 2026-12-04 11:46&nbsp;&nbsp; [LRU 线性循环单元](aiwiki/1348_ML_Tasks_TimeSeries_Deep_LRU)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Deep :bookmark:LRU
 - 2026-12-04 11:45&nbsp;&nbsp; [字典方法 TDE 与 WEASEL](aiwiki/1345_ML_Tasks_TimeSeries_ML_DictionaryClassifiers)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:DictionaryClassifiers
@@ -2631,7 +2711,87 @@
 
 #### **Updated**
 
-- 2026-12-04 11:53&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-04 18:15&nbsp;&nbsp; [实体嵌入与序列 ID 嵌入](aiwiki/1426_ML_Tasks_TimeSeries_ML_EntityEmbedding)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:EntityEmbedding
+- 2026-12-04 18:15&nbsp;&nbsp; [分位数随机森林与 ExtraTrees](aiwiki/1429_ML_Tasks_TimeSeries_ML_QuantileForest)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:QuantileForest
+- 2026-12-04 18:15&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-04 18:15&nbsp;&nbsp; [XGBoost 时序实战](aiwiki/1427_ML_Tasks_TimeSeries_ML_XGBoost)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:XGBoost
+- 2026-12-04 18:15&nbsp;&nbsp; [CatBoost 预测](aiwiki/1428_ML_Tasks_TimeSeries_ML_CatBoost)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:CatBoost
+- 2026-12-04 18:14&nbsp;&nbsp; [预测区间的 bootstrap](aiwiki/1421_ML_Tasks_TimeSeries_Classical_BootstrapIntervals)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:BootstrapIntervals
+- 2026-12-04 18:14&nbsp;&nbsp; [非参数预测 核回归与 LOESS](aiwiki/1422_ML_Tasks_TimeSeries_Classical_NonparametricForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:NonparametricForecast
+- 2026-12-04 18:14&nbsp;&nbsp; [自动预测流程 auto.arima](aiwiki/1420_ML_Tasks_TimeSeries_Classical_AutoForecasting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:AutoForecasting
+- 2026-12-04 18:14&nbsp;&nbsp; [目标编码与类别特征](aiwiki/1425_ML_Tasks_TimeSeries_ML_TargetEncoding)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:TargetEncoding
+- 2026-12-04 18:14&nbsp;&nbsp; [特征选择与滚动重要性](aiwiki/1423_ML_Tasks_TimeSeries_ML_FeatureSelection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:FeatureSelection
+- 2026-12-04 18:14&nbsp;&nbsp; [SHAP 与时序可解释](aiwiki/1424_ML_Tasks_TimeSeries_ML_SHAP)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:ML :bookmark:SHAP
+- 2026-12-04 18:08&nbsp;&nbsp; [鲁棒 ARIMA 与异常值调整](aiwiki/1419_ML_Tasks_TimeSeries_Classical_RobustARIMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:RobustARIMA
+- 2026-12-04 18:07&nbsp;&nbsp; [面板时间序列](aiwiki/1418_ML_Tasks_TimeSeries_Classical_PanelTimeSeries)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:PanelTimeSeries
+- 2026-12-04 18:07&nbsp;&nbsp; [随机波动率模型 SV](aiwiki/1415_ML_Tasks_TimeSeries_Classical_StochasticVolatility)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StochasticVolatility
+- 2026-12-04 18:07&nbsp;&nbsp; [门限协整](aiwiki/1417_ML_Tasks_TimeSeries_Classical_ThresholdCointegration)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ThresholdCointegration
+- 2026-12-04 18:07&nbsp;&nbsp; [贝叶斯结构时间序列 BSTS](aiwiki/1410_ML_Tasks_TimeSeries_Classical_BayesianStructuralTS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:BayesianStructuralTS
+- 2026-12-04 18:07&nbsp;&nbsp; [贝叶斯 VAR](aiwiki/1411_ML_Tasks_TimeSeries_Classical_BayesianVAR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:BayesianVAR
+- 2026-12-04 18:07&nbsp;&nbsp; [干预分析与传递函数模型](aiwiki/1412_ML_Tasks_TimeSeries_Classical_InterventionAnalysis)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:InterventionAnalysis
+- 2026-12-04 18:07&nbsp;&nbsp; [双重差分 DiD 与事件研究](aiwiki/1414_ML_Tasks_TimeSeries_Classical_DiffInDiff)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:DiffInDiff
+- 2026-12-04 18:07&nbsp;&nbsp; [CausalImpact 与合成控制](aiwiki/1413_ML_Tasks_TimeSeries_Classical_CausalImpact)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:CausalImpact
+- 2026-12-04 18:07&nbsp;&nbsp; [ARFIMA 分数整合](aiwiki/1416_ML_Tasks_TimeSeries_Classical_ARFIMA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ARFIMA
+- 2026-12-04 18:01&nbsp;&nbsp; [隐半马尔可夫模型](aiwiki/1409_ML_Tasks_TimeSeries_Classical_HiddenSemiMarkov)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:HiddenSemiMarkov
+- 2026-12-04 18:01&nbsp;&nbsp; [阈值自回归 TAR 与 STAR](aiwiki/1408_ML_Tasks_TimeSeries_Classical_ThresholdAR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ThresholdAR
+- 2026-12-04 18:01&nbsp;&nbsp; [结构突变检验 Chow 与 Bai-Perron](aiwiki/1406_ML_Tasks_TimeSeries_Classical_StructuralBreakTests)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:StructuralBreakTests
+- 2026-12-04 18:01&nbsp;&nbsp; [因果评估 A/B 与 Uplift](aiwiki/1403_ML_Tasks_TimeSeries_Eval_ABTestUplift)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ABTestUplift
+- 2026-12-04 18:01&nbsp;&nbsp; [可解释性评估](aiwiki/1404_ML_Tasks_TimeSeries_Eval_ExplainabilityEval)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ExplainabilityEval
+- 2026-12-04 18:01&nbsp;&nbsp; [变点检测 PELT 与 BOCPD](aiwiki/1405_ML_Tasks_TimeSeries_Classical_ChangePoint)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:ChangePoint
+- 2026-12-04 18:01&nbsp;&nbsp; [Markov switching 区制转换](aiwiki/1407_ML_Tasks_TimeSeries_Classical_MarkovSwitching)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical :bookmark:MarkovSwitching
+- 2026-12-04 18:00&nbsp;&nbsp; [鲁棒性评估 噪声与扰动](aiwiki/1401_ML_Tasks_TimeSeries_Eval_Robustness)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Robustness
+- 2026-12-04 18:00&nbsp;&nbsp; [评估数据污染检查](aiwiki/1402_ML_Tasks_TimeSeries_Eval_Contamination)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:Contamination
+- 2026-12-04 18:00&nbsp;&nbsp; [Friedman Nemenyi 与 CD 图](aiwiki/1400_ML_Tasks_TimeSeries_Eval_FriedmanNemenyi)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:FriedmanNemenyi
+- 2026-12-04 17:54&nbsp;&nbsp; [预测价值 FVA](aiwiki/1398_ML_Tasks_TimeSeries_Eval_ForecastValueAdded)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ForecastValueAdded
+- 2026-12-04 17:54&nbsp;&nbsp; [模型置信集 MCS](aiwiki/1399_ML_Tasks_TimeSeries_Eval_ModelConfidenceSet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Eval :bookmark:ModelConfidenceSet
+- 2026-12-04 17:53&nbsp;&nbsp; [多尺度分解与特征](aiwiki/1392_ML_Tasks_TimeSeries_Data_MultiScaleFeatures)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:MultiScaleFeatures
+- 2026-12-04 17:53&nbsp;&nbsp; [多变量能量得分与 Variogram](aiwiki/1396_ML_Tasks_TimeSeries_Metrics_EnergyScore)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:EnergyScore
+- 2026-12-04 17:53&nbsp;&nbsp; [增强管线设计](aiwiki/1393_ML_Tasks_TimeSeries_Data_AugmentationPipeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:AugmentationPipeline
+- 2026-12-04 17:53&nbsp;&nbsp; [周期检测与季节长度估计](aiwiki/1391_ML_Tasks_TimeSeries_Data_PeriodDetection)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:PeriodDetection
+- 2026-12-04 17:53&nbsp;&nbsp; [区间评分 Winkler 与 MSIS](aiwiki/1397_ML_Tasks_TimeSeries_Metrics_WinklerMSIS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:WinklerMSIS
+- 2026-12-04 17:53&nbsp;&nbsp; [分位数变换与经验分布](aiwiki/1390_ML_Tasks_TimeSeries_Data_QuantileTransform)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:QuantileTransform
+- 2026-12-04 17:53&nbsp;&nbsp; [分位数交叉与修正](aiwiki/1395_ML_Tasks_TimeSeries_Metrics_QuantileCrossing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:QuantileCrossing
+- 2026-12-04 17:53&nbsp;&nbsp; [PIT 直方图与可靠性图](aiwiki/1394_ML_Tasks_TimeSeries_Metrics_PITReliability)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Metrics :bookmark:PITReliability
+- 2026-12-04 17:47&nbsp;&nbsp; [采样率转换与抗混叠](aiwiki/1385_ML_Tasks_TimeSeries_Data_SampleRateConversion)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:SampleRateConversion
+- 2026-12-04 17:47&nbsp;&nbsp; [趋势估计与去趋势](aiwiki/1389_ML_Tasks_TimeSeries_Data_Detrending)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:Detrending
+- 2026-12-04 17:47&nbsp;&nbsp; [时空数据集 METR-LA 与 PEMS](aiwiki/1381_ML_Tasks_TimeSeries_Data_METRLAPEMS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:METRLAPEMS
+- 2026-12-04 17:47&nbsp;&nbsp; [时序数据库 InfluxDB 与 TimescaleDB](aiwiki/1382_ML_Tasks_TimeSeries_Data_TimeSeriesDatabase)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:TimeSeriesDatabase
+- 2026-12-04 17:47&nbsp;&nbsp; [日志与事件数据转时序](aiwiki/1387_ML_Tasks_TimeSeries_Data_LogsToSeries)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:LogsToSeries
+- 2026-12-04 17:47&nbsp;&nbsp; [数据质量评分与监控](aiwiki/1388_ML_Tasks_TimeSeries_Data_QualityScore)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:QualityScore
+- 2026-12-04 17:47&nbsp;&nbsp; [多源数据时间对齐与融合](aiwiki/1384_ML_Tasks_TimeSeries_Data_MultiSourceFusion)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:MultiSourceFusion
+- 2026-12-04 17:47&nbsp;&nbsp; [传感器漂移与校准](aiwiki/1386_ML_Tasks_TimeSeries_Data_SensorDrift)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:SensorDrift
+- 2026-12-04 17:47&nbsp;&nbsp; [Parquet 与时序数据存储](aiwiki/1383_ML_Tasks_TimeSeries_Data_ParquetStorage)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:ParquetStorage
+- 2026-12-04 17:46&nbsp;&nbsp; [工业退化数据集 C-MAPSS](aiwiki/1380_ML_Tasks_TimeSeries_Data_CMAPSS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:CMAPSS
+- 2026-12-04 17:42&nbsp;&nbsp; [希尔伯特变换与包络](aiwiki/1370_ML_Tasks_TimeSeries_Math_HilbertTransform)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:HilbertTransform
+- 2026-12-04 17:41&nbsp;&nbsp; [金融行情数据源](aiwiki/1379_ML_Tasks_TimeSeries_Data_MarketData)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:MarketData
+- 2026-12-04 17:41&nbsp;&nbsp; [能源 气象 交通公开数据集](aiwiki/1377_ML_Tasks_TimeSeries_Data_PublicDatasets)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:PublicDatasets
+- 2026-12-04 17:41&nbsp;&nbsp; [最优传输与 Wasserstein 距离](aiwiki/1375_ML_Tasks_TimeSeries_Math_OptimalTransport)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:OptimalTransport
+- 2026-12-04 17:41&nbsp;&nbsp; [医疗生理信号数据集 PhysioNet](aiwiki/1378_ML_Tasks_TimeSeries_Data_PhysioNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Data :bookmark:PhysioNet
+- 2026-12-04 17:41&nbsp;&nbsp; [ADMM 与凸优化](aiwiki/1376_ML_Tasks_TimeSeries_Math_ADMM)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ADMM
+- 2026-12-04 17:40&nbsp;&nbsp; [谱图与时频图](aiwiki/1372_ML_Tasks_TimeSeries_Math_Spectrogram)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Spectrogram
+- 2026-12-04 17:40&nbsp;&nbsp; [稀疏表示与 Lasso 路径](aiwiki/1374_ML_Tasks_TimeSeries_Math_SparseLasso)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:SparseLasso
+- 2026-12-04 17:40&nbsp;&nbsp; [数字滤波器设计 FIR IIR](aiwiki/1371_ML_Tasks_TimeSeries_Math_DigitalFilter)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:DigitalFilter
+- 2026-12-04 17:40&nbsp;&nbsp; [低秩近似与张量分解](aiwiki/1373_ML_Tasks_TimeSeries_Math_LowRankTensor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:LowRankTensor
+- 2026-12-04 17:34&nbsp;&nbsp; [非参数核回归与 LOESS](aiwiki/1366_ML_Tasks_TimeSeries_Math_KernelRegressionLOESS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:KernelRegressionLOESS
+- 2026-12-04 17:34&nbsp;&nbsp; [经验模态分解 EMD 与 VMD](aiwiki/1367_ML_Tasks_TimeSeries_Math_EMDVMD)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:EMDVMD
+- 2026-12-04 17:34&nbsp;&nbsp; [小波变换与多分辨率分析](aiwiki/1368_ML_Tasks_TimeSeries_Math_Wavelet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Wavelet
+- 2026-12-04 17:34&nbsp;&nbsp; [奇异谱分析 SSA](aiwiki/1369_ML_Tasks_TimeSeries_Math_SSA)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:SSA
+- 2026-12-04 17:34&nbsp;&nbsp; [因果推断基础 潜在结果](aiwiki/1365_ML_Tasks_TimeSeries_Math_PotentialOutcomes)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:PotentialOutcomes
+- 2026-12-04 17:33&nbsp;&nbsp; [鞅与随机游走检验](aiwiki/1360_ML_Tasks_TimeSeries_Math_Martingale)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:Martingale
+- 2026-12-04 17:33&nbsp;&nbsp; [贝叶斯层次模型](aiwiki/1363_ML_Tasks_TimeSeries_Math_BayesHierarchical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:BayesHierarchical
+- 2026-12-04 17:33&nbsp;&nbsp; [格兰杰因果检验](aiwiki/1364_ML_Tasks_TimeSeries_Math_GrangerTest)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:GrangerTest
+- 2026-12-04 17:33&nbsp;&nbsp; [块自助法与时序自助法](aiwiki/1362_ML_Tasks_TimeSeries_Math_BlockBootstrap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:BlockBootstrap
+- 2026-12-04 17:33&nbsp;&nbsp; [信息论 熵与互信息](aiwiki/1361_ML_Tasks_TimeSeries_Math_InformationTheory)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:InformationTheory
+- 2026-12-04 17:28&nbsp;&nbsp; [马尔可夫链与平稳分布](aiwiki/1357_ML_Tasks_TimeSeries_Math_MarkovChain)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:MarkovChain
+- 2026-12-04 17:28&nbsp;&nbsp; [综述与经典论文阅读清单](aiwiki/1356_ML_Tasks_TimeSeries_Intro_ReadingList)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:ReadingList
+- 2026-12-04 17:28&nbsp;&nbsp; [泊松过程与点过程](aiwiki/1358_ML_Tasks_TimeSeries_Math_PoissonProcess)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:PoissonProcess
+- 2026-12-04 17:28&nbsp;&nbsp; [极值理论 GEV 与 GPD](aiwiki/1359_ML_Tasks_TimeSeries_Math_ExtremeValue)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Math :bookmark:ExtremeValue
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 零售需求预测与补货仿真](aiwiki/1350_ML_Tasks_TimeSeries_Project_RetailForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:RetailForecast
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 金融波动率预测与回测](aiwiki/1352_ML_Tasks_TimeSeries_Project_VolatilityBacktest)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:VolatilityBacktest
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 时序分类 UCR 基准](aiwiki/1354_ML_Tasks_TimeSeries_Project_UCRClassification)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:UCRClassification
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 基础模型零样本对比实验](aiwiki/1353_ML_Tasks_TimeSeries_Project_FoundationModelCompare)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:FoundationModelCompare
+- 2026-12-04 17:27&nbsp;&nbsp; [项目 交通流量时空预测](aiwiki/1351_ML_Tasks_TimeSeries_Project_TrafficForecast)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:TrafficForecast
+- 2026-12-04 17:27&nbsp;&nbsp; [时序术语表与符号约定](aiwiki/1355_ML_Tasks_TimeSeries_Intro_Glossary)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Intro :bookmark:Glossary
 - 2026-12-04 11:52&nbsp;&nbsp; [金融波动率与风险](aiwiki/1201_ML_Tasks_TimeSeries_Scenario_Finance)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Scenario :bookmark:Finance
 - 2026-12-04 11:52&nbsp;&nbsp; [进阶项目 多变量长期预测基准复现](aiwiki/1207_ML_Tasks_TimeSeries_Project_LTSF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Project :bookmark:LTSF
 - 2026-12-04 11:52&nbsp;&nbsp; [经典统计时间序列模型](aiwiki/0604_ML_Tasks_TimeSeries_Classical)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Classical
@@ -5259,4 +5419,4 @@
 - 2018-07-27 14:10&nbsp;&nbsp; [Open Source License](xwiki/0147_X_OpenSourceLicense)&nbsp;&nbsp; :bookmark:X :bookmark:OpenSourceLicense
 
 <!-- tabs:end -->
-> `@2026.12.04 15:06:24`
+> `@2026.12.05 00:44:05`
