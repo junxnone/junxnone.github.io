@@ -22600,6 +22600,1788 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki ML Tasks TimeSeries ML GPR",
+      "group": 5,
+      "title": "高斯过程回归预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1430_ML_Tasks_TimeSeries_ML_GPR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML KernelRFF",
+      "group": 5,
+      "title": "核方法与随机傅里叶特征",
+      "url": "https://junxnone.github.io/aiwiki/#/1431_ML_Tasks_TimeSeries_ML_KernelRFF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML BayesianLinear",
+      "group": 5,
+      "title": "贝叶斯线性与动态回归",
+      "url": "https://junxnone.github.io/aiwiki/#/1432_ML_Tasks_TimeSeries_ML_BayesianLinear",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML AutoGluonTS",
+      "group": 5,
+      "title": "AutoGluon-TimeSeries",
+      "url": "https://junxnone.github.io/aiwiki/#/1433_ML_Tasks_TimeSeries_ML_AutoGluonTS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML FFORMA",
+      "group": 5,
+      "title": "FFORMA 模型自动加权",
+      "url": "https://junxnone.github.io/aiwiki/#/1434_ML_Tasks_TimeSeries_ML_FFORMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML MetaLearning",
+      "group": 5,
+      "title": "元学习与模型选择",
+      "url": "https://junxnone.github.io/aiwiki/#/1435_ML_Tasks_TimeSeries_ML_MetaLearning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries ML NAS",
+      "group": 5,
+      "title": "神经架构搜索 时序",
+      "url": "https://junxnone.github.io/aiwiki/#/1436_ML_Tasks_TimeSeries_ML_NAS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep NeuralODECDE",
+      "group": 5,
+      "title": "Neural ODE 与 Neural CDE",
+      "url": "https://junxnone.github.io/aiwiki/#/1437_ML_Tasks_TimeSeries_Deep_NeuralODECDE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep NeuralProcess",
+      "group": 5,
+      "title": "神经过程 Neural Process",
+      "url": "https://junxnone.github.io/aiwiki/#/1438_ML_Tasks_TimeSeries_Deep_NeuralProcess",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep DeepGPKernel",
+      "group": 5,
+      "title": "深度高斯过程与深度核",
+      "url": "https://junxnone.github.io/aiwiki/#/1439_ML_Tasks_TimeSeries_Deep_DeepGPKernel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep MCDropoutBNN",
+      "group": 5,
+      "title": "MC Dropout 与贝叶斯神经网络",
+      "url": "https://junxnone.github.io/aiwiki/#/1440_ML_Tasks_TimeSeries_Deep_MCDropoutBNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep DeepEnsemble",
+      "group": 5,
+      "title": "深度集成与不确定性",
+      "url": "https://junxnone.github.io/aiwiki/#/1441_ML_Tasks_TimeSeries_Deep_DeepEnsemble",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep Evidential",
+      "group": 5,
+      "title": "证据学习 Evidential",
+      "url": "https://junxnone.github.io/aiwiki/#/1442_ML_Tasks_TimeSeries_Deep_Evidential",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep RetrievalAugmented",
+      "group": 5,
+      "title": "检索增强时序预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1443_ML_Tasks_TimeSeries_Deep_RetrievalAugmented",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep MemoryNetwork",
+      "group": 5,
+      "title": "记忆网络与外部知识",
+      "url": "https://junxnone.github.io/aiwiki/#/1444_ML_Tasks_TimeSeries_Deep_MemoryNetwork",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep TimeEmbedding",
+      "group": 5,
+      "title": "时间嵌入与日历嵌入",
+      "url": "https://junxnone.github.io/aiwiki/#/1445_ML_Tasks_TimeSeries_Deep_TimeEmbedding",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep LossSelection",
+      "group": 5,
+      "title": "损失函数选择 MSE MAE Huber",
+      "url": "https://junxnone.github.io/aiwiki/#/1446_ML_Tasks_TimeSeries_Deep_LossSelection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep CurriculumMultiTask",
+      "group": 5,
+      "title": "课程学习与多任务训练",
+      "url": "https://junxnone.github.io/aiwiki/#/1447_ML_Tasks_TimeSeries_Deep_CurriculumMultiTask",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep MultiStepObjective",
+      "group": 5,
+      "title": "多步预测的训练目标",
+      "url": "https://junxnone.github.io/aiwiki/#/1448_ML_Tasks_TimeSeries_Deep_MultiStepObjective",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep SeedVariance",
+      "group": 5,
+      "title": "随机种子与方差评估",
+      "url": "https://junxnone.github.io/aiwiki/#/1449_ML_Tasks_TimeSeries_Deep_SeedVariance",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep InceptionTime",
+      "group": 5,
+      "title": "InceptionTime",
+      "url": "https://junxnone.github.io/aiwiki/#/1450_ML_Tasks_TimeSeries_Deep_InceptionTime",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep ModernTCN",
+      "group": 5,
+      "title": "ModernTCN",
+      "url": "https://junxnone.github.io/aiwiki/#/1451_ML_Tasks_TimeSeries_Deep_ModernTCN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep HierarchicalRNN",
+      "group": 5,
+      "title": "层次 RNN 与 Clockwork RNN",
+      "url": "https://junxnone.github.io/aiwiki/#/1452_ML_Tasks_TimeSeries_Deep_HierarchicalRNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep Seq2Seq",
+      "group": 5,
+      "title": "编码器解码器与 Seq2Seq",
+      "url": "https://junxnone.github.io/aiwiki/#/1453_ML_Tasks_TimeSeries_Deep_Seq2Seq",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep Bidirectional",
+      "group": 5,
+      "title": "双向模型与填补",
+      "url": "https://junxnone.github.io/aiwiki/#/1454_ML_Tasks_TimeSeries_Deep_Bidirectional",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep xLSTM",
+      "group": 5,
+      "title": "xLSTM 与时序",
+      "url": "https://junxnone.github.io/aiwiki/#/1455_ML_Tasks_TimeSeries_Deep_xLSTM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep FITS",
+      "group": 5,
+      "title": "FITS 频域低参数模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1456_ML_Tasks_TimeSeries_Deep_FITS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep SparseTSF",
+      "group": 5,
+      "title": "SparseTSF",
+      "url": "https://junxnone.github.io/aiwiki/#/1457_ML_Tasks_TimeSeries_Deep_SparseTSF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep CycleNet",
+      "group": 5,
+      "title": "CycleNet 周期建模",
+      "url": "https://junxnone.github.io/aiwiki/#/1458_ML_Tasks_TimeSeries_Deep_CycleNet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep RLinearNLinear",
+      "group": 5,
+      "title": "RLinear 与 NLinear",
+      "url": "https://junxnone.github.io/aiwiki/#/1459_ML_Tasks_TimeSeries_Deep_RLinearNLinear",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep TimeBase",
+      "group": 5,
+      "title": "TimeBase 极简基线",
+      "url": "https://junxnone.github.io/aiwiki/#/1460_ML_Tasks_TimeSeries_Deep_TimeBase",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep TimeKAN",
+      "group": 5,
+      "title": "TimeKAN 与 KAN 时序",
+      "url": "https://junxnone.github.io/aiwiki/#/1461_ML_Tasks_TimeSeries_Deep_TimeKAN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep Pathformer",
+      "group": 5,
+      "title": "Pathformer 多尺度",
+      "url": "https://junxnone.github.io/aiwiki/#/1462_ML_Tasks_TimeSeries_Deep_Pathformer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep TimeBridge",
+      "group": 5,
+      "title": "TimeBridge",
+      "url": "https://junxnone.github.io/aiwiki/#/1463_ML_Tasks_TimeSeries_Deep_TimeBridge",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep PDF",
+      "group": 5,
+      "title": "PDF 周期解耦",
+      "url": "https://junxnone.github.io/aiwiki/#/1464_ML_Tasks_TimeSeries_Deep_PDF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep CATS",
+      "group": 5,
+      "title": "CATS 与交叉注意力",
+      "url": "https://junxnone.github.io/aiwiki/#/1465_ML_Tasks_TimeSeries_Deep_CATS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep Basisformer",
+      "group": 5,
+      "title": "Basisformer",
+      "url": "https://junxnone.github.io/aiwiki/#/1466_ML_Tasks_TimeSeries_Deep_Basisformer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep SparseLinearAttention",
+      "group": 5,
+      "title": "稀疏与线性注意力 时序",
+      "url": "https://junxnone.github.io/aiwiki/#/1467_ML_Tasks_TimeSeries_Deep_SparseLinearAttention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep FlashAttention",
+      "group": 5,
+      "title": "FlashAttention 与长序列训练",
+      "url": "https://junxnone.github.io/aiwiki/#/1468_ML_Tasks_TimeSeries_Deep_FlashAttention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep RoPE",
+      "group": 5,
+      "title": "RoPE 与相对位置编码",
+      "url": "https://junxnone.github.io/aiwiki/#/1469_ML_Tasks_TimeSeries_Deep_RoPE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep VariablePE",
+      "group": 5,
+      "title": "变量位置编码",
+      "url": "https://junxnone.github.io/aiwiki/#/1470_ML_Tasks_TimeSeries_Deep_VariablePE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep TransformerFailure",
+      "group": 5,
+      "title": "Transformer 预测的失败案例",
+      "url": "https://junxnone.github.io/aiwiki/#/1471_ML_Tasks_TimeSeries_Deep_TransformerFailure",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep Mamba2SSD",
+      "group": 5,
+      "title": "Mamba-2 与 SSD",
+      "url": "https://junxnone.github.io/aiwiki/#/1472_ML_Tasks_TimeSeries_Deep_Mamba2SSD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep TimeMachine",
+      "group": 5,
+      "title": "TimeMachine",
+      "url": "https://junxnone.github.io/aiwiki/#/1473_ML_Tasks_TimeSeries_Deep_TimeMachine",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep BiMambaVariableScan",
+      "group": 5,
+      "title": "双向 Mamba 与变量扫描",
+      "url": "https://junxnone.github.io/aiwiki/#/1474_ML_Tasks_TimeSeries_Deep_BiMambaVariableScan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep HybridSSMAttention",
+      "group": 5,
+      "title": "混合 SSM 与注意力",
+      "url": "https://junxnone.github.io/aiwiki/#/1475_ML_Tasks_TimeSeries_Deep_HybridSSMAttention",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep RWKVLinearRNN",
+      "group": 5,
+      "title": "RWKV 与线性 RNN 预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1476_ML_Tasks_TimeSeries_Deep_RWKVLinearRNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Deep SSMIrregular",
+      "group": 5,
+      "title": "SSM 的不规则采样",
+      "url": "https://junxnone.github.io/aiwiki/#/1477_ML_Tasks_TimeSeries_Deep_SSMIrregular",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative TSTCC",
+      "group": 5,
+      "title": "TS-TCC 对比学习",
+      "url": "https://junxnone.github.io/aiwiki/#/1478_ML_Tasks_TimeSeries_Generative_TSTCC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative TimesURL",
+      "group": 5,
+      "title": "TimesURL 通用表示",
+      "url": "https://junxnone.github.io/aiwiki/#/1479_ML_Tasks_TimeSeries_Generative_TimesURL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative MaskedPretrainTST",
+      "group": 5,
+      "title": "掩码预训练 TST",
+      "url": "https://junxnone.github.io/aiwiki/#/1480_ML_Tasks_TimeSeries_Generative_MaskedPretrainTST",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative ImagingGAFRP",
+      "group": 5,
+      "title": "时序图像化 GAF 与 RP",
+      "url": "https://junxnone.github.io/aiwiki/#/1481_ML_Tasks_TimeSeries_Generative_ImagingGAFRP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative LinearProbe",
+      "group": 5,
+      "title": "表示评估 线性探测",
+      "url": "https://junxnone.github.io/aiwiki/#/1482_ML_Tasks_TimeSeries_Generative_LinearProbe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative NormalizingFlow",
+      "group": 5,
+      "title": "归一化流 Real NVP 与 MAF",
+      "url": "https://junxnone.github.io/aiwiki/#/1483_ML_Tasks_TimeSeries_Generative_NormalizingFlow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative TimeDiff",
+      "group": 5,
+      "title": "TimeDiff 非自回归扩散",
+      "url": "https://junxnone.github.io/aiwiki/#/1484_ML_Tasks_TimeSeries_Generative_TimeDiff",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative SSSD",
+      "group": 5,
+      "title": "SSSD 结构化状态空间扩散",
+      "url": "https://junxnone.github.io/aiwiki/#/1485_ML_Tasks_TimeSeries_Generative_SSSD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative ConditionalGeneration",
+      "group": 5,
+      "title": "条件生成与情景模拟",
+      "url": "https://junxnone.github.io/aiwiki/#/1486_ML_Tasks_TimeSeries_Generative_ConditionalGeneration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative DPSynthetic",
+      "group": 5,
+      "title": "差分隐私合成",
+      "url": "https://junxnone.github.io/aiwiki/#/1487_ML_Tasks_TimeSeries_Generative_DPSynthetic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Generative TSTR",
+      "group": 5,
+      "title": "合成数据评估 TSTR",
+      "url": "https://junxnone.github.io/aiwiki/#/1488_ML_Tasks_TimeSeries_Generative_TSTR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation TimesFM25",
+      "group": 5,
+      "title": "TimesFM 2.5",
+      "url": "https://junxnone.github.io/aiwiki/#/1489_ML_Tasks_TimeSeries_Foundation_TimesFM25",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation MoiraiMoE",
+      "group": 5,
+      "title": "Moirai-MoE 与 Moirai 2",
+      "url": "https://junxnone.github.io/aiwiki/#/1490_ML_Tasks_TimeSeries_Foundation_MoiraiMoE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation Toto",
+      "group": 5,
+      "title": "Toto",
+      "url": "https://junxnone.github.io/aiwiki/#/1491_ML_Tasks_TimeSeries_Foundation_Toto",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation Kairos",
+      "group": 5,
+      "title": "Kairos",
+      "url": "https://junxnone.github.io/aiwiki/#/1492_ML_Tasks_TimeSeries_Foundation_Kairos",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation TabPFNTS",
+      "group": 5,
+      "title": "TabPFN-TS",
+      "url": "https://junxnone.github.io/aiwiki/#/1493_ML_Tasks_TimeSeries_Foundation_TabPFNTS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation ForecastPFN",
+      "group": 5,
+      "title": "ForecastPFN 与先验预训练",
+      "url": "https://junxnone.github.io/aiwiki/#/1494_ML_Tasks_TimeSeries_Foundation_ForecastPFN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation ChronosBolt",
+      "group": 5,
+      "title": "Chronos-Bolt",
+      "url": "https://junxnone.github.io/aiwiki/#/1495_ML_Tasks_TimeSeries_Foundation_ChronosBolt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation LOTSA",
+      "group": 5,
+      "title": "LOTSA 与大规模预训练语料",
+      "url": "https://junxnone.github.io/aiwiki/#/1496_ML_Tasks_TimeSeries_Foundation_LOTSA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation KernelSynth",
+      "group": 5,
+      "title": "KernelSynth 合成预训练",
+      "url": "https://junxnone.github.io/aiwiki/#/1497_ML_Tasks_TimeSeries_Foundation_KernelSynth",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation ScalingLaw",
+      "group": 5,
+      "title": "时序基础模型扩展律",
+      "url": "https://junxnone.github.io/aiwiki/#/1498_ML_Tasks_TimeSeries_Foundation_ScalingLaw",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation ContinualPretrain",
+      "group": 5,
+      "title": "持续预训练与遗忘",
+      "url": "https://junxnone.github.io/aiwiki/#/1499_ML_Tasks_TimeSeries_Foundation_ContinualPretrain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation Distillation",
+      "group": 5,
+      "title": "蒸馏与小型化",
+      "url": "https://junxnone.github.io/aiwiki/#/1500_ML_Tasks_TimeSeries_Foundation_Distillation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation PretrainContamination",
+      "group": 5,
+      "title": "污染与评估泄漏",
+      "url": "https://junxnone.github.io/aiwiki/#/1501_ML_Tasks_TimeSeries_Foundation_PretrainContamination",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation EnergyFM",
+      "group": 5,
+      "title": "电力与能源基础模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1502_ML_Tasks_TimeSeries_Foundation_EnergyFM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation WeatherFM",
+      "group": 5,
+      "title": "气象 GraphCast 与 Pangu",
+      "url": "https://junxnone.github.io/aiwiki/#/1503_ML_Tasks_TimeSeries_Foundation_WeatherFM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation MedicalFM",
+      "group": 5,
+      "title": "医疗 ECG EEG 基础模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1504_ML_Tasks_TimeSeries_Foundation_MedicalFM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation FinanceFM",
+      "group": 5,
+      "title": "金融基础模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1505_ML_Tasks_TimeSeries_Foundation_FinanceFM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation AIOpsFM",
+      "group": 5,
+      "title": "云运维基础模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1506_ML_Tasks_TimeSeries_Foundation_AIOpsFM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation TimeCMA",
+      "group": 5,
+      "title": "文本与时序对齐 TimeCMA",
+      "url": "https://junxnone.github.io/aiwiki/#/1507_ML_Tasks_TimeSeries_Foundation_TimeCMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation TimeSeriesQA",
+      "group": 5,
+      "title": "时序问答与推理",
+      "url": "https://junxnone.github.io/aiwiki/#/1508_ML_Tasks_TimeSeries_Foundation_TimeSeriesQA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation PromptDesign",
+      "group": 5,
+      "title": "提示设计与数值文本化",
+      "url": "https://junxnone.github.io/aiwiki/#/1509_ML_Tasks_TimeSeries_Foundation_PromptDesign",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation InContextLearning",
+      "group": 5,
+      "title": "上下文学习与时序",
+      "url": "https://junxnone.github.io/aiwiki/#/1510_ML_Tasks_TimeSeries_Foundation_InContextLearning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation LLMAgent",
+      "group": 5,
+      "title": "LLM Agent 预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1511_ML_Tasks_TimeSeries_Foundation_LLMAgent",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Foundation ReportGeneration",
+      "group": 5,
+      "title": "预测报告自动生成",
+      "url": "https://junxnone.github.io/aiwiki/#/1512_ML_Tasks_TimeSeries_Foundation_ReportGeneration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly VariableLocalization",
+      "group": 5,
+      "title": "多变量异常的变量定位",
+      "url": "https://junxnone.github.io/aiwiki/#/1513_ML_Tasks_TimeSeries_Anomaly_VariableLocalization",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly GDN",
+      "group": 5,
+      "title": "图异常检测 GDN",
+      "url": "https://junxnone.github.io/aiwiki/#/1514_ML_Tasks_TimeSeries_Anomaly_GDN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly CausalPropagation",
+      "group": 5,
+      "title": "因果异常传播",
+      "url": "https://junxnone.github.io/aiwiki/#/1515_ML_Tasks_TimeSeries_Anomaly_CausalPropagation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly Attribution",
+      "group": 5,
+      "title": "变量级归因",
+      "url": "https://junxnone.github.io/aiwiki/#/1516_ML_Tasks_TimeSeries_Anomaly_Attribution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly BOCPD",
+      "group": 5,
+      "title": "在线变点检测 BOCPD",
+      "url": "https://junxnone.github.io/aiwiki/#/1517_ML_Tasks_TimeSeries_Anomaly_BOCPD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly DriftDetection",
+      "group": 5,
+      "title": "漂移检测 ADWIN DDM",
+      "url": "https://junxnone.github.io/aiwiki/#/1518_ML_Tasks_TimeSeries_Anomaly_DriftDetection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly ChangePointMetrics",
+      "group": 5,
+      "title": "变点评估指标",
+      "url": "https://junxnone.github.io/aiwiki/#/1519_ML_Tasks_TimeSeries_Anomaly_ChangePointMetrics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly SemiSupervised",
+      "group": 5,
+      "title": "半监督异常检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1520_ML_Tasks_TimeSeries_Anomaly_SemiSupervised",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly ActiveLearning",
+      "group": 5,
+      "title": "主动学习与标注",
+      "url": "https://junxnone.github.io/aiwiki/#/1521_ML_Tasks_TimeSeries_Anomaly_ActiveLearning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly SyntheticInjection",
+      "group": 5,
+      "title": "合成异常注入方法",
+      "url": "https://junxnone.github.io/aiwiki/#/1522_ML_Tasks_TimeSeries_Anomaly_SyntheticInjection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly FewShot",
+      "group": 5,
+      "title": "少样本异常检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1523_ML_Tasks_TimeSeries_Anomaly_FewShot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly WeakSupervisionPU",
+      "group": 5,
+      "title": "弱监督与 PU 学习",
+      "url": "https://junxnone.github.io/aiwiki/#/1524_ML_Tasks_TimeSeries_Anomaly_WeakSupervisionPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly StreamingRRCFHTM",
+      "group": 5,
+      "title": "流式异常检测 RRCF 与 HTM",
+      "url": "https://junxnone.github.io/aiwiki/#/1525_ML_Tasks_TimeSeries_Anomaly_StreamingRRCFHTM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly Explanation",
+      "group": 5,
+      "title": "异常解释 SHAP 与规则",
+      "url": "https://junxnone.github.io/aiwiki/#/1526_ML_Tasks_TimeSeries_Anomaly_Explanation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly DCdetector",
+      "group": 5,
+      "title": "DCdetector 对比检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1527_ML_Tasks_TimeSeries_Anomaly_DCdetector",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly MOMENTAnomaly",
+      "group": 5,
+      "title": "基础模型异常检测 MOMENT",
+      "url": "https://junxnone.github.io/aiwiki/#/1528_ML_Tasks_TimeSeries_Anomaly_MOMENTAnomaly",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Anomaly DiffusionFlowAnomaly",
+      "group": 5,
+      "title": "扩散与流模型异常检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1529_ML_Tasks_TimeSeries_Anomaly_DiffusionFlowAnomaly",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification TaskDefinition",
+      "group": 5,
+      "title": "分类 回归 聚类的任务定义",
+      "url": "https://junxnone.github.io/aiwiki/#/1530_ML_Tasks_TimeSeries_Classification_TaskDefinition",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification UCRUEAProtocol",
+      "group": 5,
+      "title": "UCR UEA 评估协议与 CD 图",
+      "url": "https://junxnone.github.io/aiwiki/#/1531_ML_Tasks_TimeSeries_Classification_UCRUEAProtocol",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification MultivariateBenchmarks",
+      "group": 5,
+      "title": "多变量分类数据与基准",
+      "url": "https://junxnone.github.io/aiwiki/#/1532_ML_Tasks_TimeSeries_Classification_MultivariateBenchmarks",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification EarlyClassification",
+      "group": 5,
+      "title": "早期分类",
+      "url": "https://junxnone.github.io/aiwiki/#/1533_ML_Tasks_TimeSeries_Classification_EarlyClassification",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification ImbalanceCostSensitive",
+      "group": 5,
+      "title": "类别不平衡与代价敏感",
+      "url": "https://junxnone.github.io/aiwiki/#/1534_ML_Tasks_TimeSeries_Classification_ImbalanceCostSensitive",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification InceptionResNet",
+      "group": 5,
+      "title": "InceptionTime 与 ResNet 分类",
+      "url": "https://junxnone.github.io/aiwiki/#/1535_ML_Tasks_TimeSeries_Classification_InceptionResNet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification TSTClassification",
+      "group": 5,
+      "title": "Transformer 分类 TST",
+      "url": "https://junxnone.github.io/aiwiki/#/1536_ML_Tasks_TimeSeries_Classification_TSTClassification",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification HydraRocketVariants",
+      "group": 5,
+      "title": "Hydra 与 ROCKET 变体",
+      "url": "https://junxnone.github.io/aiwiki/#/1537_ML_Tasks_TimeSeries_Classification_HydraRocketVariants",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification ShapeletLearning",
+      "group": 5,
+      "title": "Shapelet 学习",
+      "url": "https://junxnone.github.io/aiwiki/#/1538_ML_Tasks_TimeSeries_Classification_ShapeletLearning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification TSER",
+      "group": 5,
+      "title": "时序外生回归 TSER",
+      "url": "https://junxnone.github.io/aiwiki/#/1539_ML_Tasks_TimeSeries_Classification_TSER",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification PretrainTransfer",
+      "group": 5,
+      "title": "预训练迁移分类",
+      "url": "https://junxnone.github.io/aiwiki/#/1540_ML_Tasks_TimeSeries_Classification_PretrainTransfer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification ClsSemiSupervised",
+      "group": 5,
+      "title": "半监督分类",
+      "url": "https://junxnone.github.io/aiwiki/#/1541_ML_Tasks_TimeSeries_Classification_ClsSemiSupervised",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification Augmentation",
+      "group": 5,
+      "title": "分类数据增强",
+      "url": "https://junxnone.github.io/aiwiki/#/1542_ML_Tasks_TimeSeries_Classification_Augmentation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification CAM",
+      "group": 5,
+      "title": "CAM 与关键子序列",
+      "url": "https://junxnone.github.io/aiwiki/#/1543_ML_Tasks_TimeSeries_Classification_CAM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification SHAPClassification",
+      "group": 5,
+      "title": "SHAP 分类解释",
+      "url": "https://junxnone.github.io/aiwiki/#/1544_ML_Tasks_TimeSeries_Classification_SHAPClassification",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Classification Counterfactual",
+      "group": 5,
+      "title": "反事实解释",
+      "url": "https://junxnone.github.io/aiwiki/#/1545_ML_Tasks_TimeSeries_Classification_Counterfactual",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation MissingMechanism",
+      "group": 5,
+      "title": "MCAR MAR MNAR 缺失机制",
+      "url": "https://junxnone.github.io/aiwiki/#/1546_ML_Tasks_TimeSeries_Imputation_MissingMechanism",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation EvalMasking",
+      "group": 5,
+      "title": "插补评估与掩码协议",
+      "url": "https://junxnone.github.io/aiwiki/#/1547_ML_Tasks_TimeSeries_Imputation_EvalMasking",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation DownstreamImpact",
+      "group": 5,
+      "title": "插补对下游任务的影响",
+      "url": "https://junxnone.github.io/aiwiki/#/1548_ML_Tasks_TimeSeries_Imputation_DownstreamImpact",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation Interpolation",
+      "group": 5,
+      "title": "线性与样条插值",
+      "url": "https://junxnone.github.io/aiwiki/#/1549_ML_Tasks_TimeSeries_Imputation_Interpolation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation KalmanSmoothing",
+      "group": 5,
+      "title": "卡尔曼平滑插补",
+      "url": "https://junxnone.github.io/aiwiki/#/1550_ML_Tasks_TimeSeries_Imputation_KalmanSmoothing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation LowRankCompletion",
+      "group": 5,
+      "title": "低秩与矩阵补全",
+      "url": "https://junxnone.github.io/aiwiki/#/1551_ML_Tasks_TimeSeries_Imputation_LowRankCompletion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation EMMultipleImputation",
+      "group": 5,
+      "title": "EM 与多重插补",
+      "url": "https://junxnone.github.io/aiwiki/#/1552_ML_Tasks_TimeSeries_Imputation_EMMultipleImputation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation GRUDBRITS",
+      "group": 5,
+      "title": "GRU-D 与 BRITS",
+      "url": "https://junxnone.github.io/aiwiki/#/1553_ML_Tasks_TimeSeries_Imputation_GRUDBRITS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation SAITS",
+      "group": 5,
+      "title": "SAITS",
+      "url": "https://junxnone.github.io/aiwiki/#/1554_ML_Tasks_TimeSeries_Imputation_SAITS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation GPVAE",
+      "group": 5,
+      "title": "GP-VAE",
+      "url": "https://junxnone.github.io/aiwiki/#/1555_ML_Tasks_TimeSeries_Imputation_GPVAE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation CSDIAdvanced",
+      "group": 5,
+      "title": "扩散插补 CSDI 进阶",
+      "url": "https://junxnone.github.io/aiwiki/#/1556_ML_Tasks_TimeSeries_Imputation_CSDIAdvanced",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation FoundationImputation",
+      "group": 5,
+      "title": "基础模型插补",
+      "url": "https://junxnone.github.io/aiwiki/#/1557_ML_Tasks_TimeSeries_Imputation_FoundationImputation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation SuperResolution",
+      "group": 5,
+      "title": "时间序列超分辨率",
+      "url": "https://junxnone.github.io/aiwiki/#/1558_ML_Tasks_TimeSeries_Imputation_SuperResolution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation VirtualSensor",
+      "group": 5,
+      "title": "虚拟传感器与重构",
+      "url": "https://junxnone.github.io/aiwiki/#/1559_ML_Tasks_TimeSeries_Imputation_VirtualSensor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Imputation DenoisingAE",
+      "group": 5,
+      "title": "去噪自编码器",
+      "url": "https://junxnone.github.io/aiwiki/#/1560_ML_Tasks_TimeSeries_Imputation_DenoisingAE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal GrangerAdvanced",
+      "group": 5,
+      "title": "格兰杰因果进阶",
+      "url": "https://junxnone.github.io/aiwiki/#/1561_ML_Tasks_TimeSeries_Causal_GrangerAdvanced",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal PCMCI",
+      "group": 5,
+      "title": "PCMCI 与 tigramite",
+      "url": "https://junxnone.github.io/aiwiki/#/1562_ML_Tasks_TimeSeries_Causal_PCMCI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal TransferEntropy",
+      "group": 5,
+      "title": "传递熵",
+      "url": "https://junxnone.github.io/aiwiki/#/1563_ML_Tasks_TimeSeries_Causal_TransferEntropy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal VARLiNGAM",
+      "group": 5,
+      "title": "VAR-LiNGAM",
+      "url": "https://junxnone.github.io/aiwiki/#/1564_ML_Tasks_TimeSeries_Causal_VARLiNGAM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal NeuralGranger",
+      "group": 5,
+      "title": "神经格兰杰",
+      "url": "https://junxnone.github.io/aiwiki/#/1565_ML_Tasks_TimeSeries_Causal_NeuralGranger",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal InterventionCounterfactual",
+      "group": 5,
+      "title": "干预效应与反事实预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1566_ML_Tasks_TimeSeries_Causal_InterventionCounterfactual",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal SyntheticControl",
+      "group": 5,
+      "title": "合成控制进阶",
+      "url": "https://junxnone.github.io/aiwiki/#/1567_ML_Tasks_TimeSeries_Causal_SyntheticControl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal TimeVaryingTreatment",
+      "group": 5,
+      "title": "时变处理效应",
+      "url": "https://junxnone.github.io/aiwiki/#/1568_ML_Tasks_TimeSeries_Causal_TimeVaryingTreatment",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal CausalRepresentation",
+      "group": 5,
+      "title": "因果表示与不变性",
+      "url": "https://junxnone.github.io/aiwiki/#/1569_ML_Tasks_TimeSeries_Causal_CausalRepresentation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal FeatureAttribution",
+      "group": 5,
+      "title": "特征归因 IG 与 SHAP 时序",
+      "url": "https://junxnone.github.io/aiwiki/#/1570_ML_Tasks_TimeSeries_Causal_FeatureAttribution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal AttentionExplanation",
+      "group": 5,
+      "title": "注意力解释的局限",
+      "url": "https://junxnone.github.io/aiwiki/#/1571_ML_Tasks_TimeSeries_Causal_AttentionExplanation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal DecompositionInterpretable",
+      "group": 5,
+      "title": "分解式可解释预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1572_ML_Tasks_TimeSeries_Causal_DecompositionInterpretable",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Causal ConceptRule",
+      "group": 5,
+      "title": "概念与规则提取",
+      "url": "https://junxnone.github.io/aiwiki/#/1573_ML_Tasks_TimeSeries_Causal_ConceptRule",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal Basics",
+      "group": 5,
+      "title": "时空数据基础",
+      "url": "https://junxnone.github.io/aiwiki/#/1574_ML_Tasks_TimeSeries_Spatiotemporal_Basics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal ConvLSTMPredRNN",
+      "group": 5,
+      "title": "ConvLSTM 与 PredRNN",
+      "url": "https://junxnone.github.io/aiwiki/#/1575_ML_Tasks_TimeSeries_Spatiotemporal_ConvLSTMPredRNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal Earthformer",
+      "group": 5,
+      "title": "Earthformer",
+      "url": "https://junxnone.github.io/aiwiki/#/1576_ML_Tasks_TimeSeries_Spatiotemporal_Earthformer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal TrafficGNN",
+      "group": 5,
+      "title": "交通预测 DCRNN MTGNN AGCRN",
+      "url": "https://junxnone.github.io/aiwiki/#/1577_ML_Tasks_TimeSeries_Spatiotemporal_TrafficGNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal Kriging",
+      "group": 5,
+      "title": "空间插值与克里金",
+      "url": "https://junxnone.github.io/aiwiki/#/1578_ML_Tasks_TimeSeries_Spatiotemporal_Kriging",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal NeuralWeather",
+      "group": 5,
+      "title": "神经气象模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1579_ML_Tasks_TimeSeries_Spatiotemporal_NeuralWeather",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal Hawkes",
+      "group": 5,
+      "title": "Hawkes 过程",
+      "url": "https://junxnone.github.io/aiwiki/#/1580_ML_Tasks_TimeSeries_Spatiotemporal_Hawkes",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal NeuralPointProcess",
+      "group": 5,
+      "title": "神经点过程",
+      "url": "https://junxnone.github.io/aiwiki/#/1581_ML_Tasks_TimeSeries_Spatiotemporal_NeuralPointProcess",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal EventSequence",
+      "group": 5,
+      "title": "事件序列预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1582_ML_Tasks_TimeSeries_Spatiotemporal_EventSequence",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal TextTSFusion",
+      "group": 5,
+      "title": "文本与时序融合",
+      "url": "https://junxnone.github.io/aiwiki/#/1583_ML_Tasks_TimeSeries_Spatiotemporal_TextTSFusion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal ImageTS",
+      "group": 5,
+      "title": "图像与时序 卫星",
+      "url": "https://junxnone.github.io/aiwiki/#/1584_ML_Tasks_TimeSeries_Spatiotemporal_ImageTS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal LogMetricTrace",
+      "group": 5,
+      "title": "日志 指标 追踪联合",
+      "url": "https://junxnone.github.io/aiwiki/#/1585_ML_Tasks_TimeSeries_Spatiotemporal_LogMetricTrace",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Spatiotemporal TSQABenchmark",
+      "group": 5,
+      "title": "时序问答基准",
+      "url": "https://junxnone.github.io/aiwiki/#/1586_ML_Tasks_TimeSeries_Spatiotemporal_TSQABenchmark",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance DegradationWiener",
+      "group": 5,
+      "title": "退化轨迹与 Wiener 过程",
+      "url": "https://junxnone.github.io/aiwiki/#/1587_ML_Tasks_TimeSeries_Maintenance_DegradationWiener",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance HealthIndicator",
+      "group": 5,
+      "title": "健康指标构造",
+      "url": "https://junxnone.github.io/aiwiki/#/1588_ML_Tasks_TimeSeries_Maintenance_HealthIndicator",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance VibrationEnvelope",
+      "group": 5,
+      "title": "振动分析 包络谱",
+      "url": "https://junxnone.github.io/aiwiki/#/1589_ML_Tasks_TimeSeries_Maintenance_VibrationEnvelope",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance FaultDiagnosis",
+      "group": 5,
+      "title": "故障诊断与分类",
+      "url": "https://junxnone.github.io/aiwiki/#/1590_ML_Tasks_TimeSeries_Maintenance_FaultDiagnosis",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance RULClassical",
+      "group": 5,
+      "title": "RUL 经典模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1591_ML_Tasks_TimeSeries_Maintenance_RULClassical",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance RULDeep",
+      "group": 5,
+      "title": "深度 RUL 预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1592_ML_Tasks_TimeSeries_Maintenance_RULDeep",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance RULUncertainty",
+      "group": 5,
+      "title": "RUL 不确定性",
+      "url": "https://junxnone.github.io/aiwiki/#/1593_ML_Tasks_TimeSeries_Maintenance_RULUncertainty",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance CMAPSSRepro",
+      "group": 5,
+      "title": "C-MAPSS 基准复现",
+      "url": "https://junxnone.github.io/aiwiki/#/1594_ML_Tasks_TimeSeries_Maintenance_CMAPSSRepro",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance MaintenancePolicy",
+      "group": 5,
+      "title": "维护策略与成本优化",
+      "url": "https://junxnone.github.io/aiwiki/#/1595_ML_Tasks_TimeSeries_Maintenance_MaintenancePolicy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Maintenance SparePartsInventory",
+      "group": 5,
+      "title": "备件需求与库存联动",
+      "url": "https://junxnone.github.io/aiwiki/#/1596_ML_Tasks_TimeSeries_Maintenance_SparePartsInventory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Finance StylizedFacts",
+      "group": 5,
+      "title": "收益率风格化事实",
+      "url": "https://junxnone.github.io/aiwiki/#/1597_ML_Tasks_TimeSeries_Finance_StylizedFacts",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Finance HARRV",
+      "group": 5,
+      "title": "HAR-RV 已实现波动率",
+      "url": "https://junxnone.github.io/aiwiki/#/1598_ML_Tasks_TimeSeries_Finance_HARRV",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Finance HighFrequency",
+      "group": 5,
+      "title": "高频数据与微观结构",
+      "url": "https://junxnone.github.io/aiwiki/#/1599_ML_Tasks_TimeSeries_Finance_HighFrequency",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Finance VaRES",
+      "group": 5,
+      "title": "风险度量 VaR 与 ES",
+      "url": "https://junxnone.github.io/aiwiki/#/1600_ML_Tasks_TimeSeries_Finance_VaRES",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Finance BacktestOverfit",
+      "group": 5,
+      "title": "回测框架与过拟合陷阱",
+      "url": "https://junxnone.github.io/aiwiki/#/1601_ML_Tasks_TimeSeries_Finance_BacktestOverfit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Finance FactorAlpha",
+      "group": 5,
+      "title": "因子模型与 Alpha",
+      "url": "https://junxnone.github.io/aiwiki/#/1602_ML_Tasks_TimeSeries_Finance_FactorAlpha",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Finance PairsTrading",
+      "group": 5,
+      "title": "配对交易与协整",
+      "url": "https://junxnone.github.io/aiwiki/#/1603_ML_Tasks_TimeSeries_Finance_PairsTrading",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Finance Markowitz",
+      "group": 5,
+      "title": "组合优化 Markowitz",
+      "url": "https://junxnone.github.io/aiwiki/#/1604_ML_Tasks_TimeSeries_Finance_Markowitz",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Finance DeepFinanceLimits",
+      "group": 5,
+      "title": "深度金融预测的局限",
+      "url": "https://junxnone.github.io/aiwiki/#/1605_ML_Tasks_TimeSeries_Finance_DeepFinanceLimits",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering MLflow",
+      "group": 5,
+      "title": "MLflow 实验追踪",
+      "url": "https://junxnone.github.io/aiwiki/#/1606_ML_Tasks_TimeSeries_Engineering_MLflow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering ModelRegistry",
+      "group": 5,
+      "title": "模型注册与版本",
+      "url": "https://junxnone.github.io/aiwiki/#/1607_ML_Tasks_TimeSeries_Engineering_ModelRegistry",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering CICD",
+      "group": 5,
+      "title": "数据与模型 CI CD",
+      "url": "https://junxnone.github.io/aiwiki/#/1608_ML_Tasks_TimeSeries_Engineering_CICD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering ShadowAB",
+      "group": 5,
+      "title": "影子部署与 A/B",
+      "url": "https://junxnone.github.io/aiwiki/#/B](",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering ServingAPI",
+      "group": 5,
+      "title": "预测服务 API 设计",
+      "url": "https://junxnone.github.io/aiwiki/#/1610_ML_Tasks_TimeSeries_Engineering_ServingAPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering ONNXTensorRT",
+      "group": 5,
+      "title": "ONNX Runtime 与 TensorRT",
+      "url": "https://junxnone.github.io/aiwiki/#/1611_ML_Tasks_TimeSeries_Engineering_ONNXTensorRT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering TinyML",
+      "group": 5,
+      "title": "TinyML 与 MCU 部署",
+      "url": "https://junxnone.github.io/aiwiki/#/1612_ML_Tasks_TimeSeries_Engineering_TinyML",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering SparkRay",
+      "group": 5,
+      "title": "Spark 与 Ray 分布式预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1613_ML_Tasks_TimeSeries_Engineering_SparkRay",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering FlinkKafka",
+      "group": 5,
+      "title": "流处理 Flink 与 Kafka",
+      "url": "https://junxnone.github.io/aiwiki/#/1614_ML_Tasks_TimeSeries_Engineering_FlinkKafka",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering CostEnergy",
+      "group": 5,
+      "title": "成本与能耗核算",
+      "url": "https://junxnone.github.io/aiwiki/#/1615_ML_Tasks_TimeSeries_Engineering_CostEnergy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering Federated",
+      "group": 5,
+      "title": "联邦学习与时序",
+      "url": "https://junxnone.github.io/aiwiki/#/1616_ML_Tasks_TimeSeries_Engineering_Federated",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering DPTimeSeries",
+      "group": 5,
+      "title": "差分隐私与时序",
+      "url": "https://junxnone.github.io/aiwiki/#/1617_ML_Tasks_TimeSeries_Engineering_DPTimeSeries",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering Adversarial",
+      "group": 5,
+      "title": "对抗攻击与鲁棒预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1618_ML_Tasks_TimeSeries_Engineering_Adversarial",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Engineering Compliance",
+      "group": 5,
+      "title": "数据合规与审计",
+      "url": "https://junxnone.github.io/aiwiki/#/1619_ML_Tasks_TimeSeries_Engineering_Compliance",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Competition M5LightGBM",
+      "group": 5,
+      "title": "M5 冠军方案 LightGBM 复盘",
+      "url": "https://junxnone.github.io/aiwiki/#/1620_ML_Tasks_TimeSeries_Competition_M5LightGBM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Competition WebTraffic",
+      "group": 5,
+      "title": "Web Traffic 预测 WaveNet 方案",
+      "url": "https://junxnone.github.io/aiwiki/#/1621_ML_Tasks_TimeSeries_Competition_WebTraffic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Competition RossmannFavorita",
+      "group": 5,
+      "title": "Rossmann 与 Favorita 零售",
+      "url": "https://junxnone.github.io/aiwiki/#/1622_ML_Tasks_TimeSeries_Competition_RossmannFavorita",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Competition GEFCom",
+      "group": 5,
+      "title": "GEFCom 能源预测",
+      "url": "https://junxnone.github.io/aiwiki/#/1623_ML_Tasks_TimeSeries_Competition_GEFCom",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Competition EPF",
+      "group": 5,
+      "title": "电价预测 EPF",
+      "url": "https://junxnone.github.io/aiwiki/#/1624_ML_Tasks_TimeSeries_Competition_EPF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Competition PhysioNetCases",
+      "group": 5,
+      "title": "PhysioNet 挑战案例",
+      "url": "https://junxnone.github.io/aiwiki/#/1625_ML_Tasks_TimeSeries_Competition_PhysioNetCases",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Competition AIOpsCases",
+      "group": 5,
+      "title": "AIOps 竞赛案例",
+      "url": "https://junxnone.github.io/aiwiki/#/1626_ML_Tasks_TimeSeries_Competition_AIOpsCases",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks TimeSeries Competition CaseTemplate",
+      "group": 5,
+      "title": "案例复盘模板",
+      "url": "https://junxnone.github.io/aiwiki/#/1627_ML_Tasks_TimeSeries_Competition_CaseTemplate",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -36685,6 +38467,55 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML GPR",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML KernelRFF",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML BayesianLinear",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML AutoGluonTS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML FFORMA",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML MetaLearning",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries ML",
+      "target": "aiwiki ML Tasks TimeSeries ML NAS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks TimeSeries Deep",
       "target": "aiwiki ML Tasks TimeSeries Deep DeepAR",
       "value": 5,
@@ -37091,6 +38922,293 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep NeuralODECDE",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep NeuralProcess",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep DeepGPKernel",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep MCDropoutBNN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep DeepEnsemble",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep Evidential",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep RetrievalAugmented",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep MemoryNetwork",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep TimeEmbedding",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep LossSelection",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep CurriculumMultiTask",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep MultiStepObjective",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep SeedVariance",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep InceptionTime",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep ModernTCN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep HierarchicalRNN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep Seq2Seq",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep Bidirectional",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep xLSTM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep FITS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep SparseTSF",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep CycleNet",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep RLinearNLinear",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep TimeBase",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep TimeKAN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep Pathformer",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep TimeBridge",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep PDF",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep CATS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep Basisformer",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep SparseLinearAttention",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep FlashAttention",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep RoPE",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep VariablePE",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep TransformerFailure",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep Mamba2SSD",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep TimeMachine",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep BiMambaVariableScan",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep HybridSSMAttention",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep RWKVLinearRNN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Deep",
+      "target": "aiwiki ML Tasks TimeSeries Deep SSMIrregular",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks TimeSeries Generative",
       "target": "aiwiki ML Tasks TimeSeries Generative TimeGrad",
       "value": 5,
@@ -37170,6 +39288,83 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Generative",
       "target": "aiwiki ML Tasks TimeSeries Generative TNC",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative TSTCC",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative TimesURL",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative MaskedPretrainTST",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative ImagingGAFRP",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative LinearProbe",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative NormalizingFlow",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative TimeDiff",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative SSSD",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative ConditionalGeneration",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative DPSynthetic",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Generative",
+      "target": "aiwiki ML Tasks TimeSeries Generative TSTR",
       "value": 5,
       "visible": true,
       "expand": true
@@ -37322,6 +39517,174 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation TimesFM25",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation MoiraiMoE",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation Toto",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation Kairos",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation TabPFNTS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation ForecastPFN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation ChronosBolt",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation LOTSA",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation KernelSynth",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation ScalingLaw",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation ContinualPretrain",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation Distillation",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation PretrainContamination",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation EnergyFM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation WeatherFM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation MedicalFM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation FinanceFM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation AIOpsFM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation TimeCMA",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation TimeSeriesQA",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation PromptDesign",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation InContextLearning",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation LLMAgent",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Foundation",
+      "target": "aiwiki ML Tasks TimeSeries Foundation ReportGeneration",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks TimeSeries Anomaly",
       "target": "aiwiki ML Tasks TimeSeries Anomaly AnomalyTransformer",
       "value": 5,
@@ -37415,6 +39778,125 @@
     {
       "source": "aiwiki ML Tasks TimeSeries Anomaly",
       "target": "aiwiki ML Tasks TimeSeries Anomaly AlertReduction",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly VariableLocalization",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly GDN",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly CausalPropagation",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly Attribution",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly BOCPD",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly DriftDetection",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly ChangePointMetrics",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly SemiSupervised",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly ActiveLearning",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly SyntheticInjection",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly FewShot",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly WeakSupervisionPU",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly StreamingRRCFHTM",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly Explanation",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly DCdetector",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly MOMENTAnomaly",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks TimeSeries Anomaly",
+      "target": "aiwiki ML Tasks TimeSeries Anomaly DiffusionFlowAnomaly",
       "value": 5,
       "visible": true,
       "expand": true
