@@ -2,6 +2,184 @@
 
 #### **Created**
 
+- 2026-12-06 12:56&nbsp;&nbsp; [慢查询与调优](linux/0908_Linux_Cloud_SlowQuery)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:SlowQuery
+- 2026-12-06 12:56&nbsp;&nbsp; [keepalived](linux/0901_Linux_Cloud_keepalived)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:keepalived
+- 2026-12-06 12:56&nbsp;&nbsp; [Redis 集群](linux/0907_Linux_Cloud_RedisCluster)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:RedisCluster
+- 2026-12-06 12:56&nbsp;&nbsp; [Nginx 负载均衡](linux/0904_Linux_Cloud_Nginx_LB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Nginx :bookmark:LB
+- 2026-12-06 12:56&nbsp;&nbsp; [LVS](linux/0902_Linux_Cloud_LVS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:LVS
+- 2026-12-06 12:56&nbsp;&nbsp; [HAProxy 高可用](linux/0903_Linux_Cloud_HAProxyHA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:HAProxyHA
+- 2026-12-06 12:56&nbsp;&nbsp; [GlusterFS](linux/0906_Linux_Cloud_GlusterFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GlusterFS
+- 2026-12-06 12:56&nbsp;&nbsp; [Ceph 入门](linux/0905_Linux_Cloud_Ceph)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Ceph
+- 2026-12-06 12:55&nbsp;&nbsp; [镜像构建 CI](linux/0900_Linux_Cloud_ImageCI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:ImageCI
+- 2026-12-06 12:55&nbsp;&nbsp; [镜像仓库 Harbor](linux/0893_Linux_Cloud_Harbor)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Harbor
+- 2026-12-06 12:55&nbsp;&nbsp; [eBPF 可观测 Cilium 与 Pixie](linux/0896_Linux_Cloud_eBPFObs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:eBPFObs
+- 2026-12-06 12:55&nbsp;&nbsp; [OpenTelemetry](linux/0894_Linux_Cloud_OTel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:OTel
+- 2026-12-06 12:55&nbsp;&nbsp; [Jenkins](linux/0899_Linux_Cloud_Jenkins)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jenkins
+- 2026-12-06 12:55&nbsp;&nbsp; [Jaeger 链路追踪](linux/0895_Linux_Cloud_Jaeger)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jaeger
+- 2026-12-06 12:55&nbsp;&nbsp; [GitOps ArgoCD](linux/0897_Linux_Cloud_GitOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GitOps
+- 2026-12-06 12:55&nbsp;&nbsp; [GitHub Actions](linux/0898_Linux_Cloud_GHActions)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GHActions
+- 2026-12-06 12:54&nbsp;&nbsp; [Pod 与 Service](linux/0890_Linux_Cloud_PodService)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:PodService
+- 2026-12-06 12:54&nbsp;&nbsp; [Helm](linux/0892_Linux_Cloud_Helm)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Helm
+- 2026-12-06 12:54&nbsp;&nbsp; [CSI 存储](linux/0891_Linux_Cloud_CSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:CSI
+- 2026-12-06 12:45&nbsp;&nbsp; [UFS 与 eMMC](linux/0888_Linux_Driver_UFSeMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UFSeMMC
+- 2026-12-06 12:45&nbsp;&nbsp; [RAID 与 dm 驱动](linux/0889_Linux_Driver_DMRAID)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMRAID
+- 2026-12-06 12:44&nbsp;&nbsp; [块设备驱动](linux/0884_Linux_Driver_BlockDev)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:BlockDev
+- 2026-12-06 12:44&nbsp;&nbsp; [libata 与 SATA](linux/0887_Linux_Driver_libata)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:libata
+- 2026-12-06 12:44&nbsp;&nbsp; [XDP 驱动支持](linux/0881_Linux_Driver_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:XDP
+- 2026-12-06 12:44&nbsp;&nbsp; [Wi-Fi 驱动 cfg80211](linux/0883_Linux_Driver_WifiCfg80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:WifiCfg80211
+- 2026-12-06 12:44&nbsp;&nbsp; [SR-IOV 网卡驱动](linux/0882_Linux_Driver_SRIOVNIC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SRIOVNIC
+- 2026-12-06 12:44&nbsp;&nbsp; [SCSI 子系统](linux/0885_Linux_Driver_SCSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SCSI
+- 2026-12-06 12:44&nbsp;&nbsp; [NVMe 驱动](linux/0886_Linux_Driver_NVMeDrv)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NVMeDrv
+- 2026-12-06 12:43&nbsp;&nbsp; [net_device 与 NAPI 驱动](linux/0878_Linux_Driver_NetDevNAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NetDevNAPI
+- 2026-12-06 12:43&nbsp;&nbsp; [ethtool 接口](linux/0879_Linux_Driver_EthtoolOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:EthtoolOps
+- 2026-12-06 12:43&nbsp;&nbsp; [PHY 与 phylib](linux/0880_Linux_Driver_Phylib)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Phylib
+- 2026-12-06 12:40&nbsp;&nbsp; [交叉编译工具链](linux/0872_Linux_Embedded_Toolchain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:Toolchain
+- 2026-12-06 12:40&nbsp;&nbsp; [squashfs 与只读根文件系统](linux/0873_Linux_Embedded_SquashfsRO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:SquashfsRO
+- 2026-12-06 12:40&nbsp;&nbsp; [Verified Boot](linux/0875_Linux_Embedded_VerifiedBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:VerifiedBoot
+- 2026-12-06 12:40&nbsp;&nbsp; [Raspberry Pi 内核](linux/0876_Linux_Embedded_RaspiKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:RaspiKernel
+- 2026-12-06 12:40&nbsp;&nbsp; [OpenWrt](linux/0871_Linux_Embedded_OpenWrt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:OpenWrt
+- 2026-12-06 12:40&nbsp;&nbsp; [OTA 升级 RAUC 与 SWUpdate](linux/0874_Linux_Embedded_OTA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:OTA
+- 2026-12-06 12:40&nbsp;&nbsp; [BusyBox](linux/0877_Linux_Embedded_BusyBox)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:BusyBox
+- 2026-12-06 12:39&nbsp;&nbsp; [第一个内核补丁](linux/0869_Linux_Dev_FirstPatch)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:FirstPatch
+- 2026-12-06 12:39&nbsp;&nbsp; [稳定版回移流程](linux/0868_Linux_Dev_StableBackport)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:StableBackport
+- 2026-12-06 12:39&nbsp;&nbsp; [kernel-doc 文档](linux/0864_Linux_Dev_KernelDoc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KernelDoc
+- 2026-12-06 12:39&nbsp;&nbsp; [earlyprintk 与 netconsole](linux/0863_Linux_Debug_Earlyprintk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Earlyprintk
+- 2026-12-06 12:39&nbsp;&nbsp; [Yocto recipe 与 layer](linux/0870_Linux_Embedded_YoctoRecipe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:YoctoRecipe
+- 2026-12-06 12:39&nbsp;&nbsp; [MAINTAINERS 与 b4](linux/0865_Linux_Dev_MaintainersB4)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:MaintainersB4
+- 2026-12-06 12:39&nbsp;&nbsp; [KernelCI 与 0-day](linux/0867_Linux_Dev_KernelCI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KernelCI
+- 2026-12-06 12:39&nbsp;&nbsp; [KUnit](linux/0866_Linux_Dev_KUnit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KUnit
+- 2026-12-06 12:35&nbsp;&nbsp; [故障注入 fault injection](linux/0860_Linux_Debug_FaultInject)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:FaultInject
+- 2026-12-06 12:35&nbsp;&nbsp; [syzkaller 模糊测试](linux/0861_Linux_Debug_Syzkaller)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Syzkaller
+- 2026-12-06 12:35&nbsp;&nbsp; [sparse 与 Coccinelle](linux/0862_Linux_Debug_SparseCoccinelle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:SparseCoccinelle
+- 2026-12-06 12:34&nbsp;&nbsp; [kmemleak](linux/0858_Linux_Debug_kmemleak)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:kmemleak
+- 2026-12-06 12:34&nbsp;&nbsp; [crash 工具实战](linux/0856_Linux_Debug_CrashTool)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:CrashTool
+- 2026-12-06 12:34&nbsp;&nbsp; [OpenCL 与 Level Zero](linux/0852_Linux_Driver_OpenCLLevelZero)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:OpenCLLevelZero
+- 2026-12-06 12:34&nbsp;&nbsp; [NPU 与 OpenVINO](linux/0854_Linux_Driver_NPUOpenVINO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NPUOpenVINO
+- 2026-12-06 12:34&nbsp;&nbsp; [KCSAN 数据竞争检测](linux/0859_Linux_Debug_KCSAN)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:KCSAN
+- 2026-12-06 12:34&nbsp;&nbsp; [JTAG 与 OpenOCD](linux/0857_Linux_Driver_JTAG)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:JTAG
+- 2026-12-06 12:34&nbsp;&nbsp; [GPU 调度与 cgroup](linux/0853_Linux_Driver_GPUCgroup)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUCgroup
+- 2026-12-06 12:34&nbsp;&nbsp; [GPU 虚拟化](linux/0855_Linux_Driver_GPUVirt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUVirt
+- 2026-12-06 12:33&nbsp;&nbsp; [Mesa 与 Vulkan](linux/0851_Linux_Driver_MesaVulkan)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MesaVulkan
+- 2026-12-06 12:33&nbsp;&nbsp; [AMD amdgpu](linux/0850_Linux_Driver_amdgpu)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:amdgpu
+- 2026-12-06 12:30&nbsp;&nbsp; [触摸屏驱动](linux/0848_Linux_Driver_Touchscreen)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Touchscreen
+- 2026-12-06 12:30&nbsp;&nbsp; [显示面板与背光](linux/0849_Linux_Driver_PanelBacklight)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:PanelBacklight
+- 2026-12-06 12:30&nbsp;&nbsp; [V4L2 M2M 编解码](linux/0844_Linux_Driver_V4L2M2M)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:V4L2M2M
+- 2026-12-06 12:30&nbsp;&nbsp; [Media Controller](linux/0845_Linux_Driver_MediaController)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MediaController
+- 2026-12-06 12:30&nbsp;&nbsp; [HDMI 与 CEC](linux/0847_Linux_Driver_HDMICEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:HDMICEC
+- 2026-12-06 12:30&nbsp;&nbsp; [ASoC 音频](linux/0846_Linux_Driver_ASoC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ASoC
+- 2026-12-06 12:29&nbsp;&nbsp; [powertop](linux/0841_Tools_OS_powertop)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:powertop
+- 2026-12-06 12:29&nbsp;&nbsp; [nvidia-smi 与 nvtop](linux/0842_Tools_OS_nvidiasmi)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nvidiasmi
+- 2026-12-06 12:29&nbsp;&nbsp; [memtester](linux/0839_Tools_OS_memtester)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:memtester
+- 2026-12-06 12:29&nbsp;&nbsp; [lshw](linux/0838_Tools_OS_lshw)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:lshw
+- 2026-12-06 12:29&nbsp;&nbsp; [ipmitool 与 BMC](linux/0840_Tools_OS_ipmitool)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:ipmitool
+- 2026-12-06 12:29&nbsp;&nbsp; [DMA-BUF 与零拷贝](linux/0843_Linux_Driver_DMABUF)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMABUF
+- 2026-12-06 12:27&nbsp;&nbsp; [蓝牙驱动](linux/0837_Linux_Driver_BluetoothDrv)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:BluetoothDrv
+- 2026-12-06 12:27&nbsp;&nbsp; [Thunderbolt 与 USB4](linux/0836_Linux_Driver_Thunderbolt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Thunderbolt
+- 2026-12-06 12:26&nbsp;&nbsp; [watchdog](linux/0828_Linux_Driver_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Watchdog
+- 2026-12-06 12:26&nbsp;&nbsp; [input 子系统](linux/0829_Linux_Driver_Input)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Input
+- 2026-12-06 12:26&nbsp;&nbsp; [hwmon](linux/0831_Linux_Driver_hwmon)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:hwmon
+- 2026-12-06 12:26&nbsp;&nbsp; [SD 与 MMC](linux/0833_Linux_Driver_SDMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SDMMC
+- 2026-12-06 12:26&nbsp;&nbsp; [RTC](linux/0827_Linux_Driver_RTC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:RTC
+- 2026-12-06 12:26&nbsp;&nbsp; [MTD 与 Flash](linux/0832_Linux_Driver_MTD)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MTD
+- 2026-12-06 12:26&nbsp;&nbsp; [LED 子系统](linux/0830_Linux_Driver_LED)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:LED
+- 2026-12-06 12:26&nbsp;&nbsp; [CAN 总线](linux/0834_Linux_Driver_CAN)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:CAN
+- 2026-12-06 12:26&nbsp;&nbsp; [1-Wire](linux/0835_Linux_Driver_1Wire)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:1Wire
+- 2026-12-06 12:25&nbsp;&nbsp; [UART 与 tty 子系统](linux/0824_Linux_Driver_UARTtty)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UARTtty
+- 2026-12-06 12:25&nbsp;&nbsp; [PWM](linux/0825_Linux_Driver_PWM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:PWM
+- 2026-12-06 12:25&nbsp;&nbsp; [ADC 与 IIO 子系统](linux/0826_Linux_Driver_IIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:IIO
+- 2026-12-06 12:21&nbsp;&nbsp; [设备树 overlay](linux/0822_Linux_Driver_DTOverlay)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DTOverlay
+- 2026-12-06 12:21&nbsp;&nbsp; [延迟探测 EPROBE_DEFER](linux/0823_Linux_Driver_EprobeDefer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:EprobeDefer
+- 2026-12-06 12:21&nbsp;&nbsp; [reset 控制器](linux/0820_Linux_Driver_Reset)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Reset
+- 2026-12-06 12:21&nbsp;&nbsp; [regulator 子系统](linux/0819_Linux_Driver_Regulator)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regulator
+- 2026-12-06 12:21&nbsp;&nbsp; [regmap](linux/0816_Linux_Driver_Regmap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regmap
+- 2026-12-06 12:21&nbsp;&nbsp; [pinctrl 子系统](linux/0817_Linux_Driver_Pinctrl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Pinctrl
+- 2026-12-06 12:21&nbsp;&nbsp; [clk 子系统](linux/0818_Linux_Driver_Clk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Clk
+- 2026-12-06 12:21&nbsp;&nbsp; [class 与 device](linux/0815_Linux_Driver_ClassDevice)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ClassDevice
+- 2026-12-06 12:21&nbsp;&nbsp; [IOMMU 驱动](linux/0821_Linux_Driver_IOMMU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:IOMMU
+- 2026-12-06 12:20&nbsp;&nbsp; [完整字符设备实战](linux/0813_Linux_Driver_CharDemo)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:CharDemo
+- 2026-12-06 12:20&nbsp;&nbsp; [misc 设备](linux/0812_Linux_Driver_Misc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Misc
+- 2026-12-06 12:20&nbsp;&nbsp; [devres 托管资源](linux/0814_Linux_Driver_devres)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:devres
+- 2026-12-06 12:08&nbsp;&nbsp; [阻塞与非阻塞 IO](linux/0810_Linux_Driver_BlockingIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:BlockingIO
+- 2026-12-06 12:08&nbsp;&nbsp; [等待队列](linux/0806_Linux_Driver_WaitQueue)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:WaitQueue
+- 2026-12-06 12:08&nbsp;&nbsp; [模块加载流程](linux/0809_Linux_Driver_ModuleLoad)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ModuleLoad
+- 2026-12-06 12:08&nbsp;&nbsp; [异步通知 fasync](linux/0811_Linux_Driver_Fasync)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Fasync
+- 2026-12-06 12:08&nbsp;&nbsp; [内核链表与哈希表](linux/0804_Linux_Driver_ListHash)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ListHash
+- 2026-12-06 12:08&nbsp;&nbsp; [内核符号 kallsyms](linux/0808_Linux_Driver_Kallsyms)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Kallsyms
+- 2026-12-06 12:08&nbsp;&nbsp; [内核定时器](linux/0807_Linux_Driver_KernelTimer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:KernelTimer
+- 2026-12-06 12:08&nbsp;&nbsp; [内核内存分配 API](linux/0803_Linux_Driver_KernelAlloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:KernelAlloc
+- 2026-12-06 12:08&nbsp;&nbsp; [kthread 内核线程](linux/0805_Linux_Driver_Kthread)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Kthread
+- 2026-12-06 12:07&nbsp;&nbsp; [驱动开发环境搭建](linux/0800_Driver_Dev_Environment)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Environment
+- 2026-12-06 12:07&nbsp;&nbsp; [内核 API 稳定性与兼容](linux/0802_Driver_Dev_APIStability)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:APIStability
+- 2026-12-06 12:07&nbsp;&nbsp; [Linux 驱动学习路线](linux/0801_Driver_Dev_Learning)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Learning
+- 2026-12-06 12:05&nbsp;&nbsp; [系统睡眠流程](linux/0799_Linux_Kernel_Suspend)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Suspend
+- 2026-12-06 12:05&nbsp;&nbsp; [thermal 框架](linux/0797_Linux_Kernel_thermal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:thermal
+- 2026-12-06 12:05&nbsp;&nbsp; [runtime PM 内核实现](linux/0798_Linux_Kernel_RuntimePM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:RuntimePM
+- 2026-12-06 12:05&nbsp;&nbsp; [cpuidle 框架](linux/0796_Linux_Kernel_cpuidle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpuidle
+- 2026-12-06 12:04&nbsp;&nbsp; [嵌套虚拟化](linux/0790_Linux_Virt_Nested)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Nested
+- 2026-12-06 12:04&nbsp;&nbsp; [实时系统调优](linux/0793_Linux_RT_Tuning)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Tuning
+- 2026-12-06 12:04&nbsp;&nbsp; [vhost 与 vhost-user](linux/0787_Linux_Virt_Vhost)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Vhost
+- 2026-12-06 12:04&nbsp;&nbsp; [cyclictest 延迟测量](linux/0792_Linux_RT_Cyclictest)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Cyclictest
+- 2026-12-06 12:04&nbsp;&nbsp; [cpufreq 框架](linux/0795_Linux_Kernel_cpufreq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpufreq
+- 2026-12-06 12:04&nbsp;&nbsp; [Xenomai 与双内核](linux/0794_Linux_RT_Xenomai)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Xenomai
+- 2026-12-06 12:04&nbsp;&nbsp; [VFIO 与 IOMMU](linux/0788_Linux_Virt_VFIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:VFIO
+- 2026-12-06 12:04&nbsp;&nbsp; [SR-IOV](linux/0789_Linux_Virt_SRIOV)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:SRIOV
+- 2026-12-06 12:04&nbsp;&nbsp; [PREEMPT_RT](linux/0791_Linux_RT_PREEMPTRT)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:PREEMPTRT
+- 2026-12-06 12:03&nbsp;&nbsp; [virtio 设备模型](linux/0786_Linux_Virt_Virtio)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Virtio
+- 2026-12-06 12:03&nbsp;&nbsp; [VT-x 与 EPT](linux/0785_Linux_Virt_EPT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:EPT
+- 2026-12-06 12:03&nbsp;&nbsp; [KVM 实现原理](linux/0784_Linux_Virt_KVMImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:KVMImpl
+- 2026-12-06 12:00&nbsp;&nbsp; [uprobe 实现原理](linux/0780_Linux_Kernel_UprobeImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UprobeImpl
+- 2026-12-06 12:00&nbsp;&nbsp; [perf 采样原理](linux/0781_Linux_Kernel_PerfSampling)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PerfSampling
+- 2026-12-06 12:00&nbsp;&nbsp; [kprobe 实现原理](linux/0779_Linux_Kernel_KprobeImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KprobeImpl
+- 2026-12-06 12:00&nbsp;&nbsp; [eBPF verifier](linux/0782_Linux_Kernel_BPFVerifier)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BPFVerifier
+- 2026-12-06 12:00&nbsp;&nbsp; [bpf map 与 helper](linux/0783_Linux_Kernel_BPFMaps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BPFMaps
+- 2026-12-06 11:59&nbsp;&nbsp; [容器网络模型 CNI](linux/0771_Linux_Cloud_CNI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:CNI
+- 2026-12-06 11:59&nbsp;&nbsp; [内核 keyring](linux/0775_Linux_Kernel_Keyring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Keyring
+- 2026-12-06 11:59&nbsp;&nbsp; [lockdown 模式](linux/0776_Linux_Kernel_Lockdown)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Lockdown
+- 2026-12-06 11:59&nbsp;&nbsp; [TPM 与度量启动](linux/0777_Linux_Kernel_TPM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TPM
+- 2026-12-06 11:59&nbsp;&nbsp; [Landlock](linux/0774_Linux_Kernel_Landlock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Landlock
+- 2026-12-06 11:59&nbsp;&nbsp; [KASLR 与 CFI](linux/0772_Linux_Kernel_KASLRCFI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KASLRCFI
+- 2026-12-06 11:59&nbsp;&nbsp; [IMA 与 EVM](linux/0773_Linux_Kernel_IMAEVM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IMAEVM
+- 2026-12-06 11:59&nbsp;&nbsp; [BTF 与 CO-RE](linux/0778_Linux_Kernel_BTFCORE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BTFCORE
+- 2026-12-06 11:58&nbsp;&nbsp; [user namespace](linux/0768_Linux_Kernel_UserNS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UserNS
+- 2026-12-06 11:58&nbsp;&nbsp; [runc 与 OCI 运行时](linux/0770_Linux_Kernel_runc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:runc
+- 2026-12-06 11:58&nbsp;&nbsp; [cgroup v1 与 v2 对比](linux/0769_Linux_Kernel_CgroupV1V2)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CgroupV1V2
+- 2026-12-06 11:56&nbsp;&nbsp; [无锁队列](linux/0766_Linux_Kernel_LockFree)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:LockFree
+- 2026-12-06 11:56&nbsp;&nbsp; [mutex 与 rwsem 实现](linux/0767_Linux_Kernel_MutexRwsem)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MutexRwsem
+- 2026-12-06 11:56&nbsp;&nbsp; [completion 与 wait queue](linux/0765_Linux_Kernel_Completion)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Completion
+- 2026-12-06 11:55&nbsp;&nbsp; [无线 mac80211](linux/0757_Linux_Kernel_mac80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:mac80211
+- 2026-12-06 11:55&nbsp;&nbsp; [内核内存模型 LKMM](linux/0764_Linux_Kernel_LKMM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:LKMM
+- 2026-12-06 11:55&nbsp;&nbsp; [共享内存性能对比](linux/0761_Linux_IPC_ShmPerf)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:ShmPerf
+- 2026-12-06 11:55&nbsp;&nbsp; [socketpair 与 SCM_RIGHTS](linux/0760_Linux_IPC_SCMRights)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:SCMRights
+- 2026-12-06 11:55&nbsp;&nbsp; [seqlock](linux/0762_Linux_Kernel_Seqlock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Seqlock
+- 2026-12-06 11:55&nbsp;&nbsp; [per-CPU 变量](linux/0763_Linux_Kernel_PerCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PerCPU
+- 2026-12-06 11:55&nbsp;&nbsp; [eventfd signalfd timerfd](linux/0758_Linux_IPC_EventFD)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:EventFD
+- 2026-12-06 11:55&nbsp;&nbsp; [D-Bus](linux/0759_Linux_IPC_DBus)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:DBus
+- 2026-12-06 11:54&nbsp;&nbsp; [veth 与网桥](linux/0756_Linux_Kernel_VethBridge)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VethBridge
+- 2026-12-06 11:54&nbsp;&nbsp; [qdisc 队列规则](linux/0754_Linux_Kernel_Qdisc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Qdisc
+- 2026-12-06 11:54&nbsp;&nbsp; [netlink](linux/0755_Linux_Kernel_Netlink)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Netlink
+- 2026-12-06 11:54&nbsp;&nbsp; [UDP 与 QUIC](linux/0753_Linux_Kernel_UDPQUIC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UDPQUIC
+- 2026-12-06 11:54&nbsp;&nbsp; [TCP 状态机](linux/0751_Linux_Kernel_TCPState)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TCPState
+- 2026-12-06 11:54&nbsp;&nbsp; [TCP 拥塞控制](linux/0752_Linux_Kernel_TCPCongestion)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TCPCongestion
+- 2026-12-06 11:54&nbsp;&nbsp; [IP 层与路由查找](linux/0750_Linux_Kernel_IPRoute)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IPRoute
+- 2026-12-06 11:51&nbsp;&nbsp; [inotify 与 fanotify](linux/0748_Linux_Kernel_Inotify)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Inotify
+- 2026-12-06 11:51&nbsp;&nbsp; [dm-verity 与 fscrypt](linux/0747_Linux_Kernel_VerityFscrypt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VerityFscrypt
+- 2026-12-06 11:51&nbsp;&nbsp; [blk-mq 多队列块层](linux/0746_Linux_Kernel_BlkMq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BlkMq
+- 2026-12-06 11:51&nbsp;&nbsp; [DAX 与持久内存](linux/0749_Linux_Kernel_DAX)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:DAX
+- 2026-12-06 11:50&nbsp;&nbsp; [日志与崩溃一致性](linux/0741_Linux_Kernel_Journaling)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Journaling
+- 2026-12-06 11:50&nbsp;&nbsp; [内存热插拔](linux/0738_Linux_Kernel_MemHotplug)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MemHotplug
+- 2026-12-06 11:50&nbsp;&nbsp; [memcg 实现](linux/0740_Linux_Kernel_Memcg)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memcg
+- 2026-12-06 11:50&nbsp;&nbsp; [ioremap 与 MMIO](linux/0737_Linux_Kernel_ioremap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ioremap
+- 2026-12-06 11:50&nbsp;&nbsp; [XFS 实现](linux/0743_Linux_Kernel_XFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:XFS
+- 2026-12-06 11:50&nbsp;&nbsp; [OverlayFS 实现](linux/0745_Linux_Kernel_OverlayFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:OverlayFS
+- 2026-12-06 11:50&nbsp;&nbsp; [FUSE](linux/0744_Linux_Kernel_FUSE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:FUSE
+- 2026-12-06 11:50&nbsp;&nbsp; [CXL 内存](linux/0739_Linux_Kernel_CXL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CXL
+- 2026-12-06 11:49&nbsp;&nbsp; [五级页表与地址转换](linux/0730_Linux_Kernel_PageTable5)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PageTable5
+- 2026-12-06 11:49&nbsp;&nbsp; [vmalloc 与 kmalloc](linux/0736_Linux_Kernel_Kmalloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Kmalloc
+- 2026-12-06 11:49&nbsp;&nbsp; [userfaultfd](linux/0734_Linux_Kernel_Userfaultfd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Userfaultfd
+- 2026-12-06 11:49&nbsp;&nbsp; [folio 与大页面](linux/0731_Linux_Kernel_Folio)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Folio
+- 2026-12-06 11:49&nbsp;&nbsp; [MGLRU](linux/0732_Linux_Kernel_MGLRU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MGLRU
+- 2026-12-06 11:49&nbsp;&nbsp; [KSM 内存合并](linux/0733_Linux_Kernel_KSM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KSM
+- 2026-12-06 11:49&nbsp;&nbsp; [CMA 连续内存](linux/0735_Linux_Kernel_CMA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CMA
 - 2026-12-06 11:45&nbsp;&nbsp; [时间戳与 TSC](linux/0729_Linux_Kernel_TSC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TSC
 - 2026-12-06 11:45&nbsp;&nbsp; [IRQ 亲和性](linux/0728_Linux_Kernel_IRQAffinity)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IRQAffinity
 - 2026-12-06 11:44&nbsp;&nbsp; [调度统计 schedstat](linux/0724_Linux_Kernel_Schedstat)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Schedstat
@@ -3165,6 +3343,184 @@
 
 #### **Updated**
 
+- 2026-12-06 12:56&nbsp;&nbsp; [慢查询与调优](linux/0908_Linux_Cloud_SlowQuery)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:SlowQuery
+- 2026-12-06 12:56&nbsp;&nbsp; [keepalived](linux/0901_Linux_Cloud_keepalived)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:keepalived
+- 2026-12-06 12:56&nbsp;&nbsp; [Redis 集群](linux/0907_Linux_Cloud_RedisCluster)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:RedisCluster
+- 2026-12-06 12:56&nbsp;&nbsp; [Nginx 负载均衡](linux/0904_Linux_Cloud_Nginx_LB)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Nginx :bookmark:LB
+- 2026-12-06 12:56&nbsp;&nbsp; [LVS](linux/0902_Linux_Cloud_LVS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:LVS
+- 2026-12-06 12:56&nbsp;&nbsp; [HAProxy 高可用](linux/0903_Linux_Cloud_HAProxyHA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:HAProxyHA
+- 2026-12-06 12:56&nbsp;&nbsp; [GlusterFS](linux/0906_Linux_Cloud_GlusterFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GlusterFS
+- 2026-12-06 12:56&nbsp;&nbsp; [Ceph 入门](linux/0905_Linux_Cloud_Ceph)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Ceph
+- 2026-12-06 12:55&nbsp;&nbsp; [镜像构建 CI](linux/0900_Linux_Cloud_ImageCI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:ImageCI
+- 2026-12-06 12:55&nbsp;&nbsp; [镜像仓库 Harbor](linux/0893_Linux_Cloud_Harbor)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Harbor
+- 2026-12-06 12:55&nbsp;&nbsp; [eBPF 可观测 Cilium 与 Pixie](linux/0896_Linux_Cloud_eBPFObs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:eBPFObs
+- 2026-12-06 12:55&nbsp;&nbsp; [OpenTelemetry](linux/0894_Linux_Cloud_OTel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:OTel
+- 2026-12-06 12:55&nbsp;&nbsp; [Jenkins](linux/0899_Linux_Cloud_Jenkins)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jenkins
+- 2026-12-06 12:55&nbsp;&nbsp; [Jaeger 链路追踪](linux/0895_Linux_Cloud_Jaeger)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Jaeger
+- 2026-12-06 12:55&nbsp;&nbsp; [GitOps ArgoCD](linux/0897_Linux_Cloud_GitOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GitOps
+- 2026-12-06 12:55&nbsp;&nbsp; [GitHub Actions](linux/0898_Linux_Cloud_GHActions)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:GHActions
+- 2026-12-06 12:54&nbsp;&nbsp; [Pod 与 Service](linux/0890_Linux_Cloud_PodService)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:PodService
+- 2026-12-06 12:54&nbsp;&nbsp; [Helm](linux/0892_Linux_Cloud_Helm)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:Helm
+- 2026-12-06 12:54&nbsp;&nbsp; [CSI 存储](linux/0891_Linux_Cloud_CSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:CSI
+- 2026-12-06 12:45&nbsp;&nbsp; [UFS 与 eMMC](linux/0888_Linux_Driver_UFSeMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UFSeMMC
+- 2026-12-06 12:45&nbsp;&nbsp; [RAID 与 dm 驱动](linux/0889_Linux_Driver_DMRAID)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMRAID
+- 2026-12-06 12:44&nbsp;&nbsp; [块设备驱动](linux/0884_Linux_Driver_BlockDev)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:BlockDev
+- 2026-12-06 12:44&nbsp;&nbsp; [libata 与 SATA](linux/0887_Linux_Driver_libata)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:libata
+- 2026-12-06 12:44&nbsp;&nbsp; [XDP 驱动支持](linux/0881_Linux_Driver_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:XDP
+- 2026-12-06 12:44&nbsp;&nbsp; [Wi-Fi 驱动 cfg80211](linux/0883_Linux_Driver_WifiCfg80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:WifiCfg80211
+- 2026-12-06 12:44&nbsp;&nbsp; [SR-IOV 网卡驱动](linux/0882_Linux_Driver_SRIOVNIC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SRIOVNIC
+- 2026-12-06 12:44&nbsp;&nbsp; [SCSI 子系统](linux/0885_Linux_Driver_SCSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SCSI
+- 2026-12-06 12:44&nbsp;&nbsp; [NVMe 驱动](linux/0886_Linux_Driver_NVMeDrv)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NVMeDrv
+- 2026-12-06 12:43&nbsp;&nbsp; [net_device 与 NAPI 驱动](linux/0878_Linux_Driver_NetDevNAPI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NetDevNAPI
+- 2026-12-06 12:43&nbsp;&nbsp; [ethtool 接口](linux/0879_Linux_Driver_EthtoolOps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:EthtoolOps
+- 2026-12-06 12:43&nbsp;&nbsp; [PHY 与 phylib](linux/0880_Linux_Driver_Phylib)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Phylib
+- 2026-12-06 12:40&nbsp;&nbsp; [交叉编译工具链](linux/0872_Linux_Embedded_Toolchain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:Toolchain
+- 2026-12-06 12:40&nbsp;&nbsp; [squashfs 与只读根文件系统](linux/0873_Linux_Embedded_SquashfsRO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:SquashfsRO
+- 2026-12-06 12:40&nbsp;&nbsp; [Verified Boot](linux/0875_Linux_Embedded_VerifiedBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:VerifiedBoot
+- 2026-12-06 12:40&nbsp;&nbsp; [Raspberry Pi 内核](linux/0876_Linux_Embedded_RaspiKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:RaspiKernel
+- 2026-12-06 12:40&nbsp;&nbsp; [OpenWrt](linux/0871_Linux_Embedded_OpenWrt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:OpenWrt
+- 2026-12-06 12:40&nbsp;&nbsp; [OTA 升级 RAUC 与 SWUpdate](linux/0874_Linux_Embedded_OTA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:OTA
+- 2026-12-06 12:40&nbsp;&nbsp; [BusyBox](linux/0877_Linux_Embedded_BusyBox)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:BusyBox
+- 2026-12-06 12:39&nbsp;&nbsp; [第一个内核补丁](linux/0869_Linux_Dev_FirstPatch)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:FirstPatch
+- 2026-12-06 12:39&nbsp;&nbsp; [稳定版回移流程](linux/0868_Linux_Dev_StableBackport)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:StableBackport
+- 2026-12-06 12:39&nbsp;&nbsp; [kernel-doc 文档](linux/0864_Linux_Dev_KernelDoc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KernelDoc
+- 2026-12-06 12:39&nbsp;&nbsp; [earlyprintk 与 netconsole](linux/0863_Linux_Debug_Earlyprintk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Earlyprintk
+- 2026-12-06 12:39&nbsp;&nbsp; [Yocto recipe 与 layer](linux/0870_Linux_Embedded_YoctoRecipe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Embedded :bookmark:YoctoRecipe
+- 2026-12-06 12:39&nbsp;&nbsp; [MAINTAINERS 与 b4](linux/0865_Linux_Dev_MaintainersB4)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:MaintainersB4
+- 2026-12-06 12:39&nbsp;&nbsp; [KernelCI 与 0-day](linux/0867_Linux_Dev_KernelCI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KernelCI
+- 2026-12-06 12:39&nbsp;&nbsp; [KUnit](linux/0866_Linux_Dev_KUnit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Dev :bookmark:KUnit
+- 2026-12-06 12:35&nbsp;&nbsp; [故障注入 fault injection](linux/0860_Linux_Debug_FaultInject)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:FaultInject
+- 2026-12-06 12:35&nbsp;&nbsp; [syzkaller 模糊测试](linux/0861_Linux_Debug_Syzkaller)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:Syzkaller
+- 2026-12-06 12:35&nbsp;&nbsp; [sparse 与 Coccinelle](linux/0862_Linux_Debug_SparseCoccinelle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:SparseCoccinelle
+- 2026-12-06 12:34&nbsp;&nbsp; [kmemleak](linux/0858_Linux_Debug_kmemleak)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:kmemleak
+- 2026-12-06 12:34&nbsp;&nbsp; [crash 工具实战](linux/0856_Linux_Debug_CrashTool)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:CrashTool
+- 2026-12-06 12:34&nbsp;&nbsp; [OpenCL 与 Level Zero](linux/0852_Linux_Driver_OpenCLLevelZero)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:OpenCLLevelZero
+- 2026-12-06 12:34&nbsp;&nbsp; [NPU 与 OpenVINO](linux/0854_Linux_Driver_NPUOpenVINO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:NPUOpenVINO
+- 2026-12-06 12:34&nbsp;&nbsp; [KCSAN 数据竞争检测](linux/0859_Linux_Debug_KCSAN)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:KCSAN
+- 2026-12-06 12:34&nbsp;&nbsp; [JTAG 与 OpenOCD](linux/0857_Linux_Driver_JTAG)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:JTAG
+- 2026-12-06 12:34&nbsp;&nbsp; [GPU 调度与 cgroup](linux/0853_Linux_Driver_GPUCgroup)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUCgroup
+- 2026-12-06 12:34&nbsp;&nbsp; [GPU 虚拟化](linux/0855_Linux_Driver_GPUVirt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:GPUVirt
+- 2026-12-06 12:33&nbsp;&nbsp; [Mesa 与 Vulkan](linux/0851_Linux_Driver_MesaVulkan)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MesaVulkan
+- 2026-12-06 12:33&nbsp;&nbsp; [AMD amdgpu](linux/0850_Linux_Driver_amdgpu)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:amdgpu
+- 2026-12-06 12:30&nbsp;&nbsp; [触摸屏驱动](linux/0848_Linux_Driver_Touchscreen)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Touchscreen
+- 2026-12-06 12:30&nbsp;&nbsp; [显示面板与背光](linux/0849_Linux_Driver_PanelBacklight)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:PanelBacklight
+- 2026-12-06 12:30&nbsp;&nbsp; [V4L2 M2M 编解码](linux/0844_Linux_Driver_V4L2M2M)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:V4L2M2M
+- 2026-12-06 12:30&nbsp;&nbsp; [Media Controller](linux/0845_Linux_Driver_MediaController)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MediaController
+- 2026-12-06 12:30&nbsp;&nbsp; [HDMI 与 CEC](linux/0847_Linux_Driver_HDMICEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:HDMICEC
+- 2026-12-06 12:30&nbsp;&nbsp; [ASoC 音频](linux/0846_Linux_Driver_ASoC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ASoC
+- 2026-12-06 12:29&nbsp;&nbsp; [powertop](linux/0841_Tools_OS_powertop)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:powertop
+- 2026-12-06 12:29&nbsp;&nbsp; [nvidia-smi 与 nvtop](linux/0842_Tools_OS_nvidiasmi)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nvidiasmi
+- 2026-12-06 12:29&nbsp;&nbsp; [memtester](linux/0839_Tools_OS_memtester)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:memtester
+- 2026-12-06 12:29&nbsp;&nbsp; [lshw](linux/0838_Tools_OS_lshw)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:lshw
+- 2026-12-06 12:29&nbsp;&nbsp; [ipmitool 与 BMC](linux/0840_Tools_OS_ipmitool)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:ipmitool
+- 2026-12-06 12:29&nbsp;&nbsp; [DMA-BUF 与零拷贝](linux/0843_Linux_Driver_DMABUF)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DMABUF
+- 2026-12-06 12:27&nbsp;&nbsp; [蓝牙驱动](linux/0837_Linux_Driver_BluetoothDrv)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:BluetoothDrv
+- 2026-12-06 12:27&nbsp;&nbsp; [Thunderbolt 与 USB4](linux/0836_Linux_Driver_Thunderbolt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Thunderbolt
+- 2026-12-06 12:26&nbsp;&nbsp; [watchdog](linux/0828_Linux_Driver_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Watchdog
+- 2026-12-06 12:26&nbsp;&nbsp; [input 子系统](linux/0829_Linux_Driver_Input)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Input
+- 2026-12-06 12:26&nbsp;&nbsp; [hwmon](linux/0831_Linux_Driver_hwmon)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:hwmon
+- 2026-12-06 12:26&nbsp;&nbsp; [SD 与 MMC](linux/0833_Linux_Driver_SDMMC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:SDMMC
+- 2026-12-06 12:26&nbsp;&nbsp; [RTC](linux/0827_Linux_Driver_RTC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:RTC
+- 2026-12-06 12:26&nbsp;&nbsp; [MTD 与 Flash](linux/0832_Linux_Driver_MTD)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:MTD
+- 2026-12-06 12:26&nbsp;&nbsp; [LED 子系统](linux/0830_Linux_Driver_LED)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:LED
+- 2026-12-06 12:26&nbsp;&nbsp; [CAN 总线](linux/0834_Linux_Driver_CAN)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:CAN
+- 2026-12-06 12:26&nbsp;&nbsp; [1-Wire](linux/0835_Linux_Driver_1Wire)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:1Wire
+- 2026-12-06 12:25&nbsp;&nbsp; [UART 与 tty 子系统](linux/0824_Linux_Driver_UARTtty)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:UARTtty
+- 2026-12-06 12:25&nbsp;&nbsp; [PWM](linux/0825_Linux_Driver_PWM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:PWM
+- 2026-12-06 12:25&nbsp;&nbsp; [ADC 与 IIO 子系统](linux/0826_Linux_Driver_IIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:IIO
+- 2026-12-06 12:21&nbsp;&nbsp; [设备树 overlay](linux/0822_Linux_Driver_DTOverlay)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:DTOverlay
+- 2026-12-06 12:21&nbsp;&nbsp; [延迟探测 EPROBE_DEFER](linux/0823_Linux_Driver_EprobeDefer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:EprobeDefer
+- 2026-12-06 12:21&nbsp;&nbsp; [reset 控制器](linux/0820_Linux_Driver_Reset)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Reset
+- 2026-12-06 12:21&nbsp;&nbsp; [regulator 子系统](linux/0819_Linux_Driver_Regulator)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regulator
+- 2026-12-06 12:21&nbsp;&nbsp; [regmap](linux/0816_Linux_Driver_Regmap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Regmap
+- 2026-12-06 12:21&nbsp;&nbsp; [pinctrl 子系统](linux/0817_Linux_Driver_Pinctrl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Pinctrl
+- 2026-12-06 12:21&nbsp;&nbsp; [clk 子系统](linux/0818_Linux_Driver_Clk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Clk
+- 2026-12-06 12:21&nbsp;&nbsp; [class 与 device](linux/0815_Linux_Driver_ClassDevice)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ClassDevice
+- 2026-12-06 12:21&nbsp;&nbsp; [IOMMU 驱动](linux/0821_Linux_Driver_IOMMU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:IOMMU
+- 2026-12-06 12:20&nbsp;&nbsp; [完整字符设备实战](linux/0813_Linux_Driver_CharDemo)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:CharDemo
+- 2026-12-06 12:20&nbsp;&nbsp; [misc 设备](linux/0812_Linux_Driver_Misc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Misc
+- 2026-12-06 12:20&nbsp;&nbsp; [devres 托管资源](linux/0814_Linux_Driver_devres)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:devres
+- 2026-12-06 12:08&nbsp;&nbsp; [阻塞与非阻塞 IO](linux/0810_Linux_Driver_BlockingIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:BlockingIO
+- 2026-12-06 12:08&nbsp;&nbsp; [等待队列](linux/0806_Linux_Driver_WaitQueue)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:WaitQueue
+- 2026-12-06 12:08&nbsp;&nbsp; [模块加载流程](linux/0809_Linux_Driver_ModuleLoad)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ModuleLoad
+- 2026-12-06 12:08&nbsp;&nbsp; [异步通知 fasync](linux/0811_Linux_Driver_Fasync)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Fasync
+- 2026-12-06 12:08&nbsp;&nbsp; [内核链表与哈希表](linux/0804_Linux_Driver_ListHash)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:ListHash
+- 2026-12-06 12:08&nbsp;&nbsp; [内核符号 kallsyms](linux/0808_Linux_Driver_Kallsyms)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Kallsyms
+- 2026-12-06 12:08&nbsp;&nbsp; [内核定时器](linux/0807_Linux_Driver_KernelTimer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:KernelTimer
+- 2026-12-06 12:08&nbsp;&nbsp; [内核内存分配 API](linux/0803_Linux_Driver_KernelAlloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:KernelAlloc
+- 2026-12-06 12:08&nbsp;&nbsp; [kthread 内核线程](linux/0805_Linux_Driver_Kthread)&nbsp;&nbsp; :bookmark:Linux :bookmark:Driver :bookmark:Kthread
+- 2026-12-06 12:07&nbsp;&nbsp; [驱动开发环境搭建](linux/0800_Driver_Dev_Environment)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Environment
+- 2026-12-06 12:07&nbsp;&nbsp; [内核 API 稳定性与兼容](linux/0802_Driver_Dev_APIStability)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:APIStability
+- 2026-12-06 12:07&nbsp;&nbsp; [Linux 驱动学习路线](linux/0801_Driver_Dev_Learning)&nbsp;&nbsp; :bookmark:Driver :bookmark:Dev :bookmark:Learning
+- 2026-12-06 12:05&nbsp;&nbsp; [系统睡眠流程](linux/0799_Linux_Kernel_Suspend)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Suspend
+- 2026-12-06 12:05&nbsp;&nbsp; [thermal 框架](linux/0797_Linux_Kernel_thermal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:thermal
+- 2026-12-06 12:05&nbsp;&nbsp; [runtime PM 内核实现](linux/0798_Linux_Kernel_RuntimePM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:RuntimePM
+- 2026-12-06 12:05&nbsp;&nbsp; [cpuidle 框架](linux/0796_Linux_Kernel_cpuidle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpuidle
+- 2026-12-06 12:04&nbsp;&nbsp; [嵌套虚拟化](linux/0790_Linux_Virt_Nested)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Nested
+- 2026-12-06 12:04&nbsp;&nbsp; [实时系统调优](linux/0793_Linux_RT_Tuning)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Tuning
+- 2026-12-06 12:04&nbsp;&nbsp; [vhost 与 vhost-user](linux/0787_Linux_Virt_Vhost)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Vhost
+- 2026-12-06 12:04&nbsp;&nbsp; [cyclictest 延迟测量](linux/0792_Linux_RT_Cyclictest)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Cyclictest
+- 2026-12-06 12:04&nbsp;&nbsp; [cpufreq 框架](linux/0795_Linux_Kernel_cpufreq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:cpufreq
+- 2026-12-06 12:04&nbsp;&nbsp; [Xenomai 与双内核](linux/0794_Linux_RT_Xenomai)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:Xenomai
+- 2026-12-06 12:04&nbsp;&nbsp; [VFIO 与 IOMMU](linux/0788_Linux_Virt_VFIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:VFIO
+- 2026-12-06 12:04&nbsp;&nbsp; [SR-IOV](linux/0789_Linux_Virt_SRIOV)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:SRIOV
+- 2026-12-06 12:04&nbsp;&nbsp; [PREEMPT_RT](linux/0791_Linux_RT_PREEMPTRT)&nbsp;&nbsp; :bookmark:Linux :bookmark:RT :bookmark:PREEMPTRT
+- 2026-12-06 12:03&nbsp;&nbsp; [virtio 设备模型](linux/0786_Linux_Virt_Virtio)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:Virtio
+- 2026-12-06 12:03&nbsp;&nbsp; [VT-x 与 EPT](linux/0785_Linux_Virt_EPT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:EPT
+- 2026-12-06 12:03&nbsp;&nbsp; [KVM 实现原理](linux/0784_Linux_Virt_KVMImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virt :bookmark:KVMImpl
+- 2026-12-06 12:00&nbsp;&nbsp; [uprobe 实现原理](linux/0780_Linux_Kernel_UprobeImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UprobeImpl
+- 2026-12-06 12:00&nbsp;&nbsp; [perf 采样原理](linux/0781_Linux_Kernel_PerfSampling)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PerfSampling
+- 2026-12-06 12:00&nbsp;&nbsp; [kprobe 实现原理](linux/0779_Linux_Kernel_KprobeImpl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KprobeImpl
+- 2026-12-06 12:00&nbsp;&nbsp; [eBPF verifier](linux/0782_Linux_Kernel_BPFVerifier)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BPFVerifier
+- 2026-12-06 12:00&nbsp;&nbsp; [bpf map 与 helper](linux/0783_Linux_Kernel_BPFMaps)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BPFMaps
+- 2026-12-06 11:59&nbsp;&nbsp; [容器网络模型 CNI](linux/0771_Linux_Cloud_CNI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:CNI
+- 2026-12-06 11:59&nbsp;&nbsp; [内核 keyring](linux/0775_Linux_Kernel_Keyring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Keyring
+- 2026-12-06 11:59&nbsp;&nbsp; [lockdown 模式](linux/0776_Linux_Kernel_Lockdown)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Lockdown
+- 2026-12-06 11:59&nbsp;&nbsp; [TPM 与度量启动](linux/0777_Linux_Kernel_TPM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TPM
+- 2026-12-06 11:59&nbsp;&nbsp; [Landlock](linux/0774_Linux_Kernel_Landlock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Landlock
+- 2026-12-06 11:59&nbsp;&nbsp; [KASLR 与 CFI](linux/0772_Linux_Kernel_KASLRCFI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KASLRCFI
+- 2026-12-06 11:59&nbsp;&nbsp; [IMA 与 EVM](linux/0773_Linux_Kernel_IMAEVM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IMAEVM
+- 2026-12-06 11:59&nbsp;&nbsp; [BTF 与 CO-RE](linux/0778_Linux_Kernel_BTFCORE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BTFCORE
+- 2026-12-06 11:58&nbsp;&nbsp; [user namespace](linux/0768_Linux_Kernel_UserNS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UserNS
+- 2026-12-06 11:58&nbsp;&nbsp; [runc 与 OCI 运行时](linux/0770_Linux_Kernel_runc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:runc
+- 2026-12-06 11:58&nbsp;&nbsp; [cgroup v1 与 v2 对比](linux/0769_Linux_Kernel_CgroupV1V2)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CgroupV1V2
+- 2026-12-06 11:56&nbsp;&nbsp; [无锁队列](linux/0766_Linux_Kernel_LockFree)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:LockFree
+- 2026-12-06 11:56&nbsp;&nbsp; [mutex 与 rwsem 实现](linux/0767_Linux_Kernel_MutexRwsem)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MutexRwsem
+- 2026-12-06 11:56&nbsp;&nbsp; [completion 与 wait queue](linux/0765_Linux_Kernel_Completion)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Completion
+- 2026-12-06 11:55&nbsp;&nbsp; [无线 mac80211](linux/0757_Linux_Kernel_mac80211)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:mac80211
+- 2026-12-06 11:55&nbsp;&nbsp; [内核内存模型 LKMM](linux/0764_Linux_Kernel_LKMM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:LKMM
+- 2026-12-06 11:55&nbsp;&nbsp; [共享内存性能对比](linux/0761_Linux_IPC_ShmPerf)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:ShmPerf
+- 2026-12-06 11:55&nbsp;&nbsp; [socketpair 与 SCM_RIGHTS](linux/0760_Linux_IPC_SCMRights)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:SCMRights
+- 2026-12-06 11:55&nbsp;&nbsp; [seqlock](linux/0762_Linux_Kernel_Seqlock)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Seqlock
+- 2026-12-06 11:55&nbsp;&nbsp; [per-CPU 变量](linux/0763_Linux_Kernel_PerCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PerCPU
+- 2026-12-06 11:55&nbsp;&nbsp; [eventfd signalfd timerfd](linux/0758_Linux_IPC_EventFD)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:EventFD
+- 2026-12-06 11:55&nbsp;&nbsp; [D-Bus](linux/0759_Linux_IPC_DBus)&nbsp;&nbsp; :bookmark:Linux :bookmark:IPC :bookmark:DBus
+- 2026-12-06 11:54&nbsp;&nbsp; [veth 与网桥](linux/0756_Linux_Kernel_VethBridge)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VethBridge
+- 2026-12-06 11:54&nbsp;&nbsp; [qdisc 队列规则](linux/0754_Linux_Kernel_Qdisc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Qdisc
+- 2026-12-06 11:54&nbsp;&nbsp; [netlink](linux/0755_Linux_Kernel_Netlink)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Netlink
+- 2026-12-06 11:54&nbsp;&nbsp; [UDP 与 QUIC](linux/0753_Linux_Kernel_UDPQUIC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:UDPQUIC
+- 2026-12-06 11:54&nbsp;&nbsp; [TCP 状态机](linux/0751_Linux_Kernel_TCPState)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TCPState
+- 2026-12-06 11:54&nbsp;&nbsp; [TCP 拥塞控制](linux/0752_Linux_Kernel_TCPCongestion)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TCPCongestion
+- 2026-12-06 11:54&nbsp;&nbsp; [IP 层与路由查找](linux/0750_Linux_Kernel_IPRoute)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IPRoute
+- 2026-12-06 11:51&nbsp;&nbsp; [inotify 与 fanotify](linux/0748_Linux_Kernel_Inotify)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Inotify
+- 2026-12-06 11:51&nbsp;&nbsp; [dm-verity 与 fscrypt](linux/0747_Linux_Kernel_VerityFscrypt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:VerityFscrypt
+- 2026-12-06 11:51&nbsp;&nbsp; [blk-mq 多队列块层](linux/0746_Linux_Kernel_BlkMq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:BlkMq
+- 2026-12-06 11:51&nbsp;&nbsp; [DAX 与持久内存](linux/0749_Linux_Kernel_DAX)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:DAX
+- 2026-12-06 11:50&nbsp;&nbsp; [日志与崩溃一致性](linux/0741_Linux_Kernel_Journaling)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Journaling
+- 2026-12-06 11:50&nbsp;&nbsp; [内存热插拔](linux/0738_Linux_Kernel_MemHotplug)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MemHotplug
+- 2026-12-06 11:50&nbsp;&nbsp; [memcg 实现](linux/0740_Linux_Kernel_Memcg)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Memcg
+- 2026-12-06 11:50&nbsp;&nbsp; [ioremap 与 MMIO](linux/0737_Linux_Kernel_ioremap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ioremap
+- 2026-12-06 11:50&nbsp;&nbsp; [XFS 实现](linux/0743_Linux_Kernel_XFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:XFS
+- 2026-12-06 11:50&nbsp;&nbsp; [OverlayFS 实现](linux/0745_Linux_Kernel_OverlayFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:OverlayFS
+- 2026-12-06 11:50&nbsp;&nbsp; [FUSE](linux/0744_Linux_Kernel_FUSE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:FUSE
+- 2026-12-06 11:50&nbsp;&nbsp; [CXL 内存](linux/0739_Linux_Kernel_CXL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CXL
+- 2026-12-06 11:49&nbsp;&nbsp; [五级页表与地址转换](linux/0730_Linux_Kernel_PageTable5)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PageTable5
+- 2026-12-06 11:49&nbsp;&nbsp; [vmalloc 与 kmalloc](linux/0736_Linux_Kernel_Kmalloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Kmalloc
+- 2026-12-06 11:49&nbsp;&nbsp; [userfaultfd](linux/0734_Linux_Kernel_Userfaultfd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Userfaultfd
+- 2026-12-06 11:49&nbsp;&nbsp; [folio 与大页面](linux/0731_Linux_Kernel_Folio)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Folio
+- 2026-12-06 11:49&nbsp;&nbsp; [MGLRU](linux/0732_Linux_Kernel_MGLRU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:MGLRU
+- 2026-12-06 11:49&nbsp;&nbsp; [KSM 内存合并](linux/0733_Linux_Kernel_KSM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:KSM
+- 2026-12-06 11:49&nbsp;&nbsp; [CMA 连续内存](linux/0735_Linux_Kernel_CMA)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CMA
 - 2026-12-06 11:45&nbsp;&nbsp; [时间戳与 TSC](linux/0729_Linux_Kernel_TSC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TSC
 - 2026-12-06 11:45&nbsp;&nbsp; [IRQ 亲和性](linux/0728_Linux_Kernel_IRQAffinity)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IRQAffinity
 - 2026-12-06 11:44&nbsp;&nbsp; [调度统计 schedstat](linux/0724_Linux_Kernel_Schedstat)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Schedstat
@@ -6327,4 +6683,4 @@
 - 2018-07-27 14:10&nbsp;&nbsp; [Open Source License](xwiki/0147_X_OpenSourceLicense)&nbsp;&nbsp; :bookmark:X :bookmark:OpenSourceLicense
 
 <!-- tabs:end -->
-> `@2026.12.06 11:50:12`
+> `@2026.12.06 21:02:42`

@@ -5482,6 +5482,1599 @@
       "childLinks": []
     },
     {
+      "id": "linux Linux Kernel PageTable5",
+      "group": 3,
+      "title": "五级页表与地址转换",
+      "url": "https://junxnone.github.io/linux/#/0730_Linux_Kernel_PageTable5",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Folio",
+      "group": 3,
+      "title": "folio 与大页面",
+      "url": "https://junxnone.github.io/linux/#/0731_Linux_Kernel_Folio",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel MGLRU",
+      "group": 3,
+      "title": "MGLRU",
+      "url": "https://junxnone.github.io/linux/#/0732_Linux_Kernel_MGLRU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel KSM",
+      "group": 3,
+      "title": "KSM 内存合并",
+      "url": "https://junxnone.github.io/linux/#/0733_Linux_Kernel_KSM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Userfaultfd",
+      "group": 3,
+      "title": "userfaultfd",
+      "url": "https://junxnone.github.io/linux/#/0734_Linux_Kernel_Userfaultfd",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel CMA",
+      "group": 3,
+      "title": "CMA 连续内存",
+      "url": "https://junxnone.github.io/linux/#/0735_Linux_Kernel_CMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Kmalloc",
+      "group": 3,
+      "title": "vmalloc 与 kmalloc",
+      "url": "https://junxnone.github.io/linux/#/0736_Linux_Kernel_Kmalloc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel ioremap",
+      "group": 3,
+      "title": "ioremap 与 MMIO",
+      "url": "https://junxnone.github.io/linux/#/0737_Linux_Kernel_ioremap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel MemHotplug",
+      "group": 3,
+      "title": "内存热插拔",
+      "url": "https://junxnone.github.io/linux/#/0738_Linux_Kernel_MemHotplug",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel CXL",
+      "group": 3,
+      "title": "CXL 内存",
+      "url": "https://junxnone.github.io/linux/#/0739_Linux_Kernel_CXL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Memcg",
+      "group": 3,
+      "title": "memcg 实现",
+      "url": "https://junxnone.github.io/linux/#/0740_Linux_Kernel_Memcg",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Journaling",
+      "group": 3,
+      "title": "日志与崩溃一致性",
+      "url": "https://junxnone.github.io/linux/#/0741_Linux_Kernel_Journaling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel XFS",
+      "group": 3,
+      "title": "XFS 实现",
+      "url": "https://junxnone.github.io/linux/#/0743_Linux_Kernel_XFS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel FUSE",
+      "group": 3,
+      "title": "FUSE",
+      "url": "https://junxnone.github.io/linux/#/0744_Linux_Kernel_FUSE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel OverlayFS",
+      "group": 3,
+      "title": "OverlayFS 实现",
+      "url": "https://junxnone.github.io/linux/#/0745_Linux_Kernel_OverlayFS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel BlkMq",
+      "group": 3,
+      "title": "blk-mq 多队列块层",
+      "url": "https://junxnone.github.io/linux/#/0746_Linux_Kernel_BlkMq",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel VerityFscrypt",
+      "group": 3,
+      "title": "dm-verity 与 fscrypt",
+      "url": "https://junxnone.github.io/linux/#/0747_Linux_Kernel_VerityFscrypt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Inotify",
+      "group": 3,
+      "title": "inotify 与 fanotify",
+      "url": "https://junxnone.github.io/linux/#/0748_Linux_Kernel_Inotify",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel DAX",
+      "group": 3,
+      "title": "DAX 与持久内存",
+      "url": "https://junxnone.github.io/linux/#/0749_Linux_Kernel_DAX",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel IPRoute",
+      "group": 3,
+      "title": "IP 层与路由查找",
+      "url": "https://junxnone.github.io/linux/#/0750_Linux_Kernel_IPRoute",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel TCPState",
+      "group": 3,
+      "title": "TCP 状态机",
+      "url": "https://junxnone.github.io/linux/#/0751_Linux_Kernel_TCPState",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel TCPCongestion",
+      "group": 3,
+      "title": "TCP 拥塞控制",
+      "url": "https://junxnone.github.io/linux/#/0752_Linux_Kernel_TCPCongestion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel UDPQUIC",
+      "group": 3,
+      "title": "UDP 与 QUIC",
+      "url": "https://junxnone.github.io/linux/#/0753_Linux_Kernel_UDPQUIC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Qdisc",
+      "group": 3,
+      "title": "qdisc 队列规则",
+      "url": "https://junxnone.github.io/linux/#/0754_Linux_Kernel_Qdisc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Netlink",
+      "group": 3,
+      "title": "netlink",
+      "url": "https://junxnone.github.io/linux/#/0755_Linux_Kernel_Netlink",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel VethBridge",
+      "group": 3,
+      "title": "veth 与网桥",
+      "url": "https://junxnone.github.io/linux/#/0756_Linux_Kernel_VethBridge",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel mac80211",
+      "group": 3,
+      "title": "无线 mac80211",
+      "url": "https://junxnone.github.io/linux/#/0757_Linux_Kernel_mac80211",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux IPC EventFD",
+      "group": 3,
+      "title": "eventfd signalfd timerfd",
+      "url": "https://junxnone.github.io/linux/#/0758_Linux_IPC_EventFD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux IPC DBus",
+      "group": 3,
+      "title": "D-Bus",
+      "url": "https://junxnone.github.io/linux/#/0759_Linux_IPC_DBus",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux IPC SCMRights",
+      "group": 3,
+      "title": "socketpair 与 SCM_RIGHTS",
+      "url": "https://junxnone.github.io/linux/#/0760_Linux_IPC_SCMRights",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux IPC ShmPerf",
+      "group": 3,
+      "title": "共享内存性能对比",
+      "url": "https://junxnone.github.io/linux/#/0761_Linux_IPC_ShmPerf",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Seqlock",
+      "group": 3,
+      "title": "seqlock",
+      "url": "https://junxnone.github.io/linux/#/0762_Linux_Kernel_Seqlock",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel PerCPU",
+      "group": 3,
+      "title": "per-CPU 变量",
+      "url": "https://junxnone.github.io/linux/#/0763_Linux_Kernel_PerCPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel LKMM",
+      "group": 3,
+      "title": "内核内存模型 LKMM",
+      "url": "https://junxnone.github.io/linux/#/0764_Linux_Kernel_LKMM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Completion",
+      "group": 3,
+      "title": "completion 与 wait queue",
+      "url": "https://junxnone.github.io/linux/#/0765_Linux_Kernel_Completion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel LockFree",
+      "group": 3,
+      "title": "无锁队列",
+      "url": "https://junxnone.github.io/linux/#/0766_Linux_Kernel_LockFree",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel MutexRwsem",
+      "group": 3,
+      "title": "mutex 与 rwsem 实现",
+      "url": "https://junxnone.github.io/linux/#/0767_Linux_Kernel_MutexRwsem",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel UserNS",
+      "group": 3,
+      "title": "user namespace",
+      "url": "https://junxnone.github.io/linux/#/0768_Linux_Kernel_UserNS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel CgroupV1V2",
+      "group": 3,
+      "title": "cgroup v1 与 v2 对比",
+      "url": "https://junxnone.github.io/linux/#/0769_Linux_Kernel_CgroupV1V2",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel runc",
+      "group": 3,
+      "title": "runc 与 OCI 运行时",
+      "url": "https://junxnone.github.io/linux/#/0770_Linux_Kernel_runc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud CNI",
+      "group": 3,
+      "title": "容器网络模型 CNI",
+      "url": "https://junxnone.github.io/linux/#/0771_Linux_Cloud_CNI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel KASLRCFI",
+      "group": 3,
+      "title": "KASLR 与 CFI",
+      "url": "https://junxnone.github.io/linux/#/0772_Linux_Kernel_KASLRCFI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel IMAEVM",
+      "group": 3,
+      "title": "IMA 与 EVM",
+      "url": "https://junxnone.github.io/linux/#/0773_Linux_Kernel_IMAEVM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Landlock",
+      "group": 3,
+      "title": "Landlock",
+      "url": "https://junxnone.github.io/linux/#/0774_Linux_Kernel_Landlock",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Keyring",
+      "group": 3,
+      "title": "内核 keyring",
+      "url": "https://junxnone.github.io/linux/#/0775_Linux_Kernel_Keyring",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Lockdown",
+      "group": 3,
+      "title": "lockdown 模式",
+      "url": "https://junxnone.github.io/linux/#/0776_Linux_Kernel_Lockdown",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel TPM",
+      "group": 3,
+      "title": "TPM 与度量启动",
+      "url": "https://junxnone.github.io/linux/#/0777_Linux_Kernel_TPM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel BTFCORE",
+      "group": 3,
+      "title": "BTF 与 CO-RE",
+      "url": "https://junxnone.github.io/linux/#/0778_Linux_Kernel_BTFCORE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel KprobeImpl",
+      "group": 3,
+      "title": "kprobe 实现原理",
+      "url": "https://junxnone.github.io/linux/#/0779_Linux_Kernel_KprobeImpl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel UprobeImpl",
+      "group": 3,
+      "title": "uprobe 实现原理",
+      "url": "https://junxnone.github.io/linux/#/0780_Linux_Kernel_UprobeImpl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel PerfSampling",
+      "group": 3,
+      "title": "perf 采样原理",
+      "url": "https://junxnone.github.io/linux/#/0781_Linux_Kernel_PerfSampling",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel BPFVerifier",
+      "group": 3,
+      "title": "eBPF verifier",
+      "url": "https://junxnone.github.io/linux/#/0782_Linux_Kernel_BPFVerifier",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel BPFMaps",
+      "group": 3,
+      "title": "bpf map 与 helper",
+      "url": "https://junxnone.github.io/linux/#/0783_Linux_Kernel_BPFMaps",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Virt KVMImpl",
+      "group": 3,
+      "title": "KVM 实现原理",
+      "url": "https://junxnone.github.io/linux/#/0784_Linux_Virt_KVMImpl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Virt EPT",
+      "group": 3,
+      "title": "VT-x 与 EPT",
+      "url": "https://junxnone.github.io/linux/#/0785_Linux_Virt_EPT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Virt Virtio",
+      "group": 3,
+      "title": "virtio 设备模型",
+      "url": "https://junxnone.github.io/linux/#/0786_Linux_Virt_Virtio",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Virt Vhost",
+      "group": 3,
+      "title": "vhost 与 vhost-user",
+      "url": "https://junxnone.github.io/linux/#/0787_Linux_Virt_Vhost",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Virt VFIO",
+      "group": 3,
+      "title": "VFIO 与 IOMMU",
+      "url": "https://junxnone.github.io/linux/#/0788_Linux_Virt_VFIO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Virt SRIOV",
+      "group": 3,
+      "title": "SR-IOV",
+      "url": "https://junxnone.github.io/linux/#/0789_Linux_Virt_SRIOV",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Virt Nested",
+      "group": 3,
+      "title": "嵌套虚拟化",
+      "url": "https://junxnone.github.io/linux/#/0790_Linux_Virt_Nested",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux RT PREEMPTRT",
+      "group": 3,
+      "title": "PREEMPT_RT",
+      "url": "https://junxnone.github.io/linux/#/0791_Linux_RT_PREEMPTRT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux RT Cyclictest",
+      "group": 3,
+      "title": "cyclictest 延迟测量",
+      "url": "https://junxnone.github.io/linux/#/0792_Linux_RT_Cyclictest",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux RT Tuning",
+      "group": 3,
+      "title": "实时系统调优",
+      "url": "https://junxnone.github.io/linux/#/0793_Linux_RT_Tuning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux RT Xenomai",
+      "group": 3,
+      "title": "Xenomai 与双内核",
+      "url": "https://junxnone.github.io/linux/#/0794_Linux_RT_Xenomai",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel cpufreq",
+      "group": 3,
+      "title": "cpufreq 框架",
+      "url": "https://junxnone.github.io/linux/#/0795_Linux_Kernel_cpufreq",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel cpuidle",
+      "group": 3,
+      "title": "cpuidle 框架",
+      "url": "https://junxnone.github.io/linux/#/0796_Linux_Kernel_cpuidle",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel thermal",
+      "group": 3,
+      "title": "thermal 框架",
+      "url": "https://junxnone.github.io/linux/#/0797_Linux_Kernel_thermal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel RuntimePM",
+      "group": 3,
+      "title": "runtime PM 内核实现",
+      "url": "https://junxnone.github.io/linux/#/0798_Linux_Kernel_RuntimePM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Kernel Suspend",
+      "group": 3,
+      "title": "系统睡眠流程",
+      "url": "https://junxnone.github.io/linux/#/0799_Linux_Kernel_Suspend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Dev Environment",
+      "group": 3,
+      "title": "驱动开发环境搭建",
+      "url": "https://junxnone.github.io/linux/#/0800_Driver_Dev_Environment",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Dev Learning",
+      "group": 3,
+      "title": "Linux 驱动学习路线",
+      "url": "https://junxnone.github.io/linux/#/0801_Driver_Dev_Learning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Driver Dev APIStability",
+      "group": 3,
+      "title": "内核 API 稳定性与兼容",
+      "url": "https://junxnone.github.io/linux/#/0802_Driver_Dev_APIStability",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver KernelAlloc",
+      "group": 3,
+      "title": "内核内存分配 API",
+      "url": "https://junxnone.github.io/linux/#/0803_Linux_Driver_KernelAlloc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver ListHash",
+      "group": 3,
+      "title": "内核链表与哈希表",
+      "url": "https://junxnone.github.io/linux/#/0804_Linux_Driver_ListHash",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Kthread",
+      "group": 3,
+      "title": "kthread 内核线程",
+      "url": "https://junxnone.github.io/linux/#/0805_Linux_Driver_Kthread",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver WaitQueue",
+      "group": 3,
+      "title": "等待队列",
+      "url": "https://junxnone.github.io/linux/#/0806_Linux_Driver_WaitQueue",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver KernelTimer",
+      "group": 3,
+      "title": "内核定时器",
+      "url": "https://junxnone.github.io/linux/#/0807_Linux_Driver_KernelTimer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Kallsyms",
+      "group": 3,
+      "title": "内核符号 kallsyms",
+      "url": "https://junxnone.github.io/linux/#/0808_Linux_Driver_Kallsyms",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver ModuleLoad",
+      "group": 3,
+      "title": "模块加载流程",
+      "url": "https://junxnone.github.io/linux/#/0809_Linux_Driver_ModuleLoad",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver BlockingIO",
+      "group": 3,
+      "title": "阻塞与非阻塞 IO",
+      "url": "https://junxnone.github.io/linux/#/0810_Linux_Driver_BlockingIO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Fasync",
+      "group": 3,
+      "title": "异步通知 fasync",
+      "url": "https://junxnone.github.io/linux/#/0811_Linux_Driver_Fasync",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Misc",
+      "group": 3,
+      "title": "misc 设备",
+      "url": "https://junxnone.github.io/linux/#/0812_Linux_Driver_Misc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver CharDemo",
+      "group": 3,
+      "title": "完整字符设备实战",
+      "url": "https://junxnone.github.io/linux/#/0813_Linux_Driver_CharDemo",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver devres",
+      "group": 3,
+      "title": "devres 托管资源",
+      "url": "https://junxnone.github.io/linux/#/0814_Linux_Driver_devres",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver ClassDevice",
+      "group": 3,
+      "title": "class 与 device",
+      "url": "https://junxnone.github.io/linux/#/0815_Linux_Driver_ClassDevice",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Regmap",
+      "group": 3,
+      "title": "regmap",
+      "url": "https://junxnone.github.io/linux/#/0816_Linux_Driver_Regmap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Pinctrl",
+      "group": 3,
+      "title": "pinctrl 子系统",
+      "url": "https://junxnone.github.io/linux/#/0817_Linux_Driver_Pinctrl",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Clk",
+      "group": 3,
+      "title": "clk 子系统",
+      "url": "https://junxnone.github.io/linux/#/0818_Linux_Driver_Clk",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Regulator",
+      "group": 3,
+      "title": "regulator 子系统",
+      "url": "https://junxnone.github.io/linux/#/0819_Linux_Driver_Regulator",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Reset",
+      "group": 3,
+      "title": "reset 控制器",
+      "url": "https://junxnone.github.io/linux/#/0820_Linux_Driver_Reset",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver IOMMU",
+      "group": 3,
+      "title": "IOMMU 驱动",
+      "url": "https://junxnone.github.io/linux/#/0821_Linux_Driver_IOMMU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver DTOverlay",
+      "group": 3,
+      "title": "设备树 overlay",
+      "url": "https://junxnone.github.io/linux/#/0822_Linux_Driver_DTOverlay",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver EprobeDefer",
+      "group": 3,
+      "title": "延迟探测 EPROBE_DEFER",
+      "url": "https://junxnone.github.io/linux/#/0823_Linux_Driver_EprobeDefer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver UARTtty",
+      "group": 3,
+      "title": "UART 与 tty 子系统",
+      "url": "https://junxnone.github.io/linux/#/0824_Linux_Driver_UARTtty",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver PWM",
+      "group": 3,
+      "title": "PWM",
+      "url": "https://junxnone.github.io/linux/#/0825_Linux_Driver_PWM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver IIO",
+      "group": 3,
+      "title": "ADC 与 IIO 子系统",
+      "url": "https://junxnone.github.io/linux/#/0826_Linux_Driver_IIO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver RTC",
+      "group": 3,
+      "title": "RTC",
+      "url": "https://junxnone.github.io/linux/#/0827_Linux_Driver_RTC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Watchdog",
+      "group": 3,
+      "title": "watchdog",
+      "url": "https://junxnone.github.io/linux/#/0828_Linux_Driver_Watchdog",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Input",
+      "group": 3,
+      "title": "input 子系统",
+      "url": "https://junxnone.github.io/linux/#/0829_Linux_Driver_Input",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver LED",
+      "group": 3,
+      "title": "LED 子系统",
+      "url": "https://junxnone.github.io/linux/#/0830_Linux_Driver_LED",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver hwmon",
+      "group": 3,
+      "title": "hwmon",
+      "url": "https://junxnone.github.io/linux/#/0831_Linux_Driver_hwmon",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver MTD",
+      "group": 3,
+      "title": "MTD 与 Flash",
+      "url": "https://junxnone.github.io/linux/#/0832_Linux_Driver_MTD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver SDMMC",
+      "group": 3,
+      "title": "SD 与 MMC",
+      "url": "https://junxnone.github.io/linux/#/0833_Linux_Driver_SDMMC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver CAN",
+      "group": 3,
+      "title": "CAN 总线",
+      "url": "https://junxnone.github.io/linux/#/0834_Linux_Driver_CAN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver 1Wire",
+      "group": 3,
+      "title": "1-Wire",
+      "url": "https://junxnone.github.io/linux/#/0835_Linux_Driver_1Wire",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Thunderbolt",
+      "group": 3,
+      "title": "Thunderbolt 与 USB4",
+      "url": "https://junxnone.github.io/linux/#/0836_Linux_Driver_Thunderbolt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver BluetoothDrv",
+      "group": 3,
+      "title": "蓝牙驱动",
+      "url": "https://junxnone.github.io/linux/#/0837_Linux_Driver_BluetoothDrv",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS lshw",
+      "group": 3,
+      "title": "lshw",
+      "url": "https://junxnone.github.io/linux/#/0838_Tools_OS_lshw",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS memtester",
+      "group": 3,
+      "title": "memtester",
+      "url": "https://junxnone.github.io/linux/#/0839_Tools_OS_memtester",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS ipmitool",
+      "group": 3,
+      "title": "ipmitool 与 BMC",
+      "url": "https://junxnone.github.io/linux/#/0840_Tools_OS_ipmitool",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS powertop",
+      "group": 3,
+      "title": "powertop",
+      "url": "https://junxnone.github.io/linux/#/0841_Tools_OS_powertop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Tools OS nvidiasmi",
+      "group": 3,
+      "title": "nvidia-smi 与 nvtop",
+      "url": "https://junxnone.github.io/linux/#/0842_Tools_OS_nvidiasmi",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver DMABUF",
+      "group": 3,
+      "title": "DMA-BUF 与零拷贝",
+      "url": "https://junxnone.github.io/linux/#/0843_Linux_Driver_DMABUF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver V4L2M2M",
+      "group": 3,
+      "title": "V4L2 M2M 编解码",
+      "url": "https://junxnone.github.io/linux/#/0844_Linux_Driver_V4L2M2M",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver MediaController",
+      "group": 3,
+      "title": "Media Controller",
+      "url": "https://junxnone.github.io/linux/#/0845_Linux_Driver_MediaController",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver ASoC",
+      "group": 3,
+      "title": "ASoC 音频",
+      "url": "https://junxnone.github.io/linux/#/0846_Linux_Driver_ASoC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver HDMICEC",
+      "group": 3,
+      "title": "HDMI 与 CEC",
+      "url": "https://junxnone.github.io/linux/#/0847_Linux_Driver_HDMICEC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Touchscreen",
+      "group": 3,
+      "title": "触摸屏驱动",
+      "url": "https://junxnone.github.io/linux/#/0848_Linux_Driver_Touchscreen",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver PanelBacklight",
+      "group": 3,
+      "title": "显示面板与背光",
+      "url": "https://junxnone.github.io/linux/#/0849_Linux_Driver_PanelBacklight",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver amdgpu",
+      "group": 3,
+      "title": "AMD amdgpu",
+      "url": "https://junxnone.github.io/linux/#/0850_Linux_Driver_amdgpu",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver MesaVulkan",
+      "group": 3,
+      "title": "Mesa 与 Vulkan",
+      "url": "https://junxnone.github.io/linux/#/0851_Linux_Driver_MesaVulkan",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver OpenCLLevelZero",
+      "group": 3,
+      "title": "OpenCL 与 Level Zero",
+      "url": "https://junxnone.github.io/linux/#/0852_Linux_Driver_OpenCLLevelZero",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver GPUCgroup",
+      "group": 3,
+      "title": "GPU 调度与 cgroup",
+      "url": "https://junxnone.github.io/linux/#/0853_Linux_Driver_GPUCgroup",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver NPUOpenVINO",
+      "group": 3,
+      "title": "NPU 与 OpenVINO",
+      "url": "https://junxnone.github.io/linux/#/0854_Linux_Driver_NPUOpenVINO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver GPUVirt",
+      "group": 3,
+      "title": "GPU 虚拟化",
+      "url": "https://junxnone.github.io/linux/#/0855_Linux_Driver_GPUVirt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug CrashTool",
+      "group": 3,
+      "title": "crash 工具实战",
+      "url": "https://junxnone.github.io/linux/#/0856_Linux_Debug_CrashTool",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver JTAG",
+      "group": 3,
+      "title": "JTAG 与 OpenOCD",
+      "url": "https://junxnone.github.io/linux/#/0857_Linux_Driver_JTAG",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug kmemleak",
+      "group": 3,
+      "title": "kmemleak",
+      "url": "https://junxnone.github.io/linux/#/0858_Linux_Debug_kmemleak",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug KCSAN",
+      "group": 3,
+      "title": "KCSAN 数据竞争检测",
+      "url": "https://junxnone.github.io/linux/#/0859_Linux_Debug_KCSAN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug FaultInject",
+      "group": 3,
+      "title": "故障注入 fault injection",
+      "url": "https://junxnone.github.io/linux/#/0860_Linux_Debug_FaultInject",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug Syzkaller",
+      "group": 3,
+      "title": "syzkaller 模糊测试",
+      "url": "https://junxnone.github.io/linux/#/0861_Linux_Debug_Syzkaller",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug SparseCoccinelle",
+      "group": 3,
+      "title": "sparse 与 Coccinelle",
+      "url": "https://junxnone.github.io/linux/#/0862_Linux_Debug_SparseCoccinelle",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Debug Earlyprintk",
+      "group": 3,
+      "title": "earlyprintk 与 netconsole",
+      "url": "https://junxnone.github.io/linux/#/0863_Linux_Debug_Earlyprintk",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Dev KernelDoc",
+      "group": 3,
+      "title": "kernel-doc 文档",
+      "url": "https://junxnone.github.io/linux/#/0864_Linux_Dev_KernelDoc",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Dev MaintainersB4",
+      "group": 3,
+      "title": "MAINTAINERS 与 b4",
+      "url": "https://junxnone.github.io/linux/#/0865_Linux_Dev_MaintainersB4",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Dev KUnit",
+      "group": 3,
+      "title": "KUnit",
+      "url": "https://junxnone.github.io/linux/#/0866_Linux_Dev_KUnit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Dev KernelCI",
+      "group": 3,
+      "title": "KernelCI 与 0-day",
+      "url": "https://junxnone.github.io/linux/#/0867_Linux_Dev_KernelCI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Dev StableBackport",
+      "group": 3,
+      "title": "稳定版回移流程",
+      "url": "https://junxnone.github.io/linux/#/0868_Linux_Dev_StableBackport",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Dev FirstPatch",
+      "group": 3,
+      "title": "第一个内核补丁",
+      "url": "https://junxnone.github.io/linux/#/0869_Linux_Dev_FirstPatch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Embedded YoctoRecipe",
+      "group": 3,
+      "title": "Yocto recipe 与 layer",
+      "url": "https://junxnone.github.io/linux/#/0870_Linux_Embedded_YoctoRecipe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Embedded OpenWrt",
+      "group": 3,
+      "title": "OpenWrt",
+      "url": "https://junxnone.github.io/linux/#/0871_Linux_Embedded_OpenWrt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Embedded Toolchain",
+      "group": 3,
+      "title": "交叉编译工具链",
+      "url": "https://junxnone.github.io/linux/#/0872_Linux_Embedded_Toolchain",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Embedded SquashfsRO",
+      "group": 3,
+      "title": "squashfs 与只读根文件系统",
+      "url": "https://junxnone.github.io/linux/#/0873_Linux_Embedded_SquashfsRO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Embedded OTA",
+      "group": 3,
+      "title": "OTA 升级 RAUC 与 SWUpdate",
+      "url": "https://junxnone.github.io/linux/#/0874_Linux_Embedded_OTA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Embedded VerifiedBoot",
+      "group": 3,
+      "title": "Verified Boot",
+      "url": "https://junxnone.github.io/linux/#/0875_Linux_Embedded_VerifiedBoot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Embedded RaspiKernel",
+      "group": 3,
+      "title": "Raspberry Pi 内核",
+      "url": "https://junxnone.github.io/linux/#/0876_Linux_Embedded_RaspiKernel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Embedded BusyBox",
+      "group": 3,
+      "title": "BusyBox",
+      "url": "https://junxnone.github.io/linux/#/0877_Linux_Embedded_BusyBox",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver NetDevNAPI",
+      "group": 3,
+      "title": "net_device 与 NAPI 驱动",
+      "url": "https://junxnone.github.io/linux/#/0878_Linux_Driver_NetDevNAPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver EthtoolOps",
+      "group": 3,
+      "title": "ethtool 接口",
+      "url": "https://junxnone.github.io/linux/#/0879_Linux_Driver_EthtoolOps",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver Phylib",
+      "group": 3,
+      "title": "PHY 与 phylib",
+      "url": "https://junxnone.github.io/linux/#/0880_Linux_Driver_Phylib",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver XDP",
+      "group": 3,
+      "title": "XDP 驱动支持",
+      "url": "https://junxnone.github.io/linux/#/0881_Linux_Driver_XDP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver SRIOVNIC",
+      "group": 3,
+      "title": "SR-IOV 网卡驱动",
+      "url": "https://junxnone.github.io/linux/#/0882_Linux_Driver_SRIOVNIC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver WifiCfg80211",
+      "group": 3,
+      "title": "Wi-Fi 驱动 cfg80211",
+      "url": "https://junxnone.github.io/linux/#/0883_Linux_Driver_WifiCfg80211",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver BlockDev",
+      "group": 3,
+      "title": "块设备驱动",
+      "url": "https://junxnone.github.io/linux/#/0884_Linux_Driver_BlockDev",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver SCSI",
+      "group": 3,
+      "title": "SCSI 子系统",
+      "url": "https://junxnone.github.io/linux/#/0885_Linux_Driver_SCSI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver NVMeDrv",
+      "group": 3,
+      "title": "NVMe 驱动",
+      "url": "https://junxnone.github.io/linux/#/0886_Linux_Driver_NVMeDrv",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver libata",
+      "group": 3,
+      "title": "libata 与 SATA",
+      "url": "https://junxnone.github.io/linux/#/0887_Linux_Driver_libata",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver UFSeMMC",
+      "group": 3,
+      "title": "UFS 与 eMMC",
+      "url": "https://junxnone.github.io/linux/#/0888_Linux_Driver_UFSeMMC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Driver DMRAID",
+      "group": 3,
+      "title": "RAID 与 dm 驱动",
+      "url": "https://junxnone.github.io/linux/#/0889_Linux_Driver_DMRAID",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud PodService",
+      "group": 3,
+      "title": "Pod 与 Service",
+      "url": "https://junxnone.github.io/linux/#/0890_Linux_Cloud_PodService",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud CSI",
+      "group": 3,
+      "title": "CSI 存储",
+      "url": "https://junxnone.github.io/linux/#/0891_Linux_Cloud_CSI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud Helm",
+      "group": 3,
+      "title": "Helm",
+      "url": "https://junxnone.github.io/linux/#/0892_Linux_Cloud_Helm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud Harbor",
+      "group": 3,
+      "title": "镜像仓库 Harbor",
+      "url": "https://junxnone.github.io/linux/#/0893_Linux_Cloud_Harbor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud OTel",
+      "group": 3,
+      "title": "OpenTelemetry",
+      "url": "https://junxnone.github.io/linux/#/0894_Linux_Cloud_OTel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud Jaeger",
+      "group": 3,
+      "title": "Jaeger 链路追踪",
+      "url": "https://junxnone.github.io/linux/#/0895_Linux_Cloud_Jaeger",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud eBPFObs",
+      "group": 3,
+      "title": "eBPF 可观测 Cilium 与 Pixie",
+      "url": "https://junxnone.github.io/linux/#/0896_Linux_Cloud_eBPFObs",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud GitOps",
+      "group": 3,
+      "title": "GitOps ArgoCD",
+      "url": "https://junxnone.github.io/linux/#/0897_Linux_Cloud_GitOps",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud GHActions",
+      "group": 3,
+      "title": "GitHub Actions",
+      "url": "https://junxnone.github.io/linux/#/0898_Linux_Cloud_GHActions",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud Jenkins",
+      "group": 3,
+      "title": "Jenkins",
+      "url": "https://junxnone.github.io/linux/#/0899_Linux_Cloud_Jenkins",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud ImageCI",
+      "group": 3,
+      "title": "镜像构建 CI",
+      "url": "https://junxnone.github.io/linux/#/0900_Linux_Cloud_ImageCI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud keepalived",
+      "group": 3,
+      "title": "keepalived",
+      "url": "https://junxnone.github.io/linux/#/0901_Linux_Cloud_keepalived",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud LVS",
+      "group": 3,
+      "title": "LVS",
+      "url": "https://junxnone.github.io/linux/#/0902_Linux_Cloud_LVS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud HAProxyHA",
+      "group": 3,
+      "title": "HAProxy 高可用",
+      "url": "https://junxnone.github.io/linux/#/0903_Linux_Cloud_HAProxyHA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud Ceph",
+      "group": 3,
+      "title": "Ceph 入门",
+      "url": "https://junxnone.github.io/linux/#/0905_Linux_Cloud_Ceph",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud GlusterFS",
+      "group": 3,
+      "title": "GlusterFS",
+      "url": "https://junxnone.github.io/linux/#/0906_Linux_Cloud_GlusterFS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud RedisCluster",
+      "group": 3,
+      "title": "Redis 集群",
+      "url": "https://junxnone.github.io/linux/#/0907_Linux_Cloud_RedisCluster",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud SlowQuery",
+      "group": 3,
+      "title": "慢查询与调优",
+      "url": "https://junxnone.github.io/linux/#/0908_Linux_Cloud_SlowQuery",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Text Vi Plugins",
       "group": 4,
       "title": "Vi 常用插件",
@@ -6233,6 +7826,15 @@
       "group": 4,
       "title": "ssh 证书认证",
       "url": "https://junxnone.github.io/linux/#/0541_Tools_Remote_ssh_Cert",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Cloud Nginx LB",
+      "group": 4,
+      "title": "Nginx 负载均衡",
+      "url": "https://junxnone.github.io/linux/#/0904_Linux_Cloud_Nginx_LB",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -29550,6 +31152,377 @@
       "expand": true
     },
     {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel PageTable5",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Folio",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel MGLRU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel KSM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Userfaultfd",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel CMA",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Kmalloc",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel ioremap",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel MemHotplug",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel CXL",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Memcg",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Journaling",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel XFS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel FUSE",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel OverlayFS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel BlkMq",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel VerityFscrypt",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Inotify",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel DAX",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel IPRoute",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel TCPState",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel TCPCongestion",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel UDPQUIC",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Qdisc",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Netlink",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel VethBridge",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel mac80211",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Seqlock",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel PerCPU",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel LKMM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Completion",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel LockFree",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel MutexRwsem",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel UserNS",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel CgroupV1V2",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel runc",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel KASLRCFI",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel IMAEVM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Landlock",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Keyring",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Lockdown",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel TPM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel BTFCORE",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel KprobeImpl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel UprobeImpl",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel PerfSampling",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel BPFVerifier",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel BPFMaps",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel cpufreq",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel cpuidle",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel thermal",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel RuntimePM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux Kernel",
+      "target": "linux Linux Kernel Suspend",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Ubuntu Download",
       "target": "linux Ubuntu Download magnetW",
       "value": 3,
@@ -30418,6 +32391,34 @@
       "expand": true
     },
     {
+      "source": "linux Linux IPC",
+      "target": "linux Linux IPC EventFD",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux IPC",
+      "target": "linux Linux IPC DBus",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux IPC",
+      "target": "linux Linux IPC SCMRights",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Linux IPC",
+      "target": "linux Linux IPC ShmPerf",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "linux Ubuntu Issues",
       "target": "linux Ubuntu Issues thinclientdrives",
       "value": 3,
@@ -30826,6 +32827,41 @@
     {
       "source": "linux Tools OS",
       "target": "linux Tools OS dstat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS lshw",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS memtester",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS ipmitool",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS powertop",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Tools OS",
+      "target": "linux Tools OS nvidiasmi",
       "value": 3,
       "visible": true,
       "expand": true
