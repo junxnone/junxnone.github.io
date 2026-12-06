@@ -2,6 +2,262 @@
 
 #### **Created**
 
+- 2026-12-06 11:45&nbsp;&nbsp; [时间戳与 TSC](linux/0729_Linux_Kernel_TSC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TSC
+- 2026-12-06 11:45&nbsp;&nbsp; [IRQ 亲和性](linux/0728_Linux_Kernel_IRQAffinity)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IRQAffinity
+- 2026-12-06 11:44&nbsp;&nbsp; [调度统计 schedstat](linux/0724_Linux_Kernel_Schedstat)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Schedstat
+- 2026-12-06 11:44&nbsp;&nbsp; [调度域与负载均衡](linux/0721_Linux_Kernel_SchedDomain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SchedDomain
+- 2026-12-06 11:44&nbsp;&nbsp; [能效调度 EAS](linux/0723_Linux_Kernel_EAS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:EAS
+- 2026-12-06 11:44&nbsp;&nbsp; [watchdog 与软死锁检测](linux/0727_Linux_Kernel_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Watchdog
+- 2026-12-06 11:44&nbsp;&nbsp; [sched_ext 可扩展调度](linux/0722_Linux_Kernel_SchedExt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SchedExt
+- 2026-12-06 11:44&nbsp;&nbsp; [clocksource 与 clockevent](linux/0725_Linux_Kernel_Clocksource)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Clocksource
+- 2026-12-06 11:44&nbsp;&nbsp; [PELT 负载跟踪](linux/0720_Linux_Kernel_PELT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PELT
+- 2026-12-06 11:44&nbsp;&nbsp; [NO_HZ 无滴答](linux/0726_Linux_Kernel_NOHZ)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:NOHZ
+- 2026-12-06 11:39&nbsp;&nbsp; [进程创建的开销](linux/0719_Linux_Kernel_ForkCost)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ForkCost
+- 2026-12-06 11:39&nbsp;&nbsp; [协程与用户态线程](linux/0718_Linux_Kernel_Coroutine)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Coroutine
+- 2026-12-06 11:39&nbsp;&nbsp; [ELF 加载与动态链接](linux/0717_Linux_Kernel_ELFLoad)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ELFLoad
+- 2026-12-06 11:38&nbsp;&nbsp; [进程组与会话](linux/0715_Linux_Kernel_ProcessGroup)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ProcessGroup
+- 2026-12-06 11:38&nbsp;&nbsp; [进程状态机](linux/0714_Linux_Kernel_TaskState)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TaskState
+- 2026-12-06 11:38&nbsp;&nbsp; [线程本地存储 TLS](linux/0716_Linux_Kernel_TLS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TLS
+- 2026-12-06 11:38&nbsp;&nbsp; [系统调用过滤与 audit](linux/0712_Linux_Kernel_SyscallFilter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SyscallFilter
+- 2026-12-06 11:38&nbsp;&nbsp; [新增一个系统调用](linux/0711_Linux_Kernel_AddSyscall)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:AddSyscall
+- 2026-12-06 11:38&nbsp;&nbsp; [ptrace 原理](linux/0710_Linux_Kernel_ptrace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ptrace
+- 2026-12-06 11:38&nbsp;&nbsp; [glibc 封装与 syscall 函数](linux/0713_Linux_Kernel_GlibcSyscall)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:GlibcSyscall
+- 2026-12-06 11:37&nbsp;&nbsp; [启动耗时优化](linux/0709_Linux_Boot_Optimize)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Optimize
+- 2026-12-06 11:37&nbsp;&nbsp; [内核源码阅读工具 cscope 与 elixir](linux/0703_Linux_Kernel_SourceTools)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SourceTools
+- 2026-12-06 11:37&nbsp;&nbsp; [内核文档阅读方法](linux/0702_Linux_Kernel_ReadDocs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ReadDocs
+- 2026-12-06 11:37&nbsp;&nbsp; [从加电到 login 全流程](linux/0704_Linux_Boot_Process)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Process
+- 2026-12-06 11:37&nbsp;&nbsp; [systemd-boot](linux/0706_Linux_Boot_SystemdBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SystemdBoot
+- 2026-12-06 11:37&nbsp;&nbsp; [start_kernel 与早期启动](linux/0705_Linux_Boot_StartKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:StartKernel
+- 2026-12-06 11:37&nbsp;&nbsp; [Secure Boot 与 MOK](linux/0707_Linux_Boot_SecureBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SecureBoot
+- 2026-12-06 11:37&nbsp;&nbsp; [PXE 网络启动](linux/0708_Linux_Boot_PXE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:PXE
+- 2026-12-06 11:36&nbsp;&nbsp; [内核裁剪与 CONFIG 精简](linux/0698_Linux_Kernel_ConfigTrim)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ConfigTrim
+- 2026-12-06 11:36&nbsp;&nbsp; [内核模块签名](linux/0700_Linux_Kernel_ModSign)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ModSign
+- 2026-12-06 11:36&nbsp;&nbsp; [内核发布节奏与稳定版回移](linux/0701_Linux_Kernel_ReleaseCycle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ReleaseCycle
+- 2026-12-06 11:36&nbsp;&nbsp; [livepatch 热补丁](linux/0699_Linux_Kernel_Livepatch)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Livepatch
+- 2026-12-06 11:33&nbsp;&nbsp; [网络丢包案例](linux/0695_Linux_Perf_CasePacketLoss)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CasePacketLoss
+- 2026-12-06 11:33&nbsp;&nbsp; [磁盘 IO 打满案例](linux/0694_Linux_Perf_CaseDiskIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseDiskIO
+- 2026-12-06 11:33&nbsp;&nbsp; [服务器卡顿排查案例](linux/0691_Linux_Perf_CaseSlow)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseSlow
+- 2026-12-06 11:33&nbsp;&nbsp; [容器 OOM 案例](linux/0697_Linux_Perf_CaseContainerOOM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseContainerOOM
+- 2026-12-06 11:33&nbsp;&nbsp; [启动失败救援案例](linux/0696_Linux_Perf_CaseBootRescue)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseBootRescue
+- 2026-12-06 11:33&nbsp;&nbsp; [内核 oops 速读](linux/0690_Linux_Debug_OopsRead)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:OopsRead
+- 2026-12-06 11:33&nbsp;&nbsp; [内存泄漏案例](linux/0693_Linux_Perf_CaseMemLeak)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseMemLeak
+- 2026-12-06 11:33&nbsp;&nbsp; [CPU 飙高案例](linux/0692_Linux_Perf_CaseCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseCPU
+- 2026-12-06 11:32&nbsp;&nbsp; [pstore 与 ramoops](linux/0687_Linux_Debug_pstore)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:pstore
+- 2026-12-06 11:32&nbsp;&nbsp; [perf trace](linux/0685_Tools_Perf_trace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:trace
+- 2026-12-06 11:32&nbsp;&nbsp; [coredumpctl](linux/0688_Linux_Debug_coredumpctl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:coredumpctl
+- 2026-12-06 11:32&nbsp;&nbsp; [USDT 探针](linux/0682_Linux_Trace_USDT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Trace :bookmark:USDT
+- 2026-12-06 11:32&nbsp;&nbsp; [Tracee 与 Falco](linux/0684_Security_Falco)&nbsp;&nbsp; :bookmark:Security :bookmark:Falco
+- 2026-12-06 11:32&nbsp;&nbsp; [Magic SysRq](linux/0686_Linux_Debug_SysRq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:SysRq
+- 2026-12-06 11:32&nbsp;&nbsp; [KernelShark](linux/0683_Tools_Trace_KernelShark)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:KernelShark
+- 2026-12-06 11:32&nbsp;&nbsp; [AddressSanitizer 崩溃分析](linux/0689_Linux_Debug_ASan)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:ASan
+- 2026-12-06 11:31&nbsp;&nbsp; [SystemTap](linux/0681_Tools_Trace_SystemTap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:SystemTap
+- 2026-12-06 11:31&nbsp;&nbsp; [LTTng](linux/0680_Tools_Trace_LTTng)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:LTTng
+- 2026-12-06 11:30&nbsp;&nbsp; [perf c2c 伪共享](linux/0676_Linux_Perf_perfc2c)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:perfc2c
+- 2026-12-06 11:30&nbsp;&nbsp; [callgrind 与 kcachegrind](linux/0677_Linux_Perf_callgrind)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:callgrind
+- 2026-12-06 11:30&nbsp;&nbsp; [bpftrace 剖析实战](linux/0679_Linux_Perf_bpftraceCases)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:bpftraceCases
+- 2026-12-06 11:30&nbsp;&nbsp; [Pyroscope 持续剖析](linux/0678_Linux_Perf_Pyroscope)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Pyroscope
+- 2026-12-06 11:30&nbsp;&nbsp; [Java 剖析 async-profiler](linux/0675_Linux_Perf_asyncprofiler)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:asyncprofiler
+- 2026-12-06 11:29&nbsp;&nbsp; [网卡中断绑定](linux/0668_Linux_Perf_NICIRQ)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NICIRQ
+- 2026-12-06 11:29&nbsp;&nbsp; [wrk 与 HTTP 压测](linux/0670_Linux_Perf_wrk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:wrk
+- 2026-12-06 11:29&nbsp;&nbsp; [redis-benchmark](linux/0671_Linux_Perf_redisbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:redisbench
+- 2026-12-06 11:29&nbsp;&nbsp; [py-spy 与 Python 剖析](linux/0674_Linux_Perf_pyspy)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pyspy
+- 2026-12-06 11:29&nbsp;&nbsp; [pgbench](linux/0669_Linux_Perf_pgbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pgbench
+- 2026-12-06 11:29&nbsp;&nbsp; [conntrack 排查](linux/0666_Linux_Perf_Conntrack)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Conntrack
+- 2026-12-06 11:29&nbsp;&nbsp; [MLC 内存延迟](linux/0672_Linux_Perf_MLC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MLC
+- 2026-12-06 11:29&nbsp;&nbsp; [Geekbench 与 SPEC CPU](linux/0673_Linux_Perf_GeekbenchSPEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:GeekbenchSPEC
+- 2026-12-06 11:29&nbsp;&nbsp; [DPDK 简介](linux/0667_Linux_Perf_DPDK)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:DPDK
+- 2026-12-06 11:28&nbsp;&nbsp; [网卡多队列 RSS RPS RFS](linux/0663_Linux_Perf_NICQueues)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NICQueues
+- 2026-12-06 11:28&nbsp;&nbsp; [文件系统挂载选项调优](linux/0658_Linux_Perf_MountOpts)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MountOpts
+- 2026-12-06 11:28&nbsp;&nbsp; [ioping](linux/0660_Tools_Perf_ioping)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:ioping
+- 2026-12-06 11:28&nbsp;&nbsp; [io_uring 性能](linux/0661_Linux_Perf_iouring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:iouring
+- 2026-12-06 11:28&nbsp;&nbsp; [fsync 与数据持久性](linux/0659_Linux_Perf_fsync)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:fsync
+- 2026-12-06 11:28&nbsp;&nbsp; [XDP 入门](linux/0665_Linux_Perf_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:XDP
+- 2026-12-06 11:28&nbsp;&nbsp; [TSO GSO GRO 卸载](linux/0664_Linux_Perf_Offload)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Offload
+- 2026-12-06 11:28&nbsp;&nbsp; [TCP 调优与 BBR](linux/0662_Linux_Perf_TCPBBR)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:TCPBBR
+- 2026-12-06 11:27&nbsp;&nbsp; [NVMe 调优](linux/0656_Linux_Perf_NVMe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NVMe
+- 2026-12-06 11:27&nbsp;&nbsp; [I/O 调度器选择](linux/0657_Linux_Perf_IOScheduler)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:IOScheduler
+- 2026-12-06 11:25&nbsp;&nbsp; [内存 cgroup 限流排查](linux/0654_Linux_Perf_MemcgThrottle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MemcgThrottle
+- 2026-12-06 11:25&nbsp;&nbsp; [DAMON 访问监控](linux/0655_Linux_Perf_DAMON)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:DAMON
+- 2026-12-06 11:24&nbsp;&nbsp; [火焰图读法 CPU 篇](linux/0649_Linux_Perf_FlameCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:FlameCPU
+- 2026-12-06 11:24&nbsp;&nbsp; [微码与漏洞缓解的性能影响](linux/0647_Linux_Perf_Mitigations)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Mitigations
+- 2026-12-06 11:24&nbsp;&nbsp; [内存碎片分析](linux/0651_Linux_Perf_Fragmentation)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Fragmentation
+- 2026-12-06 11:24&nbsp;&nbsp; [zswap 与 swappiness 调优](linux/0653_Linux_Perf_zswap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:zswap
+- 2026-12-06 11:24&nbsp;&nbsp; [numactl 与 NUMA 调优](linux/0650_Linux_Perf_numactl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:numactl
+- 2026-12-06 11:24&nbsp;&nbsp; [THP 与 HugePages 调优](linux/0652_Linux_Perf_THP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:THP
+- 2026-12-06 11:24&nbsp;&nbsp; [Intel RDT 缓存分配](linux/0648_Linux_Perf_RDT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:RDT
+- 2026-12-06 11:24&nbsp;&nbsp; [CPU governor 调优](linux/0646_Linux_Perf_Governor)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Governor
+- 2026-12-06 11:23&nbsp;&nbsp; [性能问题复盘模板](linux/0639_Linux_Perf_Postmortem)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Postmortem
+- 2026-12-06 11:23&nbsp;&nbsp; [性能回归测试](linux/0638_Linux_Perf_Regression)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Regression
+- 2026-12-06 11:23&nbsp;&nbsp; [容量规划](linux/0637_Linux_Perf_Capacity)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Capacity
+- 2026-12-06 11:23&nbsp;&nbsp; [nmon](linux/0641_Tools_OS_nmon)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nmon
+- 2026-12-06 11:23&nbsp;&nbsp; [isolcpus 与 CPU 隔离](linux/0645_Linux_Perf_isolcpus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:isolcpus
+- 2026-12-06 11:23&nbsp;&nbsp; [glances](linux/0640_Tools_OS_glances)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:glances
+- 2026-12-06 11:23&nbsp;&nbsp; [dstat](linux/0642_Tools_OS_dstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:dstat
+- 2026-12-06 11:23&nbsp;&nbsp; [SMT 超线程影响](linux/0644_Linux_Perf_SMT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:SMT
+- 2026-12-06 11:23&nbsp;&nbsp; [PSI 压力指标](linux/0643_Linux_Perf_PSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:PSI
+- 2026-12-06 11:22&nbsp;&nbsp; [性能工具全景图](linux/0635_Linux_Perf_ToolsMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:ToolsMap
+- 2026-12-06 11:22&nbsp;&nbsp; [Little 定律与排队论](linux/0636_Linux_Perf_LittleLaw)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:LittleLaw
+- 2026-12-06 11:20&nbsp;&nbsp; [告警与通知](linux/0633_Linux_Ops_Alerting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Alerting
+- 2026-12-06 11:20&nbsp;&nbsp; [node_exporter](linux/0631_Linux_Ops_NodeExporter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:NodeExporter
+- 2026-12-06 11:20&nbsp;&nbsp; [Zabbix](linux/0632_Linux_Ops_Zabbix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Zabbix
+- 2026-12-06 11:20&nbsp;&nbsp; [Shell 运维脚本集](linux/0634_Linux_Ops_ScriptCollection)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ScriptCollection
+- 2026-12-06 11:19&nbsp;&nbsp; [配置管理工具对比](linux/0629_Linux_Ops_ConfigMgmtCompare)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ConfigMgmtCompare
+- 2026-12-06 11:19&nbsp;&nbsp; [Terraform](linux/0628_Linux_Ops_Terraform)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Terraform
+- 2026-12-06 11:19&nbsp;&nbsp; [Samba 域与共享](linux/0626_Linux_Deploy_SambaDomain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:SambaDomain
+- 2026-12-06 11:19&nbsp;&nbsp; [Prometheus 与 Grafana](linux/0630_Linux_Ops_Prometheus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Prometheus
+- 2026-12-06 11:19&nbsp;&nbsp; [Postfix 邮件服务](linux/0623_Linux_Deploy_Postfix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Postfix
+- 2026-12-06 11:19&nbsp;&nbsp; [OpenLDAP](linux/0624_Linux_Deploy_OpenLDAP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:OpenLDAP
+- 2026-12-06 11:19&nbsp;&nbsp; [Gitea 自建 Git 服务](linux/0625_Linux_Deploy_Gitea)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Gitea
+- 2026-12-06 11:19&nbsp;&nbsp; [Ansible](linux/0627_Linux_Ops_Ansible)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Ansible
+- 2026-12-06 11:18&nbsp;&nbsp; [kind 与 minikube](linux/0618_Linux_Container_kindMinikube)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:kindMinikube
+- 2026-12-06 11:18&nbsp;&nbsp; [containerd 与 nerdctl](linux/0614_Linux_Container_containerd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:containerd
+- 2026-12-06 11:18&nbsp;&nbsp; [Vagrant](linux/0616_Linux_Virtualization_Vagrant)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virtualization :bookmark:Vagrant
+- 2026-12-06 11:18&nbsp;&nbsp; [Redis](linux/0622_Linux_Deploy_Redis)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Redis
+- 2026-12-06 11:18&nbsp;&nbsp; [PostgreSQL 运维](linux/0620_Linux_Deploy_PostgreSQL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:PostgreSQL
+- 2026-12-06 11:18&nbsp;&nbsp; [MySQL 与 MariaDB](linux/0621_Linux_Deploy_MySQL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:MySQL
+- 2026-12-06 11:18&nbsp;&nbsp; [LXC 与 LXD](linux/0615_Linux_Container_LXC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:LXC
+- 2026-12-06 11:18&nbsp;&nbsp; [Kubernetes 入门](linux/0617_Linux_Container_Kubernetes)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Kubernetes
+- 2026-12-06 11:18&nbsp;&nbsp; [Apache](linux/0619_Linux_Deploy_Apache)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Apache
+- 2026-12-06 11:17&nbsp;&nbsp; [Podman](linux/0613_Linux_Container_Podman)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Podman
+- 2026-12-06 11:17&nbsp;&nbsp; [Dockerfile 最佳实践](linux/0612_Linux_Container_Dockerfile)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Dockerfile
+- 2026-12-06 11:17&nbsp;&nbsp; [Docker Compose](linux/0611_Linux_Container_Compose)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Compose
+- 2026-12-06 11:15&nbsp;&nbsp; [数据库备份与恢复](linux/0610_Linux_Backup_Database)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:Database
+- 2026-12-06 11:15&nbsp;&nbsp; [rsnapshot](linux/0608_Linux_Backup_rsnapshot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:rsnapshot
+- 2026-12-06 11:15&nbsp;&nbsp; [rkhunter 与 chkrootkit](linux/0605_Security_rkhunter)&nbsp;&nbsp; :bookmark:Security :bookmark:rkhunter
+- 2026-12-06 11:15&nbsp;&nbsp; [restic](linux/0606_Linux_Backup_restic)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:restic
+- 2026-12-06 11:15&nbsp;&nbsp; [borg](linux/0607_Linux_Backup_borg)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:borg
+- 2026-12-06 11:15&nbsp;&nbsp; [3-2-1 备份策略](linux/0609_Linux_Backup_321Rule)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:321Rule
+- 2026-12-06 11:14&nbsp;&nbsp; [声音 PipeWire 与 PulseAudio](linux/0598_Desktop_Audio)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Audio
+- 2026-12-06 11:14&nbsp;&nbsp; [openssl 与证书](linux/0600_Security_openssl)&nbsp;&nbsp; :bookmark:Security :bookmark:openssl
+- 2026-12-06 11:14&nbsp;&nbsp; [lynis 安全审计](linux/0603_Security_lynis)&nbsp;&nbsp; :bookmark:Security :bookmark:lynis
+- 2026-12-06 11:14&nbsp;&nbsp; [SSH 安全加固](linux/0599_Security_SSH_Hardening)&nbsp;&nbsp; :bookmark:Security :bookmark:SSH :bookmark:Hardening
+- 2026-12-06 11:14&nbsp;&nbsp; [OpenSCAP 合规扫描](linux/0604_Security_OpenSCAP)&nbsp;&nbsp; :bookmark:Security :bookmark:OpenSCAP
+- 2026-12-06 11:14&nbsp;&nbsp; [Let's Encrypt 与 certbot](linux/0601_Security_LetsEncrypt)&nbsp;&nbsp; :bookmark:Security :bookmark:LetsEncrypt
+- 2026-12-06 11:14&nbsp;&nbsp; [HiDPI 与多显示器配置](linux/0597_Desktop_HiDPI)&nbsp;&nbsp; :bookmark:Desktop :bookmark:HiDPI
+- 2026-12-06 11:14&nbsp;&nbsp; [GPG 加密与签名](linux/0602_Security_GPG)&nbsp;&nbsp; :bookmark:Security :bookmark:GPG
+- 2026-12-06 11:13&nbsp;&nbsp; [输入法 fcitx5](linux/0595_Desktop_Fcitx5)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Fcitx5
+- 2026-12-06 11:13&nbsp;&nbsp; [蓝牙 bluetoothctl](linux/0593_Desktop_Bluetooth)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Bluetooth
+- 2026-12-06 11:13&nbsp;&nbsp; [打印 CUPS](linux/0594_Desktop_CUPS)&nbsp;&nbsp; :bookmark:Desktop :bookmark:CUPS
+- 2026-12-06 11:13&nbsp;&nbsp; [截屏与录屏](linux/0596_Desktop_Screenshot)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Screenshot
+- 2026-12-06 11:12&nbsp;&nbsp; [集中日志 Loki 与 ELK](linux/0588_Tools_OS_LogCentral)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:LogCentral
+- 2026-12-06 11:12&nbsp;&nbsp; [日志审计与留存策略](linux/0589_Tools_OS_LogAudit)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:LogAudit
+- 2026-12-06 11:12&nbsp;&nbsp; [主机名与 machinectl](linux/0592_Tools_OS_machinectl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:machinectl
+- 2026-12-06 11:12&nbsp;&nbsp; [journald 配置与持久化](linux/0587_Tools_OS_journald)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:journald
+- 2026-12-06 11:12&nbsp;&nbsp; [hwclock 硬件时钟](linux/0590_Tools_OS_hwclock)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:hwclock
+- 2026-12-06 11:12&nbsp;&nbsp; [PTP 精确时间](linux/0591_Tools_OS_PTP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:PTP
+- 2026-12-06 11:11&nbsp;&nbsp; [网络命名空间实验](linux/0586_Tools_Networks_Netns)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Netns
+- 2026-12-06 11:11&nbsp;&nbsp; [nmcli](linux/0579_Tools_Networks_nmcli)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:nmcli
+- 2026-12-06 11:11&nbsp;&nbsp; [WireGuard 配置](linux/0582_Tools_Networks_WireGuard)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:WireGuard
+- 2026-12-06 11:11&nbsp;&nbsp; [Wi-Fi iw 与 wpa_supplicant](linux/0580_Tools_Networks_WiFi)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:WiFi
+- 2026-12-06 11:11&nbsp;&nbsp; [OpenVPN](linux/0581_Tools_Networks_OpenVPN)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:OpenVPN
+- 2026-12-06 11:11&nbsp;&nbsp; [Nginx 反向代理](linux/0584_Tools_Networks_Nginx)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Nginx
+- 2026-12-06 11:11&nbsp;&nbsp; [HAProxy](linux/0585_Tools_Networks_HAProxy)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:HAProxy
+- 2026-12-06 11:11&nbsp;&nbsp; [DHCP 与 dnsmasq](linux/0583_Tools_Networks_DHCPdnsmasq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:DHCPdnsmasq
+- 2026-12-06 11:10&nbsp;&nbsp; [tc 流量控制](linux/0578_Tools_Networks_tc)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:tc
+- 2026-12-06 11:10&nbsp;&nbsp; [ethtool](linux/0575_Tools_Networks_ethtool)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ethtool
+- 2026-12-06 11:10&nbsp;&nbsp; [bridge 与 bonding](linux/0576_Tools_Networks_BridgeBond)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:BridgeBond
+- 2026-12-06 11:10&nbsp;&nbsp; [VLAN 配置](linux/0577_Tools_Networks_VLAN)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:VLAN
+- 2026-12-06 11:09&nbsp;&nbsp; [磁盘满排查 inode 耗尽](linux/0574_FileSystem_DiskFull)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:DiskFull
+- 2026-12-06 11:08&nbsp;&nbsp; [磁盘克隆与镜像](linux/0571_FileSystem_Clone)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Clone
+- 2026-12-06 11:08&nbsp;&nbsp; [分区对齐与 4K 扇区](linux/0573_FileSystem_Alignment)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Alignment
+- 2026-12-06 11:08&nbsp;&nbsp; [tmpfs 与 ramfs](linux/0570_FileSystem_tmpfs)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:tmpfs
+- 2026-12-06 11:08&nbsp;&nbsp; [systemd-networkd 与 resolved](linux/0566_Linux_systemd_Networkd)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Networkd
+- 2026-12-06 11:08&nbsp;&nbsp; [fsck 文件系统修复](linux/0572_FileSystem_fsck)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:fsck
+- 2026-12-06 11:08&nbsp;&nbsp; [ZFS 基础](linux/0568_FileSystem_ZFS)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:ZFS
+- 2026-12-06 11:08&nbsp;&nbsp; [OverlayFS](linux/0569_FileSystem_OverlayFS)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:OverlayFS
+- 2026-12-06 11:08&nbsp;&nbsp; [Btrfs 子卷与快照](linux/0567_FileSystem_Btrfs_Snapshot)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Btrfs :bookmark:Snapshot
+- 2026-12-06 11:07&nbsp;&nbsp; [进程状态 D 与 Z](linux/0560_Tools_Process_State)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:State
+- 2026-12-06 11:07&nbsp;&nbsp; [用户级 service](linux/0565_Linux_systemd_User)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:User
+- 2026-12-06 11:07&nbsp;&nbsp; [systemd-run 与 scope](linux/0561_Linux_systemd_Run)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Run
+- 2026-12-06 11:07&nbsp;&nbsp; [systemd-analyze](linux/0564_Linux_systemd_Analyze)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Analyze
+- 2026-12-06 11:07&nbsp;&nbsp; [systemd 服务沙箱加固](linux/0563_Linux_systemd_Hardening)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Hardening
+- 2026-12-06 11:07&nbsp;&nbsp; [systemd socket 激活](linux/0562_Linux_systemd_Socket)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Socket
+- 2026-12-06 11:07&nbsp;&nbsp; [proc 进程信息解读](linux/0559_Tools_Process_Proc)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:Proc
+- 2026-12-06 11:07&nbsp;&nbsp; [pgrep 与 pkill](linux/0558_Tools_Process_pgrep)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:pgrep
+- 2026-12-06 11:05&nbsp;&nbsp; [ts 与 moreutils](linux/0557_Tools_Misc_moreutils)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:moreutils
+- 2026-12-06 11:05&nbsp;&nbsp; [time 与 timeout](linux/0553_Tools_Misc_time)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:time
+- 2026-12-06 11:05&nbsp;&nbsp; [seq 与 yes](linux/0555_Tools_Misc_seq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:seq
+- 2026-12-06 11:05&nbsp;&nbsp; [numfmt](linux/0556_Tools_Misc_numfmt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:numfmt
+- 2026-12-06 11:05&nbsp;&nbsp; [expect](linux/0554_Tools_Misc_expect)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:expect
+- 2026-12-06 11:04&nbsp;&nbsp; [动态库与 LD_LIBRARY_PATH](linux/0551_Tools_Dev_SharedLib)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:SharedLib
+- 2026-12-06 11:04&nbsp;&nbsp; [交叉编译](linux/0550_Tools_Dev_CrossCompile)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:CrossCompile
+- 2026-12-06 11:04&nbsp;&nbsp; [readelf objdump nm](linux/0549_Tools_Dev_Binutils)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Binutils
+- 2026-12-06 11:04&nbsp;&nbsp; [pkg-config](linux/0546_Tools_Dev_pkgconfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:pkgconfig
+- 2026-12-06 11:04&nbsp;&nbsp; [clang 与 LLVM](linux/0548_Tools_Dev_clangLLVM)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:clangLLVM
+- 2026-12-06 11:04&nbsp;&nbsp; [ccache](linux/0547_Tools_Dev_ccache)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:ccache
+- 2026-12-06 11:04&nbsp;&nbsp; [Valgrind 与 sanitizer 入门](linux/0552_Tools_Dev_Sanitizer)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Sanitizer
+- 2026-12-06 11:03&nbsp;&nbsp; [Makefile 编写](linux/0545_Tools_Dev_Makefile)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Makefile
+- 2026-12-06 11:01&nbsp;&nbsp; [sshfs](linux/0542_Tools_Remote_sshfs)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:sshfs
+- 2026-12-06 11:01&nbsp;&nbsp; [ssh-agent 与 agent 转发](linux/0540_Tools_Remote_ssh_Agent)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Agent
+- 2026-12-06 11:01&nbsp;&nbsp; [ssh 证书认证](linux/0541_Tools_Remote_ssh_Cert)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Cert
+- 2026-12-06 11:01&nbsp;&nbsp; [mosh](linux/0538_Tools_Remote_mosh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:mosh
+- 2026-12-06 11:01&nbsp;&nbsp; [magic-wormhole](linux/0544_Tools_Remote_wormhole)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:wormhole
+- 2026-12-06 11:01&nbsp;&nbsp; [lftp](linux/0543_Tools_Remote_lftp)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:lftp
+- 2026-12-06 11:01&nbsp;&nbsp; [autossh](linux/0539_Tools_Remote_autossh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:autossh
+- 2026-12-06 11:01&nbsp;&nbsp; [VS Code Remote SSH](linux/0536_Tools_Text_VSCodeRemote)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:VSCodeRemote
+- 2026-12-06 11:01&nbsp;&nbsp; [EditorConfig](linux/0537_Tools_Text_EditorConfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:EditorConfig
+- 2026-12-06 11:00&nbsp;&nbsp; [正则进阶 PCRE](linux/0528_Tools_Text_PCRE)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:PCRE
+- 2026-12-06 11:00&nbsp;&nbsp; [yq 与 xmlstarlet](linux/0529_Tools_Text_yq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:yq
+- 2026-12-06 11:00&nbsp;&nbsp; [sed 与 awk 实战案例](linux/0533_Tools_Text_Cases)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Cases
+- 2026-12-06 11:00&nbsp;&nbsp; [perl 一行式](linux/0531_Tools_Text_perl)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:perl
+- 2026-12-06 11:00&nbsp;&nbsp; [iconv 编码转换](linux/0532_Tools_Text_iconv)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:iconv
+- 2026-12-06 11:00&nbsp;&nbsp; [csvkit](linux/0530_Tools_Text_csvkit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:csvkit
+- 2026-12-06 11:00&nbsp;&nbsp; [Neovim](linux/0535_Tools_Text_Neovim)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Neovim
+- 2026-12-06 11:00&nbsp;&nbsp; [Emacs](linux/0534_Tools_Text_Emacs)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Emacs
+- 2026-12-06 10:59&nbsp;&nbsp; [column 与 printf](linux/0527_Tools_Text_column)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:column
+- 2026-12-06 10:56&nbsp;&nbsp; [硬链接与软链接](linux/0521_Tools_File_Links)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:Links
+- 2026-12-06 10:56&nbsp;&nbsp; [安全删除 shred](linux/0526_Tools_File_shred)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:shred
+- 2026-12-06 10:56&nbsp;&nbsp; [split 与 csplit](linux/0524_Tools_File_split)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:split
+- 2026-12-06 10:56&nbsp;&nbsp; [rclone](linux/0523_Tools_File_rclone)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:rclone
+- 2026-12-06 10:56&nbsp;&nbsp; [mktemp 与临时文件](linux/0525_Tools_File_mktemp)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:mktemp
+- 2026-12-06 10:56&nbsp;&nbsp; [inotify 文件监控](linux/0522_Tools_File_inotify)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:inotify
+- 2026-12-06 10:56&nbsp;&nbsp; [dd](linux/0520_Tools_File_dd)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:dd
+- 2026-12-06 10:55&nbsp;&nbsp; [进程替换](linux/0515_Tools_Shell_Script_ProcSubst)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:ProcSubst
+- 2026-12-06 10:55&nbsp;&nbsp; [脚本最佳实践与模板](linux/0517_Tools_Shell_Script_Template)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Template
+- 2026-12-06 10:55&nbsp;&nbsp; [数组与关联数组](linux/0512_Tools_Shell_Script_Array)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Array
+- 2026-12-06 10:55&nbsp;&nbsp; [并行执行 parallel](linux/0518_Tools_Shell_Script_Parallel)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Parallel
+- 2026-12-06 10:55&nbsp;&nbsp; [字符串处理与参数展开](linux/0513_Tools_Shell_Script_String)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:String
+- 2026-12-06 10:55&nbsp;&nbsp; [trap 与信号处理](linux/0516_Tools_Shell_Script_Trap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Trap
+- 2026-12-06 10:55&nbsp;&nbsp; [here document](linux/0514_Tools_Shell_Script_HereDoc)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:HereDoc
+- 2026-12-06 10:55&nbsp;&nbsp; [fd 与 ripgrep](linux/0519_Tools_File_fdrg)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:fdrg
+- 2026-12-06 10:52&nbsp;&nbsp; [提示符 PS1 与 starship](linux/0508_Tools_Shell_Prompt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Prompt
+- 2026-12-06 10:52&nbsp;&nbsp; [命令补全机制](linux/0509_Tools_Shell_Completion)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Completion
+- 2026-12-06 10:52&nbsp;&nbsp; [fzf 与 zoxide](linux/0510_Tools_Shell_fzf)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:fzf
+- 2026-12-06 10:52&nbsp;&nbsp; [fish](linux/0507_Tools_Shell_fish)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:fish
+- 2026-12-06 10:52&nbsp;&nbsp; [Shell 启动文件加载顺序](linux/0511_Tools_Shell_Startup)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Startup
+- 2026-12-06 10:51&nbsp;&nbsp; [软件包签名与校验](linux/0505_Linux_Software_Signing)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:Signing
+- 2026-12-06 10:51&nbsp;&nbsp; [构建 rpm 包](linux/0503_Linux_Software_BuildRPM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:BuildRPM
+- 2026-12-06 10:51&nbsp;&nbsp; [构建 deb 包](linux/0502_Linux_Software_BuildDeb)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:BuildDeb
+- 2026-12-06 10:51&nbsp;&nbsp; [搭建本地软件仓库](linux/0504_Linux_Software_LocalRepo)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:LocalRepo
+- 2026-12-06 10:51&nbsp;&nbsp; [zypper](linux/0500_Linux_Software_zypper)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:zypper
+- 2026-12-06 10:51&nbsp;&nbsp; [zsh 与 oh-my-zsh](linux/0506_Tools_Shell_zsh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:zsh
+- 2026-12-06 10:51&nbsp;&nbsp; [pacman](linux/0499_Linux_Software_pacman)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:pacman
+- 2026-12-06 10:51&nbsp;&nbsp; [Nix 包管理](linux/0501_Linux_Software_Nix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:Nix
+- 2026-12-06 10:50&nbsp;&nbsp; [Flatpak 与 AppImage](linux/0498_Linux_Software_FlatpakAppImage)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:FlatpakAppImage
+- 2026-12-06 10:48&nbsp;&nbsp; [锁定与删除用户](linux/0497_Linux_User_LockDelete)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:LockDelete
+- 2026-12-06 10:48&nbsp;&nbsp; [密码策略与 chage](linux/0496_Linux_User_chage)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:chage
+- 2026-12-06 10:48&nbsp;&nbsp; [umask 与默认权限实验](linux/0493_Linux_Permission_umaskLab)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:umaskLab
+- 2026-12-06 10:48&nbsp;&nbsp; [su 与 sudo 的区别](linux/0494_Linux_User_suVsSudo)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:suVsSudo
+- 2026-12-06 10:48&nbsp;&nbsp; [passwd 与 shadow 文件](linux/0495_Linux_User_Shadow)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:Shadow
+- 2026-12-06 10:47&nbsp;&nbsp; [终端模拟器与字体](linux/0488_Linux_Basic_Terminal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Terminal
+- 2026-12-06 10:47&nbsp;&nbsp; [权限排错思路](linux/0492_Linux_Permission_Troubleshooting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:Troubleshooting
+- 2026-12-06 10:47&nbsp;&nbsp; [常用目录与配置文件速查](linux/0490_Linux_Basic_ConfigFiles)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:ConfigFiles
+- 2026-12-06 10:47&nbsp;&nbsp; [国内镜像源配置](linux/0484_Linux_Install_Mirror)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Mirror
+- 2026-12-06 10:47&nbsp;&nbsp; [云服务器初始化](linux/0485_Linux_Install_CloudServer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudServer
+- 2026-12-06 10:47&nbsp;&nbsp; [locale 与字符编码](linux/0489_Linux_Basic_Locale)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Locale
+- 2026-12-06 10:47&nbsp;&nbsp; [cloud-init](linux/0486_Linux_Install_CloudInit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudInit
+- 2026-12-06 10:47&nbsp;&nbsp; [chattr 与 lsattr](linux/0491_Linux_Permission_chattr)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:chattr
+- 2026-12-06 10:47&nbsp;&nbsp; [Kickstart 与 preseed 自动安装](linux/0487_Linux_Install_Kickstart)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Kickstart
+- 2026-12-06 10:46&nbsp;&nbsp; [磁盘分区方案](linux/0483_Linux_Install_Partition)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Partition
+- 2026-12-06 10:44&nbsp;&nbsp; [国产发行版 openEuler 与 Deepin](linux/0482_Linux_Distro_openEulerDeepin)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:openEulerDeepin
+- 2026-12-06 10:43&nbsp;&nbsp; [openSUSE](linux/0479_Linux_Distro_openSUSE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:openSUSE
+- 2026-12-06 10:43&nbsp;&nbsp; [Unix 哲学与一切皆文件](linux/0474_Linux_Basic_Philosophy)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Philosophy
+- 2026-12-06 10:43&nbsp;&nbsp; [Rocky Linux 与 AlmaLinux](linux/0481_Linux_Distro_RockyAlma)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:RockyAlma
+- 2026-12-06 10:43&nbsp;&nbsp; [Linux 常用术语](linux/0475_Linux_Basic_Glossary)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Glossary
+- 2026-12-06 10:43&nbsp;&nbsp; [Linux 学习路线](linux/0476_Linux_Basic_LearningPath)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:LearningPath
+- 2026-12-06 10:43&nbsp;&nbsp; [Fedora 与 RHEL](linux/0477_Linux_Distro_Fedora)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:Fedora
+- 2026-12-06 10:43&nbsp;&nbsp; [Arch Linux](linux/0478_Linux_Distro_Arch)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:Arch
+- 2026-12-06 10:43&nbsp;&nbsp; [Alpine Linux](linux/0480_Linux_Distro_Alpine)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:Alpine
 - 2026-12-05 13:36&nbsp;&nbsp; [案例复盘模板](aiwiki/1627_ML_Tasks_TimeSeries_Competition_CaseTemplate)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:CaseTemplate
 - 2026-12-05 13:36&nbsp;&nbsp; [AIOps 竞赛案例](aiwiki/1626_ML_Tasks_TimeSeries_Competition_AIOpsCases)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:AIOpsCases
 - 2026-12-05 13:35&nbsp;&nbsp; [电价预测 EPF](aiwiki/1624_ML_Tasks_TimeSeries_Competition_EPF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:EPF
@@ -2909,10 +3165,266 @@
 
 #### **Updated**
 
+- 2026-12-06 11:45&nbsp;&nbsp; [时间戳与 TSC](linux/0729_Linux_Kernel_TSC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TSC
+- 2026-12-06 11:45&nbsp;&nbsp; [IRQ 亲和性](linux/0728_Linux_Kernel_IRQAffinity)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:IRQAffinity
+- 2026-12-06 11:44&nbsp;&nbsp; [调度统计 schedstat](linux/0724_Linux_Kernel_Schedstat)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Schedstat
+- 2026-12-06 11:44&nbsp;&nbsp; [调度域与负载均衡](linux/0721_Linux_Kernel_SchedDomain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SchedDomain
+- 2026-12-06 11:44&nbsp;&nbsp; [能效调度 EAS](linux/0723_Linux_Kernel_EAS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:EAS
+- 2026-12-06 11:44&nbsp;&nbsp; [watchdog 与软死锁检测](linux/0727_Linux_Kernel_Watchdog)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Watchdog
+- 2026-12-06 11:44&nbsp;&nbsp; [sched_ext 可扩展调度](linux/0722_Linux_Kernel_SchedExt)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SchedExt
+- 2026-12-06 11:44&nbsp;&nbsp; [clocksource 与 clockevent](linux/0725_Linux_Kernel_Clocksource)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Clocksource
+- 2026-12-06 11:44&nbsp;&nbsp; [PELT 负载跟踪](linux/0720_Linux_Kernel_PELT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PELT
+- 2026-12-06 11:44&nbsp;&nbsp; [NO_HZ 无滴答](linux/0726_Linux_Kernel_NOHZ)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:NOHZ
+- 2026-12-06 11:39&nbsp;&nbsp; [进程创建的开销](linux/0719_Linux_Kernel_ForkCost)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ForkCost
+- 2026-12-06 11:39&nbsp;&nbsp; [协程与用户态线程](linux/0718_Linux_Kernel_Coroutine)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Coroutine
+- 2026-12-06 11:39&nbsp;&nbsp; [ELF 加载与动态链接](linux/0717_Linux_Kernel_ELFLoad)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ELFLoad
+- 2026-12-06 11:38&nbsp;&nbsp; [进程组与会话](linux/0715_Linux_Kernel_ProcessGroup)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ProcessGroup
+- 2026-12-06 11:38&nbsp;&nbsp; [进程状态机](linux/0714_Linux_Kernel_TaskState)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TaskState
+- 2026-12-06 11:38&nbsp;&nbsp; [线程本地存储 TLS](linux/0716_Linux_Kernel_TLS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:TLS
+- 2026-12-06 11:38&nbsp;&nbsp; [系统调用过滤与 audit](linux/0712_Linux_Kernel_SyscallFilter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SyscallFilter
+- 2026-12-06 11:38&nbsp;&nbsp; [新增一个系统调用](linux/0711_Linux_Kernel_AddSyscall)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:AddSyscall
+- 2026-12-06 11:38&nbsp;&nbsp; [ptrace 原理](linux/0710_Linux_Kernel_ptrace)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ptrace
+- 2026-12-06 11:38&nbsp;&nbsp; [glibc 封装与 syscall 函数](linux/0713_Linux_Kernel_GlibcSyscall)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:GlibcSyscall
+- 2026-12-06 11:37&nbsp;&nbsp; [启动耗时优化](linux/0709_Linux_Boot_Optimize)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Optimize
+- 2026-12-06 11:37&nbsp;&nbsp; [内核源码阅读工具 cscope 与 elixir](linux/0703_Linux_Kernel_SourceTools)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:SourceTools
+- 2026-12-06 11:37&nbsp;&nbsp; [内核文档阅读方法](linux/0702_Linux_Kernel_ReadDocs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ReadDocs
+- 2026-12-06 11:37&nbsp;&nbsp; [从加电到 login 全流程](linux/0704_Linux_Boot_Process)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:Process
+- 2026-12-06 11:37&nbsp;&nbsp; [systemd-boot](linux/0706_Linux_Boot_SystemdBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SystemdBoot
+- 2026-12-06 11:37&nbsp;&nbsp; [start_kernel 与早期启动](linux/0705_Linux_Boot_StartKernel)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:StartKernel
+- 2026-12-06 11:37&nbsp;&nbsp; [Secure Boot 与 MOK](linux/0707_Linux_Boot_SecureBoot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:SecureBoot
+- 2026-12-06 11:37&nbsp;&nbsp; [PXE 网络启动](linux/0708_Linux_Boot_PXE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Boot :bookmark:PXE
+- 2026-12-06 11:36&nbsp;&nbsp; [内核裁剪与 CONFIG 精简](linux/0698_Linux_Kernel_ConfigTrim)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ConfigTrim
+- 2026-12-06 11:36&nbsp;&nbsp; [内核模块签名](linux/0700_Linux_Kernel_ModSign)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ModSign
+- 2026-12-06 11:36&nbsp;&nbsp; [内核发布节奏与稳定版回移](linux/0701_Linux_Kernel_ReleaseCycle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:ReleaseCycle
+- 2026-12-06 11:36&nbsp;&nbsp; [livepatch 热补丁](linux/0699_Linux_Kernel_Livepatch)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Livepatch
+- 2026-12-06 11:33&nbsp;&nbsp; [网络丢包案例](linux/0695_Linux_Perf_CasePacketLoss)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CasePacketLoss
+- 2026-12-06 11:33&nbsp;&nbsp; [磁盘 IO 打满案例](linux/0694_Linux_Perf_CaseDiskIO)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseDiskIO
+- 2026-12-06 11:33&nbsp;&nbsp; [服务器卡顿排查案例](linux/0691_Linux_Perf_CaseSlow)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseSlow
+- 2026-12-06 11:33&nbsp;&nbsp; [容器 OOM 案例](linux/0697_Linux_Perf_CaseContainerOOM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseContainerOOM
+- 2026-12-06 11:33&nbsp;&nbsp; [启动失败救援案例](linux/0696_Linux_Perf_CaseBootRescue)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseBootRescue
+- 2026-12-06 11:33&nbsp;&nbsp; [内核 oops 速读](linux/0690_Linux_Debug_OopsRead)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:OopsRead
+- 2026-12-06 11:33&nbsp;&nbsp; [内存泄漏案例](linux/0693_Linux_Perf_CaseMemLeak)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseMemLeak
+- 2026-12-06 11:33&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
+- 2026-12-06 11:33&nbsp;&nbsp; [CPU 飙高案例](linux/0692_Linux_Perf_CaseCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:CaseCPU
+- 2026-12-06 11:32&nbsp;&nbsp; [pstore 与 ramoops](linux/0687_Linux_Debug_pstore)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:pstore
+- 2026-12-06 11:32&nbsp;&nbsp; [perf trace](linux/0685_Tools_Perf_trace)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:trace
+- 2026-12-06 11:32&nbsp;&nbsp; [coredumpctl](linux/0688_Linux_Debug_coredumpctl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:coredumpctl
+- 2026-12-06 11:32&nbsp;&nbsp; [USDT 探针](linux/0682_Linux_Trace_USDT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Trace :bookmark:USDT
+- 2026-12-06 11:32&nbsp;&nbsp; [Tracee 与 Falco](linux/0684_Security_Falco)&nbsp;&nbsp; :bookmark:Security :bookmark:Falco
+- 2026-12-06 11:32&nbsp;&nbsp; [Magic SysRq](linux/0686_Linux_Debug_SysRq)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:SysRq
+- 2026-12-06 11:32&nbsp;&nbsp; [KernelShark](linux/0683_Tools_Trace_KernelShark)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:KernelShark
+- 2026-12-06 11:32&nbsp;&nbsp; [AddressSanitizer 崩溃分析](linux/0689_Linux_Debug_ASan)&nbsp;&nbsp; :bookmark:Linux :bookmark:Debug :bookmark:ASan
+- 2026-12-06 11:31&nbsp;&nbsp; [SystemTap](linux/0681_Tools_Trace_SystemTap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:SystemTap
+- 2026-12-06 11:31&nbsp;&nbsp; [LTTng](linux/0680_Tools_Trace_LTTng)&nbsp;&nbsp; :bookmark:Tools :bookmark:Trace :bookmark:LTTng
+- 2026-12-06 11:30&nbsp;&nbsp; [perf c2c 伪共享](linux/0676_Linux_Perf_perfc2c)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:perfc2c
+- 2026-12-06 11:30&nbsp;&nbsp; [callgrind 与 kcachegrind](linux/0677_Linux_Perf_callgrind)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:callgrind
+- 2026-12-06 11:30&nbsp;&nbsp; [bpftrace 剖析实战](linux/0679_Linux_Perf_bpftraceCases)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:bpftraceCases
+- 2026-12-06 11:30&nbsp;&nbsp; [Pyroscope 持续剖析](linux/0678_Linux_Perf_Pyroscope)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Pyroscope
+- 2026-12-06 11:30&nbsp;&nbsp; [Java 剖析 async-profiler](linux/0675_Linux_Perf_asyncprofiler)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:asyncprofiler
+- 2026-12-06 11:29&nbsp;&nbsp; [网卡中断绑定](linux/0668_Linux_Perf_NICIRQ)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NICIRQ
+- 2026-12-06 11:29&nbsp;&nbsp; [wrk 与 HTTP 压测](linux/0670_Linux_Perf_wrk)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:wrk
+- 2026-12-06 11:29&nbsp;&nbsp; [redis-benchmark](linux/0671_Linux_Perf_redisbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:redisbench
+- 2026-12-06 11:29&nbsp;&nbsp; [py-spy 与 Python 剖析](linux/0674_Linux_Perf_pyspy)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pyspy
+- 2026-12-06 11:29&nbsp;&nbsp; [pgbench](linux/0669_Linux_Perf_pgbench)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:pgbench
+- 2026-12-06 11:29&nbsp;&nbsp; [conntrack 排查](linux/0666_Linux_Perf_Conntrack)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Conntrack
+- 2026-12-06 11:29&nbsp;&nbsp; [MLC 内存延迟](linux/0672_Linux_Perf_MLC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MLC
+- 2026-12-06 11:29&nbsp;&nbsp; [Geekbench 与 SPEC CPU](linux/0673_Linux_Perf_GeekbenchSPEC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:GeekbenchSPEC
+- 2026-12-06 11:29&nbsp;&nbsp; [DPDK 简介](linux/0667_Linux_Perf_DPDK)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:DPDK
+- 2026-12-06 11:28&nbsp;&nbsp; [网卡多队列 RSS RPS RFS](linux/0663_Linux_Perf_NICQueues)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NICQueues
+- 2026-12-06 11:28&nbsp;&nbsp; [文件系统挂载选项调优](linux/0658_Linux_Perf_MountOpts)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MountOpts
+- 2026-12-06 11:28&nbsp;&nbsp; [ioping](linux/0660_Tools_Perf_ioping)&nbsp;&nbsp; :bookmark:Tools :bookmark:Perf :bookmark:ioping
+- 2026-12-06 11:28&nbsp;&nbsp; [io_uring 性能](linux/0661_Linux_Perf_iouring)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:iouring
+- 2026-12-06 11:28&nbsp;&nbsp; [fsync 与数据持久性](linux/0659_Linux_Perf_fsync)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:fsync
+- 2026-12-06 11:28&nbsp;&nbsp; [XDP 入门](linux/0665_Linux_Perf_XDP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:XDP
+- 2026-12-06 11:28&nbsp;&nbsp; [TSO GSO GRO 卸载](linux/0664_Linux_Perf_Offload)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Offload
+- 2026-12-06 11:28&nbsp;&nbsp; [TCP 调优与 BBR](linux/0662_Linux_Perf_TCPBBR)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:TCPBBR
+- 2026-12-06 11:27&nbsp;&nbsp; [NVMe 调优](linux/0656_Linux_Perf_NVMe)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:NVMe
+- 2026-12-06 11:27&nbsp;&nbsp; [I/O 调度器选择](linux/0657_Linux_Perf_IOScheduler)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:IOScheduler
+- 2026-12-06 11:25&nbsp;&nbsp; [内存 cgroup 限流排查](linux/0654_Linux_Perf_MemcgThrottle)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:MemcgThrottle
+- 2026-12-06 11:25&nbsp;&nbsp; [DAMON 访问监控](linux/0655_Linux_Perf_DAMON)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:DAMON
+- 2026-12-06 11:24&nbsp;&nbsp; [火焰图读法 CPU 篇](linux/0649_Linux_Perf_FlameCPU)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:FlameCPU
+- 2026-12-06 11:24&nbsp;&nbsp; [微码与漏洞缓解的性能影响](linux/0647_Linux_Perf_Mitigations)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Mitigations
+- 2026-12-06 11:24&nbsp;&nbsp; [内存碎片分析](linux/0651_Linux_Perf_Fragmentation)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Fragmentation
+- 2026-12-06 11:24&nbsp;&nbsp; [zswap 与 swappiness 调优](linux/0653_Linux_Perf_zswap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:zswap
+- 2026-12-06 11:24&nbsp;&nbsp; [numactl 与 NUMA 调优](linux/0650_Linux_Perf_numactl)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:numactl
+- 2026-12-06 11:24&nbsp;&nbsp; [THP 与 HugePages 调优](linux/0652_Linux_Perf_THP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:THP
+- 2026-12-06 11:24&nbsp;&nbsp; [Intel RDT 缓存分配](linux/0648_Linux_Perf_RDT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:RDT
+- 2026-12-06 11:24&nbsp;&nbsp; [CPU governor 调优](linux/0646_Linux_Perf_Governor)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Governor
+- 2026-12-06 11:23&nbsp;&nbsp; [性能问题复盘模板](linux/0639_Linux_Perf_Postmortem)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Postmortem
+- 2026-12-06 11:23&nbsp;&nbsp; [性能回归测试](linux/0638_Linux_Perf_Regression)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Regression
+- 2026-12-06 11:23&nbsp;&nbsp; [容量规划](linux/0637_Linux_Perf_Capacity)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:Capacity
+- 2026-12-06 11:23&nbsp;&nbsp; [nmon](linux/0641_Tools_OS_nmon)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:nmon
+- 2026-12-06 11:23&nbsp;&nbsp; [isolcpus 与 CPU 隔离](linux/0645_Linux_Perf_isolcpus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:isolcpus
+- 2026-12-06 11:23&nbsp;&nbsp; [glances](linux/0640_Tools_OS_glances)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:glances
+- 2026-12-06 11:23&nbsp;&nbsp; [dstat](linux/0642_Tools_OS_dstat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:dstat
+- 2026-12-06 11:23&nbsp;&nbsp; [SMT 超线程影响](linux/0644_Linux_Perf_SMT)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:SMT
+- 2026-12-06 11:23&nbsp;&nbsp; [PSI 压力指标](linux/0643_Linux_Perf_PSI)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:PSI
+- 2026-12-06 11:22&nbsp;&nbsp; [性能工具全景图](linux/0635_Linux_Perf_ToolsMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:ToolsMap
+- 2026-12-06 11:22&nbsp;&nbsp; [Little 定律与排队论](linux/0636_Linux_Perf_LittleLaw)&nbsp;&nbsp; :bookmark:Linux :bookmark:Perf :bookmark:LittleLaw
+- 2026-12-06 11:20&nbsp;&nbsp; [告警与通知](linux/0633_Linux_Ops_Alerting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Alerting
+- 2026-12-06 11:20&nbsp;&nbsp; [node_exporter](linux/0631_Linux_Ops_NodeExporter)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:NodeExporter
+- 2026-12-06 11:20&nbsp;&nbsp; [Zabbix](linux/0632_Linux_Ops_Zabbix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Zabbix
+- 2026-12-06 11:20&nbsp;&nbsp; [Shell 运维脚本集](linux/0634_Linux_Ops_ScriptCollection)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ScriptCollection
+- 2026-12-06 11:19&nbsp;&nbsp; [配置管理工具对比](linux/0629_Linux_Ops_ConfigMgmtCompare)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:ConfigMgmtCompare
+- 2026-12-06 11:19&nbsp;&nbsp; [Terraform](linux/0628_Linux_Ops_Terraform)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Terraform
+- 2026-12-06 11:19&nbsp;&nbsp; [Samba 域与共享](linux/0626_Linux_Deploy_SambaDomain)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:SambaDomain
+- 2026-12-06 11:19&nbsp;&nbsp; [Prometheus 与 Grafana](linux/0630_Linux_Ops_Prometheus)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Prometheus
+- 2026-12-06 11:19&nbsp;&nbsp; [Postfix 邮件服务](linux/0623_Linux_Deploy_Postfix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Postfix
+- 2026-12-06 11:19&nbsp;&nbsp; [OpenLDAP](linux/0624_Linux_Deploy_OpenLDAP)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:OpenLDAP
+- 2026-12-06 11:19&nbsp;&nbsp; [Gitea 自建 Git 服务](linux/0625_Linux_Deploy_Gitea)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Gitea
+- 2026-12-06 11:19&nbsp;&nbsp; [Ansible](linux/0627_Linux_Ops_Ansible)&nbsp;&nbsp; :bookmark:Linux :bookmark:Ops :bookmark:Ansible
+- 2026-12-06 11:18&nbsp;&nbsp; [kind 与 minikube](linux/0618_Linux_Container_kindMinikube)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:kindMinikube
+- 2026-12-06 11:18&nbsp;&nbsp; [containerd 与 nerdctl](linux/0614_Linux_Container_containerd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:containerd
+- 2026-12-06 11:18&nbsp;&nbsp; [Vagrant](linux/0616_Linux_Virtualization_Vagrant)&nbsp;&nbsp; :bookmark:Linux :bookmark:Virtualization :bookmark:Vagrant
+- 2026-12-06 11:18&nbsp;&nbsp; [Redis](linux/0622_Linux_Deploy_Redis)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Redis
+- 2026-12-06 11:18&nbsp;&nbsp; [PostgreSQL 运维](linux/0620_Linux_Deploy_PostgreSQL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:PostgreSQL
+- 2026-12-06 11:18&nbsp;&nbsp; [MySQL 与 MariaDB](linux/0621_Linux_Deploy_MySQL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:MySQL
+- 2026-12-06 11:18&nbsp;&nbsp; [LXC 与 LXD](linux/0615_Linux_Container_LXC)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:LXC
+- 2026-12-06 11:18&nbsp;&nbsp; [Kubernetes 入门](linux/0617_Linux_Container_Kubernetes)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Kubernetes
+- 2026-12-06 11:18&nbsp;&nbsp; [Apache](linux/0619_Linux_Deploy_Apache)&nbsp;&nbsp; :bookmark:Linux :bookmark:Deploy :bookmark:Apache
+- 2026-12-06 11:17&nbsp;&nbsp; [Podman](linux/0613_Linux_Container_Podman)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Podman
+- 2026-12-06 11:17&nbsp;&nbsp; [Dockerfile 最佳实践](linux/0612_Linux_Container_Dockerfile)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Dockerfile
+- 2026-12-06 11:17&nbsp;&nbsp; [Docker Compose](linux/0611_Linux_Container_Compose)&nbsp;&nbsp; :bookmark:Linux :bookmark:Container :bookmark:Compose
+- 2026-12-06 11:15&nbsp;&nbsp; [数据库备份与恢复](linux/0610_Linux_Backup_Database)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:Database
+- 2026-12-06 11:15&nbsp;&nbsp; [rsnapshot](linux/0608_Linux_Backup_rsnapshot)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:rsnapshot
+- 2026-12-06 11:15&nbsp;&nbsp; [rkhunter 与 chkrootkit](linux/0605_Security_rkhunter)&nbsp;&nbsp; :bookmark:Security :bookmark:rkhunter
+- 2026-12-06 11:15&nbsp;&nbsp; [restic](linux/0606_Linux_Backup_restic)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:restic
+- 2026-12-06 11:15&nbsp;&nbsp; [borg](linux/0607_Linux_Backup_borg)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:borg
+- 2026-12-06 11:15&nbsp;&nbsp; [3-2-1 备份策略](linux/0609_Linux_Backup_321Rule)&nbsp;&nbsp; :bookmark:Linux :bookmark:Backup :bookmark:321Rule
+- 2026-12-06 11:14&nbsp;&nbsp; [声音 PipeWire 与 PulseAudio](linux/0598_Desktop_Audio)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Audio
+- 2026-12-06 11:14&nbsp;&nbsp; [openssl 与证书](linux/0600_Security_openssl)&nbsp;&nbsp; :bookmark:Security :bookmark:openssl
+- 2026-12-06 11:14&nbsp;&nbsp; [lynis 安全审计](linux/0603_Security_lynis)&nbsp;&nbsp; :bookmark:Security :bookmark:lynis
+- 2026-12-06 11:14&nbsp;&nbsp; [SSH 安全加固](linux/0599_Security_SSH_Hardening)&nbsp;&nbsp; :bookmark:Security :bookmark:SSH :bookmark:Hardening
+- 2026-12-06 11:14&nbsp;&nbsp; [OpenSCAP 合规扫描](linux/0604_Security_OpenSCAP)&nbsp;&nbsp; :bookmark:Security :bookmark:OpenSCAP
+- 2026-12-06 11:14&nbsp;&nbsp; [Let's Encrypt 与 certbot](linux/0601_Security_LetsEncrypt)&nbsp;&nbsp; :bookmark:Security :bookmark:LetsEncrypt
+- 2026-12-06 11:14&nbsp;&nbsp; [HiDPI 与多显示器配置](linux/0597_Desktop_HiDPI)&nbsp;&nbsp; :bookmark:Desktop :bookmark:HiDPI
+- 2026-12-06 11:14&nbsp;&nbsp; [GPG 加密与签名](linux/0602_Security_GPG)&nbsp;&nbsp; :bookmark:Security :bookmark:GPG
+- 2026-12-06 11:13&nbsp;&nbsp; [输入法 fcitx5](linux/0595_Desktop_Fcitx5)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Fcitx5
+- 2026-12-06 11:13&nbsp;&nbsp; [蓝牙 bluetoothctl](linux/0593_Desktop_Bluetooth)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Bluetooth
+- 2026-12-06 11:13&nbsp;&nbsp; [打印 CUPS](linux/0594_Desktop_CUPS)&nbsp;&nbsp; :bookmark:Desktop :bookmark:CUPS
+- 2026-12-06 11:13&nbsp;&nbsp; [截屏与录屏](linux/0596_Desktop_Screenshot)&nbsp;&nbsp; :bookmark:Desktop :bookmark:Screenshot
+- 2026-12-06 11:12&nbsp;&nbsp; [集中日志 Loki 与 ELK](linux/0588_Tools_OS_LogCentral)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:LogCentral
+- 2026-12-06 11:12&nbsp;&nbsp; [日志审计与留存策略](linux/0589_Tools_OS_LogAudit)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:LogAudit
+- 2026-12-06 11:12&nbsp;&nbsp; [主机名与 machinectl](linux/0592_Tools_OS_machinectl)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:machinectl
+- 2026-12-06 11:12&nbsp;&nbsp; [journald 配置与持久化](linux/0587_Tools_OS_journald)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:journald
+- 2026-12-06 11:12&nbsp;&nbsp; [hwclock 硬件时钟](linux/0590_Tools_OS_hwclock)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:hwclock
+- 2026-12-06 11:12&nbsp;&nbsp; [PTP 精确时间](linux/0591_Tools_OS_PTP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OS :bookmark:PTP
+- 2026-12-06 11:11&nbsp;&nbsp; [网络命名空间实验](linux/0586_Tools_Networks_Netns)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Netns
+- 2026-12-06 11:11&nbsp;&nbsp; [nmcli](linux/0579_Tools_Networks_nmcli)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:nmcli
+- 2026-12-06 11:11&nbsp;&nbsp; [WireGuard 配置](linux/0582_Tools_Networks_WireGuard)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:WireGuard
+- 2026-12-06 11:11&nbsp;&nbsp; [Wi-Fi iw 与 wpa_supplicant](linux/0580_Tools_Networks_WiFi)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:WiFi
+- 2026-12-06 11:11&nbsp;&nbsp; [OpenVPN](linux/0581_Tools_Networks_OpenVPN)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:OpenVPN
+- 2026-12-06 11:11&nbsp;&nbsp; [Nginx 反向代理](linux/0584_Tools_Networks_Nginx)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:Nginx
+- 2026-12-06 11:11&nbsp;&nbsp; [HAProxy](linux/0585_Tools_Networks_HAProxy)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:HAProxy
+- 2026-12-06 11:11&nbsp;&nbsp; [DHCP 与 dnsmasq](linux/0583_Tools_Networks_DHCPdnsmasq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:DHCPdnsmasq
+- 2026-12-06 11:10&nbsp;&nbsp; [tc 流量控制](linux/0578_Tools_Networks_tc)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:tc
+- 2026-12-06 11:10&nbsp;&nbsp; [ethtool](linux/0575_Tools_Networks_ethtool)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:ethtool
+- 2026-12-06 11:10&nbsp;&nbsp; [bridge 与 bonding](linux/0576_Tools_Networks_BridgeBond)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:BridgeBond
+- 2026-12-06 11:10&nbsp;&nbsp; [VLAN 配置](linux/0577_Tools_Networks_VLAN)&nbsp;&nbsp; :bookmark:Tools :bookmark:Networks :bookmark:VLAN
+- 2026-12-06 11:09&nbsp;&nbsp; [磁盘满排查 inode 耗尽](linux/0574_FileSystem_DiskFull)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:DiskFull
+- 2026-12-06 11:08&nbsp;&nbsp; [磁盘克隆与镜像](linux/0571_FileSystem_Clone)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Clone
+- 2026-12-06 11:08&nbsp;&nbsp; [分区对齐与 4K 扇区](linux/0573_FileSystem_Alignment)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Alignment
+- 2026-12-06 11:08&nbsp;&nbsp; [tmpfs 与 ramfs](linux/0570_FileSystem_tmpfs)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:tmpfs
+- 2026-12-06 11:08&nbsp;&nbsp; [systemd-networkd 与 resolved](linux/0566_Linux_systemd_Networkd)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Networkd
+- 2026-12-06 11:08&nbsp;&nbsp; [fsck 文件系统修复](linux/0572_FileSystem_fsck)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:fsck
+- 2026-12-06 11:08&nbsp;&nbsp; [ZFS 基础](linux/0568_FileSystem_ZFS)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:ZFS
+- 2026-12-06 11:08&nbsp;&nbsp; [OverlayFS](linux/0569_FileSystem_OverlayFS)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:OverlayFS
+- 2026-12-06 11:08&nbsp;&nbsp; [Btrfs 子卷与快照](linux/0567_FileSystem_Btrfs_Snapshot)&nbsp;&nbsp; :bookmark:FileSystem :bookmark:Btrfs :bookmark:Snapshot
+- 2026-12-06 11:07&nbsp;&nbsp; [进程状态 D 与 Z](linux/0560_Tools_Process_State)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:State
+- 2026-12-06 11:07&nbsp;&nbsp; [用户级 service](linux/0565_Linux_systemd_User)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:User
+- 2026-12-06 11:07&nbsp;&nbsp; [systemd-run 与 scope](linux/0561_Linux_systemd_Run)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Run
+- 2026-12-06 11:07&nbsp;&nbsp; [systemd-analyze](linux/0564_Linux_systemd_Analyze)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Analyze
+- 2026-12-06 11:07&nbsp;&nbsp; [systemd 服务沙箱加固](linux/0563_Linux_systemd_Hardening)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Hardening
+- 2026-12-06 11:07&nbsp;&nbsp; [systemd socket 激活](linux/0562_Linux_systemd_Socket)&nbsp;&nbsp; :bookmark:Linux :bookmark:systemd :bookmark:Socket
+- 2026-12-06 11:07&nbsp;&nbsp; [proc 进程信息解读](linux/0559_Tools_Process_Proc)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:Proc
+- 2026-12-06 11:07&nbsp;&nbsp; [pgrep 与 pkill](linux/0558_Tools_Process_pgrep)&nbsp;&nbsp; :bookmark:Tools :bookmark:Process :bookmark:pgrep
+- 2026-12-06 11:05&nbsp;&nbsp; [ts 与 moreutils](linux/0557_Tools_Misc_moreutils)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:moreutils
+- 2026-12-06 11:05&nbsp;&nbsp; [time 与 timeout](linux/0553_Tools_Misc_time)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:time
+- 2026-12-06 11:05&nbsp;&nbsp; [seq 与 yes](linux/0555_Tools_Misc_seq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:seq
+- 2026-12-06 11:05&nbsp;&nbsp; [numfmt](linux/0556_Tools_Misc_numfmt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:numfmt
+- 2026-12-06 11:05&nbsp;&nbsp; [expect](linux/0554_Tools_Misc_expect)&nbsp;&nbsp; :bookmark:Tools :bookmark:Misc :bookmark:expect
+- 2026-12-06 11:04&nbsp;&nbsp; [动态库与 LD_LIBRARY_PATH](linux/0551_Tools_Dev_SharedLib)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:SharedLib
+- 2026-12-06 11:04&nbsp;&nbsp; [交叉编译](linux/0550_Tools_Dev_CrossCompile)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:CrossCompile
+- 2026-12-06 11:04&nbsp;&nbsp; [readelf objdump nm](linux/0549_Tools_Dev_Binutils)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Binutils
+- 2026-12-06 11:04&nbsp;&nbsp; [pkg-config](linux/0546_Tools_Dev_pkgconfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:pkgconfig
+- 2026-12-06 11:04&nbsp;&nbsp; [clang 与 LLVM](linux/0548_Tools_Dev_clangLLVM)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:clangLLVM
+- 2026-12-06 11:04&nbsp;&nbsp; [ccache](linux/0547_Tools_Dev_ccache)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:ccache
+- 2026-12-06 11:04&nbsp;&nbsp; [Valgrind 与 sanitizer 入门](linux/0552_Tools_Dev_Sanitizer)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Sanitizer
+- 2026-12-06 11:03&nbsp;&nbsp; [Makefile 编写](linux/0545_Tools_Dev_Makefile)&nbsp;&nbsp; :bookmark:Tools :bookmark:Dev :bookmark:Makefile
+- 2026-12-06 11:01&nbsp;&nbsp; [sshfs](linux/0542_Tools_Remote_sshfs)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:sshfs
+- 2026-12-06 11:01&nbsp;&nbsp; [ssh-agent 与 agent 转发](linux/0540_Tools_Remote_ssh_Agent)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Agent
+- 2026-12-06 11:01&nbsp;&nbsp; [ssh 证书认证](linux/0541_Tools_Remote_ssh_Cert)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:ssh :bookmark:Cert
+- 2026-12-06 11:01&nbsp;&nbsp; [mosh](linux/0538_Tools_Remote_mosh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:mosh
+- 2026-12-06 11:01&nbsp;&nbsp; [magic-wormhole](linux/0544_Tools_Remote_wormhole)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:wormhole
+- 2026-12-06 11:01&nbsp;&nbsp; [lftp](linux/0543_Tools_Remote_lftp)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:lftp
+- 2026-12-06 11:01&nbsp;&nbsp; [autossh](linux/0539_Tools_Remote_autossh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Remote :bookmark:autossh
+- 2026-12-06 11:01&nbsp;&nbsp; [VS Code Remote SSH](linux/0536_Tools_Text_VSCodeRemote)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:VSCodeRemote
+- 2026-12-06 11:01&nbsp;&nbsp; [EditorConfig](linux/0537_Tools_Text_EditorConfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:EditorConfig
+- 2026-12-06 11:00&nbsp;&nbsp; [正则进阶 PCRE](linux/0528_Tools_Text_PCRE)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:PCRE
+- 2026-12-06 11:00&nbsp;&nbsp; [yq 与 xmlstarlet](linux/0529_Tools_Text_yq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:yq
+- 2026-12-06 11:00&nbsp;&nbsp; [sed 与 awk 实战案例](linux/0533_Tools_Text_Cases)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Cases
+- 2026-12-06 11:00&nbsp;&nbsp; [perl 一行式](linux/0531_Tools_Text_perl)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:perl
+- 2026-12-06 11:00&nbsp;&nbsp; [iconv 编码转换](linux/0532_Tools_Text_iconv)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:iconv
+- 2026-12-06 11:00&nbsp;&nbsp; [csvkit](linux/0530_Tools_Text_csvkit)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:csvkit
+- 2026-12-06 11:00&nbsp;&nbsp; [Neovim](linux/0535_Tools_Text_Neovim)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Neovim
+- 2026-12-06 11:00&nbsp;&nbsp; [Emacs](linux/0534_Tools_Text_Emacs)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:Emacs
+- 2026-12-06 10:59&nbsp;&nbsp; [column 与 printf](linux/0527_Tools_Text_column)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:column
+- 2026-12-06 10:56&nbsp;&nbsp; [硬链接与软链接](linux/0521_Tools_File_Links)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:Links
+- 2026-12-06 10:56&nbsp;&nbsp; [安全删除 shred](linux/0526_Tools_File_shred)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:shred
+- 2026-12-06 10:56&nbsp;&nbsp; [split 与 csplit](linux/0524_Tools_File_split)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:split
+- 2026-12-06 10:56&nbsp;&nbsp; [rclone](linux/0523_Tools_File_rclone)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:rclone
+- 2026-12-06 10:56&nbsp;&nbsp; [mktemp 与临时文件](linux/0525_Tools_File_mktemp)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:mktemp
+- 2026-12-06 10:56&nbsp;&nbsp; [inotify 文件监控](linux/0522_Tools_File_inotify)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:inotify
+- 2026-12-06 10:56&nbsp;&nbsp; [dd](linux/0520_Tools_File_dd)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:dd
+- 2026-12-06 10:55&nbsp;&nbsp; [进程替换](linux/0515_Tools_Shell_Script_ProcSubst)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:ProcSubst
+- 2026-12-06 10:55&nbsp;&nbsp; [脚本最佳实践与模板](linux/0517_Tools_Shell_Script_Template)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Template
+- 2026-12-06 10:55&nbsp;&nbsp; [数组与关联数组](linux/0512_Tools_Shell_Script_Array)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Array
+- 2026-12-06 10:55&nbsp;&nbsp; [并行执行 parallel](linux/0518_Tools_Shell_Script_Parallel)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Parallel
+- 2026-12-06 10:55&nbsp;&nbsp; [字符串处理与参数展开](linux/0513_Tools_Shell_Script_String)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:String
+- 2026-12-06 10:55&nbsp;&nbsp; [trap 与信号处理](linux/0516_Tools_Shell_Script_Trap)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:Trap
+- 2026-12-06 10:55&nbsp;&nbsp; [here document](linux/0514_Tools_Shell_Script_HereDoc)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Script :bookmark:HereDoc
+- 2026-12-06 10:55&nbsp;&nbsp; [fd 与 ripgrep](linux/0519_Tools_File_fdrg)&nbsp;&nbsp; :bookmark:Tools :bookmark:File :bookmark:fdrg
+- 2026-12-06 10:52&nbsp;&nbsp; [提示符 PS1 与 starship](linux/0508_Tools_Shell_Prompt)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Prompt
+- 2026-12-06 10:52&nbsp;&nbsp; [命令补全机制](linux/0509_Tools_Shell_Completion)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Completion
+- 2026-12-06 10:52&nbsp;&nbsp; [fzf 与 zoxide](linux/0510_Tools_Shell_fzf)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:fzf
+- 2026-12-06 10:52&nbsp;&nbsp; [fish](linux/0507_Tools_Shell_fish)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:fish
+- 2026-12-06 10:52&nbsp;&nbsp; [Shell 启动文件加载顺序](linux/0511_Tools_Shell_Startup)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:Startup
+- 2026-12-06 10:51&nbsp;&nbsp; [软件包签名与校验](linux/0505_Linux_Software_Signing)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:Signing
+- 2026-12-06 10:51&nbsp;&nbsp; [构建 rpm 包](linux/0503_Linux_Software_BuildRPM)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:BuildRPM
+- 2026-12-06 10:51&nbsp;&nbsp; [构建 deb 包](linux/0502_Linux_Software_BuildDeb)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:BuildDeb
+- 2026-12-06 10:51&nbsp;&nbsp; [搭建本地软件仓库](linux/0504_Linux_Software_LocalRepo)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:LocalRepo
+- 2026-12-06 10:51&nbsp;&nbsp; [zypper](linux/0500_Linux_Software_zypper)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:zypper
+- 2026-12-06 10:51&nbsp;&nbsp; [zsh 与 oh-my-zsh](linux/0506_Tools_Shell_zsh)&nbsp;&nbsp; :bookmark:Tools :bookmark:Shell :bookmark:zsh
+- 2026-12-06 10:51&nbsp;&nbsp; [pacman](linux/0499_Linux_Software_pacman)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:pacman
+- 2026-12-06 10:51&nbsp;&nbsp; [Nix 包管理](linux/0501_Linux_Software_Nix)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:Nix
+- 2026-12-06 10:50&nbsp;&nbsp; [Flatpak 与 AppImage](linux/0498_Linux_Software_FlatpakAppImage)&nbsp;&nbsp; :bookmark:Linux :bookmark:Software :bookmark:FlatpakAppImage
+- 2026-12-06 10:48&nbsp;&nbsp; [锁定与删除用户](linux/0497_Linux_User_LockDelete)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:LockDelete
+- 2026-12-06 10:48&nbsp;&nbsp; [密码策略与 chage](linux/0496_Linux_User_chage)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:chage
+- 2026-12-06 10:48&nbsp;&nbsp; [umask 与默认权限实验](linux/0493_Linux_Permission_umaskLab)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:umaskLab
+- 2026-12-06 10:48&nbsp;&nbsp; [su 与 sudo 的区别](linux/0494_Linux_User_suVsSudo)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:suVsSudo
+- 2026-12-06 10:48&nbsp;&nbsp; [passwd 与 shadow 文件](linux/0495_Linux_User_Shadow)&nbsp;&nbsp; :bookmark:Linux :bookmark:User :bookmark:Shadow
+- 2026-12-06 10:47&nbsp;&nbsp; [终端模拟器与字体](linux/0488_Linux_Basic_Terminal)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Terminal
+- 2026-12-06 10:47&nbsp;&nbsp; [权限排错思路](linux/0492_Linux_Permission_Troubleshooting)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:Troubleshooting
+- 2026-12-06 10:47&nbsp;&nbsp; [常用目录与配置文件速查](linux/0490_Linux_Basic_ConfigFiles)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:ConfigFiles
+- 2026-12-06 10:47&nbsp;&nbsp; [国内镜像源配置](linux/0484_Linux_Install_Mirror)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Mirror
+- 2026-12-06 10:47&nbsp;&nbsp; [云服务器初始化](linux/0485_Linux_Install_CloudServer)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudServer
+- 2026-12-06 10:47&nbsp;&nbsp; [locale 与字符编码](linux/0489_Linux_Basic_Locale)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Locale
+- 2026-12-06 10:47&nbsp;&nbsp; [cloud-init](linux/0486_Linux_Install_CloudInit)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:CloudInit
+- 2026-12-06 10:47&nbsp;&nbsp; [chattr 与 lsattr](linux/0491_Linux_Permission_chattr)&nbsp;&nbsp; :bookmark:Linux :bookmark:Permission :bookmark:chattr
+- 2026-12-06 10:47&nbsp;&nbsp; [Kickstart 与 preseed 自动安装](linux/0487_Linux_Install_Kickstart)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Kickstart
+- 2026-12-06 10:46&nbsp;&nbsp; [磁盘分区方案](linux/0483_Linux_Install_Partition)&nbsp;&nbsp; :bookmark:Linux :bookmark:Install :bookmark:Partition
+- 2026-12-06 10:44&nbsp;&nbsp; [国产发行版 openEuler 与 Deepin](linux/0482_Linux_Distro_openEulerDeepin)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:openEulerDeepin
+- 2026-12-06 10:44&nbsp;&nbsp; [Rocky Linux 与 AlmaLinux](linux/0481_Linux_Distro_RockyAlma)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:RockyAlma
+- 2026-12-06 10:44&nbsp;&nbsp; [Fedora 与 RHEL](linux/0477_Linux_Distro_Fedora)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:Fedora
+- 2026-12-06 10:43&nbsp;&nbsp; [openSUSE](linux/0479_Linux_Distro_openSUSE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:openSUSE
+- 2026-12-06 10:43&nbsp;&nbsp; [Unix 哲学与一切皆文件](linux/0474_Linux_Basic_Philosophy)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Philosophy
+- 2026-12-06 10:43&nbsp;&nbsp; [Linux 常用术语](linux/0475_Linux_Basic_Glossary)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:Glossary
+- 2026-12-06 10:43&nbsp;&nbsp; [Linux 学习路线](linux/0476_Linux_Basic_LearningPath)&nbsp;&nbsp; :bookmark:Linux :bookmark:Basic :bookmark:LearningPath
+- 2026-12-06 10:43&nbsp;&nbsp; [Arch Linux](linux/0478_Linux_Distro_Arch)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:Arch
+- 2026-12-06 10:43&nbsp;&nbsp; [Alpine Linux](linux/0480_Linux_Distro_Alpine)&nbsp;&nbsp; :bookmark:Linux :bookmark:Distro :bookmark:Alpine
 - 2026-12-05 20:07&nbsp;&nbsp; [Calamari](aiwiki/0201_ML_Tasks_Image_OCR_Calamari)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Calamari
 - 2026-12-05 13:44&nbsp;&nbsp; [DCdetector 对比检测](aiwiki/1527_ML_Tasks_TimeSeries_Anomaly_DCdetector)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Anomaly :bookmark:DCdetector
 - 2026-12-05 13:36&nbsp;&nbsp; [案例复盘模板](aiwiki/1627_ML_Tasks_TimeSeries_Competition_CaseTemplate)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:CaseTemplate
-- 2026-12-05 13:36&nbsp;&nbsp; [[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/1194_ML_Tasks_TimeSeries_RoadMap)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:RoadMap
 - 2026-12-05 13:36&nbsp;&nbsp; [AIOps 竞赛案例](aiwiki/1626_ML_Tasks_TimeSeries_Competition_AIOpsCases)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:AIOpsCases
 - 2026-12-05 13:35&nbsp;&nbsp; [电价预测 EPF](aiwiki/1624_ML_Tasks_TimeSeries_Competition_EPF)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:EPF
 - 2026-12-05 13:35&nbsp;&nbsp; [Web Traffic 预测 WaveNet 方案](aiwiki/1621_ML_Tasks_TimeSeries_Competition_WebTraffic)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:TimeSeries :bookmark:Competition :bookmark:WebTraffic
@@ -5815,4 +6327,4 @@
 - 2018-07-27 14:10&nbsp;&nbsp; [Open Source License](xwiki/0147_X_OpenSourceLicense)&nbsp;&nbsp; :bookmark:X :bookmark:OpenSourceLicense
 
 <!-- tabs:end -->
-> `@2026.12.06 00:14:20`
+> `@2026.12.06 11:50:12`
