@@ -173,6 +173,7 @@
 - 2026-12-06 11:50&nbsp;&nbsp; [OverlayFS 实现](linux/0745_Linux_Kernel_OverlayFS)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:OverlayFS
 - 2026-12-06 11:50&nbsp;&nbsp; [FUSE](linux/0744_Linux_Kernel_FUSE)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:FUSE
 - 2026-12-06 11:50&nbsp;&nbsp; [CXL 内存](linux/0739_Linux_Kernel_CXL)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:CXL
+- 2026-12-06 11:50&nbsp;&nbsp; [Btrfs 实现](linux/0742_Linux_Kernel_Btrfs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Btrfs
 - 2026-12-06 11:49&nbsp;&nbsp; [五级页表与地址转换](linux/0730_Linux_Kernel_PageTable5)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:PageTable5
 - 2026-12-06 11:49&nbsp;&nbsp; [vmalloc 与 kmalloc](linux/0736_Linux_Kernel_Kmalloc)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Kmalloc
 - 2026-12-06 11:49&nbsp;&nbsp; [userfaultfd](linux/0734_Linux_Kernel_Userfaultfd)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Userfaultfd
@@ -3343,6 +3344,7 @@
 
 #### **Updated**
 
+- 2026-12-07 09:32&nbsp;&nbsp; [Btrfs 实现](linux/0742_Linux_Kernel_Btrfs)&nbsp;&nbsp; :bookmark:Linux :bookmark:Kernel :bookmark:Btrfs
 - 2026-12-06 12:56&nbsp;&nbsp; [慢查询与调优](linux/0908_Linux_Cloud_SlowQuery)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:SlowQuery
 - 2026-12-06 12:56&nbsp;&nbsp; [keepalived](linux/0901_Linux_Cloud_keepalived)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:keepalived
 - 2026-12-06 12:56&nbsp;&nbsp; [Redis 集群](linux/0907_Linux_Cloud_RedisCluster)&nbsp;&nbsp; :bookmark:Linux :bookmark:Cloud :bookmark:RedisCluster
@@ -6683,4 +6685,4 @@
 - 2018-07-27 14:10&nbsp;&nbsp; [Open Source License](xwiki/0147_X_OpenSourceLicense)&nbsp;&nbsp; :bookmark:X :bookmark:OpenSourceLicense
 
 <!-- tabs:end -->
-> `@2026.12.06 21:02:42`
+> `@2026.12.07 11:08:33`
