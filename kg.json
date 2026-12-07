@@ -919,6 +919,150 @@
       "childLinks": []
     },
     {
+      "id": "linux Security AppArmorProfile",
+      "group": 2,
+      "title": "AppArmor profile",
+      "url": "https://junxnone.github.io/linux/#/0910_Security_AppArmorProfile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security Kerberos",
+      "group": 2,
+      "title": "Kerberos",
+      "url": "https://junxnone.github.io/linux/#/0911_Security_Kerberos",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security LDAPSSSD",
+      "group": 2,
+      "title": "LDAP 与 SSSD",
+      "url": "https://junxnone.github.io/linux/#/0912_Security_LDAPSSSD",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security CVEPatch",
+      "group": 2,
+      "title": "CVE 与补丁管理",
+      "url": "https://junxnone.github.io/linux/#/0913_Security_CVEPatch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security Wazuh",
+      "group": 2,
+      "title": "OSSEC 与 Wazuh",
+      "url": "https://junxnone.github.io/linux/#/0914_Security_Wazuh",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security Suricata",
+      "group": 2,
+      "title": "Suricata",
+      "url": "https://junxnone.github.io/linux/#/0915_Security_Suricata",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security SBOM",
+      "group": 2,
+      "title": "SBOM",
+      "url": "https://junxnone.github.io/linux/#/0918_Security_SBOM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security SELinuxPolicy",
+      "group": 2,
+      "title": "SELinux 策略编写",
+      "url": "https://junxnone.github.io/linux/#/0919_Security_SELinuxPolicy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security eBPFSec",
+      "group": 2,
+      "title": "eBPF 安全",
+      "url": "https://junxnone.github.io/linux/#/0920_Security_eBPFSec",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security gVisorKata",
+      "group": 2,
+      "title": "gVisor 与 Kata",
+      "url": "https://junxnone.github.io/linux/#/0921_Security_gVisorKata",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security seccompProfile",
+      "group": 2,
+      "title": "seccomp profile",
+      "url": "https://junxnone.github.io/linux/#/0922_Security_seccompProfile",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security IncidentResponse",
+      "group": 2,
+      "title": "应急响应流程",
+      "url": "https://junxnone.github.io/linux/#/0923_Security_IncidentResponse",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security Volatility",
+      "group": 2,
+      "title": "取证 Volatility",
+      "url": "https://junxnone.github.io/linux/#/0924_Security_Volatility",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security PKI",
+      "group": 2,
+      "title": "PKI 与证书链",
+      "url": "https://junxnone.github.io/linux/#/0925_Security_PKI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security 2FA",
+      "group": 2,
+      "title": "双因子认证",
+      "url": "https://junxnone.github.io/linux/#/0926_Security_2FA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Security Kali",
+      "group": 2,
+      "title": "渗透测试环境 Kali",
+      "url": "https://junxnone.github.io/linux/#/0927_Security_Kali",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "linux Tools Media ffmpeg",
       "group": 3,
       "title": "ffmpeg 多媒体工具",
@@ -7079,6 +7223,285 @@
       "group": 3,
       "title": "慢查询与调优",
       "url": "https://junxnone.github.io/linux/#/0908_Linux_Cloud_SlowQuery",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Security Trivy",
+      "group": 3,
+      "title": "Trivy 镜像扫描",
+      "url": "https://junxnone.github.io/linux/#/0916_Linux_Security_Trivy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Security cosign",
+      "group": 3,
+      "title": "cosign 签名",
+      "url": "https://junxnone.github.io/linux/#/0917_Linux_Security_cosign",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI NvidiaCUDA",
+      "group": 3,
+      "title": "NVIDIA 驱动与 CUDA",
+      "url": "https://junxnone.github.io/linux/#/0928_Linux_AI_NvidiaCUDA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI NCCL",
+      "group": 3,
+      "title": "NCCL",
+      "url": "https://junxnone.github.io/linux/#/0929_Linux_AI_NCCL",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI NUMAPCIe",
+      "group": 3,
+      "title": "NUMA 与 PCIe 亲和",
+      "url": "https://junxnone.github.io/linux/#/0930_Linux_AI_NUMAPCIe",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI OpenVINO",
+      "group": 3,
+      "title": "OpenVINO",
+      "url": "https://junxnone.github.io/linux/#/0931_Linux_AI_OpenVINO",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI RDMA",
+      "group": 3,
+      "title": "RDMA 与 InfiniBand",
+      "url": "https://junxnone.github.io/linux/#/0932_Linux_AI_RDMA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI ROCm",
+      "group": 3,
+      "title": "ROCm",
+      "url": "https://junxnone.github.io/linux/#/0933_Linux_AI_ROCm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI NvidiaContainer",
+      "group": 3,
+      "title": "GPU 容器 nvidia-container-toolkit",
+      "url": "https://junxnone.github.io/linux/#/0934_Linux_AI_NvidiaContainer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI LLMServing",
+      "group": 3,
+      "title": "模型服务 vLLM 与 llama.cpp",
+      "url": "https://junxnone.github.io/linux/#/0935_Linux_AI_LLMServing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI MultiGPUTopo",
+      "group": 3,
+      "title": "多 GPU 监控与拓扑",
+      "url": "https://junxnone.github.io/linux/#/0936_Linux_AI_MultiGPUTopo",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI OneAPI",
+      "group": 3,
+      "title": "Intel GPU 与 oneAPI",
+      "url": "https://junxnone.github.io/linux/#/0937_Linux_AI_OneAPI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI Jupyter",
+      "group": 3,
+      "title": "Jupyter 远程",
+      "url": "https://junxnone.github.io/linux/#/0938_Linux_AI_Jupyter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI conda",
+      "group": 3,
+      "title": "conda 与 mamba",
+      "url": "https://junxnone.github.io/linux/#/0939_Linux_AI_conda",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI pip",
+      "group": 3,
+      "title": "pip 镜像与依赖管理",
+      "url": "https://junxnone.github.io/linux/#/0940_Linux_AI_pip",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI uv",
+      "group": 3,
+      "title": "uv",
+      "url": "https://junxnone.github.io/linux/#/0941_Linux_AI_uv",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux AI GPUDirect",
+      "group": 3,
+      "title": "GPUDirect",
+      "url": "https://junxnone.github.io/linux/#/0942_Linux_AI_GPUDirect",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice InterviewQA",
+      "group": 3,
+      "title": "Linux 面试题",
+      "url": "https://junxnone.github.io/linux/#/0943_Linux_Practice_InterviewQA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice KernelInterviewQA",
+      "group": 3,
+      "title": "内核面试题",
+      "url": "https://junxnone.github.io/linux/#/0944_Linux_Practice_KernelInterviewQA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice CheatSheet",
+      "group": 3,
+      "title": "命令速查表",
+      "url": "https://junxnone.github.io/linux/#/0945_Linux_Practice_CheatSheet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice TroubleFlow",
+      "group": 3,
+      "title": "排错速查流程图",
+      "url": "https://junxnone.github.io/linux/#/0946_Linux_Practice_TroubleFlow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice Glossary",
+      "group": 3,
+      "title": "术语表",
+      "url": "https://junxnone.github.io/linux/#/0947_Linux_Practice_Glossary",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Migrate Clone",
+      "group": 3,
+      "title": "系统迁移与克隆",
+      "url": "https://junxnone.github.io/linux/#/0948_Linux_Migrate_Clone",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Migrate DistUpgrade",
+      "group": 3,
+      "title": "发行版大版本升级",
+      "url": "https://junxnone.github.io/linux/#/0949_Linux_Migrate_DistUpgrade",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Migrate KernelRollback",
+      "group": 3,
+      "title": "内核升级回滚",
+      "url": "https://junxnone.github.io/linux/#/0950_Linux_Migrate_KernelRollback",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice ServerInit",
+      "group": 3,
+      "title": "服务器初始化清单",
+      "url": "https://junxnone.github.io/linux/#/0951_Linux_Practice_ServerInit",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice HomeGateway",
+      "group": 3,
+      "title": "家庭网关与旁路由",
+      "url": "https://junxnone.github.io/linux/#/0952_Linux_Practice_HomeGateway",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice CIServer",
+      "group": 3,
+      "title": "自建 CI 服务器",
+      "url": "https://junxnone.github.io/linux/#/0953_Linux_Practice_CIServer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice Blog",
+      "group": 3,
+      "title": "搭建博客与反向代理",
+      "url": "https://junxnone.github.io/linux/#/0954_Linux_Practice_Blog",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice NAS",
+      "group": 3,
+      "title": "自建 NAS",
+      "url": "https://junxnone.github.io/linux/#/0955_Linux_Practice_NAS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "linux Linux Practice RemoteWork",
+      "group": 3,
+      "title": "远程办公环境",
+      "url": "https://junxnone.github.io/linux/#/0956_Linux_Practice_RemoteWork",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -15877,6 +16300,141 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki CV History",
+      "group": 2,
+      "title": "CV 技术演进史",
+      "url": "https://junxnone.github.io/aiwiki/#/1629_CV_History",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Noise",
+      "group": 2,
+      "title": "图像噪声模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1648_CV_Noise",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV ConnectedComponents",
+      "group": 2,
+      "title": "连通域分析",
+      "url": "https://junxnone.github.io/aiwiki/#/1650_CV_ConnectedComponents",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV FrequencyFilter",
+      "group": 2,
+      "title": "频域滤波器",
+      "url": "https://junxnone.github.io/aiwiki/#/1651_CV_FrequencyFilter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Wavelet",
+      "group": 2,
+      "title": "小波分解与去噪",
+      "url": "https://junxnone.github.io/aiwiki/#/1652_CV_Wavelet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Matching",
+      "group": 2,
+      "title": "特征匹配：暴力匹配与 Lowe ratio test",
+      "url": "https://junxnone.github.io/aiwiki/#/1656_CV_Matching",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Stitching",
+      "group": 2,
+      "title": "图像拼接",
+      "url": "https://junxnone.github.io/aiwiki/#/1659_CV_Stitching",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV BoW",
+      "group": 2,
+      "title": "视觉词袋 BoW",
+      "url": "https://junxnone.github.io/aiwiki/#/1664_CV_BoW",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools timm",
+      "group": 2,
+      "title": "timm 与 torchvision 模型库",
+      "url": "https://junxnone.github.io/aiwiki/#/1680_Tools_timm",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools Ultralytics",
+      "group": 2,
+      "title": "Ultralytics 训练流程",
+      "url": "https://junxnone.github.io/aiwiki/#/1681_Tools_Ultralytics",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools FAISS",
+      "group": 2,
+      "title": "FAISS 使用",
+      "url": "https://junxnone.github.io/aiwiki/#/1697_Tools_FAISS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Subpixel",
+      "group": 2,
+      "title": "亚像素边缘与角点",
+      "url": "https://junxnone.github.io/aiwiki/#/1721_CV_Subpixel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Measurement",
+      "group": 2,
+      "title": "视觉测量：像素当量与测量不确定度",
+      "url": "https://junxnone.github.io/aiwiki/#/1722_CV_Measurement",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki 3D Rotation",
+      "group": 2,
+      "title": "旋转表示：欧拉角、万向锁与四元数",
+      "url": "https://junxnone.github.io/aiwiki/#/1723_3D_Rotation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV DNN",
+      "group": 2,
+      "title": "OpenCV DNN 模块",
+      "url": "https://junxnone.github.io/aiwiki/#/1755_OpenCV_DNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution",
       "group": 3,
       "title": "ML Op Convolution",
@@ -21358,6 +21916,537 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki CV Practice Classification",
+      "group": 3,
+      "title": "入门项目：手写数字与猫狗分类",
+      "url": "https://junxnone.github.io/aiwiki/#/1630_CV_Practice_Classification",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Practice Detection",
+      "group": 3,
+      "title": "进阶项目：目标检测落地",
+      "url": "https://junxnone.github.io/aiwiki/#/1631_CV_Practice_Detection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Practice Defect",
+      "group": 3,
+      "title": "工业项目：缺陷检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1632_CV_Practice_Defect",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Practice Reproduce",
+      "group": 3,
+      "title": "论文复现与消融实验方法",
+      "url": "https://junxnone.github.io/aiwiki/#/1633_CV_Practice_Reproduce",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Math Convolution",
+      "group": 3,
+      "title": "卷积与互相关",
+      "url": "https://junxnone.github.io/aiwiki/#/1634_CV_Math_Convolution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Math DFT2D",
+      "group": 3,
+      "title": "二维 DFT 与频域滤波",
+      "url": "https://junxnone.github.io/aiwiki/#/1635_CV_Math_DFT2D",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Math Projective",
+      "group": 3,
+      "title": "射影几何：齐次坐标与消失点",
+      "url": "https://junxnone.github.io/aiwiki/#/1636_CV_Math_Projective",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Image HDR",
+      "group": 3,
+      "title": "位深、动态范围与 HDR",
+      "url": "https://junxnone.github.io/aiwiki/#/1639_Media_Image_HDR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Image Interpolation",
+      "group": 3,
+      "title": "图像插值：双线性、双三次与抗混叠",
+      "url": "https://junxnone.github.io/aiwiki/#/1640_Media_Image_Interpolation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Image Pyramid",
+      "group": 3,
+      "title": "图像金字塔",
+      "url": "https://junxnone.github.io/aiwiki/#/1641_Media_Image_Pyramid",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Enhance Contrast",
+      "group": 3,
+      "title": "对比度拉伸、自动曝光与白平衡",
+      "url": "https://junxnone.github.io/aiwiki/#/1647_CV_Enhance_Contrast",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Denoise NLMBM3D",
+      "group": 3,
+      "title": "非局部均值（NLM）与 BM3D",
+      "url": "https://junxnone.github.io/aiwiki/#/1649_CV_Denoise_NLMBM3D",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Feature SURF",
+      "group": 3,
+      "title": "SURF 加速稳健特征",
+      "url": "https://junxnone.github.io/aiwiki/#/1653_CV_Feature_SURF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Feature ORB",
+      "group": 3,
+      "title": "FAST、BRIEF 与 ORB",
+      "url": "https://junxnone.github.io/aiwiki/#/1654_CV_Feature_ORB",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Feature HOG",
+      "group": 3,
+      "title": "HOG 特征与行人检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1655_CV_Feature_HOG",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Geometry Homography",
+      "group": 3,
+      "title": "单应性估计与分解",
+      "url": "https://junxnone.github.io/aiwiki/#/1657_CV_Geometry_Homography",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Geometry Epipolar",
+      "group": 3,
+      "title": "对极几何与三角化",
+      "url": "https://junxnone.github.io/aiwiki/#/1658_CV_Geometry_Epipolar",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Motion Background",
+      "group": 3,
+      "title": "运动检测：帧差法、背景建模与后处理",
+      "url": "https://junxnone.github.io/aiwiki/#/1660_CV_Motion_Background",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Tracking Correlation",
+      "group": 3,
+      "title": "相关滤波跟踪：KCF、CSRT 与 OTB 评测",
+      "url": "https://junxnone.github.io/aiwiki/#/1661_CV_Tracking_Correlation",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Segmentation Watershed",
+      "group": 3,
+      "title": "分水岭算法",
+      "url": "https://junxnone.github.io/aiwiki/#/1662_CV_Segmentation_Watershed",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki CV Segmentation GrabCut",
+      "group": 3,
+      "title": "GrabCut 与图割",
+      "url": "https://junxnone.github.io/aiwiki/#/1663_CV_Segmentation_GrabCut",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Python NumPy",
+      "group": 3,
+      "title": "OpenCV Python：Mat 与 ndarray、BGR 与 RGB",
+      "url": "https://junxnone.github.io/aiwiki/#/1665_OpenCV_Python_NumPy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Transformer Swin",
+      "group": 3,
+      "title": "Swin Transformer",
+      "url": "https://junxnone.github.io/aiwiki/#/1674_ML_Transformer_Swin",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Transfer Finetune",
+      "group": 3,
+      "title": "视觉迁移学习与微调",
+      "url": "https://junxnone.github.io/aiwiki/#/1676_ML_Transfer_Finetune",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML SSL Contrastive",
+      "group": 3,
+      "title": "对比学习：SimCLR 与 MoCo",
+      "url": "https://junxnone.github.io/aiwiki/#/1677_ML_SSL_Contrastive",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML SSL MAE",
+      "group": 3,
+      "title": "MAE 掩码自编码器",
+      "url": "https://junxnone.github.io/aiwiki/#/1678_ML_SSL_MAE",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML SSL DINOv2",
+      "group": 3,
+      "title": "DINO 与 DINOv2",
+      "url": "https://junxnone.github.io/aiwiki/#/1679_ML_SSL_DINOv2",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki x Industrial Requirement",
+      "group": 3,
+      "title": "工业视觉需求分析：节拍、视野与精度",
+      "url": "https://junxnone.github.io/aiwiki/#/1717_x_Industrial_Requirement",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki x Industrial Selection",
+      "group": 3,
+      "title": "相机、镜头、光源选型流程",
+      "url": "https://junxnone.github.io/aiwiki/#/1718_x_Industrial_Selection",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki x Industrial Data",
+      "group": 3,
+      "title": "工业视觉数据采集与标注规范",
+      "url": "https://junxnone.github.io/aiwiki/#/1719_x_Industrial_Data",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki x Industrial Acceptance",
+      "group": 3,
+      "title": "工业视觉验收指标与上线后漂移监控",
+      "url": "https://junxnone.github.io/aiwiki/#/1720_x_Industrial_Acceptance",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki 3D Camera ToF",
+      "group": 3,
+      "title": "ToF 相机原理与多径干扰",
+      "url": "https://junxnone.github.io/aiwiki/#/1724_3D_Camera_ToF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki 3D Cloud Normal",
+      "group": 3,
+      "title": "点云法向量估计",
+      "url": "https://junxnone.github.io/aiwiki/#/1726_3D_Cloud_Normal",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki 3D Algos SfM",
+      "group": 3,
+      "title": "SfM 与 COLMAP",
+      "url": "https://junxnone.github.io/aiwiki/#/1727_3D_Algos_SfM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki 3D Algos SLAM",
+      "group": 3,
+      "title": "视觉 SLAM：视觉里程计、回环检测与 ORB-SLAM",
+      "url": "https://junxnone.github.io/aiwiki/#/1728_3D_Algos_SLAM",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki 3D Algos NeRF",
+      "group": 3,
+      "title": "NeRF：体渲染原理与加速",
+      "url": "https://junxnone.github.io/aiwiki/#/1729_3D_Algos_NeRF",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki 3D Algos 3DGS",
+      "group": 3,
+      "title": "3D Gaussian Splatting",
+      "url": "https://junxnone.github.io/aiwiki/#/1730_3D_Algos_3DGS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki 3D DL PointPillars",
+      "group": 3,
+      "title": "3D 目标检测：体素、PointPillars 与 BEV",
+      "url": "https://junxnone.github.io/aiwiki/#/1731_3D_DL_PointPillars",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki 3D Tools Open3D",
+      "group": 3,
+      "title": "Open3D：基础操作、配准与重建",
+      "url": "https://junxnone.github.io/aiwiki/#/1732_3D_Tools_Open3D",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Video RTSP",
+      "group": 3,
+      "title": "RTSP 与 RTP 协议",
+      "url": "https://junxnone.github.io/aiwiki/#/1733_Media_Video_RTSP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Video WebRTC",
+      "group": 3,
+      "title": "WebRTC 低延迟传输",
+      "url": "https://junxnone.github.io/aiwiki/#/1734_Media_Video_WebRTC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Tools DeepStream",
+      "group": 3,
+      "title": "DeepStream 与 DL Streamer：视频分析流水线",
+      "url": "https://junxnone.github.io/aiwiki/#/1735_Media_Tools_DeepStream",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM Architecture",
+      "group": 3,
+      "title": "VLM 架构：视觉编码器与投影层",
+      "url": "https://junxnone.github.io/aiwiki/#/1736_LM_VLM_Architecture",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM VLM DocVQA",
+      "group": 3,
+      "title": "文档 VQA 与图表理解",
+      "url": "https://junxnone.github.io/aiwiki/#/1737_LM_VLM_DocVQA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Generative GAN",
+      "group": 3,
+      "title": "GAN 基础",
+      "url": "https://junxnone.github.io/aiwiki/#/1738_ML_Generative_GAN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki LM Diffusion Video",
+      "group": 3,
+      "title": "视频扩散模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1739_LM_Diffusion_Video",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools Label SAMAssist",
+      "group": 3,
+      "title": "SAM 辅助标注与模型预标注",
+      "url": "https://junxnone.github.io/aiwiki/#/1740_Tools_Label_SAMAssist",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Datasets Label Guideline",
+      "group": 3,
+      "title": "标注规范、审核与一致性度量",
+      "url": "https://junxnone.github.io/aiwiki/#/1741_Datasets_Label_Guideline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Datasets Image2D Format",
+      "group": 3,
+      "title": "检测数据集格式：COCO、VOC、YOLO 对比与转换",
+      "url": "https://junxnone.github.io/aiwiki/#/1742_Datasets_Image2D_Format",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Metrics Tracking",
+      "group": 3,
+      "title": "多目标跟踪指标：MOTA、MOTP、IDF1 与 HOTA",
+      "url": "https://junxnone.github.io/aiwiki/#/1743_ML_Metrics_Tracking",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Pruning CNN",
+      "group": 3,
+      "title": "CNN 结构化剪枝",
+      "url": "https://junxnone.github.io/aiwiki/#/1748_MO_Pruning_CNN",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Postprocess NMS",
+      "group": 3,
+      "title": "NMS 的 CPU 与 GPU 实现，及后处理融合进模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1749_MO_Postprocess_NMS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools OV AsyncInfer",
+      "group": 3,
+      "title": "OpenVINO 同步与异步推理",
+      "url": "https://junxnone.github.io/aiwiki/#/1750_Tools_OV_AsyncInfer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools Jetson TensorRT",
+      "group": 3,
+      "title": "Jetson 平台与 TensorRT",
+      "url": "https://junxnone.github.io/aiwiki/#/1751_Tools_Jetson_TensorRT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Hardware Edge PowerBudget",
+      "group": 3,
+      "title": "边缘设备功耗约束",
+      "url": "https://junxnone.github.io/aiwiki/#/1752_Hardware_Edge_PowerBudget",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Tools Mobile NPU",
+      "group": 3,
+      "title": "手机 NPU 与端侧算子支持",
+      "url": "https://junxnone.github.io/aiwiki/#/1753_Tools_Mobile_NPU",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki MO Quantization Edge",
+      "group": 3,
+      "title": "端侧量化与精度",
+      "url": "https://junxnone.github.io/aiwiki/#/1754_MO_Quantization_Edge",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki x Pipeline LatencyBudget",
+      "group": 3,
+      "title": "延迟预算分解、流水线并行与零拷贝",
+      "url": "https://junxnone.github.io/aiwiki/#/1756_x_Pipeline_LatencyBudget",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki x Pipeline Serving",
+      "group": 3,
+      "title": "服务化推理：框架、动态批处理与 GPU 利用率",
+      "url": "https://junxnone.github.io/aiwiki/#/1757_x_Pipeline_Serving",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -23081,6 +24170,294 @@
       "group": 4,
       "title": "[TimeSeries RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1194_ML_Tasks_TimeSeries_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)",
       "url": "https://junxnone.github.io/aiwiki/#/",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image TaskTable",
+      "group": 4,
+      "title": "视觉任务对照与选型",
+      "url": "https://junxnone.github.io/aiwiki/#/1628_ML_Tasks_Image_TaskTable",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Image Compression JPEG",
+      "group": 4,
+      "title": "JPEG 压缩",
+      "url": "https://junxnone.github.io/aiwiki/#/1637_Media_Image_Compression_JPEG",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Image Compression PNG",
+      "group": 4,
+      "title": "PNG 无损压缩",
+      "url": "https://junxnone.github.io/aiwiki/#/1638_Media_Image_Compression_PNG",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Image Camera Lens",
+      "group": 4,
+      "title": "镜头选型：焦距、视场、景深与远心",
+      "url": "https://junxnone.github.io/aiwiki/#/1642_Media_Image_Camera_Lens",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Image Camera Lighting",
+      "group": 4,
+      "title": "工业光源与照明方式",
+      "url": "https://junxnone.github.io/aiwiki/#/1643_Media_Image_Camera_Lighting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Image Camera Distortion",
+      "group": 4,
+      "title": "镜头畸变与去畸变",
+      "url": "https://junxnone.github.io/aiwiki/#/1644_Media_Image_Camera_Distortion",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki Media Image Camera HandEye",
+      "group": 4,
+      "title": "手眼标定",
+      "url": "https://junxnone.github.io/aiwiki/#/1645_Media_Image_Camera_HandEye",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Op Convolution ReceptiveField",
+      "group": 4,
+      "title": "感受野与有效感受野",
+      "url": "https://junxnone.github.io/aiwiki/#/1666_ML_Op_Convolution_ReceptiveField",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Op Convolution Dilated",
+      "group": 4,
+      "title": "空洞卷积",
+      "url": "https://junxnone.github.io/aiwiki/#/1667_ML_Op_Convolution_Dilated",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Op Convolution Depthwise",
+      "group": 4,
+      "title": "深度可分离卷积",
+      "url": "https://junxnone.github.io/aiwiki/#/1668_ML_Op_Convolution_Depthwise",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Op Convolution Transposed",
+      "group": 4,
+      "title": "转置卷积与上采样",
+      "url": "https://junxnone.github.io/aiwiki/#/1669_ML_Op_Convolution_Transposed",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Op Convolution Deformable",
+      "group": 4,
+      "title": "可变形卷积",
+      "url": "https://junxnone.github.io/aiwiki/#/1670_ML_Op_Convolution_Deformable",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Op Convolution Group",
+      "group": 4,
+      "title": "分组卷积与通道混洗",
+      "url": "https://junxnone.github.io/aiwiki/#/1672_ML_Op_Convolution_Group",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Matting",
+      "group": 4,
+      "title": "图像抠图",
+      "url": "https://junxnone.github.io/aiwiki/#/1695_ML_Tasks_Image_Matting",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML NNS ANN IVFPQ",
+      "group": 4,
+      "title": "IVF 与乘积量化 PQ",
+      "url": "https://junxnone.github.io/aiwiki/#/1696_ML_NNS_ANN_IVFPQ",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image ReID",
+      "group": 4,
+      "title": "行人重识别 ReID",
+      "url": "https://junxnone.github.io/aiwiki/#/1699_ML_Tasks_Image_ReID",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image FineGrained",
+      "group": 4,
+      "title": "细粒度图像识别",
+      "url": "https://junxnone.github.io/aiwiki/#/1700_ML_Tasks_Image_FineGrained",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image LongTail",
+      "group": 4,
+      "title": "长尾识别",
+      "url": "https://junxnone.github.io/aiwiki/#/1701_ML_Tasks_Image_LongTail",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image FewShot",
+      "group": 4,
+      "title": "少样本学习：原型网络与 CLIP",
+      "url": "https://junxnone.github.io/aiwiki/#/1702_ML_Tasks_Image_FewShot",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Video Action",
+      "group": 4,
+      "title": "视频理解：动作识别与定位",
+      "url": "https://junxnone.github.io/aiwiki/#/1705_ML_Tasks_Video_Action",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Pose",
+      "group": 4,
+      "title": "人体姿态与关键点检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1706_ML_Tasks_Image_Pose",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image SuperResolution",
+      "group": 4,
+      "title": "图像超分辨率",
+      "url": "https://junxnone.github.io/aiwiki/#/1707_ML_Tasks_Image_SuperResolution",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Denoise",
+      "group": 4,
+      "title": "深度图像去噪",
+      "url": "https://junxnone.github.io/aiwiki/#/1708_ML_Tasks_Image_Denoise",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Deblur",
+      "group": 4,
+      "title": "运动模糊与去模糊",
+      "url": "https://junxnone.github.io/aiwiki/#/1709_ML_Tasks_Image_Deblur",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image LowLight",
+      "group": 4,
+      "title": "低光图像增强：Retinex 与深度方法",
+      "url": "https://junxnone.github.io/aiwiki/#/1710_ML_Tasks_Image_LowLight",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Depth",
+      "group": 4,
+      "title": "单目深度估计",
+      "url": "https://junxnone.github.io/aiwiki/#/1711_ML_Tasks_Image_Depth",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image OpticalFlow",
+      "group": 4,
+      "title": "深度光流：FlowNet 与 RAFT",
+      "url": "https://junxnone.github.io/aiwiki/#/1712_ML_Tasks_Image_OpticalFlow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki 3D Camera Stereo Disparity",
+      "group": 4,
+      "title": "双目视差、深度与 SGM",
+      "url": "https://junxnone.github.io/aiwiki/#/1725_3D_Camera_Stereo_Disparity",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Metrics Image Quality",
+      "group": 4,
+      "title": "图像质量指标：PSNR、SSIM、LPIPS 与 FID",
+      "url": "https://junxnone.github.io/aiwiki/#/1744_ML_Metrics_Image_Quality",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML PreP DataAug Geometric",
+      "group": 4,
+      "title": "基础数据增强：几何、色彩与标注同步变换",
+      "url": "https://junxnone.github.io/aiwiki/#/1745_ML_PreP_DataAug_Geometric",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML PreP DataAug MixMosaic",
+      "group": 4,
+      "title": "Mixup、CutMix 与 Mosaic",
+      "url": "https://junxnone.github.io/aiwiki/#/1746_ML_PreP_DataAug_MixMosaic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML PreP DataAug Synthetic",
+      "group": 4,
+      "title": "合成数据、域随机化与域适应",
+      "url": "https://junxnone.github.io/aiwiki/#/1747_ML_PreP_DataAug_Synthetic",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -28297,6 +29674,204 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki Media Image Camera Calibration Accuracy",
+      "group": 5,
+      "title": "标定精度评估",
+      "url": "https://junxnone.github.io/aiwiki/#/1646_Media_Image_Camera_Calibration_Accuracy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Classification ConvNeXt",
+      "group": 5,
+      "title": "ConvNeXt",
+      "url": "https://junxnone.github.io/aiwiki/#/1671_ML_Tasks_Image_Classification_ConvNeXt",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Classification GhostNet",
+      "group": 5,
+      "title": "GhostNet",
+      "url": "https://junxnone.github.io/aiwiki/#/1673_ML_Tasks_Image_Classification_GhostNet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Vision Mamba",
+      "group": 5,
+      "title": "状态空间模型用于视觉",
+      "url": "https://junxnone.github.io/aiwiki/#/1675_ML_Tasks_Image_Vision_Mamba",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection Decoupled",
+      "group": 5,
+      "title": "解耦头与 Anchor-Free",
+      "url": "https://junxnone.github.io/aiwiki/#/1682_ML_Tasks_Image_Detection_Decoupled",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection FCOS",
+      "group": 5,
+      "title": "FCOS",
+      "url": "https://junxnone.github.io/aiwiki/#/1685_ML_Tasks_Image_Detection_FCOS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection CenterNet",
+      "group": 5,
+      "title": "CenterNet",
+      "url": "https://junxnone.github.io/aiwiki/#/1686_ML_Tasks_Image_Detection_CenterNet",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection RTDETR",
+      "group": 5,
+      "title": "RT-DETR",
+      "url": "https://junxnone.github.io/aiwiki/#/1687_ML_Tasks_Image_Detection_RTDETR",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection OWLViT",
+      "group": 5,
+      "title": "OWL-ViT",
+      "url": "https://junxnone.github.io/aiwiki/#/1688_ML_Tasks_Image_Detection_OWLViT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection SAHI",
+      "group": 5,
+      "title": "小目标检测：SAHI、高分辨率与特征金字塔",
+      "url": "https://junxnone.github.io/aiwiki/#/1689_ML_Tasks_Image_Detection_SAHI",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection OBB",
+      "group": 5,
+      "title": "旋转框检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1690_ML_Tasks_Image_Detection_OBB",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection Anchor",
+      "group": 5,
+      "title": "Anchor 设计与聚类",
+      "url": "https://junxnone.github.io/aiwiki/#/1691_ML_Tasks_Image_Detection_Anchor",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection NMS",
+      "group": 5,
+      "title": "NMS、Soft-NMS 与 WBF",
+      "url": "https://junxnone.github.io/aiwiki/#/1692_ML_Tasks_Image_Detection_NMS",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Segmentation Mask2Former",
+      "group": 5,
+      "title": "Mask2Former 与全景分割",
+      "url": "https://junxnone.github.io/aiwiki/#/1693_ML_Tasks_Image_Segmentation_Mask2Former",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Segmentation SAM2",
+      "group": 5,
+      "title": "SAM 2",
+      "url": "https://junxnone.github.io/aiwiki/#/1694_ML_Tasks_Image_Segmentation_SAM2",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Face Pipeline",
+      "group": 5,
+      "title": "人脸识别流程",
+      "url": "https://junxnone.github.io/aiwiki/#/1698_ML_Tasks_Image_Face_Pipeline",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Tracking SORT",
+      "group": 5,
+      "title": "多目标跟踪：SORT、DeepSORT 与 ByteTrack",
+      "url": "https://junxnone.github.io/aiwiki/#/1703_ML_Tasks_Image_Tracking_SORT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Tracking SOT",
+      "group": 5,
+      "title": "单目标跟踪：孪生网络与 Transformer",
+      "url": "https://junxnone.github.io/aiwiki/#/1704_ML_Tasks_Image_Tracking_SOT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image OCR Layout",
+      "group": 5,
+      "title": "版面分析与检测",
+      "url": "https://junxnone.github.io/aiwiki/#/1713_ML_Tasks_Image_OCR_Layout",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image OCR Table",
+      "group": 5,
+      "title": "表格结构识别",
+      "url": "https://junxnone.github.io/aiwiki/#/1714_ML_Tasks_Image_OCR_Table",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image OCR Formula",
+      "group": 5,
+      "title": "数学公式识别",
+      "url": "https://junxnone.github.io/aiwiki/#/1715_ML_Tasks_Image_OCR_Formula",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image OCR DocParsing",
+      "group": 5,
+      "title": "文档解析流水线",
+      "url": "https://junxnone.github.io/aiwiki/#/1716_ML_Tasks_Image_OCR_DocParsing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Tasks Image Classification MobileNet V1",
       "group": 6,
       "title": "MobileNet V1",
@@ -28436,6 +30011,24 @@
       "group": 6,
       "title": "YOLO V5",
       "url": "https://junxnone.github.io/aiwiki/#/0379_ML_Tasks_Image_Detection_YOLO_V5",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection YOLO V9V10",
+      "group": 6,
+      "title": "YOLOv9 与 YOLOv10",
+      "url": "https://junxnone.github.io/aiwiki/#/1683_ML_Tasks_Image_Detection_YOLO_V9V10",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki ML Tasks Image Detection YOLO V11",
+      "group": 6,
+      "title": "YOLO11",
+      "url": "https://junxnone.github.io/aiwiki/#/1684_ML_Tasks_Image_Detection_YOLO_V11",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -30792,6 +32385,118 @@
     {
       "source": "linux Security",
       "target": "linux Security Falco",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security AppArmorProfile",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security Kerberos",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security LDAPSSSD",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security CVEPatch",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security Wazuh",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security Suricata",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security SBOM",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security SELinuxPolicy",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security eBPFSec",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security gVisorKata",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security seccompProfile",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security IncidentResponse",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security Volatility",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security PKI",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security 2FA",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "linux Security",
+      "target": "linux Security Kali",
       "value": 2,
       "visible": true,
       "expand": true
@@ -37216,6 +38921,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki 3D",
+      "target": "aiwiki 3D Rotation",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki OpenCV",
       "target": "aiwiki OpenCV IP",
       "value": 2,
@@ -37330,6 +39042,13 @@
     {
       "source": "aiwiki OpenCV",
       "target": "aiwiki OpenCV GAPI",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV",
+      "target": "aiwiki OpenCV DNN",
       "value": 2,
       "visible": true,
       "expand": true
@@ -37456,6 +39175,76 @@
     {
       "source": "aiwiki CV",
       "target": "aiwiki CV RoadMap",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV History",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV Noise",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV ConnectedComponents",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV FrequencyFilter",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV Wavelet",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV Matching",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV Stitching",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV BoW",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV Subpixel",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV",
+      "target": "aiwiki CV Measurement",
       "value": 2,
       "visible": true,
       "expand": true
@@ -38126,6 +39915,27 @@
       "expand": true
     },
     {
+      "source": "aiwiki Tools",
+      "target": "aiwiki Tools timm",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools",
+      "target": "aiwiki Tools Ultralytics",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Tools",
+      "target": "aiwiki Tools FAISS",
+      "value": 2,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML",
       "target": "aiwiki ML Tasks",
       "value": 2,
@@ -38385,6 +40195,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki Tools Label",
+      "target": "aiwiki Tools Label SAMAssist",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML AutoML",
       "target": "aiwiki ML AutoML HPO",
       "value": 3,
@@ -38518,6 +40335,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki Datasets Image2D",
+      "target": "aiwiki Datasets Image2D Format",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki Media Video",
       "target": "aiwiki Media Video Codec",
       "value": 3,
@@ -38546,6 +40370,20 @@
       "expand": true
     },
     {
+      "source": "aiwiki Media Video",
+      "target": "aiwiki Media Video RTSP",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Media Video",
+      "target": "aiwiki Media Video WebRTC",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki 3D Camera",
       "target": "aiwiki 3D Camera 双目",
       "value": 3,
@@ -38567,6 +40405,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki 3D Camera",
+      "target": "aiwiki 3D Camera ToF",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki CV Feature",
       "target": "aiwiki CV Feature Moravec",
       "value": 3,
@@ -38583,6 +40428,27 @@
     {
       "source": "aiwiki CV Feature",
       "target": "aiwiki CV Feature SIFT",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV Feature",
+      "target": "aiwiki CV Feature SURF",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV Feature",
+      "target": "aiwiki CV Feature ORB",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki CV Feature",
+      "target": "aiwiki CV Feature HOG",
       "value": 3,
       "visible": true,
       "expand": true
@@ -38744,6 +40610,13 @@
     {
       "source": "aiwiki ML Metrics",
       "target": "aiwiki ML Metrics Efficiency",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Metrics",
+      "target": "aiwiki ML Metrics Tracking",
       "value": 3,
       "visible": true,
       "expand": true
@@ -39029,6 +40902,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki Tools OV",
+      "target": "aiwiki Tools OV AsyncInfer",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki MO KD",
       "target": "aiwiki MO KD s",
       "value": 3,
@@ -39204,6 +41084,20 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Transformer",
+      "target": "aiwiki ML Transformer Swin",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki 3D DL",
+      "target": "aiwiki 3D DL PointPillars",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki Tools Darknet",
       "target": "aiwiki Tools Darknet AlexeyAB",
       "value": 3,
@@ -39213,6 +41107,27 @@
     {
       "source": "aiwiki Tools Darknet",
       "target": "aiwiki Tools Darknet cfgFiles",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML SSL",
+      "target": "aiwiki ML SSL Contrastive",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML SSL",
+      "target": "aiwiki ML SSL MAE",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML SSL",
+      "target": "aiwiki ML SSL DINOv2",
       "value": 3,
       "visible": true,
       "expand": true
@@ -39283,6 +41198,13 @@
     {
       "source": "aiwiki MO Quantization",
       "target": "aiwiki MO Quantization Tools",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki MO Quantization",
+      "target": "aiwiki MO Quantization Edge",
       "value": 3,
       "visible": true,
       "expand": true
@@ -39381,6 +41303,27 @@
     {
       "source": "aiwiki Media Image",
       "target": "aiwiki Media Image Affine",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Media Image",
+      "target": "aiwiki Media Image HDR",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Media Image",
+      "target": "aiwiki Media Image Interpolation",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Media Image",
+      "target": "aiwiki Media Image Pyramid",
       "value": 3,
       "visible": true,
       "expand": true
@@ -39988,6 +41931,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki 3D Tools",
+      "target": "aiwiki 3D Tools Open3D",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki Media Tools",
       "target": "aiwiki Media Tools GStreamer",
       "value": 3,
@@ -40009,6 +41959,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki Media Tools",
+      "target": "aiwiki Media Tools DeepStream",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki 3D Algos",
       "target": "aiwiki 3D Algos Registration",
       "value": 3,
@@ -40025,6 +41982,34 @@
     {
       "source": "aiwiki 3D Algos",
       "target": "aiwiki 3D Algos triangulation",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki 3D Algos",
+      "target": "aiwiki 3D Algos SfM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki 3D Algos",
+      "target": "aiwiki 3D Algos SLAM",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki 3D Algos",
+      "target": "aiwiki 3D Algos NeRF",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki 3D Algos",
+      "target": "aiwiki 3D Algos 3DGS",
       "value": 3,
       "visible": true,
       "expand": true
@@ -40060,6 +42045,13 @@
     {
       "source": "aiwiki 3D Cloud",
       "target": "aiwiki 3D Cloud Features",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki 3D Cloud",
+      "target": "aiwiki 3D Cloud Normal",
       "value": 3,
       "visible": true,
       "expand": true
@@ -40415,6 +42407,20 @@
       "expand": true
     },
     {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM Architecture",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki LM VLM",
+      "target": "aiwiki LM VLM DocVQA",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki paper RDT",
       "target": "aiwiki paper RDT CN",
       "value": 3,
@@ -40585,6 +42591,13 @@
     {
       "source": "aiwiki MO Pruning",
       "target": "aiwiki MO Pruning History",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki MO Pruning",
+      "target": "aiwiki MO Pruning CNN",
       "value": 3,
       "visible": true,
       "expand": true
@@ -41381,6 +43394,48 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Op Convolution",
+      "target": "aiwiki ML Op Convolution ReceptiveField",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Op Convolution",
+      "target": "aiwiki ML Op Convolution Dilated",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Op Convolution",
+      "target": "aiwiki ML Op Convolution Depthwise",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Op Convolution",
+      "target": "aiwiki ML Op Convolution Transposed",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Op Convolution",
+      "target": "aiwiki ML Op Convolution Deformable",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Op Convolution",
+      "target": "aiwiki ML Op Convolution Group",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML AutoML HPO",
       "target": "aiwiki ML AutoML HPO BO",
       "value": 4,
@@ -41619,6 +43674,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML NNS ANN",
+      "target": "aiwiki ML NNS ANN IVFPQ",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML NNS KDTree",
       "target": "aiwiki ML NNS KDTree FLANN",
       "value": 4,
@@ -41691,6 +43753,34 @@
     {
       "source": "aiwiki Media Image Camera",
       "target": "aiwiki Media Image Camera Exposure",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Media Image Camera",
+      "target": "aiwiki Media Image Camera Lens",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Media Image Camera",
+      "target": "aiwiki Media Image Camera Lighting",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Media Image Camera",
+      "target": "aiwiki Media Image Camera Distortion",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki Media Image Camera",
+      "target": "aiwiki Media Image Camera HandEye",
       "value": 4,
       "visible": true,
       "expand": true
@@ -42046,6 +44136,27 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML PreP DataAug",
+      "target": "aiwiki ML PreP DataAug Geometric",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML PreP DataAug",
+      "target": "aiwiki ML PreP DataAug MixMosaic",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML PreP DataAug",
+      "target": "aiwiki ML PreP DataAug Synthetic",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Op Dropout",
       "target": "aiwiki ML Op Dropout MS",
       "value": 4,
@@ -42300,6 +44411,97 @@
     {
       "source": "aiwiki ML Tasks Image",
       "target": "aiwiki ML Tasks Image SHR",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image TaskTable",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image Matting",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image ReID",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image FineGrained",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image LongTail",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image FewShot",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image Pose",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image SuperResolution",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image Denoise",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image Deblur",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image LowLight",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image Depth",
+      "value": 4,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image",
+      "target": "aiwiki ML Tasks Image OpticalFlow",
       "value": 4,
       "visible": true,
       "expand": true
@@ -42704,6 +44906,20 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks Image Classification",
+      "target": "aiwiki ML Tasks Image Classification ConvNeXt",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Classification",
+      "target": "aiwiki ML Tasks Image Classification GhostNet",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki 3D Tools PCL IO",
       "target": "aiwiki 3D Tools PCL IO PCD",
       "value": 5,
@@ -42844,6 +45060,69 @@
       "expand": true
     },
     {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection Decoupled",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection FCOS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection CenterNet",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection RTDETR",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection OWLViT",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection SAHI",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection OBB",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection Anchor",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection",
+      "target": "aiwiki ML Tasks Image Detection NMS",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks Image Segmentation",
       "target": "aiwiki ML Tasks Image Segmentation FCN",
       "value": 5,
@@ -42888,6 +45167,20 @@
     {
       "source": "aiwiki ML Tasks Image Segmentation",
       "target": "aiwiki ML Tasks Image Segmentation PSPNet",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Segmentation",
+      "target": "aiwiki ML Tasks Image Segmentation Mask2Former",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Segmentation",
+      "target": "aiwiki ML Tasks Image Segmentation SAM2",
       "value": 5,
       "visible": true,
       "expand": true
@@ -43042,6 +45335,34 @@
     {
       "source": "aiwiki ML Tasks Image OCR",
       "target": "aiwiki ML Tasks Image OCR Attention",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image OCR",
+      "target": "aiwiki ML Tasks Image OCR Layout",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image OCR",
+      "target": "aiwiki ML Tasks Image OCR Table",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image OCR",
+      "target": "aiwiki ML Tasks Image OCR Formula",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image OCR",
+      "target": "aiwiki ML Tasks Image OCR DocParsing",
       "value": 5,
       "visible": true,
       "expand": true
@@ -45140,6 +47461,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki Media Image Camera Calibration",
+      "target": "aiwiki Media Image Camera Calibration Accuracy",
+      "value": 5,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki ML Tasks Image Classification MobileNet",
       "target": "aiwiki ML Tasks Image Classification MobileNet V1",
       "value": 6,
@@ -45212,6 +47540,20 @@
     {
       "source": "aiwiki ML Tasks Image Detection YOLO",
       "target": "aiwiki ML Tasks Image Detection YOLO V5",
+      "value": 6,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection YOLO",
+      "target": "aiwiki ML Tasks Image Detection YOLO V9V10",
+      "value": 6,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki ML Tasks Image Detection YOLO",
+      "target": "aiwiki ML Tasks Image Detection YOLO V11",
       "value": 6,
       "visible": true,
       "expand": true
