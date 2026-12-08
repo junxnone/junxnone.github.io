@@ -22456,6 +22456,708 @@
       "childLinks": []
     },
     {
+      "id": "aiwiki OpenCV SIMD Overview",
+      "group": 3,
+      "title": "Universal Intrinsics 设计与文件组织",
+      "url": "https://junxnone.github.io/aiwiki/#/1759_OpenCV_SIMD_Overview",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV SIMD CPUDispatch",
+      "group": 3,
+      "title": "CPU 特性检测与多版本分派",
+      "url": "https://junxnone.github.io/aiwiki/#/1762_OpenCV_SIMD_CPUDispatch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV SIMD ISA",
+      "group": 3,
+      "title": "各指令集的特性与坑",
+      "url": "https://junxnone.github.io/aiwiki/#/1763_OpenCV_SIMD_ISA",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV SIMD Practice",
+      "group": 3,
+      "title": "从标量到 SIMD 的算子改写",
+      "url": "https://junxnone.github.io/aiwiki/#/1764_OpenCV_SIMD_Practice",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV SIMD Verification",
+      "group": 3,
+      "title": "多 ISA 一致性验证",
+      "url": "https://junxnone.github.io/aiwiki/#/1765_OpenCV_SIMD_Verification",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ParallelFor Framework",
+      "group": 3,
+      "title": "parallel_for_ 的实现",
+      "url": "https://junxnone.github.io/aiwiki/#/1766_OpenCV_ParallelFor_Framework",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ParallelFor Config",
+      "group": 3,
+      "title": "并行后端与线程数配置",
+      "url": "https://junxnone.github.io/aiwiki/#/1767_OpenCV_ParallelFor_Config",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ParallelFor Practice",
+      "group": 3,
+      "title": "为串行算子加并行",
+      "url": "https://junxnone.github.io/aiwiki/#/1768_OpenCV_ParallelFor_Practice",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV IPP Integration",
+      "group": 3,
+      "title": "IPP 的接入方式与开关",
+      "url": "https://junxnone.github.io/aiwiki/#/1769_OpenCV_IPP_Integration",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV HAL Replacement",
+      "group": 3,
+      "title": "HAL 函数级替换接口",
+      "url": "https://junxnone.github.io/aiwiki/#/1770_OpenCV_HAL_Replacement",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV CPUOpt Memory",
+      "group": 3,
+      "title": "访存优化：对齐、分块、滑动窗口与定点",
+      "url": "https://junxnone.github.io/aiwiki/#/1771_OpenCV_CPUOpt_Memory",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV OpenCL Architecture",
+      "group": 3,
+      "title": "OpenCL 加速架构",
+      "url": "https://junxnone.github.io/aiwiki/#/1772_OpenCV_OpenCL_Architecture",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV OpenCL UMat",
+      "group": 3,
+      "title": "UMat 内存模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1773_OpenCV_OpenCL_UMat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV OpenCL Dispatch",
+      "group": 3,
+      "title": "算子如何走到 OpenCL",
+      "url": "https://junxnone.github.io/aiwiki/#/1774_OpenCV_OpenCL_Dispatch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV OpenCL KernelBuild",
+      "group": 3,
+      "title": "kernel 的嵌入、编译与缓存",
+      "url": "https://junxnone.github.io/aiwiki/#/1775_OpenCV_OpenCL_KernelBuild",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV OpenCL KernelWalkthrough",
+      "group": 3,
+      "title": "kernel 解析",
+      "url": "https://junxnone.github.io/aiwiki/#/1776_OpenCV_OpenCL_KernelWalkthrough",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV OpenCL KernelTuning",
+      "group": 3,
+      "title": "kernel 调优",
+      "url": "https://junxnone.github.io/aiwiki/#/1777_OpenCV_OpenCL_KernelTuning",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV OpenCL DebugVerify",
+      "group": 3,
+      "title": "性能剖析、调试与精度对齐",
+      "url": "https://junxnone.github.io/aiwiki/#/1778_OpenCV_OpenCL_DebugVerify",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV OpenCL PortOperator",
+      "group": 3,
+      "title": "把 CPU 算子改写成 OpenCL 算子",
+      "url": "https://junxnone.github.io/aiwiki/#/1779_OpenCV_OpenCL_PortOperator",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Test Overview",
+      "group": 3,
+      "title": "测试体系总览",
+      "url": "https://junxnone.github.io/aiwiki/#/1780_OpenCV_Test_Overview",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Test TSFramework",
+      "group": 3,
+      "title": "ts 测试框架",
+      "url": "https://junxnone.github.io/aiwiki/#/1781_OpenCV_Test_TSFramework",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Test Accuracy",
+      "group": 3,
+      "title": "精度测试写法",
+      "url": "https://junxnone.github.io/aiwiki/#/1782_OpenCV_Test_Accuracy",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV PerfTest Writing",
+      "group": 3,
+      "title": "性能测试写法",
+      "url": "https://junxnone.github.io/aiwiki/#/1783_OpenCV_PerfTest_Writing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Test MultiBackend",
+      "group": 3,
+      "title": "多后端测试",
+      "url": "https://junxnone.github.io/aiwiki/#/1784_OpenCV_Test_MultiBackend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Test Quality",
+      "group": 3,
+      "title": "质量保障：Sanitizer、覆盖率、fuzz 与 CI",
+      "url": "https://junxnone.github.io/aiwiki/#/1785_OpenCV_Test_Quality",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Prerequisite Arch",
+      "group": 3,
+      "title": "体系结构：cache、对齐、伪共享与多线程可见性",
+      "url": "https://junxnone.github.io/aiwiki/#/1786_OpenCV_Prerequisite_Arch",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Prerequisite Numeric",
+      "group": 3,
+      "title": "数值与精度：浮点、定点、饱和与 bit-exact",
+      "url": "https://junxnone.github.io/aiwiki/#/1787_OpenCV_Prerequisite_Numeric",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Prerequisite Tools",
+      "group": 3,
+      "title": "工程工具：CMake、Git 与调试入门",
+      "url": "https://junxnone.github.io/aiwiki/#/1788_OpenCV_Prerequisite_Tools",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Overview Versions",
+      "group": 3,
+      "title": "版本演进与仓库分工",
+      "url": "https://junxnone.github.io/aiwiki/#/1789_OpenCV_Overview_Versions",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Architecture Modules",
+      "group": 3,
+      "title": "模块依赖与源码目录",
+      "url": "https://junxnone.github.io/aiwiki/#/1790_OpenCV_Architecture_Modules",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Architecture API",
+      "group": 3,
+      "title": "API 边界、ABI 与弃用策略",
+      "url": "https://junxnone.github.io/aiwiki/#/1791_OpenCV_Architecture_API",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Config Runtime",
+      "group": 3,
+      "title": "运行时配置、日志与构建信息",
+      "url": "https://junxnone.github.io/aiwiki/#/1792_OpenCV_Config_Runtime",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Build CMake",
+      "group": 3,
+      "title": "CMake 构建：流程、选项、依赖与排查",
+      "url": "https://junxnone.github.io/aiwiki/#/1793_OpenCV_Build_CMake",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Build Module",
+      "group": 3,
+      "title": "模块系统：目录规范、CMake 函数与新增模块",
+      "url": "https://junxnone.github.io/aiwiki/#/1794_OpenCV_Build_Module",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Build Backend",
+      "group": 3,
+      "title": "后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan",
+      "url": "https://junxnone.github.io/aiwiki/#/1795_OpenCV_Build_Backend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Build Platform",
+      "group": 3,
+      "title": "跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V",
+      "url": "https://junxnone.github.io/aiwiki/#/1796_OpenCV_Build_Platform",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Build Debug",
+      "group": 3,
+      "title": "用 gdb 与 lldb 调试 OpenCV 内部",
+      "url": "https://junxnone.github.io/aiwiki/#/1797_OpenCV_Build_Debug",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Build Release",
+      "group": 3,
+      "title": "发行与分发：Python wheel、静态库与许可证",
+      "url": "https://junxnone.github.io/aiwiki/#/1798_OpenCV_Build_Release",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Core Mat",
+      "group": 3,
+      "title": "Mat 内存模型：头与数据分离、step、分配器与 TLS",
+      "url": "https://junxnone.github.io/aiwiki/#/1799_OpenCV_Core_Mat",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Core InputArray",
+      "group": 3,
+      "title": "接口抽象：InputArray、类型系统与 MatExpr",
+      "url": "https://junxnone.github.io/aiwiki/#/1800_OpenCV_Core_InputArray",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Core Utility",
+      "group": 3,
+      "title": "通用设施：Algorithm、FileStorage 与 TickMeter",
+      "url": "https://junxnone.github.io/aiwiki/#/1801_OpenCV_Core_Utility",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Core Numeric",
+      "group": 3,
+      "title": "数值算法：矩阵运算、DFT 与 kmeans PCA RNG",
+      "url": "https://junxnone.github.io/aiwiki/#/1802_OpenCV_Core_Numeric",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Core Interop",
+      "group": 3,
+      "title": "与 PyTorch、Eigen 的零拷贝互操作",
+      "url": "https://junxnone.github.io/aiwiki/#/1803_OpenCV_Core_Interop",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Profile Tools",
+      "group": 3,
+      "title": "性能分析工具：perf、VTune、Valgrind 与 OpenCV trace",
+      "url": "https://junxnone.github.io/aiwiki/#/1804_OpenCV_Profile_Tools",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Profile Method",
+      "group": 3,
+      "title": "性能分析方法：Roofline、微基准与收益验证",
+      "url": "https://junxnone.github.io/aiwiki/#/1805_OpenCV_Profile_Method",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ImgProc Filter",
+      "group": 3,
+      "title": "滤波内部：FilterEngine、filter2D 与边界处理",
+      "url": "https://junxnone.github.io/aiwiki/#/1806_OpenCV_ImgProc_Filter",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ImgProc Warp",
+      "group": 3,
+      "title": "几何变换内部：resize、warpAffine、remap 与定点插值表",
+      "url": "https://junxnone.github.io/aiwiki/#/1807_OpenCV_ImgProc_Warp",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ImgProc ColorLUT",
+      "group": 3,
+      "title": "颜色与点运算：cvtColor、LUT 与 convertScaleAbs",
+      "url": "https://junxnone.github.io/aiwiki/#/1808_OpenCV_ImgProc_ColorLUT",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ImgProc Morph",
+      "group": 3,
+      "title": "形态学、直方图与积分图的优化",
+      "url": "https://junxnone.github.io/aiwiki/#/1809_OpenCV_ImgProc_Morph",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ImgProc Shape",
+      "group": 3,
+      "title": "形状分析内部：findContours、矩、凸包与轮廓特征",
+      "url": "https://junxnone.github.io/aiwiki/#/1810_OpenCV_ImgProc_Shape",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Features Detector",
+      "group": 3,
+      "title": "特征点内部：FAST、ORB、SIFT 与 Feature2D 接口",
+      "url": "https://junxnone.github.io/aiwiki/#/1811_OpenCV_Features_Detector",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Features Matcher",
+      "group": 3,
+      "title": "匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现",
+      "url": "https://junxnone.github.io/aiwiki/#/1812_OpenCV_Features_Matcher",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Geometry RANSAC",
+      "group": 3,
+      "title": "几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt",
+      "url": "https://junxnone.github.io/aiwiki/#/1813_OpenCV_Geometry_RANSAC",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Calib Camera",
+      "group": 3,
+      "title": "相机标定内部：calibrateCamera、棋盘格检测与鱼眼模型",
+      "url": "https://junxnone.github.io/aiwiki/#/1814_OpenCV_Calib_Camera",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Calib PnP",
+      "group": 3,
+      "title": "位姿估计内部：solvePnP 各算法与 RANSAC 重投影",
+      "url": "https://junxnone.github.io/aiwiki/#/1815_OpenCV_Calib_PnP",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Calib Stereo",
+      "group": 3,
+      "title": "立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify",
+      "url": "https://junxnone.github.io/aiwiki/#/1816_OpenCV_Calib_Stereo",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Video OpticalFlow",
+      "group": 3,
+      "title": "光流内部：calcOpticalFlowPyrLK 与 Farneback",
+      "url": "https://junxnone.github.io/aiwiki/#/1817_OpenCV_Video_OpticalFlow",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ObjDetect Cascade",
+      "group": 3,
+      "title": "经典检测器：Haar 与 LBP 级联、HOGDescriptor",
+      "url": "https://junxnone.github.io/aiwiki/#/1818_OpenCV_ObjDetect_Cascade",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ObjDetect Marker",
+      "group": 3,
+      "title": "标记与人脸：QRCodeDetector、ArUco 与 FaceDetectorYN",
+      "url": "https://junxnone.github.io/aiwiki/#/1819_OpenCV_ObjDetect_Marker",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Photo Stitching",
+      "group": 3,
+      "title": "计算摄影与拼接：photo 模块与 Stitcher 流水线",
+      "url": "https://junxnone.github.io/aiwiki/#/1820_OpenCV_Photo_Stitching",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV ImgCodecs Codec",
+      "group": 3,
+      "title": "imgcodecs：编解码器选择、imread 参数、新增格式与安全",
+      "url": "https://junxnone.github.io/aiwiki/#/1821_OpenCV_ImgCodecs_Codec",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV VideoIO Backend",
+      "group": 3,
+      "title": "videoio 后端：选择、优先级、插件与新增后端",
+      "url": "https://junxnone.github.io/aiwiki/#/1822_OpenCV_VideoIO_Backend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV VideoIO Property",
+      "group": 3,
+      "title": "VideoCapture 与 VideoWriter：属性、编码器与硬件加速",
+      "url": "https://junxnone.github.io/aiwiki/#/1823_OpenCV_VideoIO_Property",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV HighGUI Backend",
+      "group": 3,
+      "title": "highgui：窗口后端、GTK Qt Win32 与无头环境",
+      "url": "https://junxnone.github.io/aiwiki/#/1824_OpenCV_HighGUI_Backend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV CUDA Module",
+      "group": 3,
+      "title": "CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev",
+      "url": "https://junxnone.github.io/aiwiki/#/1825_OpenCV_CUDA_Module",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV CUDA Kernel",
+      "group": 3,
+      "title": "CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作",
+      "url": "https://junxnone.github.io/aiwiki/#/1826_OpenCV_CUDA_Kernel",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Accel Backend",
+      "group": 3,
+      "title": "其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则",
+      "url": "https://junxnone.github.io/aiwiki/#/1827_OpenCV_Accel_Backend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV GAPI Graph",
+      "group": 3,
+      "title": "G-API 内部：图表达、图编译、后端与 Fluid",
+      "url": "https://junxnone.github.io/aiwiki/#/1828_OpenCV_GAPI_Graph",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV GAPI Extend",
+      "group": 3,
+      "title": "G-API 扩展：自定义 kernel 与后端、流水线并行",
+      "url": "https://junxnone.github.io/aiwiki/#/1829_OpenCV_GAPI_Extend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV DNN Architecture",
+      "group": 3,
+      "title": "DNN 引擎架构：Net Layer Blob、新旧引擎与 importer",
+      "url": "https://junxnone.github.io/aiwiki/#/1830_OpenCV_DNN_Architecture",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV DNN Layer",
+      "group": 3,
+      "title": "DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状",
+      "url": "https://junxnone.github.io/aiwiki/#/1831_OpenCV_DNN_Layer",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV DNN Backend",
+      "group": 3,
+      "title": "DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化",
+      "url": "https://junxnone.github.io/aiwiki/#/1832_OpenCV_DNN_Backend",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Binding Python",
+      "group": 3,
+      "title": "Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存",
+      "url": "https://junxnone.github.io/aiwiki/#/1833_OpenCV_Binding_Python",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Binding PythonDev",
+      "group": 3,
+      "title": "Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根",
+      "url": "https://junxnone.github.io/aiwiki/#/1834_OpenCV_Binding_PythonDev",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Binding Others",
+      "group": 3,
+      "title": "其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API",
+      "url": "https://junxnone.github.io/aiwiki/#/1835_OpenCV_Binding_Others",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Doc Writing",
+      "group": 3,
+      "title": "文档开发：Doxygen 注释规范与教程示例编写",
+      "url": "https://junxnone.github.io/aiwiki/#/1836_OpenCV_Doc_Writing",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Contrib Process",
+      "group": 3,
+      "title": "贡献流程：issue、PR、性能优化 PR 与许可证",
+      "url": "https://junxnone.github.io/aiwiki/#/1837_OpenCV_Contrib_Process",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV Contrib Roadmap",
+      "group": 3,
+      "title": "社区路线：5.x 方向、跟踪上游与入门贡献点",
+      "url": "https://junxnone.github.io/aiwiki/#/1838_OpenCV_Contrib_Roadmap",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
       "id": "aiwiki ML Op Convolution Math",
       "group": 4,
       "title": "卷积 数学定义",
@@ -24467,6 +25169,24 @@
       "group": 4,
       "title": "合成数据、域随机化与域适应",
       "url": "https://junxnone.github.io/aiwiki/#/1747_ML_PreP_DataAug_Synthetic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV SIMD API Basic",
+      "group": 4,
+      "title": "基础 API：类型、加载存储、运算与规约",
+      "url": "https://junxnone.github.io/aiwiki/#/1760_OpenCV_SIMD_API_Basic",
+      "visible": true,
+      "expand": true,
+      "childLinks": []
+    },
+    {
+      "id": "aiwiki OpenCV SIMD API Advanced",
+      "group": 4,
+      "title": "进阶 API：转换、重排、点积与查表",
+      "url": "https://junxnone.github.io/aiwiki/#/1761_OpenCV_SIMD_API_Advanced",
       "visible": true,
       "expand": true,
       "childLinks": []
@@ -41247,6 +41967,13 @@
       "expand": true
     },
     {
+      "source": "aiwiki OpenCV IP",
+      "target": "aiwiki OpenCV IPP Integration",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki Media Image",
       "target": "aiwiki Media Image 2DImage",
       "value": 3,
@@ -42087,6 +42814,41 @@
       "expand": true
     },
     {
+      "source": "aiwiki OpenCV Core",
+      "target": "aiwiki OpenCV Core Mat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV Core",
+      "target": "aiwiki OpenCV Core InputArray",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV Core",
+      "target": "aiwiki OpenCV Core Utility",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV Core",
+      "target": "aiwiki OpenCV Core Numeric",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV Core",
+      "target": "aiwiki OpenCV Core Interop",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
       "source": "aiwiki OpenCV IO",
       "target": "aiwiki OpenCV IO RTSPCamera",
       "value": 3,
@@ -42110,6 +42872,125 @@
     {
       "source": "aiwiki OpenCV IO",
       "target": "aiwiki OpenCV IO Mat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV IPP",
+      "target": "aiwiki OpenCV IPP Integration",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV PerfTest",
+      "target": "aiwiki OpenCV PerfTest Writing",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV OpenCL",
+      "target": "aiwiki OpenCV OpenCL Architecture",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV OpenCL",
+      "target": "aiwiki OpenCV OpenCL UMat",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV OpenCL",
+      "target": "aiwiki OpenCV OpenCL Dispatch",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV OpenCL",
+      "target": "aiwiki OpenCV OpenCL KernelBuild",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV OpenCL",
+      "target": "aiwiki OpenCV OpenCL KernelWalkthrough",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV OpenCL",
+      "target": "aiwiki OpenCV OpenCL KernelTuning",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV OpenCL",
+      "target": "aiwiki OpenCV OpenCL DebugVerify",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV OpenCL",
+      "target": "aiwiki OpenCV OpenCL PortOperator",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV HAL",
+      "target": "aiwiki OpenCV HAL Replacement",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV ParallelFor",
+      "target": "aiwiki OpenCV ParallelFor Framework",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV ParallelFor",
+      "target": "aiwiki OpenCV ParallelFor Config",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV ParallelFor",
+      "target": "aiwiki OpenCV ParallelFor Practice",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV CPUOpt",
+      "target": "aiwiki OpenCV CPUOpt Memory",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV GAPI",
+      "target": "aiwiki OpenCV GAPI Graph",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV GAPI",
+      "target": "aiwiki OpenCV GAPI Extend",
       "value": 3,
       "visible": true,
       "expand": true
@@ -43384,6 +44265,27 @@
     {
       "source": "aiwiki LM Deploy",
       "target": "aiwiki LM Deploy AsyncQueue",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV DNN",
+      "target": "aiwiki OpenCV DNN Architecture",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV DNN",
+      "target": "aiwiki OpenCV DNN Layer",
+      "value": 3,
+      "visible": true,
+      "expand": true
+    },
+    {
+      "source": "aiwiki OpenCV DNN",
+      "target": "aiwiki OpenCV DNN Backend",
       "value": 3,
       "visible": true,
       "expand": true

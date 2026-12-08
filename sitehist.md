@@ -2,6 +2,86 @@
 
 #### **Created**
 
+- 2026-12-08 18:50&nbsp;&nbsp; [贡献流程：issue、PR、性能优化 PR 与许可证](aiwiki/1837_OpenCV_Contrib_Process)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Process
+- 2026-12-08 18:50&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](aiwiki/1838_OpenCV_Contrib_Roadmap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Roadmap
+- 2026-12-08 18:50&nbsp;&nbsp; [文档开发：Doxygen 注释规范与教程示例编写](aiwiki/1836_OpenCV_Doc_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Doc :bookmark:Writing
+- 2026-12-08 18:50&nbsp;&nbsp; [其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API](aiwiki/1835_OpenCV_Binding_Others)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Others
+- 2026-12-08 18:50&nbsp;&nbsp; [Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存](aiwiki/1833_OpenCV_Binding_Python)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Python
+- 2026-12-08 18:50&nbsp;&nbsp; [Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根](aiwiki/1834_OpenCV_Binding_PythonDev)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:PythonDev
+- 2026-12-08 18:49&nbsp;&nbsp; [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](aiwiki/1827_OpenCV_Accel_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Accel :bookmark:Backend
+- 2026-12-08 18:49&nbsp;&nbsp; [highgui：窗口后端、GTK Qt Win32 与无头环境](aiwiki/1824_OpenCV_HighGUI_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:HighGUI :bookmark:Backend
+- 2026-12-08 18:49&nbsp;&nbsp; [G-API 扩展：自定义 kernel 与后端、流水线并行](aiwiki/1829_OpenCV_GAPI_Extend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Extend
+- 2026-12-08 18:49&nbsp;&nbsp; [G-API 内部：图表达、图编译、后端与 Fluid](aiwiki/1828_OpenCV_GAPI_Graph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Graph
+- 2026-12-08 18:49&nbsp;&nbsp; [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](aiwiki/1830_OpenCV_DNN_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Architecture
+- 2026-12-08 18:49&nbsp;&nbsp; [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](aiwiki/1831_OpenCV_DNN_Layer)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Layer
+- 2026-12-08 18:49&nbsp;&nbsp; [DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化](aiwiki/1832_OpenCV_DNN_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Backend
+- 2026-12-08 18:49&nbsp;&nbsp; [CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作](aiwiki/1826_OpenCV_CUDA_Kernel)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Kernel
+- 2026-12-08 18:49&nbsp;&nbsp; [CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev](aiwiki/1825_OpenCV_CUDA_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Module
+- 2026-12-08 18:48&nbsp;&nbsp; [计算摄影与拼接：photo 模块与 Stitcher 流水线](aiwiki/1820_OpenCV_Photo_Stitching)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Photo :bookmark:Stitching
+- 2026-12-08 18:48&nbsp;&nbsp; [经典检测器：Haar 与 LBP 级联、HOGDescriptor](aiwiki/1818_OpenCV_ObjDetect_Cascade)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Cascade
+- 2026-12-08 18:48&nbsp;&nbsp; [标记与人脸：QRCodeDetector、ArUco 与 FaceDetectorYN](aiwiki/1819_OpenCV_ObjDetect_Marker)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Marker
+- 2026-12-08 18:48&nbsp;&nbsp; [光流内部：calcOpticalFlowPyrLK 与 Farneback](aiwiki/1817_OpenCV_Video_OpticalFlow)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Video :bookmark:OpticalFlow
+- 2026-12-08 18:48&nbsp;&nbsp; [videoio 后端：选择、优先级、插件与新增后端](aiwiki/1822_OpenCV_VideoIO_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Backend
+- 2026-12-08 18:48&nbsp;&nbsp; [imgcodecs：编解码器选择、imread 参数、新增格式与安全](aiwiki/1821_OpenCV_ImgCodecs_Codec)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgCodecs :bookmark:Codec
+- 2026-12-08 18:48&nbsp;&nbsp; [VideoCapture 与 VideoWriter：属性、编码器与硬件加速](aiwiki/1823_OpenCV_VideoIO_Property)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Property
+- 2026-12-08 18:47&nbsp;&nbsp; [立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify](aiwiki/1816_OpenCV_Calib_Stereo)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Stereo
+- 2026-12-08 18:47&nbsp;&nbsp; [相机标定内部：calibrateCamera、棋盘格检测与鱼眼模型](aiwiki/1814_OpenCV_Calib_Camera)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Camera
+- 2026-12-08 18:47&nbsp;&nbsp; [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](aiwiki/1811_OpenCV_Features_Detector)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Features :bookmark:Detector
+- 2026-12-08 18:47&nbsp;&nbsp; [形状分析内部：findContours、矩、凸包与轮廓特征](aiwiki/1810_OpenCV_ImgProc_Shape)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Shape
+- 2026-12-08 18:47&nbsp;&nbsp; [形态学、直方图与积分图的优化](aiwiki/1809_OpenCV_ImgProc_Morph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Morph
+- 2026-12-08 18:47&nbsp;&nbsp; [匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现](aiwiki/1812_OpenCV_Features_Matcher)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Features :bookmark:Matcher
+- 2026-12-08 18:47&nbsp;&nbsp; [几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt](aiwiki/1813_OpenCV_Geometry_RANSAC)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Geometry :bookmark:RANSAC
+- 2026-12-08 18:47&nbsp;&nbsp; [位姿估计内部：solvePnP 各算法与 RANSAC 重投影](aiwiki/1815_OpenCV_Calib_PnP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:PnP
+- 2026-12-08 18:46&nbsp;&nbsp; [颜色与点运算：cvtColor、LUT 与 convertScaleAbs](aiwiki/1808_OpenCV_ImgProc_ColorLUT)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:ColorLUT
+- 2026-12-08 18:46&nbsp;&nbsp; [通用设施：Algorithm、FileStorage 与 TickMeter](aiwiki/1801_OpenCV_Core_Utility)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Utility
+- 2026-12-08 18:46&nbsp;&nbsp; [滤波内部：FilterEngine、filter2D 与边界处理](aiwiki/1806_OpenCV_ImgProc_Filter)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Filter
+- 2026-12-08 18:46&nbsp;&nbsp; [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](aiwiki/1802_OpenCV_Core_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Numeric
+- 2026-12-08 18:46&nbsp;&nbsp; [性能分析方法：Roofline、微基准与收益验证](aiwiki/1805_OpenCV_Profile_Method)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Method
+- 2026-12-08 18:46&nbsp;&nbsp; [性能分析工具：perf、VTune、Valgrind 与 OpenCV trace](aiwiki/1804_OpenCV_Profile_Tools)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Tools
+- 2026-12-08 18:46&nbsp;&nbsp; [几何变换内部：resize、warpAffine、remap 与定点插值表](aiwiki/1807_OpenCV_ImgProc_Warp)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Warp
+- 2026-12-08 18:46&nbsp;&nbsp; [与 PyTorch、Eigen 的零拷贝互操作](aiwiki/1803_OpenCV_Core_Interop)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Interop
+- 2026-12-08 18:45&nbsp;&nbsp; [跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V](aiwiki/1796_OpenCV_Build_Platform)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Platform
+- 2026-12-08 18:45&nbsp;&nbsp; [用 gdb 与 lldb 调试 OpenCV 内部](aiwiki/1797_OpenCV_Build_Debug)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Debug
+- 2026-12-08 18:45&nbsp;&nbsp; [模块系统：目录规范、CMake 函数与新增模块](aiwiki/1794_OpenCV_Build_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Module
+- 2026-12-08 18:45&nbsp;&nbsp; [接口抽象：InputArray、类型系统与 MatExpr](aiwiki/1800_OpenCV_Core_InputArray)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:InputArray
+- 2026-12-08 18:45&nbsp;&nbsp; [后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan](aiwiki/1795_OpenCV_Build_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Backend
+- 2026-12-08 18:45&nbsp;&nbsp; [发行与分发：Python wheel、静态库与许可证](aiwiki/1798_OpenCV_Build_Release)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Release
+- 2026-12-08 18:45&nbsp;&nbsp; [Mat 内存模型：头与数据分离、step、分配器与 TLS](aiwiki/1799_OpenCV_Core_Mat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Mat
+- 2026-12-08 18:45&nbsp;&nbsp; [CMake 构建：流程、选项、依赖与排查](aiwiki/1793_OpenCV_Build_CMake)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:CMake
+- 2026-12-08 18:44&nbsp;&nbsp; [运行时配置、日志与构建信息](aiwiki/1792_OpenCV_Config_Runtime)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Config :bookmark:Runtime
+- 2026-12-08 18:44&nbsp;&nbsp; [版本演进与仓库分工](aiwiki/1789_OpenCV_Overview_Versions)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Overview :bookmark:Versions
+- 2026-12-08 18:44&nbsp;&nbsp; [模块依赖与源码目录](aiwiki/1790_OpenCV_Architecture_Modules)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Architecture :bookmark:Modules
+- 2026-12-08 18:44&nbsp;&nbsp; [数值与精度：浮点、定点、饱和与 bit-exact](aiwiki/1787_OpenCV_Prerequisite_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Numeric
+- 2026-12-08 18:44&nbsp;&nbsp; [工程工具：CMake、Git 与调试入门](aiwiki/1788_OpenCV_Prerequisite_Tools)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Tools
+- 2026-12-08 18:44&nbsp;&nbsp; [体系结构：cache、对齐、伪共享与多线程可见性](aiwiki/1786_OpenCV_Prerequisite_Arch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Arch
+- 2026-12-08 18:44&nbsp;&nbsp; [API 边界、ABI 与弃用策略](aiwiki/1791_OpenCV_Architecture_API)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Architecture :bookmark:API
+- 2026-12-08 16:08&nbsp;&nbsp; [质量保障：Sanitizer、覆盖率、fuzz 与 CI](aiwiki/1785_OpenCV_Test_Quality)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Quality
+- 2026-12-08 16:08&nbsp;&nbsp; [精度测试写法](aiwiki/1782_OpenCV_Test_Accuracy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Accuracy
+- 2026-12-08 16:08&nbsp;&nbsp; [性能测试写法](aiwiki/1783_OpenCV_PerfTest_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:PerfTest :bookmark:Writing
+- 2026-12-08 16:08&nbsp;&nbsp; [多后端测试](aiwiki/1784_OpenCV_Test_MultiBackend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:MultiBackend
+- 2026-12-08 16:08&nbsp;&nbsp; [ts 测试框架](aiwiki/1781_OpenCV_Test_TSFramework)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:TSFramework
+- 2026-12-08 16:07&nbsp;&nbsp; [算子如何走到 OpenCL](aiwiki/1774_OpenCV_OpenCL_Dispatch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:Dispatch
+- 2026-12-08 16:07&nbsp;&nbsp; [测试体系总览](aiwiki/1780_OpenCV_Test_Overview)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Overview
+- 2026-12-08 16:07&nbsp;&nbsp; [把 CPU 算子改写成 OpenCL 算子](aiwiki/1779_OpenCV_OpenCL_PortOperator)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:PortOperator
+- 2026-12-08 16:07&nbsp;&nbsp; [性能剖析、调试与精度对齐](aiwiki/1778_OpenCV_OpenCL_DebugVerify)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:DebugVerify
+- 2026-12-08 16:07&nbsp;&nbsp; [kernel 调优](aiwiki/1777_OpenCV_OpenCL_KernelTuning)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelTuning
+- 2026-12-08 16:07&nbsp;&nbsp; [kernel 解析](aiwiki/1776_OpenCV_OpenCL_KernelWalkthrough)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelWalkthrough
+- 2026-12-08 16:07&nbsp;&nbsp; [kernel 的嵌入、编译与缓存](aiwiki/1775_OpenCV_OpenCL_KernelBuild)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelBuild
+- 2026-12-08 16:07&nbsp;&nbsp; [UMat 内存模型](aiwiki/1773_OpenCV_OpenCL_UMat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:UMat
+- 2026-12-08 16:06&nbsp;&nbsp; [访存优化：对齐、分块、滑动窗口与定点](aiwiki/1771_OpenCV_CPUOpt_Memory)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CPUOpt :bookmark:Memory
+- 2026-12-08 16:06&nbsp;&nbsp; [并行后端与线程数配置](aiwiki/1767_OpenCV_ParallelFor_Config)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Config
+- 2026-12-08 16:06&nbsp;&nbsp; [为串行算子加并行](aiwiki/1768_OpenCV_ParallelFor_Practice)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Practice
+- 2026-12-08 16:06&nbsp;&nbsp; [parallel_for_ 的实现](aiwiki/1766_OpenCV_ParallelFor_Framework)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Framework
+- 2026-12-08 16:06&nbsp;&nbsp; [OpenCL 加速架构](aiwiki/1772_OpenCV_OpenCL_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:Architecture
+- 2026-12-08 16:06&nbsp;&nbsp; [IPP 的接入方式与开关](aiwiki/1769_OpenCV_IPP_Integration)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IPP :bookmark:Integration
+- 2026-12-08 16:06&nbsp;&nbsp; [HAL 函数级替换接口](aiwiki/1770_OpenCV_HAL_Replacement)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:HAL :bookmark:Replacement
+- 2026-12-08 16:05&nbsp;&nbsp; [进阶 API：转换、重排、点积与查表](aiwiki/1761_OpenCV_SIMD_API_Advanced)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:API :bookmark:Advanced
+- 2026-12-08 16:05&nbsp;&nbsp; [多 ISA 一致性验证](aiwiki/1765_OpenCV_SIMD_Verification)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:Verification
+- 2026-12-08 16:05&nbsp;&nbsp; [基础 API：类型、加载存储、运算与规约](aiwiki/1760_OpenCV_SIMD_API_Basic)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:API :bookmark:Basic
+- 2026-12-08 16:05&nbsp;&nbsp; [各指令集的特性与坑](aiwiki/1763_OpenCV_SIMD_ISA)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:ISA
+- 2026-12-08 16:05&nbsp;&nbsp; [从标量到 SIMD 的算子改写](aiwiki/1764_OpenCV_SIMD_Practice)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:Practice
+- 2026-12-08 16:05&nbsp;&nbsp; [Universal Intrinsics 设计与文件组织](aiwiki/1759_OpenCV_SIMD_Overview)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:Overview
+- 2026-12-08 16:05&nbsp;&nbsp; [CPU 特性检测与多版本分派](aiwiki/1762_OpenCV_SIMD_CPUDispatch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:CPUDispatch
 - 2026-12-08 10:06&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-07 22:49&nbsp;&nbsp; [服务化推理：框架、动态批处理与 GPU 利用率](aiwiki/1757_x_Pipeline_Serving)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:Serving
 - 2026-12-07 22:49&nbsp;&nbsp; [延迟预算分解、流水线并行与零拷贝](aiwiki/1756_x_Pipeline_LatencyBudget)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:LatencyBudget
@@ -3522,7 +3602,88 @@
 
 #### **Updated**
 
-- 2026-12-08 10:06&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
+- 2026-12-08 18:50&nbsp;&nbsp; [贡献流程：issue、PR、性能优化 PR 与许可证](aiwiki/1837_OpenCV_Contrib_Process)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Process
+- 2026-12-08 18:50&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](aiwiki/1838_OpenCV_Contrib_Roadmap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Roadmap
+- 2026-12-08 18:50&nbsp;&nbsp; [文档开发：Doxygen 注释规范与教程示例编写](aiwiki/1836_OpenCV_Doc_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Doc :bookmark:Writing
+- 2026-12-08 18:50&nbsp;&nbsp; [其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API](aiwiki/1835_OpenCV_Binding_Others)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Others
+- 2026-12-08 18:50&nbsp;&nbsp; [Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存](aiwiki/1833_OpenCV_Binding_Python)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Python
+- 2026-12-08 18:50&nbsp;&nbsp; [Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根](aiwiki/1834_OpenCV_Binding_PythonDev)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:PythonDev
+- 2026-12-08 18:49&nbsp;&nbsp; [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](aiwiki/1827_OpenCV_Accel_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Accel :bookmark:Backend
+- 2026-12-08 18:49&nbsp;&nbsp; [highgui：窗口后端、GTK Qt Win32 与无头环境](aiwiki/1824_OpenCV_HighGUI_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:HighGUI :bookmark:Backend
+- 2026-12-08 18:49&nbsp;&nbsp; [G-API 扩展：自定义 kernel 与后端、流水线并行](aiwiki/1829_OpenCV_GAPI_Extend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Extend
+- 2026-12-08 18:49&nbsp;&nbsp; [G-API 内部：图表达、图编译、后端与 Fluid](aiwiki/1828_OpenCV_GAPI_Graph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Graph
+- 2026-12-08 18:49&nbsp;&nbsp; [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](aiwiki/1830_OpenCV_DNN_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Architecture
+- 2026-12-08 18:49&nbsp;&nbsp; [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](aiwiki/1831_OpenCV_DNN_Layer)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Layer
+- 2026-12-08 18:49&nbsp;&nbsp; [DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化](aiwiki/1832_OpenCV_DNN_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Backend
+- 2026-12-08 18:49&nbsp;&nbsp; [CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作](aiwiki/1826_OpenCV_CUDA_Kernel)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Kernel
+- 2026-12-08 18:49&nbsp;&nbsp; [CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev](aiwiki/1825_OpenCV_CUDA_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Module
+- 2026-12-08 18:48&nbsp;&nbsp; [计算摄影与拼接：photo 模块与 Stitcher 流水线](aiwiki/1820_OpenCV_Photo_Stitching)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Photo :bookmark:Stitching
+- 2026-12-08 18:48&nbsp;&nbsp; [经典检测器：Haar 与 LBP 级联、HOGDescriptor](aiwiki/1818_OpenCV_ObjDetect_Cascade)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Cascade
+- 2026-12-08 18:48&nbsp;&nbsp; [标记与人脸：QRCodeDetector、ArUco 与 FaceDetectorYN](aiwiki/1819_OpenCV_ObjDetect_Marker)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Marker
+- 2026-12-08 18:48&nbsp;&nbsp; [光流内部：calcOpticalFlowPyrLK 与 Farneback](aiwiki/1817_OpenCV_Video_OpticalFlow)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Video :bookmark:OpticalFlow
+- 2026-12-08 18:48&nbsp;&nbsp; [videoio 后端：选择、优先级、插件与新增后端](aiwiki/1822_OpenCV_VideoIO_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Backend
+- 2026-12-08 18:48&nbsp;&nbsp; [imgcodecs：编解码器选择、imread 参数、新增格式与安全](aiwiki/1821_OpenCV_ImgCodecs_Codec)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgCodecs :bookmark:Codec
+- 2026-12-08 18:48&nbsp;&nbsp; [VideoCapture 与 VideoWriter：属性、编码器与硬件加速](aiwiki/1823_OpenCV_VideoIO_Property)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Property
+- 2026-12-08 18:47&nbsp;&nbsp; [立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify](aiwiki/1816_OpenCV_Calib_Stereo)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Stereo
+- 2026-12-08 18:47&nbsp;&nbsp; [相机标定内部：calibrateCamera、棋盘格检测与鱼眼模型](aiwiki/1814_OpenCV_Calib_Camera)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Camera
+- 2026-12-08 18:47&nbsp;&nbsp; [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](aiwiki/1811_OpenCV_Features_Detector)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Features :bookmark:Detector
+- 2026-12-08 18:47&nbsp;&nbsp; [形状分析内部：findContours、矩、凸包与轮廓特征](aiwiki/1810_OpenCV_ImgProc_Shape)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Shape
+- 2026-12-08 18:47&nbsp;&nbsp; [形态学、直方图与积分图的优化](aiwiki/1809_OpenCV_ImgProc_Morph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Morph
+- 2026-12-08 18:47&nbsp;&nbsp; [匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现](aiwiki/1812_OpenCV_Features_Matcher)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Features :bookmark:Matcher
+- 2026-12-08 18:47&nbsp;&nbsp; [几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt](aiwiki/1813_OpenCV_Geometry_RANSAC)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Geometry :bookmark:RANSAC
+- 2026-12-08 18:47&nbsp;&nbsp; [位姿估计内部：solvePnP 各算法与 RANSAC 重投影](aiwiki/1815_OpenCV_Calib_PnP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:PnP
+- 2026-12-08 18:46&nbsp;&nbsp; [颜色与点运算：cvtColor、LUT 与 convertScaleAbs](aiwiki/1808_OpenCV_ImgProc_ColorLUT)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:ColorLUT
+- 2026-12-08 18:46&nbsp;&nbsp; [通用设施：Algorithm、FileStorage 与 TickMeter](aiwiki/1801_OpenCV_Core_Utility)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Utility
+- 2026-12-08 18:46&nbsp;&nbsp; [滤波内部：FilterEngine、filter2D 与边界处理](aiwiki/1806_OpenCV_ImgProc_Filter)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Filter
+- 2026-12-08 18:46&nbsp;&nbsp; [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](aiwiki/1802_OpenCV_Core_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Numeric
+- 2026-12-08 18:46&nbsp;&nbsp; [性能分析方法：Roofline、微基准与收益验证](aiwiki/1805_OpenCV_Profile_Method)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Method
+- 2026-12-08 18:46&nbsp;&nbsp; [性能分析工具：perf、VTune、Valgrind 与 OpenCV trace](aiwiki/1804_OpenCV_Profile_Tools)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Tools
+- 2026-12-08 18:46&nbsp;&nbsp; [几何变换内部：resize、warpAffine、remap 与定点插值表](aiwiki/1807_OpenCV_ImgProc_Warp)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Warp
+- 2026-12-08 18:46&nbsp;&nbsp; [与 PyTorch、Eigen 的零拷贝互操作](aiwiki/1803_OpenCV_Core_Interop)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Interop
+- 2026-12-08 18:45&nbsp;&nbsp; [跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V](aiwiki/1796_OpenCV_Build_Platform)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Platform
+- 2026-12-08 18:45&nbsp;&nbsp; [用 gdb 与 lldb 调试 OpenCV 内部](aiwiki/1797_OpenCV_Build_Debug)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Debug
+- 2026-12-08 18:45&nbsp;&nbsp; [模块系统：目录规范、CMake 函数与新增模块](aiwiki/1794_OpenCV_Build_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Module
+- 2026-12-08 18:45&nbsp;&nbsp; [接口抽象：InputArray、类型系统与 MatExpr](aiwiki/1800_OpenCV_Core_InputArray)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:InputArray
+- 2026-12-08 18:45&nbsp;&nbsp; [后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan](aiwiki/1795_OpenCV_Build_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Backend
+- 2026-12-08 18:45&nbsp;&nbsp; [发行与分发：Python wheel、静态库与许可证](aiwiki/1798_OpenCV_Build_Release)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Release
+- 2026-12-08 18:45&nbsp;&nbsp; [Mat 内存模型：头与数据分离、step、分配器与 TLS](aiwiki/1799_OpenCV_Core_Mat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Mat
+- 2026-12-08 18:45&nbsp;&nbsp; [CMake 构建：流程、选项、依赖与排查](aiwiki/1793_OpenCV_Build_CMake)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:CMake
+- 2026-12-08 18:44&nbsp;&nbsp; [运行时配置、日志与构建信息](aiwiki/1792_OpenCV_Config_Runtime)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Config :bookmark:Runtime
+- 2026-12-08 18:44&nbsp;&nbsp; [版本演进与仓库分工](aiwiki/1789_OpenCV_Overview_Versions)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Overview :bookmark:Versions
+- 2026-12-08 18:44&nbsp;&nbsp; [模块依赖与源码目录](aiwiki/1790_OpenCV_Architecture_Modules)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Architecture :bookmark:Modules
+- 2026-12-08 18:44&nbsp;&nbsp; [数值与精度：浮点、定点、饱和与 bit-exact](aiwiki/1787_OpenCV_Prerequisite_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Numeric
+- 2026-12-08 18:44&nbsp;&nbsp; [工程工具：CMake、Git 与调试入门](aiwiki/1788_OpenCV_Prerequisite_Tools)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Tools
+- 2026-12-08 18:44&nbsp;&nbsp; [体系结构：cache、对齐、伪共享与多线程可见性](aiwiki/1786_OpenCV_Prerequisite_Arch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Arch
+- 2026-12-08 18:44&nbsp;&nbsp; [API 边界、ABI 与弃用策略](aiwiki/1791_OpenCV_Architecture_API)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Architecture :bookmark:API
+- 2026-12-08 16:12&nbsp;&nbsp; [质量保障：Sanitizer、覆盖率、fuzz 与 CI](aiwiki/1785_OpenCV_Test_Quality)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Quality
+- 2026-12-08 16:12&nbsp;&nbsp; [多后端测试](aiwiki/1784_OpenCV_Test_MultiBackend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:MultiBackend
+- 2026-12-08 16:12&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
+- 2026-12-08 16:11&nbsp;&nbsp; [精度测试写法](aiwiki/1782_OpenCV_Test_Accuracy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Accuracy
+- 2026-12-08 16:11&nbsp;&nbsp; [算子如何走到 OpenCL](aiwiki/1774_OpenCV_OpenCL_Dispatch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:Dispatch
+- 2026-12-08 16:11&nbsp;&nbsp; [测试体系总览](aiwiki/1780_OpenCV_Test_Overview)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Overview
+- 2026-12-08 16:11&nbsp;&nbsp; [把 CPU 算子改写成 OpenCL 算子](aiwiki/1779_OpenCV_OpenCL_PortOperator)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:PortOperator
+- 2026-12-08 16:11&nbsp;&nbsp; [性能测试写法](aiwiki/1783_OpenCV_PerfTest_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:PerfTest :bookmark:Writing
+- 2026-12-08 16:11&nbsp;&nbsp; [性能剖析、调试与精度对齐](aiwiki/1778_OpenCV_OpenCL_DebugVerify)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:DebugVerify
+- 2026-12-08 16:11&nbsp;&nbsp; [ts 测试框架](aiwiki/1781_OpenCV_Test_TSFramework)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:TSFramework
+- 2026-12-08 16:11&nbsp;&nbsp; [kernel 调优](aiwiki/1777_OpenCV_OpenCL_KernelTuning)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelTuning
+- 2026-12-08 16:11&nbsp;&nbsp; [kernel 解析](aiwiki/1776_OpenCV_OpenCL_KernelWalkthrough)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelWalkthrough
+- 2026-12-08 16:11&nbsp;&nbsp; [kernel 的嵌入、编译与缓存](aiwiki/1775_OpenCV_OpenCL_KernelBuild)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:KernelBuild
+- 2026-12-08 16:10&nbsp;&nbsp; [访存优化：对齐、分块、滑动窗口与定点](aiwiki/1771_OpenCV_CPUOpt_Memory)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CPUOpt :bookmark:Memory
+- 2026-12-08 16:10&nbsp;&nbsp; [并行后端与线程数配置](aiwiki/1767_OpenCV_ParallelFor_Config)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Config
+- 2026-12-08 16:10&nbsp;&nbsp; [为串行算子加并行](aiwiki/1768_OpenCV_ParallelFor_Practice)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Practice
+- 2026-12-08 16:10&nbsp;&nbsp; [UMat 内存模型](aiwiki/1773_OpenCV_OpenCL_UMat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:UMat
+- 2026-12-08 16:10&nbsp;&nbsp; [IPP 的接入方式与开关](aiwiki/1769_OpenCV_IPP_Integration)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:IPP :bookmark:Integration
+- 2026-12-08 16:10&nbsp;&nbsp; [HAL 函数级替换接口](aiwiki/1770_OpenCV_HAL_Replacement)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:HAL :bookmark:Replacement
+- 2026-12-08 16:09&nbsp;&nbsp; [进阶 API：转换、重排、点积与查表](aiwiki/1761_OpenCV_SIMD_API_Advanced)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:API :bookmark:Advanced
+- 2026-12-08 16:09&nbsp;&nbsp; [多 ISA 一致性验证](aiwiki/1765_OpenCV_SIMD_Verification)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:Verification
+- 2026-12-08 16:09&nbsp;&nbsp; [基础 API：类型、加载存储、运算与规约](aiwiki/1760_OpenCV_SIMD_API_Basic)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:API :bookmark:Basic
+- 2026-12-08 16:09&nbsp;&nbsp; [各指令集的特性与坑](aiwiki/1763_OpenCV_SIMD_ISA)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:ISA
+- 2026-12-08 16:09&nbsp;&nbsp; [从标量到 SIMD 的算子改写](aiwiki/1764_OpenCV_SIMD_Practice)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:Practice
+- 2026-12-08 16:09&nbsp;&nbsp; [parallel_for_ 的实现](aiwiki/1766_OpenCV_ParallelFor_Framework)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ParallelFor :bookmark:Framework
+- 2026-12-08 16:09&nbsp;&nbsp; [Universal Intrinsics 设计与文件组织](aiwiki/1759_OpenCV_SIMD_Overview)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:Overview
+- 2026-12-08 16:09&nbsp;&nbsp; [CPU 特性检测与多版本分派](aiwiki/1762_OpenCV_SIMD_CPUDispatch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:SIMD :bookmark:CPUDispatch
+- 2026-12-08 16:06&nbsp;&nbsp; [OpenCL 加速架构](aiwiki/1772_OpenCV_OpenCL_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:Architecture
+- 2026-12-08 12:48&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
 - 2026-12-07 23:02&nbsp;&nbsp; [边缘设备功耗约束](aiwiki/1752_Hardware_Edge_PowerBudget)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Edge :bookmark:PowerBudget
 - 2026-12-07 23:02&nbsp;&nbsp; [端侧量化与精度](aiwiki/1754_MO_Quantization_Edge)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Edge
 - 2026-12-07 23:02&nbsp;&nbsp; [服务化推理：框架、动态批处理与 GPU 利用率](aiwiki/1757_x_Pipeline_Serving)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:Serving
@@ -3629,7 +3790,6 @@
 - 2026-12-07 22:54&nbsp;&nbsp; [图像噪声模型](aiwiki/1648_CV_Noise)&nbsp;&nbsp; :bookmark:CV :bookmark:Noise
 - 2026-12-07 22:54&nbsp;&nbsp; [卷积与互相关](aiwiki/1634_CV_Math_Convolution)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:Convolution
 - 2026-12-07 22:54&nbsp;&nbsp; [二维 DFT 与频域滤波](aiwiki/1635_CV_Math_DFT2D)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:DFT2D
-- 2026-12-07 22:54&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
 - 2026-12-07 22:54&nbsp;&nbsp; [PNG 无损压缩](aiwiki/1638_Media_Image_Compression_PNG)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Compression :bookmark:PNG
 - 2026-12-07 22:54&nbsp;&nbsp; [CV 技术演进史](aiwiki/1629_CV_History)&nbsp;&nbsp; :bookmark:CV :bookmark:History
 - 2026-12-07 22:46&nbsp;&nbsp; [CNN 结构化剪枝](aiwiki/1748_MO_Pruning_CNN)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:CNN
@@ -7041,4 +7201,4 @@
 - 2018-07-27 14:10&nbsp;&nbsp; [Open Source License](xwiki/0147_X_OpenSourceLicense)&nbsp;&nbsp; :bookmark:X :bookmark:OpenSourceLicense
 
 <!-- tabs:end -->
-> `@2026.12.08 12:06:47`
+> `@2026.12.09 00:24:36`

@@ -1,5 +1,5 @@
 # Junxnone
-> `@2026.12.08 12:06:47`
+> `@2026.12.09 00:24:36`
 ## Linux
 - [Linux RoadMap](linux/0130_Linux_RoadMap)
   - 1 入门
@@ -2164,8 +2164,12 @@
   - [Traditional OCR 传统字符识别](aiwiki/0199_CV_TOCR)
   - [CV Tools](aiwiki/0063_CV_Tools)
   - [OpenCV](aiwiki/0105_OpenCV)
+    - [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/1758_OpenCV_RoadMap)
     - [OpenCV Python：Mat 与 ndarray、BGR 与 RGB](aiwiki/1665_OpenCV_Python_NumPy)
     - [OpenCV DNN 模块](aiwiki/1755_OpenCV_DNN)
+      - [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](aiwiki/1830_OpenCV_DNN_Architecture)
+      - [DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化](aiwiki/1832_OpenCV_DNN_Backend)
+      - [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](aiwiki/1831_OpenCV_DNN_Layer)
     - [OpenCV 数据结构](aiwiki/0364_OpenCV_data)
     - [OpenCV 读写](aiwiki/0426_OpenCV_IO)
       - [Image](aiwiki/0361_OpenCV_IO_Image)
@@ -2175,6 +2179,11 @@
     - [Core functionality 核心功能函数](aiwiki/0425_OpenCV_Core)
       - [absdiff 检测物体运动](aiwiki/0353_OpenCV_Core_absdiff)
       - [bitwise_xxx](aiwiki/0444_OpenCV_Core_bitwisexxx)
+      - [接口抽象：InputArray、类型系统与 MatExpr](aiwiki/1800_OpenCV_Core_InputArray)
+      - [与 PyTorch、Eigen 的零拷贝互操作](aiwiki/1803_OpenCV_Core_Interop)
+      - [Mat 内存模型：头与数据分离、step、分配器与 TLS](aiwiki/1799_OpenCV_Core_Mat)
+      - [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](aiwiki/1802_OpenCV_Core_Numeric)
+      - [通用设施：Algorithm、FileStorage 与 TickMeter](aiwiki/1801_OpenCV_Core_Utility)
     - [Image Processing](aiwiki/0316_OpenCV_IP)
       - [Image Filtering](aiwiki/0363_OpenCV_IP_Filter)
         - [boxFilter](aiwiki/0319_OpenCV_IP_Filter_boxFilter)
@@ -2200,16 +2209,108 @@
       - [计算图片 average brightness](aiwiki/0350_OpenCV_UC_brightness)
     - 性能优化与加速
       - [OpenCV CPU Optimizations](aiwiki/0438_OpenCV_CPUOpt)
+        - [访存优化：对齐、分块、滑动窗口与定点](aiwiki/1771_OpenCV_CPUOpt_Memory)
       - [HAL - Universal Intrinsics](aiwiki/0435_OpenCV_HAL)
+        - [HAL 函数级替换接口](aiwiki/1770_OpenCV_HAL_Replacement)
+        - [Universal Intrinsics 设计与文件组织](aiwiki/1759_OpenCV_SIMD_Overview)
+        - [基础 API：类型、加载存储、运算与规约](aiwiki/1760_OpenCV_SIMD_API_Basic)
+        - [进阶 API：转换、重排、点积与查表](aiwiki/1761_OpenCV_SIMD_API_Advanced)
+        - [CPU 特性检测与多版本分派](aiwiki/1762_OpenCV_SIMD_CPUDispatch)
+        - [各指令集的特性与坑](aiwiki/1763_OpenCV_SIMD_ISA)
+        - [从标量到 SIMD 的算子改写](aiwiki/1764_OpenCV_SIMD_Practice)
+        - [多 ISA 一致性验证](aiwiki/1765_OpenCV_SIMD_Verification)
       - [OpenCV parallel_for_](aiwiki/0437_OpenCV_ParallelFor)
+        - [parallel_for_ 的实现](aiwiki/1766_OpenCV_ParallelFor_Framework)
+        - [并行后端与线程数配置](aiwiki/1767_OpenCV_ParallelFor_Config)
+        - [为串行算子加并行](aiwiki/1768_OpenCV_ParallelFor_Practice)
       - [OpenCV With IPP](aiwiki/0430_OpenCV_IPP)
+        - [IPP 的接入方式与开关](aiwiki/1769_OpenCV_IPP_Integration)
       - [OpenCV with OpenCL](aiwiki/0432_OpenCV_OpenCL)
+        - [OpenCL 加速架构](aiwiki/1772_OpenCV_OpenCL_Architecture)
+        - [UMat 内存模型](aiwiki/1773_OpenCV_OpenCL_UMat)
+        - [算子如何走到 OpenCL](aiwiki/1774_OpenCV_OpenCL_Dispatch)
+        - [kernel 的嵌入、编译与缓存](aiwiki/1775_OpenCV_OpenCL_KernelBuild)
+        - [kernel 解析](aiwiki/1776_OpenCV_OpenCL_KernelWalkthrough)
+        - [kernel 调优](aiwiki/1777_OpenCV_OpenCL_KernelTuning)
+        - [性能剖析、调试与精度对齐](aiwiki/1778_OpenCV_OpenCL_DebugVerify)
+        - [把 CPU 算子改写成 OpenCL 算子](aiwiki/1779_OpenCV_OpenCL_PortOperator)
       - [TAPI - Transparent API](aiwiki/0436_OpenCV_TAPI)
       - [G-API - Graph API](aiwiki/0439_OpenCV_GAPI)
+        - [G-API 扩展：自定义 kernel 与后端、流水线并行](aiwiki/1829_OpenCV_GAPI_Extend)
+        - [G-API 内部：图表达、图编译、后端与 Fluid](aiwiki/1828_OpenCV_GAPI_Graph)
       - [OpenCV Performance Test](aiwiki/0431_OpenCV_PerfTest)
+        - [测试体系总览](aiwiki/1780_OpenCV_Test_Overview)
+        - [ts 测试框架](aiwiki/1781_OpenCV_Test_TSFramework)
+        - [精度测试写法](aiwiki/1782_OpenCV_Test_Accuracy)
+        - [性能测试写法](aiwiki/1783_OpenCV_PerfTest_Writing)
+        - [多后端测试](aiwiki/1784_OpenCV_Test_MultiBackend)
+        - [质量保障：Sanitizer、覆盖率、fuzz 与 CI](aiwiki/1785_OpenCV_Test_Quality)
     - [Debug OpenCV](aiwiki/0434_OpenCV_Debug)
     - [OpenCV js](aiwiki/0339_OpenCV_js)
-    - [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/1758_OpenCV_RoadMap)
+    - Accel
+      - [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](aiwiki/1827_OpenCV_Accel_Backend)
+    - Architecture
+      - [API 边界、ABI 与弃用策略](aiwiki/1791_OpenCV_Architecture_API)
+      - [模块依赖与源码目录](aiwiki/1790_OpenCV_Architecture_Modules)
+    - Binding
+      - [其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API](aiwiki/1835_OpenCV_Binding_Others)
+      - [Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存](aiwiki/1833_OpenCV_Binding_Python)
+      - [Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根](aiwiki/1834_OpenCV_Binding_PythonDev)
+    - Build
+      - [后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan](aiwiki/1795_OpenCV_Build_Backend)
+      - [CMake 构建：流程、选项、依赖与排查](aiwiki/1793_OpenCV_Build_CMake)
+      - [用 gdb 与 lldb 调试 OpenCV 内部](aiwiki/1797_OpenCV_Build_Debug)
+      - [模块系统：目录规范、CMake 函数与新增模块](aiwiki/1794_OpenCV_Build_Module)
+      - [跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V](aiwiki/1796_OpenCV_Build_Platform)
+      - [发行与分发：Python wheel、静态库与许可证](aiwiki/1798_OpenCV_Build_Release)
+    - CUDA
+      - [CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作](aiwiki/1826_OpenCV_CUDA_Kernel)
+      - [CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev](aiwiki/1825_OpenCV_CUDA_Module)
+    - Calib
+      - [相机标定内部：calibrateCamera、棋盘格检测与鱼眼模型](aiwiki/1814_OpenCV_Calib_Camera)
+      - [位姿估计内部：solvePnP 各算法与 RANSAC 重投影](aiwiki/1815_OpenCV_Calib_PnP)
+      - [立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify](aiwiki/1816_OpenCV_Calib_Stereo)
+    - Config
+      - [运行时配置、日志与构建信息](aiwiki/1792_OpenCV_Config_Runtime)
+    - Contrib
+      - [贡献流程：issue、PR、性能优化 PR 与许可证](aiwiki/1837_OpenCV_Contrib_Process)
+      - [社区路线：5.x 方向、跟踪上游与入门贡献点](aiwiki/1838_OpenCV_Contrib_Roadmap)
+    - Doc
+      - [文档开发：Doxygen 注释规范与教程示例编写](aiwiki/1836_OpenCV_Doc_Writing)
+    - Features
+      - [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](aiwiki/1811_OpenCV_Features_Detector)
+      - [匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现](aiwiki/1812_OpenCV_Features_Matcher)
+    - Geometry
+      - [几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt](aiwiki/1813_OpenCV_Geometry_RANSAC)
+    - HighGUI
+      - [highgui：窗口后端、GTK Qt Win32 与无头环境](aiwiki/1824_OpenCV_HighGUI_Backend)
+    - ImgCodecs
+      - [imgcodecs：编解码器选择、imread 参数、新增格式与安全](aiwiki/1821_OpenCV_ImgCodecs_Codec)
+    - ImgProc
+      - [颜色与点运算：cvtColor、LUT 与 convertScaleAbs](aiwiki/1808_OpenCV_ImgProc_ColorLUT)
+      - [滤波内部：FilterEngine、filter2D 与边界处理](aiwiki/1806_OpenCV_ImgProc_Filter)
+      - [形态学、直方图与积分图的优化](aiwiki/1809_OpenCV_ImgProc_Morph)
+      - [形状分析内部：findContours、矩、凸包与轮廓特征](aiwiki/1810_OpenCV_ImgProc_Shape)
+      - [几何变换内部：resize、warpAffine、remap 与定点插值表](aiwiki/1807_OpenCV_ImgProc_Warp)
+    - ObjDetect
+      - [经典检测器：Haar 与 LBP 级联、HOGDescriptor](aiwiki/1818_OpenCV_ObjDetect_Cascade)
+      - [标记与人脸：QRCodeDetector、ArUco 与 FaceDetectorYN](aiwiki/1819_OpenCV_ObjDetect_Marker)
+    - Overview
+      - [版本演进与仓库分工](aiwiki/1789_OpenCV_Overview_Versions)
+    - Photo
+      - [计算摄影与拼接：photo 模块与 Stitcher 流水线](aiwiki/1820_OpenCV_Photo_Stitching)
+    - Prerequisite
+      - [体系结构：cache、对齐、伪共享与多线程可见性](aiwiki/1786_OpenCV_Prerequisite_Arch)
+      - [数值与精度：浮点、定点、饱和与 bit-exact](aiwiki/1787_OpenCV_Prerequisite_Numeric)
+      - [工程工具：CMake、Git 与调试入门](aiwiki/1788_OpenCV_Prerequisite_Tools)
+    - Profile
+      - [性能分析方法：Roofline、微基准与收益验证](aiwiki/1805_OpenCV_Profile_Method)
+      - [性能分析工具：perf、VTune、Valgrind 与 OpenCV trace](aiwiki/1804_OpenCV_Profile_Tools)
+    - Video
+      - [光流内部：calcOpticalFlowPyrLK 与 Farneback](aiwiki/1817_OpenCV_Video_OpticalFlow)
+    - VideoIO
+      - [videoio 后端：选择、优先级、插件与新增后端](aiwiki/1822_OpenCV_VideoIO_Backend)
+      - [VideoCapture 与 VideoWriter：属性、编码器与硬件加速](aiwiki/1823_OpenCV_VideoIO_Property)
 - [视觉任务 Image Tasks](aiwiki/0420_ML_Tasks_Image)
   - [视觉任务对照与选型](aiwiki/1628_ML_Tasks_Image_TaskTable)
   - [状态空间模型用于视觉](aiwiki/1675_ML_Tasks_Image_Vision_Mamba)
@@ -3647,7 +3748,7 @@
 - [Knowledge Graph](aiwiki/0329_KnowledgeGraph)
 - [资源参考](aiwiki/0380_Reference)
 
-<kbd><sub>@1007301208</sub></kbd>
+<kbd><sub>@1851181208</sub></kbd>
 ## 性能优化
 - [[程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)](opt/0077_RoadMap)
 - [性能优化](opt/0003_OPT)
