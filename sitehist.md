@@ -2,6 +2,7 @@
 
 #### **Created**
 
+- 2026-12-08 10:06&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-07 22:49&nbsp;&nbsp; [服务化推理：框架、动态批处理与 GPU 利用率](aiwiki/1757_x_Pipeline_Serving)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:Serving
 - 2026-12-07 22:49&nbsp;&nbsp; [延迟预算分解、流水线并行与零拷贝](aiwiki/1756_x_Pipeline_LatencyBudget)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:LatencyBudget
 - 2026-12-07 22:48&nbsp;&nbsp; [边缘设备功耗约束](aiwiki/1752_Hardware_Edge_PowerBudget)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Edge :bookmark:PowerBudget
@@ -3521,137 +3522,138 @@
 
 #### **Updated**
 
-- 2026-12-07 22:49&nbsp;&nbsp; [服务化推理：框架、动态批处理与 GPU 利用率](aiwiki/1757_x_Pipeline_Serving)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:Serving
-- 2026-12-07 22:49&nbsp;&nbsp; [延迟预算分解、流水线并行与零拷贝](aiwiki/1756_x_Pipeline_LatencyBudget)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:LatencyBudget
-- 2026-12-07 22:48&nbsp;&nbsp; [边缘设备功耗约束](aiwiki/1752_Hardware_Edge_PowerBudget)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Edge :bookmark:PowerBudget
-- 2026-12-07 22:48&nbsp;&nbsp; [端侧量化与精度](aiwiki/1754_MO_Quantization_Edge)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Edge
-- 2026-12-07 22:48&nbsp;&nbsp; [手机 NPU 与端侧算子支持](aiwiki/1753_Tools_Mobile_NPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:Mobile :bookmark:NPU
-- 2026-12-07 22:48&nbsp;&nbsp; [OpenCV DNN 模块](aiwiki/1755_OpenCV_DNN)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN
-- 2026-12-07 22:47&nbsp;&nbsp; [Jetson 平台与 TensorRT](aiwiki/1751_Tools_Jetson_TensorRT)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jetson :bookmark:TensorRT
-- 2026-12-07 22:46&nbsp;&nbsp; [OpenVINO 同步与异步推理](aiwiki/1750_Tools_OV_AsyncInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AsyncInfer
-- 2026-12-07 22:46&nbsp;&nbsp; [NMS 的 CPU 与 GPU 实现，及后处理融合进模型](aiwiki/1749_MO_Postprocess_NMS)&nbsp;&nbsp; :bookmark:MO :bookmark:Postprocess :bookmark:NMS
+- 2026-12-08 10:06&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
+- 2026-12-07 23:02&nbsp;&nbsp; [边缘设备功耗约束](aiwiki/1752_Hardware_Edge_PowerBudget)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Edge :bookmark:PowerBudget
+- 2026-12-07 23:02&nbsp;&nbsp; [端侧量化与精度](aiwiki/1754_MO_Quantization_Edge)&nbsp;&nbsp; :bookmark:MO :bookmark:Quantization :bookmark:Edge
+- 2026-12-07 23:02&nbsp;&nbsp; [服务化推理：框架、动态批处理与 GPU 利用率](aiwiki/1757_x_Pipeline_Serving)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:Serving
+- 2026-12-07 23:02&nbsp;&nbsp; [手机 NPU 与端侧算子支持](aiwiki/1753_Tools_Mobile_NPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:Mobile :bookmark:NPU
+- 2026-12-07 23:02&nbsp;&nbsp; [延迟预算分解、流水线并行与零拷贝](aiwiki/1756_x_Pipeline_LatencyBudget)&nbsp;&nbsp; :bookmark:x :bookmark:Pipeline :bookmark:LatencyBudget
+- 2026-12-07 23:02&nbsp;&nbsp; [OpenCV DNN 模块](aiwiki/1755_OpenCV_DNN)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN
+- 2026-12-07 23:02&nbsp;&nbsp; [Jetson 平台与 TensorRT](aiwiki/1751_Tools_Jetson_TensorRT)&nbsp;&nbsp; :bookmark:Tools :bookmark:Jetson :bookmark:TensorRT
+- 2026-12-07 23:01&nbsp;&nbsp; [视频扩散模型](aiwiki/1739_LM_Diffusion_Video)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Video
+- 2026-12-07 23:01&nbsp;&nbsp; [标注规范、审核与一致性度量](aiwiki/1741_Datasets_Label_Guideline)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Label :bookmark:Guideline
+- 2026-12-07 23:01&nbsp;&nbsp; [文档 VQA 与图表理解](aiwiki/1737_LM_VLM_DocVQA)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:DocVQA
+- 2026-12-07 23:01&nbsp;&nbsp; [多目标跟踪指标：MOTA、MOTP、IDF1 与 HOTA](aiwiki/1743_ML_Metrics_Tracking)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Tracking
+- 2026-12-07 23:01&nbsp;&nbsp; [基础数据增强：几何、色彩与标注同步变换](aiwiki/1745_ML_PreP_DataAug_Geometric)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:Geometric
+- 2026-12-07 23:01&nbsp;&nbsp; [图像质量指标：PSNR、SSIM、LPIPS 与 FID](aiwiki/1744_ML_Metrics_Image_Quality)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Image :bookmark:Quality
+- 2026-12-07 23:01&nbsp;&nbsp; [合成数据、域随机化与域适应](aiwiki/1747_ML_PreP_DataAug_Synthetic)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:Synthetic
+- 2026-12-07 23:01&nbsp;&nbsp; [VLM 架构：视觉编码器与投影层](aiwiki/1736_LM_VLM_Architecture)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:Architecture
+- 2026-12-07 23:01&nbsp;&nbsp; [SAM 辅助标注与模型预标注](aiwiki/1740_Tools_Label_SAMAssist)&nbsp;&nbsp; :bookmark:Tools :bookmark:Label :bookmark:SAMAssist
+- 2026-12-07 23:01&nbsp;&nbsp; [OpenVINO 同步与异步推理](aiwiki/1750_Tools_OV_AsyncInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AsyncInfer
+- 2026-12-07 23:01&nbsp;&nbsp; [NMS 的 CPU 与 GPU 实现，及后处理融合进模型](aiwiki/1749_MO_Postprocess_NMS)&nbsp;&nbsp; :bookmark:MO :bookmark:Postprocess :bookmark:NMS
+- 2026-12-07 23:01&nbsp;&nbsp; [Mixup、CutMix 与 Mosaic](aiwiki/1746_ML_PreP_DataAug_MixMosaic)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:MixMosaic
+- 2026-12-07 23:01&nbsp;&nbsp; [GAN 基础](aiwiki/1738_ML_Generative_GAN)&nbsp;&nbsp; :bookmark:ML :bookmark:Generative :bookmark:GAN
+- 2026-12-07 23:00&nbsp;&nbsp; [视觉测量：像素当量与测量不确定度](aiwiki/1722_CV_Measurement)&nbsp;&nbsp; :bookmark:CV :bookmark:Measurement
+- 2026-12-07 23:00&nbsp;&nbsp; [视觉 SLAM：视觉里程计、回环检测与 ORB-SLAM](aiwiki/1728_3D_Algos_SLAM)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:SLAM
+- 2026-12-07 23:00&nbsp;&nbsp; [工业视觉数据采集与标注规范](aiwiki/1719_x_Industrial_Data)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Data
+- 2026-12-07 23:00&nbsp;&nbsp; [双目视差、深度与 SGM](aiwiki/1725_3D_Camera_Stereo_Disparity)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera :bookmark:Stereo :bookmark:Disparity
+- 2026-12-07 23:00&nbsp;&nbsp; [亚像素边缘与角点](aiwiki/1721_CV_Subpixel)&nbsp;&nbsp; :bookmark:CV :bookmark:Subpixel
+- 2026-12-07 23:00&nbsp;&nbsp; [WebRTC 低延迟传输](aiwiki/1734_Media_Video_WebRTC)&nbsp;&nbsp; :bookmark:Media :bookmark:Video :bookmark:WebRTC
+- 2026-12-07 23:00&nbsp;&nbsp; [ToF 相机原理与多径干扰](aiwiki/1724_3D_Camera_ToF)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera :bookmark:ToF
+- 2026-12-07 23:00&nbsp;&nbsp; [SfM 与 COLMAP](aiwiki/1727_3D_Algos_SfM)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:SfM
+- 2026-12-07 23:00&nbsp;&nbsp; [RTSP 与 RTP 协议](aiwiki/1733_Media_Video_RTSP)&nbsp;&nbsp; :bookmark:Media :bookmark:Video :bookmark:RTSP
+- 2026-12-07 23:00&nbsp;&nbsp; [Open3D：基础操作、配准与重建](aiwiki/1732_3D_Tools_Open3D)&nbsp;&nbsp; :bookmark:3D :bookmark:Tools :bookmark:Open3D
+- 2026-12-07 23:00&nbsp;&nbsp; [NeRF：体渲染原理与加速](aiwiki/1729_3D_Algos_NeRF)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:NeRF
+- 2026-12-07 23:00&nbsp;&nbsp; [DeepStream 与 DL Streamer：视频分析流水线](aiwiki/1735_Media_Tools_DeepStream)&nbsp;&nbsp; :bookmark:Media :bookmark:Tools :bookmark:DeepStream
+- 2026-12-07 23:00&nbsp;&nbsp; [3D 目标检测：体素、PointPillars 与 BEV](aiwiki/1731_3D_DL_PointPillars)&nbsp;&nbsp; :bookmark:3D :bookmark:DL :bookmark:PointPillars
+- 2026-12-07 23:00&nbsp;&nbsp; [3D Gaussian Splatting](aiwiki/1730_3D_Algos_3DGS)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:3DGS
+- 2026-12-07 22:59&nbsp;&nbsp; [运动模糊与去模糊](aiwiki/1709_ML_Tasks_Image_Deblur)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Deblur
+- 2026-12-07 22:59&nbsp;&nbsp; [表格结构识别](aiwiki/1714_ML_Tasks_Image_OCR_Table)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Table
+- 2026-12-07 22:59&nbsp;&nbsp; [相机、镜头、光源选型流程](aiwiki/1718_x_Industrial_Selection)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Selection
+- 2026-12-07 22:59&nbsp;&nbsp; [版面分析与检测](aiwiki/1713_ML_Tasks_Image_OCR_Layout)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Layout
+- 2026-12-07 22:59&nbsp;&nbsp; [深度图像去噪](aiwiki/1708_ML_Tasks_Image_Denoise)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Denoise
+- 2026-12-07 22:59&nbsp;&nbsp; [深度光流：FlowNet 与 RAFT](aiwiki/1712_ML_Tasks_Image_OpticalFlow)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OpticalFlow
+- 2026-12-07 22:59&nbsp;&nbsp; [文档解析流水线](aiwiki/1716_ML_Tasks_Image_OCR_DocParsing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:DocParsing
+- 2026-12-07 22:59&nbsp;&nbsp; [数学公式识别](aiwiki/1715_ML_Tasks_Image_OCR_Formula)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Formula
+- 2026-12-07 22:59&nbsp;&nbsp; [工业视觉需求分析：节拍、视野与精度](aiwiki/1717_x_Industrial_Requirement)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Requirement
+- 2026-12-07 22:59&nbsp;&nbsp; [图像超分辨率](aiwiki/1707_ML_Tasks_Image_SuperResolution)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:SuperResolution
+- 2026-12-07 22:59&nbsp;&nbsp; [单目深度估计](aiwiki/1711_ML_Tasks_Image_Depth)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Depth
+- 2026-12-07 22:59&nbsp;&nbsp; [低光图像增强：Retinex 与深度方法](aiwiki/1710_ML_Tasks_Image_LowLight)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:LowLight
+- 2026-12-07 22:59&nbsp;&nbsp; [人体姿态与关键点检测](aiwiki/1706_ML_Tasks_Image_Pose)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Pose
+- 2026-12-07 22:58&nbsp;&nbsp; [长尾识别](aiwiki/1701_ML_Tasks_Image_LongTail)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:LongTail
+- 2026-12-07 22:58&nbsp;&nbsp; [视频理解：动作识别与定位](aiwiki/1705_ML_Tasks_Video_Action)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Video :bookmark:Action
+- 2026-12-07 22:58&nbsp;&nbsp; [行人重识别 ReID](aiwiki/1699_ML_Tasks_Image_ReID)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:ReID
+- 2026-12-07 22:58&nbsp;&nbsp; [细粒度图像识别](aiwiki/1700_ML_Tasks_Image_FineGrained)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:FineGrained
+- 2026-12-07 22:58&nbsp;&nbsp; [少样本学习：原型网络与 CLIP](aiwiki/1702_ML_Tasks_Image_FewShot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:FewShot
+- 2026-12-07 22:58&nbsp;&nbsp; [多目标跟踪：SORT、DeepSORT 与 ByteTrack](aiwiki/1703_ML_Tasks_Image_Tracking_SORT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Tracking :bookmark:SORT
+- 2026-12-07 22:58&nbsp;&nbsp; [图像抠图](aiwiki/1695_ML_Tasks_Image_Matting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Matting
+- 2026-12-07 22:58&nbsp;&nbsp; [单目标跟踪：孪生网络与 Transformer](aiwiki/1704_ML_Tasks_Image_Tracking_SOT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Tracking :bookmark:SOT
+- 2026-12-07 22:58&nbsp;&nbsp; [人脸识别流程](aiwiki/1698_ML_Tasks_Image_Face_Pipeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Face :bookmark:Pipeline
+- 2026-12-07 22:58&nbsp;&nbsp; [SAM 2](aiwiki/1694_ML_Tasks_Image_Segmentation_SAM2)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:SAM2
+- 2026-12-07 22:58&nbsp;&nbsp; [NMS、Soft-NMS 与 WBF](aiwiki/1692_ML_Tasks_Image_Detection_NMS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:NMS
+- 2026-12-07 22:58&nbsp;&nbsp; [Mask2Former 与全景分割](aiwiki/1693_ML_Tasks_Image_Segmentation_Mask2Former)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:Mask2Former
+- 2026-12-07 22:58&nbsp;&nbsp; [IVF 与乘积量化 PQ](aiwiki/1696_ML_NNS_ANN_IVFPQ)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:ANN :bookmark:IVFPQ
+- 2026-12-07 22:58&nbsp;&nbsp; [FAISS 使用](aiwiki/1697_Tools_FAISS)&nbsp;&nbsp; :bookmark:Tools :bookmark:FAISS
+- 2026-12-07 22:57&nbsp;&nbsp; [旋转框检测](aiwiki/1690_ML_Tasks_Image_Detection_OBB)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OBB
+- 2026-12-07 22:57&nbsp;&nbsp; [小目标检测：SAHI、高分辨率与特征金字塔](aiwiki/1689_ML_Tasks_Image_Detection_SAHI)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:SAHI
+- 2026-12-07 22:57&nbsp;&nbsp; [YOLOv9 与 YOLOv10](aiwiki/1683_ML_Tasks_Image_Detection_YOLO_V9V10)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V9V10
+- 2026-12-07 22:57&nbsp;&nbsp; [YOLO11](aiwiki/1684_ML_Tasks_Image_Detection_YOLO_V11)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V11
+- 2026-12-07 22:57&nbsp;&nbsp; [RT-DETR](aiwiki/1687_ML_Tasks_Image_Detection_RTDETR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:RTDETR
+- 2026-12-07 22:57&nbsp;&nbsp; [OWL-ViT](aiwiki/1688_ML_Tasks_Image_Detection_OWLViT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OWLViT
+- 2026-12-07 22:57&nbsp;&nbsp; [FCOS](aiwiki/1685_ML_Tasks_Image_Detection_FCOS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:FCOS
+- 2026-12-07 22:57&nbsp;&nbsp; [CenterNet](aiwiki/1686_ML_Tasks_Image_Detection_CenterNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:CenterNet
+- 2026-12-07 22:57&nbsp;&nbsp; [Anchor 设计与聚类](aiwiki/1691_ML_Tasks_Image_Detection_Anchor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:Anchor
+- 2026-12-07 22:56&nbsp;&nbsp; [转置卷积与上采样](aiwiki/1669_ML_Op_Convolution_Transposed)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Transposed
+- 2026-12-07 22:56&nbsp;&nbsp; [解耦头与 Anchor-Free](aiwiki/1682_ML_Tasks_Image_Detection_Decoupled)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:Decoupled
+- 2026-12-07 22:56&nbsp;&nbsp; [视觉迁移学习与微调](aiwiki/1676_ML_Transfer_Finetune)&nbsp;&nbsp; :bookmark:ML :bookmark:Transfer :bookmark:Finetune
+- 2026-12-07 22:56&nbsp;&nbsp; [状态空间模型用于视觉](aiwiki/1675_ML_Tasks_Image_Vision_Mamba)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Vision :bookmark:Mamba
+- 2026-12-07 22:56&nbsp;&nbsp; [对比学习：SimCLR 与 MoCo](aiwiki/1677_ML_SSL_Contrastive)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:Contrastive
+- 2026-12-07 22:56&nbsp;&nbsp; [分组卷积与通道混洗](aiwiki/1672_ML_Op_Convolution_Group)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Group
+- 2026-12-07 22:56&nbsp;&nbsp; [timm 与 torchvision 模型库](aiwiki/1680_Tools_timm)&nbsp;&nbsp; :bookmark:Tools :bookmark:timm
+- 2026-12-07 22:56&nbsp;&nbsp; [Ultralytics 训练流程](aiwiki/1681_Tools_Ultralytics)&nbsp;&nbsp; :bookmark:Tools :bookmark:Ultralytics
+- 2026-12-07 22:56&nbsp;&nbsp; [Swin Transformer](aiwiki/1674_ML_Transformer_Swin)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:Swin
+- 2026-12-07 22:56&nbsp;&nbsp; [MAE 掩码自编码器](aiwiki/1678_ML_SSL_MAE)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:MAE
+- 2026-12-07 22:56&nbsp;&nbsp; [GhostNet](aiwiki/1673_ML_Tasks_Image_Classification_GhostNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:GhostNet
+- 2026-12-07 22:56&nbsp;&nbsp; [DINO 与 DINOv2](aiwiki/1679_ML_SSL_DINOv2)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:DINOv2
+- 2026-12-07 22:56&nbsp;&nbsp; [ConvNeXt](aiwiki/1671_ML_Tasks_Image_Classification_ConvNeXt)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:ConvNeXt
+- 2026-12-07 22:55&nbsp;&nbsp; [运动检测：帧差法、背景建模与后处理](aiwiki/1660_CV_Motion_Background)&nbsp;&nbsp; :bookmark:CV :bookmark:Motion :bookmark:Background
+- 2026-12-07 22:55&nbsp;&nbsp; [视觉词袋 BoW](aiwiki/1664_CV_BoW)&nbsp;&nbsp; :bookmark:CV :bookmark:BoW
+- 2026-12-07 22:55&nbsp;&nbsp; [空洞卷积](aiwiki/1667_ML_Op_Convolution_Dilated)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Dilated
+- 2026-12-07 22:55&nbsp;&nbsp; [相关滤波跟踪：KCF、CSRT 与 OTB 评测](aiwiki/1661_CV_Tracking_Correlation)&nbsp;&nbsp; :bookmark:CV :bookmark:Tracking :bookmark:Correlation
+- 2026-12-07 22:55&nbsp;&nbsp; [特征匹配：暴力匹配与 Lowe ratio test](aiwiki/1656_CV_Matching)&nbsp;&nbsp; :bookmark:CV :bookmark:Matching
+- 2026-12-07 22:55&nbsp;&nbsp; [深度可分离卷积](aiwiki/1668_ML_Op_Convolution_Depthwise)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Depthwise
+- 2026-12-07 22:55&nbsp;&nbsp; [感受野与有效感受野](aiwiki/1666_ML_Op_Convolution_ReceptiveField)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:ReceptiveField
+- 2026-12-07 22:55&nbsp;&nbsp; [对极几何与三角化](aiwiki/1658_CV_Geometry_Epipolar)&nbsp;&nbsp; :bookmark:CV :bookmark:Geometry :bookmark:Epipolar
+- 2026-12-07 22:55&nbsp;&nbsp; [图像拼接](aiwiki/1659_CV_Stitching)&nbsp;&nbsp; :bookmark:CV :bookmark:Stitching
+- 2026-12-07 22:55&nbsp;&nbsp; [单应性估计与分解](aiwiki/1657_CV_Geometry_Homography)&nbsp;&nbsp; :bookmark:CV :bookmark:Geometry :bookmark:Homography
+- 2026-12-07 22:55&nbsp;&nbsp; [SURF 加速稳健特征](aiwiki/1653_CV_Feature_SURF)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:SURF
+- 2026-12-07 22:55&nbsp;&nbsp; [HOG 特征与行人检测](aiwiki/1655_CV_Feature_HOG)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:HOG
+- 2026-12-07 22:55&nbsp;&nbsp; [GrabCut 与图割](aiwiki/1663_CV_Segmentation_GrabCut)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:GrabCut
+- 2026-12-07 22:55&nbsp;&nbsp; [FAST、BRIEF 与 ORB](aiwiki/1654_CV_Feature_ORB)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:ORB
+- 2026-12-07 22:54&nbsp;&nbsp; [频域滤波器](aiwiki/1651_CV_FrequencyFilter)&nbsp;&nbsp; :bookmark:CV :bookmark:FrequencyFilter
+- 2026-12-07 22:54&nbsp;&nbsp; [非局部均值（NLM）与 BM3D](aiwiki/1649_CV_Denoise_NLMBM3D)&nbsp;&nbsp; :bookmark:CV :bookmark:Denoise :bookmark:NLMBM3D
+- 2026-12-07 22:54&nbsp;&nbsp; [镜头畸变与去畸变](aiwiki/1644_Media_Image_Camera_Distortion)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Distortion
+- 2026-12-07 22:54&nbsp;&nbsp; [标定精度评估](aiwiki/1646_Media_Image_Camera_Calibration_Accuracy)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Calibration :bookmark:Accuracy
+- 2026-12-07 22:54&nbsp;&nbsp; [小波分解与去噪](aiwiki/1652_CV_Wavelet)&nbsp;&nbsp; :bookmark:CV :bookmark:Wavelet
+- 2026-12-07 22:54&nbsp;&nbsp; [图像金字塔](aiwiki/1641_Media_Image_Pyramid)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Pyramid
+- 2026-12-07 22:54&nbsp;&nbsp; [图像噪声模型](aiwiki/1648_CV_Noise)&nbsp;&nbsp; :bookmark:CV :bookmark:Noise
+- 2026-12-07 22:54&nbsp;&nbsp; [卷积与互相关](aiwiki/1634_CV_Math_Convolution)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:Convolution
+- 2026-12-07 22:54&nbsp;&nbsp; [二维 DFT 与频域滤波](aiwiki/1635_CV_Math_DFT2D)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:DFT2D
+- 2026-12-07 22:54&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
+- 2026-12-07 22:54&nbsp;&nbsp; [PNG 无损压缩](aiwiki/1638_Media_Image_Compression_PNG)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Compression :bookmark:PNG
+- 2026-12-07 22:54&nbsp;&nbsp; [CV 技术演进史](aiwiki/1629_CV_History)&nbsp;&nbsp; :bookmark:CV :bookmark:History
 - 2026-12-07 22:46&nbsp;&nbsp; [CNN 结构化剪枝](aiwiki/1748_MO_Pruning_CNN)&nbsp;&nbsp; :bookmark:MO :bookmark:Pruning :bookmark:CNN
-- 2026-12-07 22:45&nbsp;&nbsp; [基础数据增强：几何、色彩与标注同步变换](aiwiki/1745_ML_PreP_DataAug_Geometric)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:Geometric
-- 2026-12-07 22:45&nbsp;&nbsp; [图像质量指标：PSNR、SSIM、LPIPS 与 FID](aiwiki/1744_ML_Metrics_Image_Quality)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Image :bookmark:Quality
-- 2026-12-07 22:45&nbsp;&nbsp; [合成数据、域随机化与域适应](aiwiki/1747_ML_PreP_DataAug_Synthetic)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:Synthetic
-- 2026-12-07 22:45&nbsp;&nbsp; [Mixup、CutMix 与 Mosaic](aiwiki/1746_ML_PreP_DataAug_MixMosaic)&nbsp;&nbsp; :bookmark:ML :bookmark:PreP :bookmark:DataAug :bookmark:MixMosaic
 - 2026-12-07 22:43&nbsp;&nbsp; [检测数据集格式：COCO、VOC、YOLO 对比与转换](aiwiki/1742_Datasets_Image2D_Format)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Image2D :bookmark:Format
-- 2026-12-07 22:43&nbsp;&nbsp; [标注规范、审核与一致性度量](aiwiki/1741_Datasets_Label_Guideline)&nbsp;&nbsp; :bookmark:Datasets :bookmark:Label :bookmark:Guideline
-- 2026-12-07 22:43&nbsp;&nbsp; [多目标跟踪指标：MOTA、MOTP、IDF1 与 HOTA](aiwiki/1743_ML_Metrics_Tracking)&nbsp;&nbsp; :bookmark:ML :bookmark:Metrics :bookmark:Tracking
-- 2026-12-07 22:43&nbsp;&nbsp; [SAM 辅助标注与模型预标注](aiwiki/1740_Tools_Label_SAMAssist)&nbsp;&nbsp; :bookmark:Tools :bookmark:Label :bookmark:SAMAssist
-- 2026-12-07 22:42&nbsp;&nbsp; [视频扩散模型](aiwiki/1739_LM_Diffusion_Video)&nbsp;&nbsp; :bookmark:LM :bookmark:Diffusion :bookmark:Video
-- 2026-12-07 22:42&nbsp;&nbsp; [文档 VQA 与图表理解](aiwiki/1737_LM_VLM_DocVQA)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:DocVQA
-- 2026-12-07 22:42&nbsp;&nbsp; [GAN 基础](aiwiki/1738_ML_Generative_GAN)&nbsp;&nbsp; :bookmark:ML :bookmark:Generative :bookmark:GAN
-- 2026-12-07 22:41&nbsp;&nbsp; [VLM 架构：视觉编码器与投影层](aiwiki/1736_LM_VLM_Architecture)&nbsp;&nbsp; :bookmark:LM :bookmark:VLM :bookmark:Architecture
-- 2026-12-07 22:41&nbsp;&nbsp; [DeepStream 与 DL Streamer：视频分析流水线](aiwiki/1735_Media_Tools_DeepStream)&nbsp;&nbsp; :bookmark:Media :bookmark:Tools :bookmark:DeepStream
-- 2026-12-07 22:40&nbsp;&nbsp; [WebRTC 低延迟传输](aiwiki/1734_Media_Video_WebRTC)&nbsp;&nbsp; :bookmark:Media :bookmark:Video :bookmark:WebRTC
-- 2026-12-07 22:40&nbsp;&nbsp; [RTSP 与 RTP 协议](aiwiki/1733_Media_Video_RTSP)&nbsp;&nbsp; :bookmark:Media :bookmark:Video :bookmark:RTSP
-- 2026-12-07 22:39&nbsp;&nbsp; [视觉 SLAM：视觉里程计、回环检测与 ORB-SLAM](aiwiki/1728_3D_Algos_SLAM)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:SLAM
-- 2026-12-07 22:39&nbsp;&nbsp; [SfM 与 COLMAP](aiwiki/1727_3D_Algos_SfM)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:SfM
-- 2026-12-07 22:39&nbsp;&nbsp; [Open3D：基础操作、配准与重建](aiwiki/1732_3D_Tools_Open3D)&nbsp;&nbsp; :bookmark:3D :bookmark:Tools :bookmark:Open3D
-- 2026-12-07 22:39&nbsp;&nbsp; [NeRF：体渲染原理与加速](aiwiki/1729_3D_Algos_NeRF)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:NeRF
-- 2026-12-07 22:39&nbsp;&nbsp; [3D 目标检测：体素、PointPillars 与 BEV](aiwiki/1731_3D_DL_PointPillars)&nbsp;&nbsp; :bookmark:3D :bookmark:DL :bookmark:PointPillars
-- 2026-12-07 22:39&nbsp;&nbsp; [3D Gaussian Splatting](aiwiki/1730_3D_Algos_3DGS)&nbsp;&nbsp; :bookmark:3D :bookmark:Algos :bookmark:3DGS
 - 2026-12-07 22:37&nbsp;&nbsp; [点云法向量估计](aiwiki/1726_3D_Cloud_Normal)&nbsp;&nbsp; :bookmark:3D :bookmark:Cloud :bookmark:Normal
 - 2026-12-07 22:37&nbsp;&nbsp; [旋转表示：欧拉角、万向锁与四元数](aiwiki/1723_3D_Rotation)&nbsp;&nbsp; :bookmark:3D :bookmark:Rotation
-- 2026-12-07 22:37&nbsp;&nbsp; [双目视差、深度与 SGM](aiwiki/1725_3D_Camera_Stereo_Disparity)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera :bookmark:Stereo :bookmark:Disparity
-- 2026-12-07 22:37&nbsp;&nbsp; [ToF 相机原理与多径干扰](aiwiki/1724_3D_Camera_ToF)&nbsp;&nbsp; :bookmark:3D :bookmark:Camera :bookmark:ToF
-- 2026-12-07 22:35&nbsp;&nbsp; [视觉测量：像素当量与测量不确定度](aiwiki/1722_CV_Measurement)&nbsp;&nbsp; :bookmark:CV :bookmark:Measurement
-- 2026-12-07 22:35&nbsp;&nbsp; [相机、镜头、光源选型流程](aiwiki/1718_x_Industrial_Selection)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Selection
 - 2026-12-07 22:35&nbsp;&nbsp; [工业视觉验收指标与上线后漂移监控](aiwiki/1720_x_Industrial_Acceptance)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Acceptance
-- 2026-12-07 22:35&nbsp;&nbsp; [工业视觉需求分析：节拍、视野与精度](aiwiki/1717_x_Industrial_Requirement)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Requirement
-- 2026-12-07 22:35&nbsp;&nbsp; [工业视觉数据采集与标注规范](aiwiki/1719_x_Industrial_Data)&nbsp;&nbsp; :bookmark:x :bookmark:Industrial :bookmark:Data
-- 2026-12-07 22:35&nbsp;&nbsp; [亚像素边缘与角点](aiwiki/1721_CV_Subpixel)&nbsp;&nbsp; :bookmark:CV :bookmark:Subpixel
-- 2026-12-07 22:33&nbsp;&nbsp; [表格结构识别](aiwiki/1714_ML_Tasks_Image_OCR_Table)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Table
-- 2026-12-07 22:33&nbsp;&nbsp; [文档解析流水线](aiwiki/1716_ML_Tasks_Image_OCR_DocParsing)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:DocParsing
-- 2026-12-07 22:33&nbsp;&nbsp; [数学公式识别](aiwiki/1715_ML_Tasks_Image_OCR_Formula)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Formula
-- 2026-12-07 22:32&nbsp;&nbsp; [版面分析与检测](aiwiki/1713_ML_Tasks_Image_OCR_Layout)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OCR :bookmark:Layout
-- 2026-12-07 22:32&nbsp;&nbsp; [深度光流：FlowNet 与 RAFT](aiwiki/1712_ML_Tasks_Image_OpticalFlow)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:OpticalFlow
-- 2026-12-07 22:32&nbsp;&nbsp; [单目深度估计](aiwiki/1711_ML_Tasks_Image_Depth)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Depth
-- 2026-12-07 22:31&nbsp;&nbsp; [运动模糊与去模糊](aiwiki/1709_ML_Tasks_Image_Deblur)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Deblur
-- 2026-12-07 22:31&nbsp;&nbsp; [深度图像去噪](aiwiki/1708_ML_Tasks_Image_Denoise)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Denoise
-- 2026-12-07 22:31&nbsp;&nbsp; [图像超分辨率](aiwiki/1707_ML_Tasks_Image_SuperResolution)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:SuperResolution
-- 2026-12-07 22:31&nbsp;&nbsp; [低光图像增强：Retinex 与深度方法](aiwiki/1710_ML_Tasks_Image_LowLight)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:LowLight
-- 2026-12-07 22:30&nbsp;&nbsp; [视频理解：动作识别与定位](aiwiki/1705_ML_Tasks_Video_Action)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Video :bookmark:Action
-- 2026-12-07 22:30&nbsp;&nbsp; [多目标跟踪：SORT、DeepSORT 与 ByteTrack](aiwiki/1703_ML_Tasks_Image_Tracking_SORT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Tracking :bookmark:SORT
-- 2026-12-07 22:30&nbsp;&nbsp; [单目标跟踪：孪生网络与 Transformer](aiwiki/1704_ML_Tasks_Image_Tracking_SOT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Tracking :bookmark:SOT
-- 2026-12-07 22:30&nbsp;&nbsp; [人体姿态与关键点检测](aiwiki/1706_ML_Tasks_Image_Pose)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Pose
-- 2026-12-07 22:29&nbsp;&nbsp; [长尾识别](aiwiki/1701_ML_Tasks_Image_LongTail)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:LongTail
-- 2026-12-07 22:29&nbsp;&nbsp; [细粒度图像识别](aiwiki/1700_ML_Tasks_Image_FineGrained)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:FineGrained
-- 2026-12-07 22:29&nbsp;&nbsp; [少样本学习：原型网络与 CLIP](aiwiki/1702_ML_Tasks_Image_FewShot)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:FewShot
-- 2026-12-07 22:28&nbsp;&nbsp; [行人重识别 ReID](aiwiki/1699_ML_Tasks_Image_ReID)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:ReID
-- 2026-12-07 22:27&nbsp;&nbsp; [人脸识别流程](aiwiki/1698_ML_Tasks_Image_Face_Pipeline)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Face :bookmark:Pipeline
-- 2026-12-07 22:27&nbsp;&nbsp; [IVF 与乘积量化 PQ](aiwiki/1696_ML_NNS_ANN_IVFPQ)&nbsp;&nbsp; :bookmark:ML :bookmark:NNS :bookmark:ANN :bookmark:IVFPQ
-- 2026-12-07 22:27&nbsp;&nbsp; [FAISS 使用](aiwiki/1697_Tools_FAISS)&nbsp;&nbsp; :bookmark:Tools :bookmark:FAISS
-- 2026-12-07 22:26&nbsp;&nbsp; [图像抠图](aiwiki/1695_ML_Tasks_Image_Matting)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Matting
-- 2026-12-07 22:26&nbsp;&nbsp; [SAM 2](aiwiki/1694_ML_Tasks_Image_Segmentation_SAM2)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:SAM2
-- 2026-12-07 22:26&nbsp;&nbsp; [Mask2Former 与全景分割](aiwiki/1693_ML_Tasks_Image_Segmentation_Mask2Former)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Segmentation :bookmark:Mask2Former
-- 2026-12-07 22:25&nbsp;&nbsp; [旋转框检测](aiwiki/1690_ML_Tasks_Image_Detection_OBB)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OBB
-- 2026-12-07 22:25&nbsp;&nbsp; [小目标检测：SAHI、高分辨率与特征金字塔](aiwiki/1689_ML_Tasks_Image_Detection_SAHI)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:SAHI
-- 2026-12-07 22:25&nbsp;&nbsp; [NMS、Soft-NMS 与 WBF](aiwiki/1692_ML_Tasks_Image_Detection_NMS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:NMS
-- 2026-12-07 22:25&nbsp;&nbsp; [Anchor 设计与聚类](aiwiki/1691_ML_Tasks_Image_Detection_Anchor)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:Anchor
-- 2026-12-07 22:24&nbsp;&nbsp; [RT-DETR](aiwiki/1687_ML_Tasks_Image_Detection_RTDETR)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:RTDETR
-- 2026-12-07 22:24&nbsp;&nbsp; [OWL-ViT](aiwiki/1688_ML_Tasks_Image_Detection_OWLViT)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:OWLViT
-- 2026-12-07 22:24&nbsp;&nbsp; [FCOS](aiwiki/1685_ML_Tasks_Image_Detection_FCOS)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:FCOS
-- 2026-12-07 22:24&nbsp;&nbsp; [CenterNet](aiwiki/1686_ML_Tasks_Image_Detection_CenterNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:CenterNet
-- 2026-12-07 22:23&nbsp;&nbsp; [YOLOv9 与 YOLOv10](aiwiki/1683_ML_Tasks_Image_Detection_YOLO_V9V10)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V9V10
-- 2026-12-07 22:23&nbsp;&nbsp; [YOLO11](aiwiki/1684_ML_Tasks_Image_Detection_YOLO_V11)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:YOLO :bookmark:V11
-- 2026-12-07 22:22&nbsp;&nbsp; [解耦头与 Anchor-Free](aiwiki/1682_ML_Tasks_Image_Detection_Decoupled)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Detection :bookmark:Decoupled
-- 2026-12-07 22:22&nbsp;&nbsp; [timm 与 torchvision 模型库](aiwiki/1680_Tools_timm)&nbsp;&nbsp; :bookmark:Tools :bookmark:timm
-- 2026-12-07 22:22&nbsp;&nbsp; [Ultralytics 训练流程](aiwiki/1681_Tools_Ultralytics)&nbsp;&nbsp; :bookmark:Tools :bookmark:Ultralytics
-- 2026-12-07 22:21&nbsp;&nbsp; [视觉迁移学习与微调](aiwiki/1676_ML_Transfer_Finetune)&nbsp;&nbsp; :bookmark:ML :bookmark:Transfer :bookmark:Finetune
-- 2026-12-07 22:21&nbsp;&nbsp; [对比学习：SimCLR 与 MoCo](aiwiki/1677_ML_SSL_Contrastive)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:Contrastive
-- 2026-12-07 22:21&nbsp;&nbsp; [MAE 掩码自编码器](aiwiki/1678_ML_SSL_MAE)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:MAE
-- 2026-12-07 22:21&nbsp;&nbsp; [DINO 与 DINOv2](aiwiki/1679_ML_SSL_DINOv2)&nbsp;&nbsp; :bookmark:ML :bookmark:SSL :bookmark:DINOv2
-- 2026-12-07 22:20&nbsp;&nbsp; [状态空间模型用于视觉](aiwiki/1675_ML_Tasks_Image_Vision_Mamba)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Vision :bookmark:Mamba
-- 2026-12-07 22:20&nbsp;&nbsp; [分组卷积与通道混洗](aiwiki/1672_ML_Op_Convolution_Group)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Group
-- 2026-12-07 22:20&nbsp;&nbsp; [Swin Transformer](aiwiki/1674_ML_Transformer_Swin)&nbsp;&nbsp; :bookmark:ML :bookmark:Transformer :bookmark:Swin
-- 2026-12-07 22:20&nbsp;&nbsp; [GhostNet](aiwiki/1673_ML_Tasks_Image_Classification_GhostNet)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:GhostNet
-- 2026-12-07 22:20&nbsp;&nbsp; [ConvNeXt](aiwiki/1671_ML_Tasks_Image_Classification_ConvNeXt)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:Classification :bookmark:ConvNeXt
-- 2026-12-07 22:19&nbsp;&nbsp; [转置卷积与上采样](aiwiki/1669_ML_Op_Convolution_Transposed)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Transposed
-- 2026-12-07 22:19&nbsp;&nbsp; [空洞卷积](aiwiki/1667_ML_Op_Convolution_Dilated)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Dilated
-- 2026-12-07 22:19&nbsp;&nbsp; [深度可分离卷积](aiwiki/1668_ML_Op_Convolution_Depthwise)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Depthwise
-- 2026-12-07 22:19&nbsp;&nbsp; [感受野与有效感受野](aiwiki/1666_ML_Op_Convolution_ReceptiveField)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:ReceptiveField
 - 2026-12-07 22:19&nbsp;&nbsp; [可变形卷积](aiwiki/1670_ML_Op_Convolution_Deformable)&nbsp;&nbsp; :bookmark:ML :bookmark:Op :bookmark:Convolution :bookmark:Deformable
 - 2026-12-07 22:18&nbsp;&nbsp; [OpenCV Python：Mat 与 ndarray、BGR 与 RGB](aiwiki/1665_OpenCV_Python_NumPy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Python :bookmark:NumPy
-- 2026-12-07 22:17&nbsp;&nbsp; [视觉词袋 BoW](aiwiki/1664_CV_BoW)&nbsp;&nbsp; :bookmark:CV :bookmark:BoW
-- 2026-12-07 22:17&nbsp;&nbsp; [相关滤波跟踪：KCF、CSRT 与 OTB 评测](aiwiki/1661_CV_Tracking_Correlation)&nbsp;&nbsp; :bookmark:CV :bookmark:Tracking :bookmark:Correlation
 - 2026-12-07 22:17&nbsp;&nbsp; [分水岭算法](aiwiki/1662_CV_Segmentation_Watershed)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:Watershed
-- 2026-12-07 22:17&nbsp;&nbsp; [GrabCut 与图割](aiwiki/1663_CV_Segmentation_GrabCut)&nbsp;&nbsp; :bookmark:CV :bookmark:Segmentation :bookmark:GrabCut
-- 2026-12-07 22:16&nbsp;&nbsp; [运动检测：帧差法、背景建模与后处理](aiwiki/1660_CV_Motion_Background)&nbsp;&nbsp; :bookmark:CV :bookmark:Motion :bookmark:Background
-- 2026-12-07 22:16&nbsp;&nbsp; [对极几何与三角化](aiwiki/1658_CV_Geometry_Epipolar)&nbsp;&nbsp; :bookmark:CV :bookmark:Geometry :bookmark:Epipolar
-- 2026-12-07 22:16&nbsp;&nbsp; [图像拼接](aiwiki/1659_CV_Stitching)&nbsp;&nbsp; :bookmark:CV :bookmark:Stitching
-- 2026-12-07 22:16&nbsp;&nbsp; [单应性估计与分解](aiwiki/1657_CV_Geometry_Homography)&nbsp;&nbsp; :bookmark:CV :bookmark:Geometry :bookmark:Homography
-- 2026-12-07 22:15&nbsp;&nbsp; [特征匹配：暴力匹配与 Lowe ratio test](aiwiki/1656_CV_Matching)&nbsp;&nbsp; :bookmark:CV :bookmark:Matching
-- 2026-12-07 22:15&nbsp;&nbsp; [SURF 加速稳健特征](aiwiki/1653_CV_Feature_SURF)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:SURF
-- 2026-12-07 22:15&nbsp;&nbsp; [HOG 特征与行人检测](aiwiki/1655_CV_Feature_HOG)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:HOG
-- 2026-12-07 22:15&nbsp;&nbsp; [FAST、BRIEF 与 ORB](aiwiki/1654_CV_Feature_ORB)&nbsp;&nbsp; :bookmark:CV :bookmark:Feature :bookmark:ORB
-- 2026-12-07 22:14&nbsp;&nbsp; [频域滤波器](aiwiki/1651_CV_FrequencyFilter)&nbsp;&nbsp; :bookmark:CV :bookmark:FrequencyFilter
-- 2026-12-07 22:14&nbsp;&nbsp; [非局部均值（NLM）与 BM3D](aiwiki/1649_CV_Denoise_NLMBM3D)&nbsp;&nbsp; :bookmark:CV :bookmark:Denoise :bookmark:NLMBM3D
 - 2026-12-07 22:14&nbsp;&nbsp; [连通域分析](aiwiki/1650_CV_ConnectedComponents)&nbsp;&nbsp; :bookmark:CV :bookmark:ConnectedComponents
-- 2026-12-07 22:14&nbsp;&nbsp; [小波分解与去噪](aiwiki/1652_CV_Wavelet)&nbsp;&nbsp; :bookmark:CV :bookmark:Wavelet
 - 2026-12-07 22:14&nbsp;&nbsp; [对比度拉伸、自动曝光与白平衡](aiwiki/1647_CV_Enhance_Contrast)&nbsp;&nbsp; :bookmark:CV :bookmark:Enhance :bookmark:Contrast
-- 2026-12-07 22:14&nbsp;&nbsp; [图像噪声模型](aiwiki/1648_CV_Noise)&nbsp;&nbsp; :bookmark:CV :bookmark:Noise
-- 2026-12-07 22:13&nbsp;&nbsp; [标定精度评估](aiwiki/1646_Media_Image_Camera_Calibration_Accuracy)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Calibration :bookmark:Accuracy
 - 2026-12-07 22:12&nbsp;&nbsp; [镜头选型：焦距、视场、景深与远心](aiwiki/1642_Media_Image_Camera_Lens)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Lens
-- 2026-12-07 22:12&nbsp;&nbsp; [镜头畸变与去畸变](aiwiki/1644_Media_Image_Camera_Distortion)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Distortion
 - 2026-12-07 22:12&nbsp;&nbsp; [手眼标定](aiwiki/1645_Media_Image_Camera_HandEye)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:HandEye
 - 2026-12-07 22:12&nbsp;&nbsp; [工业光源与照明方式](aiwiki/1643_Media_Image_Camera_Lighting)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Camera :bookmark:Lighting
-- 2026-12-07 22:11&nbsp;&nbsp; [图像金字塔](aiwiki/1641_Media_Image_Pyramid)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Pyramid
 - 2026-12-07 22:11&nbsp;&nbsp; [图像插值：双线性、双三次与抗混叠](aiwiki/1640_Media_Image_Interpolation)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Interpolation
 - 2026-12-07 22:11&nbsp;&nbsp; [位深、动态范围与 HDR](aiwiki/1639_Media_Image_HDR)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:HDR
 - 2026-12-07 22:10&nbsp;&nbsp; [射影几何：齐次坐标与消失点](aiwiki/1636_CV_Math_Projective)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:Projective
-- 2026-12-07 22:10&nbsp;&nbsp; [卷积与互相关](aiwiki/1634_CV_Math_Convolution)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:Convolution
-- 2026-12-07 22:10&nbsp;&nbsp; [二维 DFT 与频域滤波](aiwiki/1635_CV_Math_DFT2D)&nbsp;&nbsp; :bookmark:CV :bookmark:Math :bookmark:DFT2D
-- 2026-12-07 22:10&nbsp;&nbsp; [PNG 无损压缩](aiwiki/1638_Media_Image_Compression_PNG)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Compression :bookmark:PNG
 - 2026-12-07 22:10&nbsp;&nbsp; [JPEG 压缩](aiwiki/1637_Media_Image_Compression_JPEG)&nbsp;&nbsp; :bookmark:Media :bookmark:Image :bookmark:Compression :bookmark:JPEG
 - 2026-12-07 22:09&nbsp;&nbsp; [进阶项目：目标检测落地](aiwiki/1631_CV_Practice_Detection)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Detection
 - 2026-12-07 22:09&nbsp;&nbsp; [论文复现与消融实验方法](aiwiki/1633_CV_Practice_Reproduce)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Reproduce
 - 2026-12-07 22:09&nbsp;&nbsp; [工业项目：缺陷检测](aiwiki/1632_CV_Practice_Defect)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Defect
 - 2026-12-07 22:09&nbsp;&nbsp; [入门项目：手写数字与猫狗分类](aiwiki/1630_CV_Practice_Classification)&nbsp;&nbsp; :bookmark:CV :bookmark:Practice :bookmark:Classification
 - 2026-12-07 22:08&nbsp;&nbsp; [视觉任务对照与选型](aiwiki/1628_ML_Tasks_Image_TaskTable)&nbsp;&nbsp; :bookmark:ML :bookmark:Tasks :bookmark:Image :bookmark:TaskTable
-- 2026-12-07 22:08&nbsp;&nbsp; [CV 技术演进史](aiwiki/1629_CV_History)&nbsp;&nbsp; :bookmark:CV :bookmark:History
-- 2026-12-07 22:07&nbsp;&nbsp; [[CV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0857_CV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0857_CV_RoadMap)&nbsp;&nbsp; :bookmark:CV :bookmark:RoadMap
 - 2026-12-07 13:22&nbsp;&nbsp; [APT Ubuntu 包管理工具](linux/0015_Ubuntu_APT)&nbsp;&nbsp; :bookmark:Ubuntu :bookmark:APT
 - 2026-12-07 13:17&nbsp;&nbsp; [[Linux RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/linux/0130_Linux_RoadMap.md&base=https://junxnone.github.io/linux/%23)](linux/0130_Linux_RoadMap)&nbsp;&nbsp; :bookmark:Linux :bookmark:RoadMap
 - 2026-12-07 12:07&nbsp;&nbsp; [yq 与 xmlstarlet](linux/0529_Tools_Text_yq)&nbsp;&nbsp; :bookmark:Tools :bookmark:Text :bookmark:yq
@@ -7039,4 +7041,4 @@
 - 2018-07-27 14:10&nbsp;&nbsp; [Open Source License](xwiki/0147_X_OpenSourceLicense)&nbsp;&nbsp; :bookmark:X :bookmark:OpenSourceLicense
 
 <!-- tabs:end -->
-> `@2026.12.07 22:54:00`
+> `@2026.12.08 12:06:47`
