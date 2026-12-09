@@ -2,6 +2,266 @@
 
 #### **Created**
 
+- 2026-12-09 19:08&nbsp;&nbsp; [已移除功能速查](aiwiki/2037_Tools_OV_RemovedFeatures)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RemovedFeatures
+- 2026-12-09 19:08&nbsp;&nbsp; [从 mo 迁移到 ovc](aiwiki/2033_Tools_OV_MigrateMO)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateMO
+- 2026-12-09 19:08&nbsp;&nbsp; [从 POT 迁移到 NNCF](aiwiki/2034_Tools_OV_MigratePOT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigratePOT
+- 2026-12-09 19:08&nbsp;&nbsp; [从 Open Model Zoo 迁移](aiwiki/2036_Tools_OV_MigrateOMZ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateOMZ
+- 2026-12-09 19:08&nbsp;&nbsp; [从 MULTI 迁移到 AUTO](aiwiki/2035_Tools_OV_MigrateMulti)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateMulti
+- 2026-12-09 19:08&nbsp;&nbsp; [从 IE 1.0 迁移](aiwiki/2032_Tools_OV_MigrateIE)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateIE
+- 2026-12-09 19:08&nbsp;&nbsp; [2026 变化](aiwiki/2031_Tools_OV_Ver2026)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Ver2026
+- 2026-12-09 19:08&nbsp;&nbsp; [2025 变化](aiwiki/2030_Tools_OV_Ver2025)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Ver2025
+- 2026-12-09 19:08&nbsp;&nbsp; [2023 到 2024 变化](aiwiki/2029_Tools_OV_Ver2023to24)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Ver2023to24
+- 2026-12-09 19:08&nbsp;&nbsp; [2022 API 2.0 变化](aiwiki/2028_Tools_OV_Ver2022)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Ver2022
+- 2026-12-09 19:06&nbsp;&nbsp; [超分辨率](aiwiki/2019_Tools_OV_SuperRes)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SuperRes
+- 2026-12-09 19:06&nbsp;&nbsp; [深度估计](aiwiki/2020_Tools_OV_DepthEst)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DepthEst
+- 2026-12-09 19:06&nbsp;&nbsp; [嵌入检索](aiwiki/2023_Tools_OV_EmbedSearch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EmbedSearch
+- 2026-12-09 19:06&nbsp;&nbsp; [多路视频流](aiwiki/2024_Tools_OV_MultiStream)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MultiStream
+- 2026-12-09 19:06&nbsp;&nbsp; [图像分类部署](aiwiki/2015_Tools_OV_DeployClassify)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DeployClassify
+- 2026-12-09 19:06&nbsp;&nbsp; [分割部署](aiwiki/2017_Tools_OV_DeploySeg)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DeploySeg
+- 2026-12-09 19:06&nbsp;&nbsp; [YOLO 检测部署](aiwiki/2016_Tools_OV_DeployYOLO)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DeployYOLO
+- 2026-12-09 19:06&nbsp;&nbsp; [Windows 应用部署](aiwiki/2025_Tools_OV_WinAppDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WinAppDeploy
+- 2026-12-09 19:06&nbsp;&nbsp; [Whisper 语音识别](aiwiki/2021_Tools_OV_WhisperDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WhisperDeploy
+- 2026-12-09 19:06&nbsp;&nbsp; [Ubuntu 服务部署](aiwiki/2026_Tools_OV_UbuntuService)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:UbuntuService
+- 2026-12-09 19:06&nbsp;&nbsp; [OCR 部署](aiwiki/2018_Tools_OV_DeployOCR)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DeployOCR
+- 2026-12-09 19:06&nbsp;&nbsp; [BERT 文本分类](aiwiki/2022_Tools_OV_BERTClassify)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:BERTClassify
+- 2026-12-09 19:06&nbsp;&nbsp; [ARM 设备部署](aiwiki/2027_Tools_OV_ARMDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ARMDeploy
+- 2026-12-09 19:04&nbsp;&nbsp; [远程张量示例](aiwiki/2013_Tools_OV_SampleRemoteTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SampleRemoteTensor
+- 2026-12-09 19:04&nbsp;&nbsp; [查询设备示例](aiwiki/2010_Tools_OV_SampleQueryDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SampleQueryDevice
+- 2026-12-09 19:04&nbsp;&nbsp; [异步分类示例](aiwiki/2012_Tools_OV_SampleAsyncClassify)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SampleAsyncClassify
+- 2026-12-09 19:04&nbsp;&nbsp; [吞吐量基准示例](aiwiki/2014_Tools_OV_SampleThroughput)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SampleThroughput
+- 2026-12-09 19:04&nbsp;&nbsp; [torch.compile 后端](aiwiki/2001_Tools_OV_TorchCompile)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TorchCompile
+- 2026-12-09 19:04&nbsp;&nbsp; [Windows ML 后端](aiwiki/2003_Tools_OV_WindowsML)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WindowsML
+- 2026-12-09 19:04&nbsp;&nbsp; [Training Extensions](aiwiki/2008_Tools_OV_OTX)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OTX
+- 2026-12-09 19:04&nbsp;&nbsp; [Test Drive](aiwiki/2009_Tools_OV_TestDrive)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TestDrive
+- 2026-12-09 19:04&nbsp;&nbsp; [SSD 改形状示例](aiwiki/2011_Tools_OV_SampleReshapeSSD)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SampleReshapeSSD
+- 2026-12-09 19:04&nbsp;&nbsp; [ONNX Runtime 执行提供者](aiwiki/2002_Tools_OV_ORTEP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ORTEP
+- 2026-12-09 19:04&nbsp;&nbsp; [Intel Geti](aiwiki/2005_Tools_OV_Geti)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Geti
+- 2026-12-09 19:04&nbsp;&nbsp; [ExecuTorch 后端](aiwiki/2004_Tools_OV_ExecuTorchBackend)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ExecuTorchBackend
+- 2026-12-09 19:04&nbsp;&nbsp; [Datumaro](aiwiki/2007_Tools_OV_Datumaro)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Datumaro
+- 2026-12-09 19:04&nbsp;&nbsp; [AI Playground](aiwiki/2006_Tools_OV_AIPlayground)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AIPlayground
+- 2026-12-09 19:02&nbsp;&nbsp; [访问控制](aiwiki/1995_Tools_OV_OVMSAuth)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSAuth
+- 2026-12-09 19:02&nbsp;&nbsp; [视觉模型部署](aiwiki/1988_Tools_OV_OVMSVision)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSVision
+- 2026-12-09 19:02&nbsp;&nbsp; [聊天机器人](aiwiki/1985_Tools_OV_Chatbot)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Chatbot
+- 2026-12-09 19:02&nbsp;&nbsp; [监控指标](aiwiki/1994_Tools_OV_OVMSMetrics)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSMetrics
+- 2026-12-09 19:02&nbsp;&nbsp; [嵌入与重排服务](aiwiki/1991_Tools_OV_OVMSEmbed)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSEmbed
+- 2026-12-09 19:02&nbsp;&nbsp; [多模型与版本管理](aiwiki/1990_Tools_OV_OVMSVersions)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSVersions
+- 2026-12-09 19:02&nbsp;&nbsp; [图像与语音服务](aiwiki/1992_Tools_OV_OVMSImageAudio)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSImageAudio
+- 2026-12-09 19:02&nbsp;&nbsp; [云存储模型仓库](aiwiki/2000_Tools_OV_OVMSCloudStorage)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSCloudStorage
+- 2026-12-09 19:02&nbsp;&nbsp; [Windows 服务](aiwiki/1999_Tools_OV_OVMSWindows)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSWindows
+- 2026-12-09 19:02&nbsp;&nbsp; [MediaPipe 图](aiwiki/1993_Tools_OV_OVMSMediaPipe)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSMediaPipe
+- 2026-12-09 19:02&nbsp;&nbsp; [LlamaIndex 集成](aiwiki/1987_Tools_OV_LlamaIndex)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LlamaIndex
+- 2026-12-09 19:02&nbsp;&nbsp; [LangChain 集成](aiwiki/1986_Tools_OV_LangChain)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LangChain
+- 2026-12-09 19:02&nbsp;&nbsp; [LLM 服务部署](aiwiki/1989_Tools_OV_LLMServing)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMServing
+- 2026-12-09 19:02&nbsp;&nbsp; [Kubernetes 部署](aiwiki/1997_Tools_OV_OVMSK8s)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSK8s
+- 2026-12-09 19:02&nbsp;&nbsp; [KServe 集成](aiwiki/1998_Tools_OV_KServe)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:KServe
+- 2026-12-09 19:02&nbsp;&nbsp; [Docker 部署](aiwiki/1996_Tools_OV_OVMSDocker)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSDocker
+- 2026-12-09 19:01&nbsp;&nbsp; [RAG 应用](aiwiki/1982_Tools_OV_RAG)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RAG
+- 2026-12-09 19:01&nbsp;&nbsp; [MCP 集成](aiwiki/1984_Tools_OV_MCP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MCP
+- 2026-12-09 19:01&nbsp;&nbsp; [Agent 与工具调用](aiwiki/1983_Tools_OV_AgentTools)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AgentTools
+- 2026-12-09 19:00&nbsp;&nbsp; [加密模型部署](aiwiki/1980_Tools_OV_EncryptedDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EncryptedDeploy
+- 2026-12-09 19:00&nbsp;&nbsp; [genai-cli 导出](aiwiki/1981_Tools_OV_GenAICLI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAICLI
+- 2026-12-09 18:59&nbsp;&nbsp; [长上下文与内存](aiwiki/1978_Tools_OV_LongContext)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LongContext
+- 2026-12-09 18:59&nbsp;&nbsp; [连续批处理](aiwiki/1972_Tools_OV_ContinuousBatching)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ContinuousBatching
+- 2026-12-09 18:59&nbsp;&nbsp; [稀疏注意力](aiwiki/1974_Tools_OV_SparseAttention)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SparseAttention
+- 2026-12-09 18:59&nbsp;&nbsp; [提示词查找解码](aiwiki/1969_Tools_OV_PromptLookup)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PromptLookup
+- 2026-12-09 18:59&nbsp;&nbsp; [投机解码](aiwiki/1968_Tools_OV_SpecDecoding)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SpecDecoding
+- 2026-12-09 18:59&nbsp;&nbsp; [动态 LoRA](aiwiki/1975_Tools_OV_DynamicLoRA)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DynamicLoRA
+- 2026-12-09 18:59&nbsp;&nbsp; [前缀缓存](aiwiki/1971_Tools_OV_PrefixCache)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PrefixCache
+- 2026-12-09 18:59&nbsp;&nbsp; [NPU 上跑 LLM](aiwiki/1977_Tools_OV_LLMOnNPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMOnNPU
+- 2026-12-09 18:59&nbsp;&nbsp; [KV 缓存淘汰](aiwiki/1973_Tools_OV_KVEviction)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:KVEviction
+- 2026-12-09 18:59&nbsp;&nbsp; [GPU 上跑 LLM](aiwiki/1976_Tools_OV_LLMOnGPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMOnGPU
+- 2026-12-09 18:59&nbsp;&nbsp; [GGUF 模型支持](aiwiki/1979_Tools_OV_GGUF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GGUF
+- 2026-12-09 18:59&nbsp;&nbsp; [EAGLE 与 MTP](aiwiki/1970_Tools_OV_EagleMTP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EagleMTP
+- 2026-12-09 18:58&nbsp;&nbsp; [嵌入与重排](aiwiki/1967_Tools_OV_EmbedRerank)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EmbedRerank
+- 2026-12-09 18:57&nbsp;&nbsp; [语音识别](aiwiki/1965_Tools_OV_ASR)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ASR
+- 2026-12-09 18:57&nbsp;&nbsp; [语音合成](aiwiki/1966_Tools_OV_TTS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TTS
+- 2026-12-09 18:57&nbsp;&nbsp; [生成配置与采样](aiwiki/1957_Tools_OV_GenConfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenConfig
+- 2026-12-09 18:57&nbsp;&nbsp; [流式输出与对话历史](aiwiki/1958_Tools_OV_StreamChat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:StreamChat
+- 2026-12-09 18:57&nbsp;&nbsp; [模型准备与导出](aiwiki/1955_Tools_OV_GenAIExport)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAIExport
+- 2026-12-09 18:57&nbsp;&nbsp; [文生视频](aiwiki/1964_Tools_OV_Text2Video)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Text2Video
+- 2026-12-09 18:57&nbsp;&nbsp; [文生图](aiwiki/1962_Tools_OV_Text2Image)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Text2Image
+- 2026-12-09 18:57&nbsp;&nbsp; [图生图与重绘](aiwiki/1963_Tools_OV_Image2Image)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Image2Image
+- 2026-12-09 18:57&nbsp;&nbsp; [分词器 tokenizers](aiwiki/1959_Tools_OV_Tokenizers)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Tokenizers
+- 2026-12-09 18:57&nbsp;&nbsp; [VLM 视觉语言](aiwiki/1961_Tools_OV_VLM)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:VLM
+- 2026-12-09 18:57&nbsp;&nbsp; [Optimum Intel 推理](aiwiki/1960_Tools_OV_OptimumInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OptimumInfer
+- 2026-12-09 18:57&nbsp;&nbsp; [LLMPipeline 详解](aiwiki/1956_Tools_OV_LLMPipeline)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMPipeline
+- 2026-12-09 18:56&nbsp;&nbsp; [缓存加密](aiwiki/1948_Tools_OV_CacheEncrypt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CacheEncrypt
+- 2026-12-09 18:56&nbsp;&nbsp; [模型加密实战](aiwiki/1947_Tools_OV_ModelEncrypt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ModelEncrypt
+- 2026-12-09 18:56&nbsp;&nbsp; [扩展库打包](aiwiki/1954_Tools_OV_ExtLibPack)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ExtLibPack
+- 2026-12-09 18:56&nbsp;&nbsp; [前端扩展映射](aiwiki/1951_Tools_OV_FrontendExt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:FrontendExt
+- 2026-12-09 18:56&nbsp;&nbsp; [blob 校验与供应链](aiwiki/1950_Tools_OV_SupplyChain)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SupplyChain
+- 2026-12-09 18:56&nbsp;&nbsp; [SGX 与可信执行](aiwiki/1949_Tools_OV_SGXTEE)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SGXTEE
+- 2026-12-09 18:56&nbsp;&nbsp; [Python 自定义算子](aiwiki/1952_Tools_OV_PyCustomOp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PyCustomOp
+- 2026-12-09 18:56&nbsp;&nbsp; [GPU 自定义内核](aiwiki/1953_Tools_OV_GPUCustomKernel)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUCustomKernel
+- 2026-12-09 18:55&nbsp;&nbsp; [自定义图变换](aiwiki/1946_Tools_OV_CustomTransform)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CustomTransform
+- 2026-12-09 18:54&nbsp;&nbsp; [首次推理延迟](aiwiki/1920_Tools_OV_FirstInferLatency)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:FirstInferLatency
+- 2026-12-09 18:54&nbsp;&nbsp; [精度问题排查](aiwiki/1925_Tools_OV_AccuracyDebug)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AccuracyDebug
+- 2026-12-09 18:54&nbsp;&nbsp; [算子支持查询](aiwiki/1931_Tools_OV_OpSupport)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OpSupport
+- 2026-12-09 18:54&nbsp;&nbsp; [插件开发指南](aiwiki/1944_Tools_OV_PluginDev)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PluginDev
+- 2026-12-09 18:54&nbsp;&nbsp; [指令集分发](aiwiki/1933_Tools_OV_ISADispatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ISADispatch
+- 2026-12-09 18:54&nbsp;&nbsp; [性能回归检查](aiwiki/1924_Tools_OV_PerfRegression)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PerfRegression
+- 2026-12-09 18:54&nbsp;&nbsp; [形状推理](aiwiki/1930_Tools_OV_ShapeInference)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ShapeInference
+- 2026-12-09 18:54&nbsp;&nbsp; [常见运行错误](aiwiki/1926_Tools_OV_RuntimeErrors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RuntimeErrors
+- 2026-12-09 18:54&nbsp;&nbsp; [多 tile 与多卡](aiwiki/1940_Tools_OV_MultiTile)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MultiTile
+- 2026-12-09 18:54&nbsp;&nbsp; [吞吐量优化](aiwiki/1919_Tools_OV_ThroughputOpt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ThroughputOpt
+- 2026-12-09 18:54&nbsp;&nbsp; [功耗与能效测量](aiwiki/1922_Tools_OV_PowerMeasure)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PowerMeasure
+- 2026-12-09 18:54&nbsp;&nbsp; [内核选择问题](aiwiki/1928_Tools_OV_KernelSelection)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:KernelSelection
+- 2026-12-09 18:54&nbsp;&nbsp; [内核编译与缓存](aiwiki/1936_Tools_OV_GPUKernelCache)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUKernelCache
+- 2026-12-09 18:54&nbsp;&nbsp; [内存占用优化](aiwiki/1921_Tools_OV_MemoryOpt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MemoryOpt
+- 2026-12-09 18:54&nbsp;&nbsp; [保存中间 IR](aiwiki/1927_Tools_OV_SaveIntermediateIR)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SaveIntermediateIR
+- 2026-12-09 18:54&nbsp;&nbsp; [VTune 与 ITT](aiwiki/1923_Tools_OV_VTune)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:VTune
+- 2026-12-09 18:54&nbsp;&nbsp; [Transformation API](aiwiki/1945_Tools_OV_TransformationAPI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TransformationAPI
+- 2026-12-09 18:54&nbsp;&nbsp; [Opset 版本演进](aiwiki/1929_Tools_OV_OpsetEvolution)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OpsetEvolution
+- 2026-12-09 18:54&nbsp;&nbsp; [NPU 编译器](aiwiki/1941_Tools_OV_NPUCompiler)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUCompiler
+- 2026-12-09 18:54&nbsp;&nbsp; [NPU 离线编译](aiwiki/1942_Tools_OV_NPUOffline)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUOffline
+- 2026-12-09 18:54&nbsp;&nbsp; [NPU 动态形状](aiwiki/1943_Tools_OV_NPUDynamic)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUDynamic
+- 2026-12-09 18:54&nbsp;&nbsp; [Level Zero 后端](aiwiki/1939_Tools_OV_LevelZero)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LevelZero
+- 2026-12-09 18:54&nbsp;&nbsp; [GPU 动态形状](aiwiki/1938_Tools_OV_GPUDynamic)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUDynamic
+- 2026-12-09 18:54&nbsp;&nbsp; [GPU 内存管理](aiwiki/1937_Tools_OV_GPUMemory)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUMemory
+- 2026-12-09 18:54&nbsp;&nbsp; [CPU 线程调度](aiwiki/1932_Tools_OV_CPUThreading)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CPUThreading
+- 2026-12-09 18:54&nbsp;&nbsp; [ARM CPU 插件](aiwiki/1935_Tools_OV_ARMPlugin)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ARMPlugin
+- 2026-12-09 18:54&nbsp;&nbsp; [AMX 与 BF16](aiwiki/1934_Tools_OV_AMXBF16)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AMXBF16
+- 2026-12-09 18:53&nbsp;&nbsp; [速查附录：术语 延迟数量级 命令与常见误区](xwiki/0776_Hardware_Appendix_Cheatsheet)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Cheatsheet
+- 2026-12-09 18:53&nbsp;&nbsp; [资料导航：书籍课程 论文与厂商文档](xwiki/0777_Hardware_Appendix_Resources)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Resources
+- 2026-12-09 18:53&nbsp;&nbsp; [移动平台：笔记本 EC 手机 SoC 与嵌入式 BSP](xwiki/0771_Hardware_Mobile_Platform)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Mobile :bookmark:Platform
+- 2026-12-09 18:53&nbsp;&nbsp; [数据安全：磁盘加密与安全擦除](xwiki/0769_Hardware_Security_Data)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:Data
+- 2026-12-09 18:53&nbsp;&nbsp; [操作系统驱动：设备驱动模型 WHEA 与电源计划](xwiki/0772_Hardware_OS_Driver)&nbsp;&nbsp; :bookmark:Hardware :bookmark:OS :bookmark:Driver
+- 2026-12-09 18:53&nbsp;&nbsp; [延迟优化](aiwiki/1918_Tools_OV_LatencyOpt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LatencyOpt
+- 2026-12-09 18:53&nbsp;&nbsp; [实验：缓存 TLB 分支与 SIMD 的微基准测量](xwiki/0773_Hardware_Lab_Cache)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lab :bookmark:Cache
+- 2026-12-09 18:53&nbsp;&nbsp; [实验：内存带宽 False Sharing NUMA 与降频](xwiki/0774_Hardware_Lab_System)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lab :bookmark:System
+- 2026-12-09 18:53&nbsp;&nbsp; [实验方法：排队论 微基准陷阱与实验报告](xwiki/0775_Hardware_Lab_Method)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lab :bookmark:Method
+- 2026-12-09 18:53&nbsp;&nbsp; [外设接口：USB SATA SAS 显示接口与无线](xwiki/0770_Hardware_Peripheral_Interface)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Peripheral :bookmark:Interface
+- 2026-12-09 18:52&nbsp;&nbsp; [训练显存：构成 混合精度与激活重计算](xwiki/0762_Hardware_AI_Training_Memory)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Training :bookmark:Memory
+- 2026-12-09 18:52&nbsp;&nbsp; [训练并行：数据 张量 流水并行 集合通信与稳定性](xwiki/0763_Hardware_AI_Training_Parallel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Training :bookmark:Parallel
+- 2026-12-09 18:52&nbsp;&nbsp; [硬件可信：TPM 信任根 固件安全 内存加密与供应链](xwiki/0768_Hardware_Security_Trust)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:Trust
+- 2026-12-09 18:52&nbsp;&nbsp; [数据中心成本：TCO 计算与采购生命周期](xwiki/0761_Hardware_Datacenter_Cost)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Datacenter :bookmark:Cost
+- 2026-12-09 18:52&nbsp;&nbsp; [推理服务：Prefill Decode KV Cache 与连续批处理](xwiki/0764_Hardware_AI_Inference_Serving)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Inference :bookmark:Serving
+- 2026-12-09 18:52&nbsp;&nbsp; [推理效率：投机解码 量化硬件支持 端侧约束与每 token 成本](xwiki/0765_Hardware_AI_Inference_Efficiency)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Inference :bookmark:Efficiency
+- 2026-12-09 18:52&nbsp;&nbsp; [CPU 侧信道：Spectre Meltdown 缓解代价与缓存攻击](xwiki/0767_Hardware_Security_SideChannel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:SideChannel
+- 2026-12-09 18:52&nbsp;&nbsp; [AI 硬件参考：模型算力带宽需求估算与选型案例](xwiki/0766_Hardware_AI_Reference)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Reference
+- 2026-12-09 18:51&nbsp;&nbsp; [部署实践：故障案例 嵌入式边缘与云上实例](xwiki/0755_Hardware_Practice_Deployment)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Deployment
+- 2026-12-09 18:51&nbsp;&nbsp; [运维工程：容量规划 虚拟化调优 容器隔离与固件升级](xwiki/0754_Hardware_Practice_Operations)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Operations
+- 2026-12-09 18:51&nbsp;&nbsp; [芯片设计：数字电路 RTL EDA 流片与 SoC 总线](xwiki/0756_Hardware_Chip_Design)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Chip :bookmark:Design
+- 2026-12-09 18:51&nbsp;&nbsp; [网络进阶：Ultra Ethernet PTP 光模块与 SmartNIC DPU](xwiki/0753_Hardware_Network_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Network :bookmark:Advanced
+- 2026-12-09 18:51&nbsp;&nbsp; [网络性能：TCP 栈 DPDK XDP 数据中心拓扑与 InfiniBand](xwiki/0752_Hardware_Network_Stack)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Network :bookmark:Stack
+- 2026-12-09 18:51&nbsp;&nbsp; [数据中心基础设施：机架供电 PUE 制冷与服务器形态](xwiki/0759_Hardware_Datacenter_Infra)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Datacenter :bookmark:Infra
+- 2026-12-09 18:51&nbsp;&nbsp; [数据中心可靠性：MTBF 静默错误预测维护与能效碳排](xwiki/0760_Hardware_Datacenter_Reliability)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Datacenter :bookmark:Reliability
+- 2026-12-09 18:51&nbsp;&nbsp; [前沿：光互连与硅光 量子计算与神经形态](xwiki/0758_Hardware_Chip_Frontier)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Chip :bookmark:Frontier
+- 2026-12-09 18:51&nbsp;&nbsp; [制程与封装：FinFET GAA Chiplet 摩尔定律与背面供电](xwiki/0757_Hardware_Chip_Manufacturing)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Chip :bookmark:Manufacturing
+- 2026-12-09 18:50&nbsp;&nbsp; [计算库进阶：BLAS 原理 稀疏库与硬件加速库](xwiki/0749_Hardware_Lib_Math)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:Math
+- 2026-12-09 18:50&nbsp;&nbsp; [观测进阶：pcm eBPF DCGM 与 Prometheus](xwiki/0747_Hardware_Tools_Observability)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Observability
+- 2026-12-09 18:50&nbsp;&nbsp; [观测与测量：rasdaemon 功率计 Windows 工具与温度](xwiki/0748_Hardware_Tools_Measurement)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Measurement
+- 2026-12-09 18:50&nbsp;&nbsp; [编译器与推理引擎：深度学习编译器 引擎对比与 -march](xwiki/0750_Hardware_Lib_Compiler)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:Compiler
+- 2026-12-09 18:50&nbsp;&nbsp; [大模型与 GPU：FP4 结构化稀疏与 Hopper Blackwell](xwiki/0745_Hardware_GPU_LLM_Architecture)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:LLM :bookmark:Architecture
+- 2026-12-09 18:50&nbsp;&nbsp; [大模型 GPU 平台：Gaudi Arc DVFS 降频与 HGX DGX](xwiki/0746_Hardware_GPU_LLM_Platform)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:LLM :bookmark:Platform
+- 2026-12-09 18:50&nbsp;&nbsp; [基准进阶：NPB MLPerf 消费级跑分与统计可复现](xwiki/0751_Hardware_Perf_Benchmarks)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf :bookmark:Benchmarks
+- 2026-12-09 18:50&nbsp;&nbsp; [加速器进阶：TPU NPU FPGA 存算一体与晶圆级](xwiki/0744_Hardware_Accelerator_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Accelerator :bookmark:Advanced
+- 2026-12-09 18:49&nbsp;&nbsp; [语音模型量化](aiwiki/1915_Tools_OV_QuantSpeech)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantSpeech
+- 2026-12-09 18:49&nbsp;&nbsp; [缩放估计与 AWQ](aiwiki/1908_Tools_OV_AWQ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AWQ
+- 2026-12-09 18:49&nbsp;&nbsp; [精度与性能取舍](aiwiki/1917_Tools_OV_AccPerfTradeoff)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AccPerfTradeoff
+- 2026-12-09 18:49&nbsp;&nbsp; [数据感知压缩](aiwiki/1907_Tools_OV_DataAwareWC)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DataAwareWC
+- 2026-12-09 18:49&nbsp;&nbsp; [微缩格式 MX 量化](aiwiki/1906_Tools_OV_MXFormat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MXFormat
+- 2026-12-09 18:49&nbsp;&nbsp; [多 GPU：统一内存 NVSwitch 拓扑与 MIG MPS](xwiki/0741_Hardware_GPU_MultiGPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:MultiGPU
+- 2026-12-09 18:49&nbsp;&nbsp; [图像分类量化](aiwiki/1912_Tools_OV_QuantClassify)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantClassify
+- 2026-12-09 18:49&nbsp;&nbsp; [向量扩展进阶：AVX-512 Gather SVE2 与 RISC-V Vector](xwiki/0738_Hardware_SIMD_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:Advanced
+- 2026-12-09 18:49&nbsp;&nbsp; [可移植 SIMD：WebAssembly SIMD 与 Highway xsimd 手写汇编](xwiki/0739_Hardware_SIMD_Portable)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:Portable
+- 2026-12-09 18:49&nbsp;&nbsp; [内存测量：错误测试与带宽延迟方法](xwiki/0737_Hardware_Memory_Measure)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:Measure
+- 2026-12-09 18:49&nbsp;&nbsp; [YOLO 检测量化](aiwiki/1913_Tools_OV_QuantYOLO)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantYOLO
+- 2026-12-09 18:49&nbsp;&nbsp; [LoRA 修正](aiwiki/1909_Tools_OV_LoraCorrection)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LoraCorrection
+- 2026-12-09 18:49&nbsp;&nbsp; [LLM INT4 实战](aiwiki/1916_Tools_OV_LLMInt4)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMInt4
+- 2026-12-09 18:49&nbsp;&nbsp; [KV 缓存压缩](aiwiki/1911_Tools_OV_KVCacheCompress)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:KVCacheCompress
+- 2026-12-09 18:49&nbsp;&nbsp; [GPU 软件优化：Stream Graph FlashAttention 与 Triton CUTLASS](xwiki/0742_Hardware_GPU_Software)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Software
+- 2026-12-09 18:49&nbsp;&nbsp; [GPU 微架构：Warp 调度 共享内存 Tensor Core 与光追](xwiki/0740_Hardware_GPU_Microarch)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Microarch
+- 2026-12-09 18:49&nbsp;&nbsp; [GPU 开发工具：Metal WebGPU Nsight ROCm 剖析与调试](xwiki/0743_Hardware_GPU_DebugTools)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:DebugTools
+- 2026-12-09 18:49&nbsp;&nbsp; [FP8 与查找表量化](aiwiki/1910_Tools_OV_FP8LUT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:FP8LUT
+- 2026-12-09 18:49&nbsp;&nbsp; [BERT 量化](aiwiki/1914_Tools_OV_QuantBERT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantBERT
+- 2026-12-09 18:49&nbsp;&nbsp; [4 比特权重压缩](aiwiki/1905_Tools_OV_Int4)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Int4
+- 2026-12-09 18:48&nbsp;&nbsp; [量化精度评估](aiwiki/1901_Tools_OV_QuantEval)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantEval
+- 2026-12-09 18:48&nbsp;&nbsp; [量化粒度](aiwiki/1899_Tools_OV_Granularity)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Granularity
+- 2026-12-09 18:48&nbsp;&nbsp; [量化感知训练实战](aiwiki/1903_Tools_OV_QATPractice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QATPractice
+- 2026-12-09 18:48&nbsp;&nbsp; [调度 中断亲和 实时性与核隔离](xwiki/0730_Hardware_CPU_Scheduling)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Scheduling
+- 2026-12-09 18:48&nbsp;&nbsp; [虚拟化性能与 CPI IPC Amdahl 定律](xwiki/0731_Hardware_CPU_Perf_Model)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Perf :bookmark:Model
+- 2026-12-09 18:48&nbsp;&nbsp; [硬件调试 JTAG DCI 与机密计算](xwiki/0729_Hardware_CPU_Debug)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Debug
+- 2026-12-09 18:48&nbsp;&nbsp; [校准数据集选择](aiwiki/1900_Tools_OV_Calibration)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Calibration
+- 2026-12-09 18:48&nbsp;&nbsp; [带精度控制的量化](aiwiki/1902_Tools_OV_AccuracyAware)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AccuracyAware
+- 2026-12-09 18:48&nbsp;&nbsp; [对称与非对称量化](aiwiki/1898_Tools_OV_SymAsym)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SymAsym
+- 2026-12-09 18:48&nbsp;&nbsp; [存储进阶：SPDK io_uring NVMe-oF ZNS 与 DAX](xwiki/0734_Hardware_Storage_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:Advanced
+- 2026-12-09 18:48&nbsp;&nbsp; [存储运维：SMART 监测 分布式存储选型与冷存储](xwiki/0735_Hardware_Storage_Operations)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:Operations
+- 2026-12-09 18:48&nbsp;&nbsp; [剪枝实战](aiwiki/1904_Tools_OV_Pruning)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Pruning
+- 2026-12-09 18:48&nbsp;&nbsp; [内存类型：LPDDR GDDR 持久内存 V-Cache 与带宽分配](xwiki/0733_Hardware_Memory_Types)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:Types
+- 2026-12-09 18:48&nbsp;&nbsp; [内存管理进阶：碎片 THP swap NUMA balancing](xwiki/0736_Hardware_Memory_Management)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:Management
+- 2026-12-09 18:48&nbsp;&nbsp; [DRAM 原理 内存控制器 训练与 RowHammer](xwiki/0732_Hardware_Memory_DRAM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:DRAM
+- 2026-12-09 18:47&nbsp;&nbsp; [进阶数值：十进制浮点 Posit Kahan 与浮点异常](xwiki/0723_Hardware_Precision_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:Advanced
+- 2026-12-09 18:47&nbsp;&nbsp; [特权级 上下文切换 MMU 与 IOMMU](xwiki/0725_Hardware_CPU_Privilege)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Privilege
+- 2026-12-09 18:47&nbsp;&nbsp; [校验纠错 哈希与压缩编码](xwiki/0722_Hardware_Data_Integrity)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Integrity
+- 2026-12-09 18:47&nbsp;&nbsp; [微架构核心机制：重命名 ROB 预测 与访存单元](xwiki/0724_Hardware_CPU_Microarch_Core)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Microarch :bookmark:Core
+- 2026-12-09 18:47&nbsp;&nbsp; [多维数组布局与位运算](xwiki/0721_Hardware_Data_Layout)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Layout
+- 2026-12-09 18:47&nbsp;&nbsp; [RISC-V 与国产 CPU](xwiki/0726_Hardware_CPU_ISA_RISCV)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:ISA :bookmark:RISCV
+- 2026-12-09 18:47&nbsp;&nbsp; [Intel 与 AMD 微架构演进与专用指令](xwiki/0727_Hardware_CPU_Evolution)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Evolution
+- 2026-12-09 18:47&nbsp;&nbsp; [CPU 可靠性：MCA RAS 勘误与 PT LBR](xwiki/0728_Hardware_CPU_RAS)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:RAS
+- 2026-12-09 18:46&nbsp;&nbsp; [颜色空间转换](aiwiki/1887_Tools_OV_ColorConvert)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ColorConvert
+- 2026-12-09 18:46&nbsp;&nbsp; [预处理 API 详解](aiwiki/1886_Tools_OV_PrePostAPI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PrePostAPI
+- 2026-12-09 18:46&nbsp;&nbsp; [规格表单位外形与术语](xwiki/0720_Hardware_Spec_Reading)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Spec :bookmark:Reading
+- 2026-12-09 18:46&nbsp;&nbsp; [自动批处理](aiwiki/1882_Tools_OV_AutoBatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AutoBatch
+- 2026-12-09 18:46&nbsp;&nbsp; [系统层次与总线中断 DMA](xwiki/0717_Hardware_System_Layers)&nbsp;&nbsp; :bookmark:Hardware :bookmark:System :bookmark:Layers
+- 2026-12-09 18:46&nbsp;&nbsp; [精度提示](aiwiki/1883_Tools_OV_PrecisionHint)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PrecisionHint
+- 2026-12-09 18:46&nbsp;&nbsp; [电源机箱风道与时钟复位](xwiki/0719_Hardware_Board_PowerClock)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:PowerClock
+- 2026-12-09 18:46&nbsp;&nbsp; [条件编译裁剪](aiwiki/1896_Tools_OV_SelectiveBuild)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SelectiveBuild
+- 2026-12-09 18:46&nbsp;&nbsp; [本地分发与最小体积](aiwiki/1895_Tools_OV_MinFootprint)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MinFootprint
+- 2026-12-09 18:46&nbsp;&nbsp; [有状态模型](aiwiki/1876_Tools_OV_Stateful)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Stateful
+- 2026-12-09 18:46&nbsp;&nbsp; [日志与错误处理](aiwiki/1878_Tools_OV_Logging)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Logging
+- 2026-12-09 18:46&nbsp;&nbsp; [属性查询与设置](aiwiki/1877_Tools_OV_Properties)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Properties
+- 2026-12-09 18:46&nbsp;&nbsp; [多 GPU 使用](aiwiki/1884_Tools_OV_MultiGPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MultiGPU
+- 2026-12-09 18:46&nbsp;&nbsp; [torchvision 预处理转换](aiwiki/1889_Tools_OV_TVPreprocess)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TVPreprocess
+- 2026-12-09 18:46&nbsp;&nbsp; [Ubuntu Snap 集成](aiwiki/1897_Tools_OV_Snap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Snap
+- 2026-12-09 18:46&nbsp;&nbsp; [Tensor 与零拷贝](aiwiki/1875_Tools_OV_TensorZeroCopy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TensorZeroCopy
+- 2026-12-09 18:46&nbsp;&nbsp; [Node.js 绑定](aiwiki/1894_Tools_OV_NodeJS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NodeJS
+- 2026-12-09 18:46&nbsp;&nbsp; [NV12 输入](aiwiki/1888_Tools_OV_NV12)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NV12
+- 2026-12-09 18:46&nbsp;&nbsp; [NPU 设备详解](aiwiki/1881_Tools_OV_NPUDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUDevice
+- 2026-12-09 18:46&nbsp;&nbsp; [NPU 批处理](aiwiki/1892_Tools_OV_NPUBatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUBatch
+- 2026-12-09 18:46&nbsp;&nbsp; [NPU Remote Tensor](aiwiki/1891_Tools_OV_NPURemoteTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPURemoteTensor
+- 2026-12-09 18:46&nbsp;&nbsp; [InferRequest 详解](aiwiki/1874_Tools_OV_InferRequest)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:InferRequest
+- 2026-12-09 18:46&nbsp;&nbsp; [GPU 设备详解](aiwiki/1880_Tools_OV_GPUDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUDevice
+- 2026-12-09 18:46&nbsp;&nbsp; [GPU Remote Tensor](aiwiki/1890_Tools_OV_GPURemoteTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPURemoteTensor
+- 2026-12-09 18:46&nbsp;&nbsp; [CPU 设备详解](aiwiki/1879_Tools_OV_CPUDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CPUDevice
+- 2026-12-09 18:46&nbsp;&nbsp; [C++ 应用集成](aiwiki/1893_Tools_OV_CppIntegration)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CppIntegration
+- 2026-12-09 18:46&nbsp;&nbsp; [ARM 与 Apple 芯片](aiwiki/1885_Tools_OV_ARMApple)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ARMApple
+- 2026-12-09 18:46&nbsp;&nbsp; [ACPI 设备树与安全启动](xwiki/0718_Hardware_Firmware_ACPI)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Firmware :bookmark:ACPI
+- 2026-12-09 18:43&nbsp;&nbsp; [转换结果数值校验](aiwiki/1854_Tools_OV_ConvertValidate)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertValidate
+- 2026-12-09 18:43&nbsp;&nbsp; [转换时裁剪输出](aiwiki/1865_Tools_OV_PruneOutputs)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PruneOutputs
+- 2026-12-09 18:43&nbsp;&nbsp; [转换常见报错](aiwiki/1853_Tools_OV_ConvertErrors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertErrors
+- 2026-12-09 18:43&nbsp;&nbsp; [权重共享与序列化](aiwiki/1870_Tools_OV_Serialization)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Serialization
+- 2026-12-09 18:43&nbsp;&nbsp; [常量折叠](aiwiki/1863_Tools_OV_ConstFolding)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConstFolding
+- 2026-12-09 18:43&nbsp;&nbsp; [字符串张量](aiwiki/1867_Tools_OV_StringTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:StringTensor
+- 2026-12-09 18:43&nbsp;&nbsp; [大模型转换的内存问题](aiwiki/1855_Tools_OV_ConvertMemory)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertMemory
+- 2026-12-09 18:43&nbsp;&nbsp; [冗余结构消除](aiwiki/1864_Tools_OV_RedundantElim)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RedundantElim
+- 2026-12-09 18:43&nbsp;&nbsp; [TensorFlow 转换](aiwiki/1858_Tools_OV_ConvertTF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertTF
+- 2026-12-09 18:43&nbsp;&nbsp; [TFLite 转换](aiwiki/1859_Tools_OV_ConvertTFLite)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertTFLite
+- 2026-12-09 18:43&nbsp;&nbsp; [PyTorch 转换详解](aiwiki/1856_Tools_OV_ConvertPyTorch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertPyTorch
+- 2026-12-09 18:43&nbsp;&nbsp; [PaddlePaddle 转换](aiwiki/1860_Tools_OV_ConvertPaddle)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertPaddle
+- 2026-12-09 18:43&nbsp;&nbsp; [Optimum Intel 导出](aiwiki/1872_Tools_OV_OptimumExport)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OptimumExport
+- 2026-12-09 18:43&nbsp;&nbsp; [Opset 算子集](aiwiki/1869_Tools_OV_Opset)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Opset
+- 2026-12-09 18:43&nbsp;&nbsp; [Open Model Zoo 迁移](aiwiki/1873_Tools_OV_OMZ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OMZ
+- 2026-12-09 18:43&nbsp;&nbsp; [ONNX 转换](aiwiki/1857_Tools_OV_ConvertONNX)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertONNX
+- 2026-12-09 18:43&nbsp;&nbsp; [Layout API](aiwiki/1866_Tools_OV_LayoutAPI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LayoutAPI
+- 2026-12-09 18:43&nbsp;&nbsp; [Keras 转换](aiwiki/1862_Tools_OV_ConvertKeras)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertKeras
+- 2026-12-09 18:43&nbsp;&nbsp; [JAX 与 Flax 转换](aiwiki/1861_Tools_OV_ConvertJAX)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertJAX
+- 2026-12-09 18:43&nbsp;&nbsp; [IR 格式详解](aiwiki/1868_Tools_OV_IRFormat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:IRFormat
+- 2026-12-09 18:43&nbsp;&nbsp; [HuggingFace 模型获取](aiwiki/1871_Tools_OV_HFDownload)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:HFDownload
+- 2026-12-09 17:41&nbsp;&nbsp; [版本与发布节奏](aiwiki/1841_Tools_OV_Releases)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Releases
+- 2026-12-09 17:41&nbsp;&nbsp; [术语表](aiwiki/1842_Tools_OV_Glossary)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Glossary
+- 2026-12-09 17:41&nbsp;&nbsp; [常见安装报错](aiwiki/1850_Tools_OV_InstallErrors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:InstallErrors
+- 2026-12-09 17:41&nbsp;&nbsp; [官方示例总览](aiwiki/1851_Tools_OV_Samples)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Samples
+- 2026-12-09 17:41&nbsp;&nbsp; [从源码编译](aiwiki/1848_Tools_OV_Build)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Build
+- 2026-12-09 17:41&nbsp;&nbsp; [与其他推理框架对比](aiwiki/1840_Tools_OV_Compare)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Compare
+- 2026-12-09 17:41&nbsp;&nbsp; [conda 与 brew 安装](aiwiki/1844_Tools_OV_CondaBrew)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CondaBrew
+- 2026-12-09 17:41&nbsp;&nbsp; [WSL2 使用](aiwiki/1847_Tools_OV_WSL2)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WSL2
+- 2026-12-09 17:41&nbsp;&nbsp; [NPU 驱动配置](aiwiki/1846_Tools_OV_NPUDriver)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUDriver
+- 2026-12-09 17:41&nbsp;&nbsp; [HuggingFace 上的 OpenVINO 模型库](aiwiki/1852_Tools_OV_HFModels)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:HFModels
+- 2026-12-09 17:41&nbsp;&nbsp; [GPU 驱动配置](aiwiki/1845_Tools_OV_GPUDriver)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUDriver
+- 2026-12-09 17:41&nbsp;&nbsp; [Docker 镜像](aiwiki/1843_Tools_OV_Docker)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Docker
+- 2026-12-09 17:41&nbsp;&nbsp; [C 与 C++ 工程搭建](aiwiki/1849_Tools_OV_CppProject)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CppProject
+- 2026-12-09 17:22&nbsp;&nbsp; [C++ 惯例：标准、内联、Ptr 与错误处理](aiwiki/1839_OpenCV_Prerequisite_CPP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:CPP
 - 2026-12-08 18:50&nbsp;&nbsp; [贡献流程：issue、PR、性能优化 PR 与许可证](aiwiki/1837_OpenCV_Contrib_Process)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Process
 - 2026-12-08 18:50&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](aiwiki/1838_OpenCV_Contrib_Roadmap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Roadmap
 - 2026-12-08 18:50&nbsp;&nbsp; [文档开发：Doxygen 注释规范与教程示例编写](aiwiki/1836_OpenCV_Doc_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Doc :bookmark:Writing
@@ -3602,62 +3862,324 @@
 
 #### **Updated**
 
-- 2026-12-08 18:50&nbsp;&nbsp; [贡献流程：issue、PR、性能优化 PR 与许可证](aiwiki/1837_OpenCV_Contrib_Process)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Process
-- 2026-12-08 18:50&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](aiwiki/1838_OpenCV_Contrib_Roadmap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Roadmap
-- 2026-12-08 18:50&nbsp;&nbsp; [文档开发：Doxygen 注释规范与教程示例编写](aiwiki/1836_OpenCV_Doc_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Doc :bookmark:Writing
-- 2026-12-08 18:50&nbsp;&nbsp; [其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API](aiwiki/1835_OpenCV_Binding_Others)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Others
-- 2026-12-08 18:50&nbsp;&nbsp; [Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存](aiwiki/1833_OpenCV_Binding_Python)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Python
-- 2026-12-08 18:50&nbsp;&nbsp; [Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根](aiwiki/1834_OpenCV_Binding_PythonDev)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:PythonDev
-- 2026-12-08 18:49&nbsp;&nbsp; [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](aiwiki/1827_OpenCV_Accel_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Accel :bookmark:Backend
-- 2026-12-08 18:49&nbsp;&nbsp; [highgui：窗口后端、GTK Qt Win32 与无头环境](aiwiki/1824_OpenCV_HighGUI_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:HighGUI :bookmark:Backend
-- 2026-12-08 18:49&nbsp;&nbsp; [G-API 扩展：自定义 kernel 与后端、流水线并行](aiwiki/1829_OpenCV_GAPI_Extend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Extend
-- 2026-12-08 18:49&nbsp;&nbsp; [G-API 内部：图表达、图编译、后端与 Fluid](aiwiki/1828_OpenCV_GAPI_Graph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Graph
-- 2026-12-08 18:49&nbsp;&nbsp; [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](aiwiki/1830_OpenCV_DNN_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Architecture
-- 2026-12-08 18:49&nbsp;&nbsp; [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](aiwiki/1831_OpenCV_DNN_Layer)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Layer
-- 2026-12-08 18:49&nbsp;&nbsp; [DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化](aiwiki/1832_OpenCV_DNN_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Backend
-- 2026-12-08 18:49&nbsp;&nbsp; [CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作](aiwiki/1826_OpenCV_CUDA_Kernel)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Kernel
-- 2026-12-08 18:49&nbsp;&nbsp; [CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev](aiwiki/1825_OpenCV_CUDA_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Module
-- 2026-12-08 18:48&nbsp;&nbsp; [计算摄影与拼接：photo 模块与 Stitcher 流水线](aiwiki/1820_OpenCV_Photo_Stitching)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Photo :bookmark:Stitching
-- 2026-12-08 18:48&nbsp;&nbsp; [经典检测器：Haar 与 LBP 级联、HOGDescriptor](aiwiki/1818_OpenCV_ObjDetect_Cascade)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Cascade
-- 2026-12-08 18:48&nbsp;&nbsp; [标记与人脸：QRCodeDetector、ArUco 与 FaceDetectorYN](aiwiki/1819_OpenCV_ObjDetect_Marker)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Marker
-- 2026-12-08 18:48&nbsp;&nbsp; [光流内部：calcOpticalFlowPyrLK 与 Farneback](aiwiki/1817_OpenCV_Video_OpticalFlow)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Video :bookmark:OpticalFlow
-- 2026-12-08 18:48&nbsp;&nbsp; [videoio 后端：选择、优先级、插件与新增后端](aiwiki/1822_OpenCV_VideoIO_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Backend
-- 2026-12-08 18:48&nbsp;&nbsp; [imgcodecs：编解码器选择、imread 参数、新增格式与安全](aiwiki/1821_OpenCV_ImgCodecs_Codec)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgCodecs :bookmark:Codec
-- 2026-12-08 18:48&nbsp;&nbsp; [VideoCapture 与 VideoWriter：属性、编码器与硬件加速](aiwiki/1823_OpenCV_VideoIO_Property)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Property
-- 2026-12-08 18:47&nbsp;&nbsp; [立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify](aiwiki/1816_OpenCV_Calib_Stereo)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Stereo
-- 2026-12-08 18:47&nbsp;&nbsp; [相机标定内部：calibrateCamera、棋盘格检测与鱼眼模型](aiwiki/1814_OpenCV_Calib_Camera)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Camera
-- 2026-12-08 18:47&nbsp;&nbsp; [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](aiwiki/1811_OpenCV_Features_Detector)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Features :bookmark:Detector
-- 2026-12-08 18:47&nbsp;&nbsp; [形状分析内部：findContours、矩、凸包与轮廓特征](aiwiki/1810_OpenCV_ImgProc_Shape)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Shape
-- 2026-12-08 18:47&nbsp;&nbsp; [形态学、直方图与积分图的优化](aiwiki/1809_OpenCV_ImgProc_Morph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Morph
-- 2026-12-08 18:47&nbsp;&nbsp; [匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现](aiwiki/1812_OpenCV_Features_Matcher)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Features :bookmark:Matcher
-- 2026-12-08 18:47&nbsp;&nbsp; [几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt](aiwiki/1813_OpenCV_Geometry_RANSAC)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Geometry :bookmark:RANSAC
-- 2026-12-08 18:47&nbsp;&nbsp; [位姿估计内部：solvePnP 各算法与 RANSAC 重投影](aiwiki/1815_OpenCV_Calib_PnP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:PnP
-- 2026-12-08 18:46&nbsp;&nbsp; [颜色与点运算：cvtColor、LUT 与 convertScaleAbs](aiwiki/1808_OpenCV_ImgProc_ColorLUT)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:ColorLUT
-- 2026-12-08 18:46&nbsp;&nbsp; [通用设施：Algorithm、FileStorage 与 TickMeter](aiwiki/1801_OpenCV_Core_Utility)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Utility
-- 2026-12-08 18:46&nbsp;&nbsp; [滤波内部：FilterEngine、filter2D 与边界处理](aiwiki/1806_OpenCV_ImgProc_Filter)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Filter
-- 2026-12-08 18:46&nbsp;&nbsp; [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](aiwiki/1802_OpenCV_Core_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Numeric
-- 2026-12-08 18:46&nbsp;&nbsp; [性能分析方法：Roofline、微基准与收益验证](aiwiki/1805_OpenCV_Profile_Method)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Method
-- 2026-12-08 18:46&nbsp;&nbsp; [性能分析工具：perf、VTune、Valgrind 与 OpenCV trace](aiwiki/1804_OpenCV_Profile_Tools)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Tools
-- 2026-12-08 18:46&nbsp;&nbsp; [几何变换内部：resize、warpAffine、remap 与定点插值表](aiwiki/1807_OpenCV_ImgProc_Warp)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Warp
-- 2026-12-08 18:46&nbsp;&nbsp; [与 PyTorch、Eigen 的零拷贝互操作](aiwiki/1803_OpenCV_Core_Interop)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Interop
-- 2026-12-08 18:45&nbsp;&nbsp; [跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V](aiwiki/1796_OpenCV_Build_Platform)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Platform
-- 2026-12-08 18:45&nbsp;&nbsp; [用 gdb 与 lldb 调试 OpenCV 内部](aiwiki/1797_OpenCV_Build_Debug)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Debug
-- 2026-12-08 18:45&nbsp;&nbsp; [模块系统：目录规范、CMake 函数与新增模块](aiwiki/1794_OpenCV_Build_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Module
-- 2026-12-08 18:45&nbsp;&nbsp; [接口抽象：InputArray、类型系统与 MatExpr](aiwiki/1800_OpenCV_Core_InputArray)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:InputArray
-- 2026-12-08 18:45&nbsp;&nbsp; [后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan](aiwiki/1795_OpenCV_Build_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Backend
-- 2026-12-08 18:45&nbsp;&nbsp; [发行与分发：Python wheel、静态库与许可证](aiwiki/1798_OpenCV_Build_Release)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Release
-- 2026-12-08 18:45&nbsp;&nbsp; [Mat 内存模型：头与数据分离、step、分配器与 TLS](aiwiki/1799_OpenCV_Core_Mat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Mat
-- 2026-12-08 18:45&nbsp;&nbsp; [CMake 构建：流程、选项、依赖与排查](aiwiki/1793_OpenCV_Build_CMake)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:CMake
-- 2026-12-08 18:44&nbsp;&nbsp; [运行时配置、日志与构建信息](aiwiki/1792_OpenCV_Config_Runtime)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Config :bookmark:Runtime
-- 2026-12-08 18:44&nbsp;&nbsp; [版本演进与仓库分工](aiwiki/1789_OpenCV_Overview_Versions)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Overview :bookmark:Versions
-- 2026-12-08 18:44&nbsp;&nbsp; [模块依赖与源码目录](aiwiki/1790_OpenCV_Architecture_Modules)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Architecture :bookmark:Modules
+- 2026-12-09 19:10&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
+- 2026-12-09 19:09&nbsp;&nbsp; [长上下文与内存](aiwiki/1978_Tools_OV_LongContext)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LongContext
+- 2026-12-09 19:09&nbsp;&nbsp; [连续批处理](aiwiki/1972_Tools_OV_ContinuousBatching)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ContinuousBatching
+- 2026-12-09 19:09&nbsp;&nbsp; [语音识别](aiwiki/1965_Tools_OV_ASR)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ASR
+- 2026-12-09 19:09&nbsp;&nbsp; [流式输出与对话历史](aiwiki/1958_Tools_OV_StreamChat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:StreamChat
+- 2026-12-09 19:09&nbsp;&nbsp; [嵌入与重排](aiwiki/1967_Tools_OV_EmbedRerank)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EmbedRerank
+- 2026-12-09 19:09&nbsp;&nbsp; [多 GPU 使用](aiwiki/1884_Tools_OV_MultiGPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MultiGPU
+- 2026-12-09 19:09&nbsp;&nbsp; [Windows ML 后端](aiwiki/2003_Tools_OV_WindowsML)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WindowsML
+- 2026-12-09 19:09&nbsp;&nbsp; [Opset 算子集](aiwiki/1869_Tools_OV_Opset)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Opset
+- 2026-12-09 19:09&nbsp;&nbsp; [NPU 设备详解](aiwiki/1881_Tools_OV_NPUDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUDevice
+- 2026-12-09 19:09&nbsp;&nbsp; [NPU 批处理](aiwiki/1892_Tools_OV_NPUBatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUBatch
+- 2026-12-09 19:09&nbsp;&nbsp; [LLMPipeline 详解](aiwiki/1956_Tools_OV_LLMPipeline)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMPipeline
+- 2026-12-09 19:09&nbsp;&nbsp; [CPU 设备详解](aiwiki/1879_Tools_OV_CPUDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CPUDevice
+- 2026-12-09 19:09&nbsp;&nbsp; [ARM 与 Apple 芯片](aiwiki/1885_Tools_OV_ARMApple)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ARMApple
+- 2026-12-09 19:08&nbsp;&nbsp; [已移除功能速查](aiwiki/2037_Tools_OV_RemovedFeatures)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RemovedFeatures
+- 2026-12-09 19:08&nbsp;&nbsp; [从 mo 迁移到 ovc](aiwiki/2033_Tools_OV_MigrateMO)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateMO
+- 2026-12-09 19:08&nbsp;&nbsp; [从 POT 迁移到 NNCF](aiwiki/2034_Tools_OV_MigratePOT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigratePOT
+- 2026-12-09 19:08&nbsp;&nbsp; [从 Open Model Zoo 迁移](aiwiki/2036_Tools_OV_MigrateOMZ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateOMZ
+- 2026-12-09 19:08&nbsp;&nbsp; [从 MULTI 迁移到 AUTO](aiwiki/2035_Tools_OV_MigrateMulti)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateMulti
+- 2026-12-09 19:08&nbsp;&nbsp; [从 IE 1.0 迁移](aiwiki/2032_Tools_OV_MigrateIE)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MigrateIE
+- 2026-12-09 19:08&nbsp;&nbsp; [2026 变化](aiwiki/2031_Tools_OV_Ver2026)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Ver2026
+- 2026-12-09 19:08&nbsp;&nbsp; [2025 变化](aiwiki/2030_Tools_OV_Ver2025)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Ver2025
+- 2026-12-09 19:08&nbsp;&nbsp; [2023 到 2024 变化](aiwiki/2029_Tools_OV_Ver2023to24)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Ver2023to24
+- 2026-12-09 19:08&nbsp;&nbsp; [2022 API 2.0 变化](aiwiki/2028_Tools_OV_Ver2022)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Ver2022
+- 2026-12-09 19:06&nbsp;&nbsp; [超分辨率](aiwiki/2019_Tools_OV_SuperRes)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SuperRes
+- 2026-12-09 19:06&nbsp;&nbsp; [深度估计](aiwiki/2020_Tools_OV_DepthEst)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DepthEst
+- 2026-12-09 19:06&nbsp;&nbsp; [嵌入检索](aiwiki/2023_Tools_OV_EmbedSearch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EmbedSearch
+- 2026-12-09 19:06&nbsp;&nbsp; [多路视频流](aiwiki/2024_Tools_OV_MultiStream)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MultiStream
+- 2026-12-09 19:06&nbsp;&nbsp; [图像分类部署](aiwiki/2015_Tools_OV_DeployClassify)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DeployClassify
+- 2026-12-09 19:06&nbsp;&nbsp; [分割部署](aiwiki/2017_Tools_OV_DeploySeg)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DeploySeg
+- 2026-12-09 19:06&nbsp;&nbsp; [YOLO 检测部署](aiwiki/2016_Tools_OV_DeployYOLO)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DeployYOLO
+- 2026-12-09 19:06&nbsp;&nbsp; [Windows 应用部署](aiwiki/2025_Tools_OV_WinAppDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WinAppDeploy
+- 2026-12-09 19:06&nbsp;&nbsp; [Whisper 语音识别](aiwiki/2021_Tools_OV_WhisperDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WhisperDeploy
+- 2026-12-09 19:06&nbsp;&nbsp; [Ubuntu 服务部署](aiwiki/2026_Tools_OV_UbuntuService)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:UbuntuService
+- 2026-12-09 19:06&nbsp;&nbsp; [OCR 部署](aiwiki/2018_Tools_OV_DeployOCR)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DeployOCR
+- 2026-12-09 19:06&nbsp;&nbsp; [BERT 文本分类](aiwiki/2022_Tools_OV_BERTClassify)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:BERTClassify
+- 2026-12-09 19:06&nbsp;&nbsp; [ARM 设备部署](aiwiki/2027_Tools_OV_ARMDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ARMDeploy
+- 2026-12-09 19:04&nbsp;&nbsp; [远程张量示例](aiwiki/2013_Tools_OV_SampleRemoteTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SampleRemoteTensor
+- 2026-12-09 19:04&nbsp;&nbsp; [查询设备示例](aiwiki/2010_Tools_OV_SampleQueryDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SampleQueryDevice
+- 2026-12-09 19:04&nbsp;&nbsp; [异步分类示例](aiwiki/2012_Tools_OV_SampleAsyncClassify)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SampleAsyncClassify
+- 2026-12-09 19:04&nbsp;&nbsp; [吞吐量基准示例](aiwiki/2014_Tools_OV_SampleThroughput)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SampleThroughput
+- 2026-12-09 19:04&nbsp;&nbsp; [torch.compile 后端](aiwiki/2001_Tools_OV_TorchCompile)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TorchCompile
+- 2026-12-09 19:04&nbsp;&nbsp; [Training Extensions](aiwiki/2008_Tools_OV_OTX)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OTX
+- 2026-12-09 19:04&nbsp;&nbsp; [Test Drive](aiwiki/2009_Tools_OV_TestDrive)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TestDrive
+- 2026-12-09 19:04&nbsp;&nbsp; [SSD 改形状示例](aiwiki/2011_Tools_OV_SampleReshapeSSD)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SampleReshapeSSD
+- 2026-12-09 19:04&nbsp;&nbsp; [ONNX Runtime 执行提供者](aiwiki/2002_Tools_OV_ORTEP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ORTEP
+- 2026-12-09 19:04&nbsp;&nbsp; [Intel Geti](aiwiki/2005_Tools_OV_Geti)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Geti
+- 2026-12-09 19:04&nbsp;&nbsp; [ExecuTorch 后端](aiwiki/2004_Tools_OV_ExecuTorchBackend)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ExecuTorchBackend
+- 2026-12-09 19:04&nbsp;&nbsp; [Datumaro](aiwiki/2007_Tools_OV_Datumaro)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Datumaro
+- 2026-12-09 19:04&nbsp;&nbsp; [AI Playground](aiwiki/2006_Tools_OV_AIPlayground)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AIPlayground
+- 2026-12-09 19:02&nbsp;&nbsp; [访问控制](aiwiki/1995_Tools_OV_OVMSAuth)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSAuth
+- 2026-12-09 19:02&nbsp;&nbsp; [视觉模型部署](aiwiki/1988_Tools_OV_OVMSVision)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSVision
+- 2026-12-09 19:02&nbsp;&nbsp; [聊天机器人](aiwiki/1985_Tools_OV_Chatbot)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Chatbot
+- 2026-12-09 19:02&nbsp;&nbsp; [监控指标](aiwiki/1994_Tools_OV_OVMSMetrics)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSMetrics
+- 2026-12-09 19:02&nbsp;&nbsp; [嵌入与重排服务](aiwiki/1991_Tools_OV_OVMSEmbed)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSEmbed
+- 2026-12-09 19:02&nbsp;&nbsp; [多模型与版本管理](aiwiki/1990_Tools_OV_OVMSVersions)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSVersions
+- 2026-12-09 19:02&nbsp;&nbsp; [图像与语音服务](aiwiki/1992_Tools_OV_OVMSImageAudio)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSImageAudio
+- 2026-12-09 19:02&nbsp;&nbsp; [云存储模型仓库](aiwiki/2000_Tools_OV_OVMSCloudStorage)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSCloudStorage
+- 2026-12-09 19:02&nbsp;&nbsp; [Windows 服务](aiwiki/1999_Tools_OV_OVMSWindows)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSWindows
+- 2026-12-09 19:02&nbsp;&nbsp; [MediaPipe 图](aiwiki/1993_Tools_OV_OVMSMediaPipe)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSMediaPipe
+- 2026-12-09 19:02&nbsp;&nbsp; [LlamaIndex 集成](aiwiki/1987_Tools_OV_LlamaIndex)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LlamaIndex
+- 2026-12-09 19:02&nbsp;&nbsp; [LangChain 集成](aiwiki/1986_Tools_OV_LangChain)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LangChain
+- 2026-12-09 19:02&nbsp;&nbsp; [LLM 服务部署](aiwiki/1989_Tools_OV_LLMServing)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMServing
+- 2026-12-09 19:02&nbsp;&nbsp; [Kubernetes 部署](aiwiki/1997_Tools_OV_OVMSK8s)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSK8s
+- 2026-12-09 19:02&nbsp;&nbsp; [KServe 集成](aiwiki/1998_Tools_OV_KServe)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:KServe
+- 2026-12-09 19:02&nbsp;&nbsp; [Docker 部署](aiwiki/1996_Tools_OV_OVMSDocker)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OVMSDocker
+- 2026-12-09 19:01&nbsp;&nbsp; [速查附录：术语 延迟数量级 命令与常见误区](xwiki/0776_Hardware_Appendix_Cheatsheet)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Cheatsheet
+- 2026-12-09 19:01&nbsp;&nbsp; [资料导航：书籍课程 论文与厂商文档](xwiki/0777_Hardware_Appendix_Resources)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Appendix :bookmark:Resources
+- 2026-12-09 19:01&nbsp;&nbsp; [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
+- 2026-12-09 19:01&nbsp;&nbsp; [RAG 应用](aiwiki/1982_Tools_OV_RAG)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RAG
+- 2026-12-09 19:01&nbsp;&nbsp; [MCP 集成](aiwiki/1984_Tools_OV_MCP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MCP
+- 2026-12-09 19:01&nbsp;&nbsp; [Agent 与工具调用](aiwiki/1983_Tools_OV_AgentTools)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AgentTools
+- 2026-12-09 19:00&nbsp;&nbsp; [移动平台：笔记本 EC 手机 SoC 与嵌入式 BSP](xwiki/0771_Hardware_Mobile_Platform)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Mobile :bookmark:Platform
+- 2026-12-09 19:00&nbsp;&nbsp; [硬件可信：TPM 信任根 固件安全 内存加密与供应链](xwiki/0768_Hardware_Security_Trust)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:Trust
+- 2026-12-09 19:00&nbsp;&nbsp; [数据安全：磁盘加密与安全擦除](xwiki/0769_Hardware_Security_Data)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:Data
+- 2026-12-09 19:00&nbsp;&nbsp; [操作系统驱动：设备驱动模型 WHEA 与电源计划](xwiki/0772_Hardware_OS_Driver)&nbsp;&nbsp; :bookmark:Hardware :bookmark:OS :bookmark:Driver
+- 2026-12-09 19:00&nbsp;&nbsp; [实验：缓存 TLB 分支与 SIMD 的微基准测量](xwiki/0773_Hardware_Lab_Cache)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lab :bookmark:Cache
+- 2026-12-09 19:00&nbsp;&nbsp; [实验：内存带宽 False Sharing NUMA 与降频](xwiki/0774_Hardware_Lab_System)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lab :bookmark:System
+- 2026-12-09 19:00&nbsp;&nbsp; [实验方法：排队论 微基准陷阱与实验报告](xwiki/0775_Hardware_Lab_Method)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lab :bookmark:Method
+- 2026-12-09 19:00&nbsp;&nbsp; [外设接口：USB SATA SAS 显示接口与无线](xwiki/0770_Hardware_Peripheral_Interface)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Peripheral :bookmark:Interface
+- 2026-12-09 19:00&nbsp;&nbsp; [加密模型部署](aiwiki/1980_Tools_OV_EncryptedDeploy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EncryptedDeploy
+- 2026-12-09 19:00&nbsp;&nbsp; [genai-cli 导出](aiwiki/1981_Tools_OV_GenAICLI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAICLI
+- 2026-12-09 19:00&nbsp;&nbsp; [CPU 侧信道：Spectre Meltdown 缓解代价与缓存攻击](xwiki/0767_Hardware_Security_SideChannel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Security :bookmark:SideChannel
+- 2026-12-09 19:00&nbsp;&nbsp; [AI 硬件参考：模型算力带宽需求估算与选型案例](xwiki/0766_Hardware_AI_Reference)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Reference
+- 2026-12-09 18:59&nbsp;&nbsp; [训练显存：构成 混合精度与激活重计算](xwiki/0762_Hardware_AI_Training_Memory)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Training :bookmark:Memory
+- 2026-12-09 18:59&nbsp;&nbsp; [训练并行：数据 张量 流水并行 集合通信与稳定性](xwiki/0763_Hardware_AI_Training_Parallel)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Training :bookmark:Parallel
+- 2026-12-09 18:59&nbsp;&nbsp; [稀疏注意力](aiwiki/1974_Tools_OV_SparseAttention)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SparseAttention
+- 2026-12-09 18:59&nbsp;&nbsp; [数据中心成本：TCO 计算与采购生命周期](xwiki/0761_Hardware_Datacenter_Cost)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Datacenter :bookmark:Cost
+- 2026-12-09 18:59&nbsp;&nbsp; [数据中心基础设施：机架供电 PUE 制冷与服务器形态](xwiki/0759_Hardware_Datacenter_Infra)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Datacenter :bookmark:Infra
+- 2026-12-09 18:59&nbsp;&nbsp; [数据中心可靠性：MTBF 静默错误预测维护与能效碳排](xwiki/0760_Hardware_Datacenter_Reliability)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Datacenter :bookmark:Reliability
+- 2026-12-09 18:59&nbsp;&nbsp; [提示词查找解码](aiwiki/1969_Tools_OV_PromptLookup)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PromptLookup
+- 2026-12-09 18:59&nbsp;&nbsp; [推理服务：Prefill Decode KV Cache 与连续批处理](xwiki/0764_Hardware_AI_Inference_Serving)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Inference :bookmark:Serving
+- 2026-12-09 18:59&nbsp;&nbsp; [推理效率：投机解码 量化硬件支持 端侧约束与每 token 成本](xwiki/0765_Hardware_AI_Inference_Efficiency)&nbsp;&nbsp; :bookmark:Hardware :bookmark:AI :bookmark:Inference :bookmark:Efficiency
+- 2026-12-09 18:59&nbsp;&nbsp; [投机解码](aiwiki/1968_Tools_OV_SpecDecoding)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SpecDecoding
+- 2026-12-09 18:59&nbsp;&nbsp; [动态 LoRA](aiwiki/1975_Tools_OV_DynamicLoRA)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DynamicLoRA
+- 2026-12-09 18:59&nbsp;&nbsp; [前缀缓存](aiwiki/1971_Tools_OV_PrefixCache)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PrefixCache
+- 2026-12-09 18:59&nbsp;&nbsp; [前沿：光互连与硅光 量子计算与神经形态](xwiki/0758_Hardware_Chip_Frontier)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Chip :bookmark:Frontier
+- 2026-12-09 18:59&nbsp;&nbsp; [制程与封装：FinFET GAA Chiplet 摩尔定律与背面供电](xwiki/0757_Hardware_Chip_Manufacturing)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Chip :bookmark:Manufacturing
+- 2026-12-09 18:59&nbsp;&nbsp; [NPU 上跑 LLM](aiwiki/1977_Tools_OV_LLMOnNPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMOnNPU
+- 2026-12-09 18:59&nbsp;&nbsp; [KV 缓存淘汰](aiwiki/1973_Tools_OV_KVEviction)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:KVEviction
+- 2026-12-09 18:59&nbsp;&nbsp; [GPU 上跑 LLM](aiwiki/1976_Tools_OV_LLMOnGPU)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMOnGPU
+- 2026-12-09 18:59&nbsp;&nbsp; [GGUF 模型支持](aiwiki/1979_Tools_OV_GGUF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GGUF
+- 2026-12-09 18:59&nbsp;&nbsp; [EAGLE 与 MTP](aiwiki/1970_Tools_OV_EagleMTP)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:EagleMTP
+- 2026-12-09 18:58&nbsp;&nbsp; [部署实践：故障案例 嵌入式边缘与云上实例](xwiki/0755_Hardware_Practice_Deployment)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Deployment
+- 2026-12-09 18:58&nbsp;&nbsp; [运维工程：容量规划 虚拟化调优 容器隔离与固件升级](xwiki/0754_Hardware_Practice_Operations)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Practice :bookmark:Operations
+- 2026-12-09 18:58&nbsp;&nbsp; [计算库进阶：BLAS 原理 稀疏库与硬件加速库](xwiki/0749_Hardware_Lib_Math)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:Math
+- 2026-12-09 18:58&nbsp;&nbsp; [观测与测量：rasdaemon 功率计 Windows 工具与温度](xwiki/0748_Hardware_Tools_Measurement)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Measurement
+- 2026-12-09 18:58&nbsp;&nbsp; [芯片设计：数字电路 RTL EDA 流片与 SoC 总线](xwiki/0756_Hardware_Chip_Design)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Chip :bookmark:Design
+- 2026-12-09 18:58&nbsp;&nbsp; [网络进阶：Ultra Ethernet PTP 光模块与 SmartNIC DPU](xwiki/0753_Hardware_Network_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Network :bookmark:Advanced
+- 2026-12-09 18:58&nbsp;&nbsp; [网络性能：TCP 栈 DPDK XDP 数据中心拓扑与 InfiniBand](xwiki/0752_Hardware_Network_Stack)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Network :bookmark:Stack
+- 2026-12-09 18:58&nbsp;&nbsp; [编译器与推理引擎：深度学习编译器 引擎对比与 -march](xwiki/0750_Hardware_Lib_Compiler)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Lib :bookmark:Compiler
+- 2026-12-09 18:58&nbsp;&nbsp; [基准进阶：NPB MLPerf 消费级跑分与统计可复现](xwiki/0751_Hardware_Perf_Benchmarks)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Perf :bookmark:Benchmarks
+- 2026-12-09 18:57&nbsp;&nbsp; [语音合成](aiwiki/1966_Tools_OV_TTS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TTS
+- 2026-12-09 18:57&nbsp;&nbsp; [观测进阶：pcm eBPF DCGM 与 Prometheus](xwiki/0747_Hardware_Tools_Observability)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Tools :bookmark:Observability
+- 2026-12-09 18:57&nbsp;&nbsp; [生成配置与采样](aiwiki/1957_Tools_OV_GenConfig)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenConfig
+- 2026-12-09 18:57&nbsp;&nbsp; [模型准备与导出](aiwiki/1955_Tools_OV_GenAIExport)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GenAIExport
+- 2026-12-09 18:57&nbsp;&nbsp; [文生视频](aiwiki/1964_Tools_OV_Text2Video)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Text2Video
+- 2026-12-09 18:57&nbsp;&nbsp; [文生图](aiwiki/1962_Tools_OV_Text2Image)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Text2Image
+- 2026-12-09 18:57&nbsp;&nbsp; [大模型与 GPU：FP4 结构化稀疏与 Hopper Blackwell](xwiki/0745_Hardware_GPU_LLM_Architecture)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:LLM :bookmark:Architecture
+- 2026-12-09 18:57&nbsp;&nbsp; [大模型 GPU 平台：Gaudi Arc DVFS 降频与 HGX DGX](xwiki/0746_Hardware_GPU_LLM_Platform)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:LLM :bookmark:Platform
+- 2026-12-09 18:57&nbsp;&nbsp; [多 GPU：统一内存 NVSwitch 拓扑与 MIG MPS](xwiki/0741_Hardware_GPU_MultiGPU)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:MultiGPU
+- 2026-12-09 18:57&nbsp;&nbsp; [图生图与重绘](aiwiki/1963_Tools_OV_Image2Image)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Image2Image
+- 2026-12-09 18:57&nbsp;&nbsp; [可移植 SIMD：WebAssembly SIMD 与 Highway xsimd 手写汇编](xwiki/0739_Hardware_SIMD_Portable)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:Portable
+- 2026-12-09 18:57&nbsp;&nbsp; [加速器进阶：TPU NPU FPGA 存算一体与晶圆级](xwiki/0744_Hardware_Accelerator_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Accelerator :bookmark:Advanced
+- 2026-12-09 18:57&nbsp;&nbsp; [分词器 tokenizers](aiwiki/1959_Tools_OV_Tokenizers)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Tokenizers
+- 2026-12-09 18:57&nbsp;&nbsp; [VLM 视觉语言](aiwiki/1961_Tools_OV_VLM)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:VLM
+- 2026-12-09 18:57&nbsp;&nbsp; [Optimum Intel 推理](aiwiki/1960_Tools_OV_OptimumInfer)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OptimumInfer
+- 2026-12-09 18:57&nbsp;&nbsp; [GPU 软件优化：Stream Graph FlashAttention 与 Triton CUTLASS](xwiki/0742_Hardware_GPU_Software)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Software
+- 2026-12-09 18:57&nbsp;&nbsp; [GPU 微架构：Warp 调度 共享内存 Tensor Core 与光追](xwiki/0740_Hardware_GPU_Microarch)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:Microarch
+- 2026-12-09 18:57&nbsp;&nbsp; [GPU 开发工具：Metal WebGPU Nsight ROCm 剖析与调试](xwiki/0743_Hardware_GPU_DebugTools)&nbsp;&nbsp; :bookmark:Hardware :bookmark:GPU :bookmark:DebugTools
+- 2026-12-09 18:56&nbsp;&nbsp; [调度 中断亲和 实时性与核隔离](xwiki/0730_Hardware_CPU_Scheduling)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Scheduling
+- 2026-12-09 18:56&nbsp;&nbsp; [虚拟化性能与 CPI IPC Amdahl 定律](xwiki/0731_Hardware_CPU_Perf_Model)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Perf :bookmark:Model
+- 2026-12-09 18:56&nbsp;&nbsp; [缓存加密](aiwiki/1948_Tools_OV_CacheEncrypt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CacheEncrypt
+- 2026-12-09 18:56&nbsp;&nbsp; [硬件调试 JTAG DCI 与机密计算](xwiki/0729_Hardware_CPU_Debug)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Debug
+- 2026-12-09 18:56&nbsp;&nbsp; [模型加密实战](aiwiki/1947_Tools_OV_ModelEncrypt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ModelEncrypt
+- 2026-12-09 18:56&nbsp;&nbsp; [扩展库打包](aiwiki/1954_Tools_OV_ExtLibPack)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ExtLibPack
+- 2026-12-09 18:56&nbsp;&nbsp; [存储进阶：SPDK io_uring NVMe-oF ZNS 与 DAX](xwiki/0734_Hardware_Storage_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:Advanced
+- 2026-12-09 18:56&nbsp;&nbsp; [存储运维：SMART 监测 分布式存储选型与冷存储](xwiki/0735_Hardware_Storage_Operations)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Storage :bookmark:Operations
+- 2026-12-09 18:56&nbsp;&nbsp; [向量扩展进阶：AVX-512 Gather SVE2 与 RISC-V Vector](xwiki/0738_Hardware_SIMD_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:SIMD :bookmark:Advanced
+- 2026-12-09 18:56&nbsp;&nbsp; [前端扩展映射](aiwiki/1951_Tools_OV_FrontendExt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:FrontendExt
+- 2026-12-09 18:56&nbsp;&nbsp; [内存类型：LPDDR GDDR 持久内存 V-Cache 与带宽分配](xwiki/0733_Hardware_Memory_Types)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:Types
+- 2026-12-09 18:56&nbsp;&nbsp; [内存管理进阶：碎片 THP swap NUMA balancing](xwiki/0736_Hardware_Memory_Management)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:Management
+- 2026-12-09 18:56&nbsp;&nbsp; [内存测量：错误测试与带宽延迟方法](xwiki/0737_Hardware_Memory_Measure)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:Measure
+- 2026-12-09 18:56&nbsp;&nbsp; [blob 校验与供应链](aiwiki/1950_Tools_OV_SupplyChain)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SupplyChain
+- 2026-12-09 18:56&nbsp;&nbsp; [SGX 与可信执行](aiwiki/1949_Tools_OV_SGXTEE)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SGXTEE
+- 2026-12-09 18:56&nbsp;&nbsp; [Python 自定义算子](aiwiki/1952_Tools_OV_PyCustomOp)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PyCustomOp
+- 2026-12-09 18:56&nbsp;&nbsp; [GPU 自定义内核](aiwiki/1953_Tools_OV_GPUCustomKernel)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUCustomKernel
+- 2026-12-09 18:56&nbsp;&nbsp; [DRAM 原理 内存控制器 训练与 RowHammer](xwiki/0732_Hardware_Memory_DRAM)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Memory :bookmark:DRAM
+- 2026-12-09 18:55&nbsp;&nbsp; [进阶数值：十进制浮点 Posit Kahan 与浮点异常](xwiki/0723_Hardware_Precision_Advanced)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Precision :bookmark:Advanced
+- 2026-12-09 18:55&nbsp;&nbsp; [规格表单位外形与术语](xwiki/0720_Hardware_Spec_Reading)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Spec :bookmark:Reading
+- 2026-12-09 18:55&nbsp;&nbsp; [自定义图变换](aiwiki/1946_Tools_OV_CustomTransform)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CustomTransform
+- 2026-12-09 18:55&nbsp;&nbsp; [特权级 上下文切换 MMU 与 IOMMU](xwiki/0725_Hardware_CPU_Privilege)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Privilege
+- 2026-12-09 18:55&nbsp;&nbsp; [校验纠错 哈希与压缩编码](xwiki/0722_Hardware_Data_Integrity)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Integrity
+- 2026-12-09 18:55&nbsp;&nbsp; [微架构核心机制：重命名 ROB 预测 与访存单元](xwiki/0724_Hardware_CPU_Microarch_Core)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Microarch :bookmark:Core
+- 2026-12-09 18:55&nbsp;&nbsp; [多维数组布局与位运算](xwiki/0721_Hardware_Data_Layout)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Data :bookmark:Layout
+- 2026-12-09 18:55&nbsp;&nbsp; [RISC-V 与国产 CPU](xwiki/0726_Hardware_CPU_ISA_RISCV)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:ISA :bookmark:RISCV
+- 2026-12-09 18:55&nbsp;&nbsp; [Intel 与 AMD 微架构演进与专用指令](xwiki/0727_Hardware_CPU_Evolution)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:Evolution
+- 2026-12-09 18:55&nbsp;&nbsp; [CPU 可靠性：MCA RAS 勘误与 PT LBR](xwiki/0728_Hardware_CPU_RAS)&nbsp;&nbsp; :bookmark:Hardware :bookmark:CPU :bookmark:RAS
+- 2026-12-09 18:54&nbsp;&nbsp; [首次推理延迟](aiwiki/1920_Tools_OV_FirstInferLatency)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:FirstInferLatency
+- 2026-12-09 18:54&nbsp;&nbsp; [系统层次与总线中断 DMA](xwiki/0717_Hardware_System_Layers)&nbsp;&nbsp; :bookmark:Hardware :bookmark:System :bookmark:Layers
+- 2026-12-09 18:54&nbsp;&nbsp; [精度问题排查](aiwiki/1925_Tools_OV_AccuracyDebug)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AccuracyDebug
+- 2026-12-09 18:54&nbsp;&nbsp; [算子支持查询](aiwiki/1931_Tools_OV_OpSupport)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OpSupport
+- 2026-12-09 18:54&nbsp;&nbsp; [电源机箱风道与时钟复位](xwiki/0719_Hardware_Board_PowerClock)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Board :bookmark:PowerClock
+- 2026-12-09 18:54&nbsp;&nbsp; [插件开发指南](aiwiki/1944_Tools_OV_PluginDev)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PluginDev
+- 2026-12-09 18:54&nbsp;&nbsp; [指令集分发](aiwiki/1933_Tools_OV_ISADispatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ISADispatch
+- 2026-12-09 18:54&nbsp;&nbsp; [性能回归检查](aiwiki/1924_Tools_OV_PerfRegression)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PerfRegression
+- 2026-12-09 18:54&nbsp;&nbsp; [形状推理](aiwiki/1930_Tools_OV_ShapeInference)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ShapeInference
+- 2026-12-09 18:54&nbsp;&nbsp; [常见运行错误](aiwiki/1926_Tools_OV_RuntimeErrors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RuntimeErrors
+- 2026-12-09 18:54&nbsp;&nbsp; [多 tile 与多卡](aiwiki/1940_Tools_OV_MultiTile)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MultiTile
+- 2026-12-09 18:54&nbsp;&nbsp; [吞吐量优化](aiwiki/1919_Tools_OV_ThroughputOpt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ThroughputOpt
+- 2026-12-09 18:54&nbsp;&nbsp; [功耗与能效测量](aiwiki/1922_Tools_OV_PowerMeasure)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PowerMeasure
+- 2026-12-09 18:54&nbsp;&nbsp; [内核选择问题](aiwiki/1928_Tools_OV_KernelSelection)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:KernelSelection
+- 2026-12-09 18:54&nbsp;&nbsp; [内核编译与缓存](aiwiki/1936_Tools_OV_GPUKernelCache)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUKernelCache
+- 2026-12-09 18:54&nbsp;&nbsp; [内存占用优化](aiwiki/1921_Tools_OV_MemoryOpt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MemoryOpt
+- 2026-12-09 18:54&nbsp;&nbsp; [保存中间 IR](aiwiki/1927_Tools_OV_SaveIntermediateIR)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SaveIntermediateIR
+- 2026-12-09 18:54&nbsp;&nbsp; [VTune 与 ITT](aiwiki/1923_Tools_OV_VTune)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:VTune
+- 2026-12-09 18:54&nbsp;&nbsp; [Transformation API](aiwiki/1945_Tools_OV_TransformationAPI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TransformationAPI
+- 2026-12-09 18:54&nbsp;&nbsp; [Opset 版本演进](aiwiki/1929_Tools_OV_OpsetEvolution)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OpsetEvolution
+- 2026-12-09 18:54&nbsp;&nbsp; [NPU 编译器](aiwiki/1941_Tools_OV_NPUCompiler)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUCompiler
+- 2026-12-09 18:54&nbsp;&nbsp; [NPU 离线编译](aiwiki/1942_Tools_OV_NPUOffline)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUOffline
+- 2026-12-09 18:54&nbsp;&nbsp; [NPU 动态形状](aiwiki/1943_Tools_OV_NPUDynamic)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUDynamic
+- 2026-12-09 18:54&nbsp;&nbsp; [Level Zero 后端](aiwiki/1939_Tools_OV_LevelZero)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LevelZero
+- 2026-12-09 18:54&nbsp;&nbsp; [GPU 动态形状](aiwiki/1938_Tools_OV_GPUDynamic)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUDynamic
+- 2026-12-09 18:54&nbsp;&nbsp; [GPU 内存管理](aiwiki/1937_Tools_OV_GPUMemory)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUMemory
+- 2026-12-09 18:54&nbsp;&nbsp; [CPU 线程调度](aiwiki/1932_Tools_OV_CPUThreading)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CPUThreading
+- 2026-12-09 18:54&nbsp;&nbsp; [ARM CPU 插件](aiwiki/1935_Tools_OV_ARMPlugin)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ARMPlugin
+- 2026-12-09 18:54&nbsp;&nbsp; [AMX 与 BF16](aiwiki/1934_Tools_OV_AMXBF16)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AMXBF16
+- 2026-12-09 18:54&nbsp;&nbsp; [ACPI 设备树与安全启动](xwiki/0718_Hardware_Firmware_ACPI)&nbsp;&nbsp; :bookmark:Hardware :bookmark:Firmware :bookmark:ACPI
+- 2026-12-09 18:53&nbsp;&nbsp; [延迟优化](aiwiki/1918_Tools_OV_LatencyOpt)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LatencyOpt
+- 2026-12-09 18:49&nbsp;&nbsp; [语音模型量化](aiwiki/1915_Tools_OV_QuantSpeech)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantSpeech
+- 2026-12-09 18:49&nbsp;&nbsp; [缩放估计与 AWQ](aiwiki/1908_Tools_OV_AWQ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AWQ
+- 2026-12-09 18:49&nbsp;&nbsp; [精度与性能取舍](aiwiki/1917_Tools_OV_AccPerfTradeoff)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AccPerfTradeoff
+- 2026-12-09 18:49&nbsp;&nbsp; [数据感知压缩](aiwiki/1907_Tools_OV_DataAwareWC)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:DataAwareWC
+- 2026-12-09 18:49&nbsp;&nbsp; [微缩格式 MX 量化](aiwiki/1906_Tools_OV_MXFormat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MXFormat
+- 2026-12-09 18:49&nbsp;&nbsp; [图像分类量化](aiwiki/1912_Tools_OV_QuantClassify)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantClassify
+- 2026-12-09 18:49&nbsp;&nbsp; [YOLO 检测量化](aiwiki/1913_Tools_OV_QuantYOLO)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantYOLO
+- 2026-12-09 18:49&nbsp;&nbsp; [LoRA 修正](aiwiki/1909_Tools_OV_LoraCorrection)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LoraCorrection
+- 2026-12-09 18:49&nbsp;&nbsp; [LLM INT4 实战](aiwiki/1916_Tools_OV_LLMInt4)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LLMInt4
+- 2026-12-09 18:49&nbsp;&nbsp; [KV 缓存压缩](aiwiki/1911_Tools_OV_KVCacheCompress)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:KVCacheCompress
+- 2026-12-09 18:49&nbsp;&nbsp; [FP8 与查找表量化](aiwiki/1910_Tools_OV_FP8LUT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:FP8LUT
+- 2026-12-09 18:49&nbsp;&nbsp; [BERT 量化](aiwiki/1914_Tools_OV_QuantBERT)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantBERT
+- 2026-12-09 18:49&nbsp;&nbsp; [4 比特权重压缩](aiwiki/1905_Tools_OV_Int4)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Int4
+- 2026-12-09 18:48&nbsp;&nbsp; [量化精度评估](aiwiki/1901_Tools_OV_QuantEval)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QuantEval
+- 2026-12-09 18:48&nbsp;&nbsp; [量化粒度](aiwiki/1899_Tools_OV_Granularity)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Granularity
+- 2026-12-09 18:48&nbsp;&nbsp; [量化感知训练实战](aiwiki/1903_Tools_OV_QATPractice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:QATPractice
+- 2026-12-09 18:48&nbsp;&nbsp; [校准数据集选择](aiwiki/1900_Tools_OV_Calibration)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Calibration
+- 2026-12-09 18:48&nbsp;&nbsp; [带精度控制的量化](aiwiki/1902_Tools_OV_AccuracyAware)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AccuracyAware
+- 2026-12-09 18:48&nbsp;&nbsp; [对称与非对称量化](aiwiki/1898_Tools_OV_SymAsym)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SymAsym
+- 2026-12-09 18:48&nbsp;&nbsp; [剪枝实战](aiwiki/1904_Tools_OV_Pruning)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Pruning
+- 2026-12-09 18:46&nbsp;&nbsp; [颜色空间转换](aiwiki/1887_Tools_OV_ColorConvert)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ColorConvert
+- 2026-12-09 18:46&nbsp;&nbsp; [预处理 API 详解](aiwiki/1886_Tools_OV_PrePostAPI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PrePostAPI
+- 2026-12-09 18:46&nbsp;&nbsp; [自动批处理](aiwiki/1882_Tools_OV_AutoBatch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:AutoBatch
+- 2026-12-09 18:46&nbsp;&nbsp; [精度提示](aiwiki/1883_Tools_OV_PrecisionHint)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PrecisionHint
+- 2026-12-09 18:46&nbsp;&nbsp; [条件编译裁剪](aiwiki/1896_Tools_OV_SelectiveBuild)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:SelectiveBuild
+- 2026-12-09 18:46&nbsp;&nbsp; [本地分发与最小体积](aiwiki/1895_Tools_OV_MinFootprint)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:MinFootprint
+- 2026-12-09 18:46&nbsp;&nbsp; [有状态模型](aiwiki/1876_Tools_OV_Stateful)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Stateful
+- 2026-12-09 18:46&nbsp;&nbsp; [日志与错误处理](aiwiki/1878_Tools_OV_Logging)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Logging
+- 2026-12-09 18:46&nbsp;&nbsp; [属性查询与设置](aiwiki/1877_Tools_OV_Properties)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Properties
+- 2026-12-09 18:46&nbsp;&nbsp; [torchvision 预处理转换](aiwiki/1889_Tools_OV_TVPreprocess)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TVPreprocess
+- 2026-12-09 18:46&nbsp;&nbsp; [Ubuntu Snap 集成](aiwiki/1897_Tools_OV_Snap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Snap
+- 2026-12-09 18:46&nbsp;&nbsp; [Tensor 与零拷贝](aiwiki/1875_Tools_OV_TensorZeroCopy)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:TensorZeroCopy
+- 2026-12-09 18:46&nbsp;&nbsp; [Node.js 绑定](aiwiki/1894_Tools_OV_NodeJS)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NodeJS
+- 2026-12-09 18:46&nbsp;&nbsp; [NV12 输入](aiwiki/1888_Tools_OV_NV12)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NV12
+- 2026-12-09 18:46&nbsp;&nbsp; [NPU Remote Tensor](aiwiki/1891_Tools_OV_NPURemoteTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPURemoteTensor
+- 2026-12-09 18:46&nbsp;&nbsp; [InferRequest 详解](aiwiki/1874_Tools_OV_InferRequest)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:InferRequest
+- 2026-12-09 18:46&nbsp;&nbsp; [GPU 设备详解](aiwiki/1880_Tools_OV_GPUDevice)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUDevice
+- 2026-12-09 18:46&nbsp;&nbsp; [GPU Remote Tensor](aiwiki/1890_Tools_OV_GPURemoteTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPURemoteTensor
+- 2026-12-09 18:46&nbsp;&nbsp; [C++ 应用集成](aiwiki/1893_Tools_OV_CppIntegration)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CppIntegration
+- 2026-12-09 18:43&nbsp;&nbsp; [转换结果数值校验](aiwiki/1854_Tools_OV_ConvertValidate)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertValidate
+- 2026-12-09 18:43&nbsp;&nbsp; [转换时裁剪输出](aiwiki/1865_Tools_OV_PruneOutputs)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:PruneOutputs
+- 2026-12-09 18:43&nbsp;&nbsp; [转换常见报错](aiwiki/1853_Tools_OV_ConvertErrors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertErrors
+- 2026-12-09 18:43&nbsp;&nbsp; [权重共享与序列化](aiwiki/1870_Tools_OV_Serialization)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Serialization
+- 2026-12-09 18:43&nbsp;&nbsp; [常量折叠](aiwiki/1863_Tools_OV_ConstFolding)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConstFolding
+- 2026-12-09 18:43&nbsp;&nbsp; [字符串张量](aiwiki/1867_Tools_OV_StringTensor)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:StringTensor
+- 2026-12-09 18:43&nbsp;&nbsp; [大模型转换的内存问题](aiwiki/1855_Tools_OV_ConvertMemory)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertMemory
+- 2026-12-09 18:43&nbsp;&nbsp; [冗余结构消除](aiwiki/1864_Tools_OV_RedundantElim)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RedundantElim
+- 2026-12-09 18:43&nbsp;&nbsp; [TensorFlow 转换](aiwiki/1858_Tools_OV_ConvertTF)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertTF
+- 2026-12-09 18:43&nbsp;&nbsp; [TFLite 转换](aiwiki/1859_Tools_OV_ConvertTFLite)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertTFLite
+- 2026-12-09 18:43&nbsp;&nbsp; [PyTorch 转换详解](aiwiki/1856_Tools_OV_ConvertPyTorch)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertPyTorch
+- 2026-12-09 18:43&nbsp;&nbsp; [PaddlePaddle 转换](aiwiki/1860_Tools_OV_ConvertPaddle)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertPaddle
+- 2026-12-09 18:43&nbsp;&nbsp; [Optimum Intel 导出](aiwiki/1872_Tools_OV_OptimumExport)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OptimumExport
+- 2026-12-09 18:43&nbsp;&nbsp; [Open Model Zoo 迁移](aiwiki/1873_Tools_OV_OMZ)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:OMZ
+- 2026-12-09 18:43&nbsp;&nbsp; [ONNX 转换](aiwiki/1857_Tools_OV_ConvertONNX)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertONNX
+- 2026-12-09 18:43&nbsp;&nbsp; [Layout API](aiwiki/1866_Tools_OV_LayoutAPI)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LayoutAPI
+- 2026-12-09 18:43&nbsp;&nbsp; [Keras 转换](aiwiki/1862_Tools_OV_ConvertKeras)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertKeras
+- 2026-12-09 18:43&nbsp;&nbsp; [JAX 与 Flax 转换](aiwiki/1861_Tools_OV_ConvertJAX)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ConvertJAX
+- 2026-12-09 18:43&nbsp;&nbsp; [IR 格式详解](aiwiki/1868_Tools_OV_IRFormat)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:IRFormat
+- 2026-12-09 18:43&nbsp;&nbsp; [HuggingFace 模型获取](aiwiki/1871_Tools_OV_HFDownload)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:HFDownload
+- 2026-12-09 17:41&nbsp;&nbsp; [版本与发布节奏](aiwiki/1841_Tools_OV_Releases)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Releases
+- 2026-12-09 17:41&nbsp;&nbsp; [术语表](aiwiki/1842_Tools_OV_Glossary)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Glossary
+- 2026-12-09 17:41&nbsp;&nbsp; [常见安装报错](aiwiki/1850_Tools_OV_InstallErrors)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:InstallErrors
+- 2026-12-09 17:41&nbsp;&nbsp; [官方示例总览](aiwiki/1851_Tools_OV_Samples)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Samples
+- 2026-12-09 17:41&nbsp;&nbsp; [从源码编译](aiwiki/1848_Tools_OV_Build)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Build
+- 2026-12-09 17:41&nbsp;&nbsp; [与其他推理框架对比](aiwiki/1840_Tools_OV_Compare)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Compare
+- 2026-12-09 17:41&nbsp;&nbsp; [conda 与 brew 安装](aiwiki/1844_Tools_OV_CondaBrew)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CondaBrew
+- 2026-12-09 17:41&nbsp;&nbsp; [WSL2 使用](aiwiki/1847_Tools_OV_WSL2)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:WSL2
+- 2026-12-09 17:41&nbsp;&nbsp; [NPU 驱动配置](aiwiki/1846_Tools_OV_NPUDriver)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:NPUDriver
+- 2026-12-09 17:41&nbsp;&nbsp; [HuggingFace 上的 OpenVINO 模型库](aiwiki/1852_Tools_OV_HFModels)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:HFModels
+- 2026-12-09 17:41&nbsp;&nbsp; [GPU 驱动配置](aiwiki/1845_Tools_OV_GPUDriver)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUDriver
+- 2026-12-09 17:41&nbsp;&nbsp; [Docker 镜像](aiwiki/1843_Tools_OV_Docker)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Docker
+- 2026-12-09 17:41&nbsp;&nbsp; [C 与 C++ 工程搭建](aiwiki/1849_Tools_OV_CppProject)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CppProject
+- 2026-12-09 17:29&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
+- 2026-12-09 17:28&nbsp;&nbsp; [贡献流程：issue、PR、性能优化 PR 与许可证](aiwiki/1837_OpenCV_Contrib_Process)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Process
+- 2026-12-09 17:28&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](aiwiki/1838_OpenCV_Contrib_Roadmap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Roadmap
+- 2026-12-09 17:28&nbsp;&nbsp; [文档开发：Doxygen 注释规范与教程示例编写](aiwiki/1836_OpenCV_Doc_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Doc :bookmark:Writing
+- 2026-12-09 17:28&nbsp;&nbsp; [其他语言绑定：Java 与 Android JNI、JavaScript 与 WebAssembly、C API](aiwiki/1835_OpenCV_Binding_Others)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Others
+- 2026-12-09 17:28&nbsp;&nbsp; [Python 绑定：架构、gen2、hdr_parser 与 numpy 共享内存](aiwiki/1833_OpenCV_Binding_Python)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:Python
+- 2026-12-09 17:28&nbsp;&nbsp; [Python 绑定开发：暴露新 API、GIL 与引用语义、类型存根](aiwiki/1834_OpenCV_Binding_PythonDev)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Binding :bookmark:PythonDev
+- 2026-12-09 17:28&nbsp;&nbsp; [C++ 惯例：标准、内联、Ptr 与错误处理](aiwiki/1839_OpenCV_Prerequisite_CPP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:CPP
+- 2026-12-09 17:27&nbsp;&nbsp; [其他加速后端：Vulkan、CANN、TIM-VX 与后端选择原则](aiwiki/1827_OpenCV_Accel_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Accel :bookmark:Backend
+- 2026-12-09 17:27&nbsp;&nbsp; [G-API 扩展：自定义 kernel 与后端、流水线并行](aiwiki/1829_OpenCV_GAPI_Extend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Extend
+- 2026-12-09 17:27&nbsp;&nbsp; [G-API 内部：图表达、图编译、后端与 Fluid](aiwiki/1828_OpenCV_GAPI_Graph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:GAPI :bookmark:Graph
+- 2026-12-09 17:27&nbsp;&nbsp; [DNN 引擎架构：Net Layer Blob、新旧引擎与 importer](aiwiki/1830_OpenCV_DNN_Architecture)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Architecture
+- 2026-12-09 17:27&nbsp;&nbsp; [DNN 层开发：ONNX 算子、新增层、融合、卷积优化与动态形状](aiwiki/1831_OpenCV_DNN_Layer)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Layer
+- 2026-12-09 17:27&nbsp;&nbsp; [DNN 后端接入：OpenCV CPU OpenCL CUDA、OpenVINO 子图与 INT8 量化](aiwiki/1832_OpenCV_DNN_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:DNN :bookmark:Backend
+- 2026-12-09 17:27&nbsp;&nbsp; [CUDA 算子：实现解析、多流与统一内存、优化与 PyTorch 互操作](aiwiki/1826_OpenCV_CUDA_Kernel)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Kernel
+- 2026-12-09 17:27&nbsp;&nbsp; [CUDA 模块：cv::cuda 组成、GpuMat Stream Event 与 cudev](aiwiki/1825_OpenCV_CUDA_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:CUDA :bookmark:Module
+- 2026-12-09 17:26&nbsp;&nbsp; [计算摄影与拼接：photo 模块与 Stitcher 流水线](aiwiki/1820_OpenCV_Photo_Stitching)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Photo :bookmark:Stitching
+- 2026-12-09 17:26&nbsp;&nbsp; [经典检测器：Haar 与 LBP 级联、HOGDescriptor](aiwiki/1818_OpenCV_ObjDetect_Cascade)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Cascade
+- 2026-12-09 17:26&nbsp;&nbsp; [立体视觉内部：StereoBM、StereoSGBM 与 stereoRectify](aiwiki/1816_OpenCV_Calib_Stereo)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Stereo
+- 2026-12-09 17:26&nbsp;&nbsp; [标记与人脸：QRCodeDetector、ArUco 与 FaceDetectorYN](aiwiki/1819_OpenCV_ObjDetect_Marker)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ObjDetect :bookmark:Marker
+- 2026-12-09 17:26&nbsp;&nbsp; [光流内部：calcOpticalFlowPyrLK 与 Farneback](aiwiki/1817_OpenCV_Video_OpticalFlow)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Video :bookmark:OpticalFlow
+- 2026-12-09 17:26&nbsp;&nbsp; [videoio 后端：选择、优先级、插件与新增后端](aiwiki/1822_OpenCV_VideoIO_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Backend
+- 2026-12-09 17:26&nbsp;&nbsp; [imgcodecs：编解码器选择、imread 参数、新增格式与安全](aiwiki/1821_OpenCV_ImgCodecs_Codec)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgCodecs :bookmark:Codec
+- 2026-12-09 17:26&nbsp;&nbsp; [highgui：窗口后端、GTK Qt Win32 与无头环境](aiwiki/1824_OpenCV_HighGUI_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:HighGUI :bookmark:Backend
+- 2026-12-09 17:26&nbsp;&nbsp; [VideoCapture 与 VideoWriter：属性、编码器与硬件加速](aiwiki/1823_OpenCV_VideoIO_Property)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:VideoIO :bookmark:Property
+- 2026-12-09 17:25&nbsp;&nbsp; [颜色与点运算：cvtColor、LUT 与 convertScaleAbs](aiwiki/1808_OpenCV_ImgProc_ColorLUT)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:ColorLUT
+- 2026-12-09 17:25&nbsp;&nbsp; [相机标定内部：calibrateCamera、棋盘格检测与鱼眼模型](aiwiki/1814_OpenCV_Calib_Camera)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:Camera
+- 2026-12-09 17:25&nbsp;&nbsp; [特征点内部：FAST、ORB、SIFT 与 Feature2D 接口](aiwiki/1811_OpenCV_Features_Detector)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Features :bookmark:Detector
+- 2026-12-09 17:25&nbsp;&nbsp; [形状分析内部：findContours、矩、凸包与轮廓特征](aiwiki/1810_OpenCV_ImgProc_Shape)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Shape
+- 2026-12-09 17:25&nbsp;&nbsp; [形态学、直方图与积分图的优化](aiwiki/1809_OpenCV_ImgProc_Morph)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Morph
+- 2026-12-09 17:25&nbsp;&nbsp; [匹配内部：BFMatcher、FLANN 与 matchTemplate 的 FFT 实现](aiwiki/1812_OpenCV_Features_Matcher)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Features :bookmark:Matcher
+- 2026-12-09 17:25&nbsp;&nbsp; [几何变换内部：resize、warpAffine、remap 与定点插值表](aiwiki/1807_OpenCV_ImgProc_Warp)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Warp
+- 2026-12-09 17:25&nbsp;&nbsp; [几何估计内部：RANSAC、USAC 与 Levenberg-Marquardt](aiwiki/1813_OpenCV_Geometry_RANSAC)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Geometry :bookmark:RANSAC
+- 2026-12-09 17:25&nbsp;&nbsp; [位姿估计内部：solvePnP 各算法与 RANSAC 重投影](aiwiki/1815_OpenCV_Calib_PnP)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Calib :bookmark:PnP
+- 2026-12-09 17:24&nbsp;&nbsp; [通用设施：Algorithm、FileStorage 与 TickMeter](aiwiki/1801_OpenCV_Core_Utility)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Utility
+- 2026-12-09 17:24&nbsp;&nbsp; [滤波内部：FilterEngine、filter2D 与边界处理](aiwiki/1806_OpenCV_ImgProc_Filter)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:ImgProc :bookmark:Filter
+- 2026-12-09 17:24&nbsp;&nbsp; [数值算法：矩阵运算、DFT 与 kmeans PCA RNG](aiwiki/1802_OpenCV_Core_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Numeric
+- 2026-12-09 17:24&nbsp;&nbsp; [接口抽象：InputArray、类型系统与 MatExpr](aiwiki/1800_OpenCV_Core_InputArray)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:InputArray
+- 2026-12-09 17:24&nbsp;&nbsp; [性能分析方法：Roofline、微基准与收益验证](aiwiki/1805_OpenCV_Profile_Method)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Method
+- 2026-12-09 17:24&nbsp;&nbsp; [性能分析工具：perf、VTune、Valgrind 与 OpenCV trace](aiwiki/1804_OpenCV_Profile_Tools)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Profile :bookmark:Tools
+- 2026-12-09 17:24&nbsp;&nbsp; [发行与分发：Python wheel、静态库与许可证](aiwiki/1798_OpenCV_Build_Release)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Release
+- 2026-12-09 17:24&nbsp;&nbsp; [与 PyTorch、Eigen 的零拷贝互操作](aiwiki/1803_OpenCV_Core_Interop)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Interop
+- 2026-12-09 17:24&nbsp;&nbsp; [Mat 内存模型：头与数据分离、step、分配器与 TLS](aiwiki/1799_OpenCV_Core_Mat)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Core :bookmark:Mat
+- 2026-12-09 17:23&nbsp;&nbsp; [运行时配置、日志与构建信息](aiwiki/1792_OpenCV_Config_Runtime)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Config :bookmark:Runtime
+- 2026-12-09 17:23&nbsp;&nbsp; [跨平台构建：ARM、Android、iOS、WebAssembly 与 RISC-V](aiwiki/1796_OpenCV_Build_Platform)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Platform
+- 2026-12-09 17:23&nbsp;&nbsp; [用 gdb 与 lldb 调试 OpenCV 内部](aiwiki/1797_OpenCV_Build_Debug)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Debug
+- 2026-12-09 17:23&nbsp;&nbsp; [版本演进与仓库分工](aiwiki/1789_OpenCV_Overview_Versions)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Overview :bookmark:Versions
+- 2026-12-09 17:23&nbsp;&nbsp; [模块系统：目录规范、CMake 函数与新增模块](aiwiki/1794_OpenCV_Build_Module)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Module
+- 2026-12-09 17:23&nbsp;&nbsp; [模块依赖与源码目录](aiwiki/1790_OpenCV_Architecture_Modules)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Architecture :bookmark:Modules
+- 2026-12-09 17:23&nbsp;&nbsp; [后端编译：CUDA、IPP MKL OpenVINO、OpenCL Vulkan](aiwiki/1795_OpenCV_Build_Backend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:Backend
+- 2026-12-09 17:23&nbsp;&nbsp; [CMake 构建：流程、选项、依赖与排查](aiwiki/1793_OpenCV_Build_CMake)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Build :bookmark:CMake
+- 2026-12-09 17:23&nbsp;&nbsp; [API 边界、ABI 与弃用策略](aiwiki/1791_OpenCV_Architecture_API)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Architecture :bookmark:API
+- 2026-12-09 17:22&nbsp;&nbsp; [工程工具：CMake、Git 与调试入门](aiwiki/1788_OpenCV_Prerequisite_Tools)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Tools
+- 2026-12-09 17:22&nbsp;&nbsp; [体系结构：cache、对齐、伪共享与多线程可见性](aiwiki/1786_OpenCV_Prerequisite_Arch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Arch
 - 2026-12-08 18:44&nbsp;&nbsp; [数值与精度：浮点、定点、饱和与 bit-exact](aiwiki/1787_OpenCV_Prerequisite_Numeric)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Numeric
-- 2026-12-08 18:44&nbsp;&nbsp; [工程工具：CMake、Git 与调试入门](aiwiki/1788_OpenCV_Prerequisite_Tools)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Tools
-- 2026-12-08 18:44&nbsp;&nbsp; [体系结构：cache、对齐、伪共享与多线程可见性](aiwiki/1786_OpenCV_Prerequisite_Arch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Prerequisite :bookmark:Arch
-- 2026-12-08 18:44&nbsp;&nbsp; [API 边界、ABI 与弃用策略](aiwiki/1791_OpenCV_Architecture_API)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Architecture :bookmark:API
 - 2026-12-08 16:12&nbsp;&nbsp; [质量保障：Sanitizer、覆盖率、fuzz 与 CI](aiwiki/1785_OpenCV_Test_Quality)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Quality
 - 2026-12-08 16:12&nbsp;&nbsp; [多后端测试](aiwiki/1784_OpenCV_Test_MultiBackend)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:MultiBackend
-- 2026-12-08 16:12&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-08 16:11&nbsp;&nbsp; [精度测试写法](aiwiki/1782_OpenCV_Test_Accuracy)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Accuracy
 - 2026-12-08 16:11&nbsp;&nbsp; [算子如何走到 OpenCL](aiwiki/1774_OpenCV_OpenCL_Dispatch)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:OpenCL :bookmark:Dispatch
 - 2026-12-08 16:11&nbsp;&nbsp; [测试体系总览](aiwiki/1780_OpenCV_Test_Overview)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Test :bookmark:Overview
@@ -4949,7 +5471,6 @@
 - 2026-12-02 19:48&nbsp;&nbsp; [RAG 与微调的取舍](aiwiki/1084_LM_RAG_VsFineTuning)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:VsFineTuning
 - 2026-12-02 19:48&nbsp;&nbsp; [GraphRAG](aiwiki/1077_LM_RAG_GraphRAG)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:GraphRAG
 - 2026-12-02 19:48&nbsp;&nbsp; [Embedding 模型选型](aiwiki/1078_LM_RAG_EmbeddingModels)&nbsp;&nbsp; :bookmark:LM :bookmark:RAG :bookmark:EmbeddingModels
-- 2026-12-02 19:45&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
 - 2026-12-02 19:42&nbsp;&nbsp; [输出格式 JSON 与结构化](aiwiki/1068_LM_Prompt_StructuredOutput)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:StructuredOutput
 - 2026-12-02 19:42&nbsp;&nbsp; [自我一致性与反思](aiwiki/1069_LM_Prompt_SelfConsistency)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:SelfConsistency
 - 2026-12-02 19:42&nbsp;&nbsp; [系统提示与角色设定](aiwiki/1067_LM_Prompt_SystemPrompt)&nbsp;&nbsp; :bookmark:LM :bookmark:Prompt :bookmark:SystemPrompt
@@ -5484,7 +6005,6 @@
 - 2026-12-01 03:19&nbsp;&nbsp; [git log](xwiki/0459_Tools_Git_log)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:log
 - 2026-12-01 03:19&nbsp;&nbsp; [.gitignore](xwiki/0458_Tools_Git_ignore)&nbsp;&nbsp; :bookmark:Tools :bookmark:Git :bookmark:ignore
 - 2026-12-01 00:12&nbsp;&nbsp; [[程序性能优化 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/opt/0077_RoadMap.md&base=https://junxnone.github.io/opt/%23)](opt/0077_RoadMap)&nbsp;&nbsp; :bookmark:RoadMap
-- 2026-12-01 00:12&nbsp;&nbsp; [[硬件 RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0339_Hardware_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0339_Hardware_RoadMap)&nbsp;&nbsp; :bookmark:Hardware :bookmark:RoadMap
 - 2026-12-01 00:12&nbsp;&nbsp; [[C/C++ RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/xwiki/0335_Programing_CPP_RoadMap.md&base=https://junxnone.github.io/xwiki/%23)](xwiki/0335_Programing_CPP_RoadMap)&nbsp;&nbsp; :bookmark:Programing :bookmark:CPP :bookmark:RoadMap
 - 2026-11-30 18:52&nbsp;&nbsp; [负载均衡](opt/0160_PARA_Sync_LoadBalance)&nbsp;&nbsp; :bookmark:PARA :bookmark:Sync :bookmark:LoadBalance
 - 2026-11-30 18:51&nbsp;&nbsp; [算子融合](opt/0183_AI_OperatorFusion)&nbsp;&nbsp; :bookmark:AI :bookmark:OperatorFusion
@@ -7201,4 +7721,4 @@
 - 2018-07-27 14:10&nbsp;&nbsp; [Open Source License](xwiki/0147_X_OpenSourceLicense)&nbsp;&nbsp; :bookmark:X :bookmark:OpenSourceLicense
 
 <!-- tabs:end -->
-> `@2026.12.09 00:24:36`
+> `@2026.12.10 00:10:40`
