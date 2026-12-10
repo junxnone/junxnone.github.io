@@ -3862,6 +3862,7 @@
 
 #### **Updated**
 
+- 2026-12-10 17:41&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-09 19:10&nbsp;&nbsp; [[OpenVINO RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/0859_Tools_OV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/0859_Tools_OV_RoadMap)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:RoadMap
 - 2026-12-09 19:09&nbsp;&nbsp; [长上下文与内存](aiwiki/1978_Tools_OV_LongContext)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:LongContext
 - 2026-12-09 19:09&nbsp;&nbsp; [连续批处理](aiwiki/1972_Tools_OV_ContinuousBatching)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:ContinuousBatching
@@ -4123,7 +4124,6 @@
 - 2026-12-09 17:41&nbsp;&nbsp; [GPU 驱动配置](aiwiki/1845_Tools_OV_GPUDriver)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:GPUDriver
 - 2026-12-09 17:41&nbsp;&nbsp; [Docker 镜像](aiwiki/1843_Tools_OV_Docker)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:Docker
 - 2026-12-09 17:41&nbsp;&nbsp; [C 与 C++ 工程搭建](aiwiki/1849_Tools_OV_CppProject)&nbsp;&nbsp; :bookmark:Tools :bookmark:OV :bookmark:CppProject
-- 2026-12-09 17:29&nbsp;&nbsp; [[OpenCV RoadMap](https://junxnone.github.io/jstools/mdfishbone/?md=https://junxnone.github.io/aiwiki/1758_OpenCV_RoadMap.md&base=https://junxnone.github.io/aiwiki/%23)](aiwiki/1758_OpenCV_RoadMap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:RoadMap
 - 2026-12-09 17:28&nbsp;&nbsp; [贡献流程：issue、PR、性能优化 PR 与许可证](aiwiki/1837_OpenCV_Contrib_Process)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Process
 - 2026-12-09 17:28&nbsp;&nbsp; [社区路线：5.x 方向、跟踪上游与入门贡献点](aiwiki/1838_OpenCV_Contrib_Roadmap)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Contrib :bookmark:Roadmap
 - 2026-12-09 17:28&nbsp;&nbsp; [文档开发：Doxygen 注释规范与教程示例编写](aiwiki/1836_OpenCV_Doc_Writing)&nbsp;&nbsp; :bookmark:OpenCV :bookmark:Doc :bookmark:Writing
@@ -7721,4 +7721,4 @@
 - 2018-07-27 14:10&nbsp;&nbsp; [Open Source License](xwiki/0147_X_OpenSourceLicense)&nbsp;&nbsp; :bookmark:X :bookmark:OpenSourceLicense
 
 <!-- tabs:end -->
-> `@2026.12.10 00:10:40`
+> `@2026.12.11 07:52:28`
